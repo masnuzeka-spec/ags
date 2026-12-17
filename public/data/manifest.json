@@ -1,5 +1,5 @@
 {
-  "version": "1.6.0",
+  "version": "1.7.0",
   "updatedAt": "2026-12-17",
   "questionsPerTest": 20,
   "courses": [
@@ -72,6 +72,16 @@
       "questionCount": 140,
       "accent": "#0F5132",
       "shortTag": "İlmihal"
+    },
+    {
+      "id": "tecvid",
+      "title": "Tecvid",
+      "category": "alan",
+      "categoryLabel": "Alan Dersleri",
+      "file": "/data/tecvid.json",
+      "questionCount": 60,
+      "accent": "#0F5132",
+      "shortTag": "Tecvid"
     }
   ]
 }
