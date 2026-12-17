@@ -1,0 +1,619 @@
+{
+  "id": "din-sosyolojisi",
+  "title": "Din Sosyolojisi",
+  "category": "alan",
+  "categoryLabel": "Alan Dersleri (DKAB / İHL)",
+  "description": "KPSS, DKAB, İHL ve ÖABT çıkmış Din Sosyolojisi soruları ve konu analizleri.",
+  "questionCount": 36,
+  "questions": [
+    {
+      "topic": "Din Sosyolojisi Giriş",
+      "topic_q_num": 1,
+      "year": "2015 KPSS DKAB",
+      "stem": "Din sosyolojisinin konusunun ne olduğu ve bu bilime neden ihtiyaç duyulduğu meselesi uzun süre tartışılmıştır. Bu noktada farklı yaklaşım modellerinden hareketle pek çok görüş ileri sürülmüşse de M. Eliade'in şu değerlendirmesi din sosyolojisinin konusuna dair oldukça anlaşılır ve kabul edilebilir bir çerçeve olarak görülmüştür: \"Kutsal'ı dünya yüzünde hiçbir zaman katıksız ve saf bir şekilde bulamıyoruz. O, dünya yüzünde insan topluluklarında daima beşeri, toplumsal ve kültürel ortamda ve onunla sarmaş dolaş bir halde hayatiyet buluyor.\"\nBuna göre din sosyolojisinin aşağıdaki sorulardan hangisine cevap araması beklenemez?",
+      "options": {
+        "A": "Dini kabuller ekonomik örgütlenmelerde ne türden bir role sahiptir?",
+        "B": "İlkel toplumların din anlayışında belirleyici olan unsurlar nelerdir?",
+        "C": "Dini ayinlere katılmanın sosyal bütünleşmeye ne gibi katkıları söz konusudur?",
+        "D": "Toplumsal değişimin din üzerindeki etkileri ne yöndedir?",
+        "E": "Dinlerin itikadi kabulleri ne ölçüde birbiriyle örtüşmektedir?"
+      },
+      "correct": "E",
+      "analysis": "Din sosyolojisinin konuları\nDinin toplumla bağlantı noktaları,\n•\nDinin toplum hayatındaki rolü ve işlevleri,\n•\nDinin veya dini grupların ortaya çıktığı toplumsal şartlar,\n•\nbunlarla din veya dini olgular arasındaki ilişkiler,\nDini hayat ve grupların çeşitli şekillere bürünmelerinde\n•\ntoplumsal güçlerin oynadıkları roller,\nToplumun tabakalaşması, hareketliliği ve farklılaşmasının\n•\nyani yaş, cinsiyet, eğitim, servet, sosyal statü ve prestije göre\nbölünmesinin din üzerinde veya herhangi bir grubun dine\nduyduğu ilgi üzerindeki etkileri,\nSosyal grupların birleşip bütünleşmesi veya parçalanıp\n•\nbölünmesi ve dağılmasında dinin rolü,\nMorfolojik faktörlerin yani sosyal hayatın maddi\n•\ndayanaklarının dini hayat, inançlar, düşünceler, davranışlar,\ngruplar ve cemaatler üzerindeki etkileri,\nSosyal yapı ve değişmelerin dinle ilişkileri,\n•\nToplumun din üzerindeki etkileri ile dinin sosyal görevi,\n•\nişlevi ve sosyokültürel hayat üzerindeki etkileri,\nDini grupların doğuşu, gelişmesi ve çöküşü,\n•\nDini grupların boyutları, amaçları, yöntemleri ve başka\n•\ngruplarla olan ilişkileri,\nİman ve ibadetin sosyal etkileri ve yönleri ile cemaatin iman\n•\nve ibadet hayatındaki rolü,\nTopumda dini inanç ve ibadetlere bağlılığın şiddeti ve bunda\n•\nrol alan çeşitli faktörler,\nDini cemaatin yapısı, teşkilatı ve dini otorite tipleri. Bütün\n•\nbunlar din sosyolojisinin toplum hayatı içerisinde dinin bizzat\nkendine özgü yapısı ve yaşantısıyla ilgili özel konulardır",
+      "id": "ds-001",
+      "number": 1
+    },
+    {
+      "topic": "Din Sosyolojisi Giriş",
+      "topic_q_num": 2,
+      "year": "KPSS",
+      "stem": "Din sosyolojisinin konusu ve yöntemiyle ilgili,\nI. Dinî motifli toplumsal süreçleri konu edinir.\nII. Dinî grup yapılarını inceler.\nIII. Normatif bir bilimdir. İfadelerinden hangileri doğrudur?",
+      "options": {
+        "A": "Yalnız II",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "correct": "C",
+      "analysis": "",
+      "id": "ds-002",
+      "number": 2
+    },
+    {
+      "topic": "Din Sosyolojisi Giriş",
+      "topic_q_num": 3,
+      "year": "2020 KPSS-DKAB",
+      "stem": "I. Dinlerin ortaya çıkışındaki toplumsal sebeplerin araştırılması\nII. Din ve toplum arasındaki etkileşimin incelenmesi\nIII. Dini yaşantının ana öğelerinin belirlenmesi\nIV. Dini yaşamın toplumsal ve dünyevi görünümlerinin ele alınması\nYukarıdakilerden hangileri din sosyolojisinin konuları arasında yer alır?",
+      "options": {
+        "A": "I ve ll",
+        "B": "IIl ve IV",
+        "C": "I, II ve III",
+        "D": "I, II ve IV",
+        "E": "II, III ve IV"
+      },
+      "correct": "D",
+      "analysis": "DİN SOSYOLOJİSİ KONULAR\n-Bireysel sorunlar değil toplumsal sorunlar ile ilgilenir\n-Sosyoloji bilimi evrensel kural ve tanımlar yapmaz\n-olması gerekeni değil olanı inceler\n-Diğer bilimler ile dayanışma içindedir\n-olaylar arasında neden sonuç ilişkisi kurarak genelleme yapar\n-sistemli ve düzenli bilgiden oluşur\n-pozitif bilimdir\n-toplumları genel kural ve tanımlar eşiğinde ayırarak incelemez",
+      "id": "ds-003",
+      "number": 3
+    },
+    {
+      "topic": "Din Sosyolojisi Giriş",
+      "topic_q_num": 4,
+      "year": "2021 KPSS",
+      "stem": "I. 2018 yılında ülkemizden yaklaşık 80.000 kişi hacca gitmiştir.\nII. Ülkemizde bazıları 13 sene önce kayıt yaptırmış olan halen milyonlarca kişi hacca gitmek için sıra beklemektedir.\nIII. Ülkemizde hacca gitmeye yönelik güçlü bir istek ve beklenti söz konusudur.\nBu ifadelerin sosyolojik karşılıkları aşağıdakilerden hangisidir?\nI II III",
+      "options": {
+        "A": "Olay Olgu Süreç",
+        "B": "Olay Süreç Olgu",
+        "C": "Olgu Olay Süreç",
+        "D": "Olgu Süreç Olay",
+        "E": "Süreç Olay Olgu"
+      },
+      "correct": "A",
+      "analysis": "Hacca gitmiştir. • OLAY\nHacca gitmek için sıra beklemektedir• SÜREÇ\nGüçlü bir istek ve beklenti söz konusudur. • OLGU\nTOLUMSAL OLAY: Toplum hayatında tek tek ortaya çıkan\nyeri ve zamanı belli değişimler. Somut ve özneldir\nTOPLUMSAL OLGU: Aynı alanda gerçekleşen birçok\ntoplumsal olayın genel adı. Genel ve soyuttur\nTOPLUMSAL SÜREÇ: Olayın olması için olan istek ve\nbeklenti",
+      "id": "ds-004",
+      "number": 4
+    },
+    {
+      "topic": "Din Sosyolojisi Giriş",
+      "topic_q_num": 5,
+      "year": "2013 KPSS-DKAB",
+      "stem": "Sosyal grup; birden fazla bireyin bir araya gelmesiyle oluşan, ortak amaçlara, değerlere, yazılı ve sözlü normlara sahip, rol ve statü dağılımının gerçekleştiği, üyelerinin aidiyet ve biz duygusu taşıdığı insanlar kümesidir.\nBuna göre aşağıdaki topluluklardan hangisi, sosyal grup olarak nitelendirilebilir?",
+      "options": {
+        "A": "Durakta otobüs bekleyenler",
+        "B": "Sendika üyeleri",
+        "C": "Sinemada film seyredenler",
+        "D": "Konser izleyicileri",
+        "E": "Cami cemaati"
+      },
+      "correct": "B",
+      "analysis": "Toplumsal Gruplar: Etkileşim halinde olan birden fazla\nİnsanın düzenli toplumsal ilişki kurması sonucu ortaya çıkan,\nnispeten süreklilik gösteren bütündür. Örnek: aile, spor,\nsendika\nTemel Özellikleri:\n1. Fizyolojik ya da toplumsal bir gereksinimi karşılamaya\nyönelik bir ORTAK AMAÇ\n2. Amaca ulaşmak için BİRLİKTE HAREKET etme ve İŞ\nBÖLÜMÜ\n3. Grup Normları (Katılım, Davet, Statü vb.)",
+      "id": "ds-005",
+      "number": 5
+    },
+    {
+      "topic": "Sosyologlar",
+      "topic_q_num": 1,
+      "year": "2020 KPSS-DKAB",
+      "stem": "Erken dönem din sosyolojisiyle ilgilenen düşünürlerin çoğu dine karşı olumsuz bir yaklaşıma sahip olmuşlar; din-toplum ilişkilerini niteliksel ve niceliksel gelişme içerisinde ele alarak ilerlemeci ve modernleşmeci bir bakış açısıyla yorumlamışlardır. Bu sosyologların çoğu, modernleşme ve dünyevileşmeyle birlikte dini inancın zayıflayacağını öne sürmüşlerdir. Onlara göre din, insanların hayata ve doğaya akılla ve bilimle anlam veremedikleri bir dönemin ürünüdür. Bilim ilerledikçe insanların dine olan ilgileri de azalacaktır.\nAşağıdaki din sosyologlarından hangisinin bu türden bir düşünceyi savunduğu söylenemez?",
+      "options": {
+        "A": "Auguste Comte",
+        "B": "Karl Marx",
+        "C": "Max Müller",
+        "D": "James Frazer",
+        "E": "Joachim Wach"
+      },
+      "correct": "E",
+      "analysis": "JOACHİM WACH -TİPOLOJİK SOSYOLOJİ\n• Asıl sistematik din sosyolojisi Birinci Dünya Savaşı’nda\nizleyen yıllarda maksimum evler en öğrencisi Joachim Wach\ntarafından kurulmuştur\n• Almanya’daki ‘’anlatıcı sosyoloji’’ geleneğine bağlı olan\nWach ‘ın 1931 de yazdığı ‘’din sosyolojisine giriş’’ adlı eseri\nilk defa sadece bu alana ayrılmış sistematik bir çalışmadır bu\neser deneysel onun deyimiyle ampirik bir din sosyolojisini\nkonu, metot, alan ve sınırlarının ana çizgilerini anlatmaktadır\n1946 yılında kitaplarını genişleterek ‘’din sosyolojisi’’ adı ile\nalanda yazılmış en önemli eseri vermiş oluyordu\nTipolojik bir dindarlık tasnifini üçe ayırır\nTeorik (inanç), pratik (ibadet), sosyolojik (dini topluluk)\nÜçlü tipolojik açıklanmasıyla birlikte din sosyalizmin sadece\netnolojik bilgilere dayalı bir ilkel d dinler sosyolojisi olmaktan\nkurtulmuş evrensel bir niteliğe kavuşturmuştur\nİlk din sosyoloji eserine veren kişidir din sosyolojisine giriş\nDine olumsuz yaklaşanlar ve sosyolojide dinin kaynağı\nnereden gelir eleştirileri EVRİMCİ SOSYOLOGLAR\nSOSYAL EVRİM KURAMA HERBERT SPENCER\nBÜYÜ VE DİN JAMES FRAZER\nNATÜRALİZM MAX MÜLLER\nPOZİTİVİST DİN KURAMI AGUSTE COMTE\nKAPİTALİZM KARL MARX",
+      "id": "ds-006",
+      "number": 6
+    },
+    {
+      "topic": "Sosyologlar",
+      "topic_q_num": 2,
+      "year": "2021 KPSS",
+      "stem": "XIX. yüzyıl Avrupası pek çok savaşın yaşandığı, anarşinin yaygın olduğu, eski inanç ve anlayışların sarsıldığı; bunun yerine yeni bir düzenin, inancın ve anlayışın henüz yerleşmediği bir dönemdir. Böyle bir dönemde sosyoloji, normatif ve doğa bilimlerindeki pozitivist yaklaşıma benzer bir şekilde ele alınmış. Toplumun yasalarını ortaya koyacak ve insanları mutluluğa, düzene ulaştıracak bir disiplin olarak telakki edilmiştir. Bu dönemde öne çıkan bir düşünür, sosyolojiyi bir anlamda dinin yerine koymuş ve dinlere gerek kalmadığını, insanlığın teolojik, metafizik aşamalardan geçerek pozitivist döneme geldiğini ve zamanla dinlerin ortadan kalkacağını savunmuştur.\nBu parçada bahsedilen düşünür aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Auguste Comte",
+        "B": "Emile Durkheim"
+      },
+      "correct": "A",
+      "analysis": "Dine olumsuz yaklaşanlar ve sosyolojide dinin kaynağı\nnereden gelir eleştirileri\nSOSYAL EVRİM KURAMA HERBERT SPENCER\nBÜYÜ VE DİN JAMES FRAZER\nNATÜRALİZM MAX MÜLLER\nPOZİTİVİST DİN KURAMI AGUSTE COMTE: sosyolojiyi\nbir anlamda dinin yerine koymuş ve dinlere gerek kalmadığını,\ninsanlığın 3 HAL YASASI İLE teolojik, metafizik\naşamalardan geçerek pozitivist döneme geldiğini ve zamanla\ndinlerin ortadan kalkacağını savunmuştur.\nJOACHİM WACH -TİPOLOJİK SOSYOLOJİ",
+      "id": "ds-007",
+      "number": 7
+    },
+    {
+      "topic": "Sosyologlar",
+      "topic_q_num": 3,
+      "year": "2021 KPSS",
+      "stem": "Emile Durkheim'a göre din, önemli fonksiyonlara sahip toplumsal bir olgudur. Bunların bazıları felsefe ve bilim tarafından yerine getirilse de insanları bir arada tutma ve hayata anlam verme gibi fonksiyonlarını sürdürmeye devam etmektedir. Ayrıca Durkheim, kuşakların değişimiyle birbirlerine aktardıkları ve maddi olmayan bir güç olduğunu kabul ederek ona kolektif bilinç adını verir. Toplum, kolektif bilincin kendisidir. Dolayısıyla toplum bazı olguları kutsal ve bazılarını da kutsal olmayan olgular olarak tanımlayıp dini yaratır. Durkheim'a göre totemizm dinin en basit ve en ilkel biçimidir ve ilkel dinler zamanla biçim değiştirerek günümüzün kurumsal, evrensel dinlerini oluşturmuşlardır.\nBu parçadan hareketle Durkheim'la ilgili aşağıdakilerin hangisi söylenemez?",
+      "options": {
+        "A": "Evrimci bir din anlayışına sahiptir.",
+        "B": "Dini, toplumun bir ürünü olarak görür.",
+        "C": "Dinin ne tür işlevlere sahip olduğuyla ilgilenir.",
+        "D": "Zaman içinde dinlerin ortadan kalkacağını düşünür.",
+        "E": "Hayatın dini olan ve olmayan ayrımına tabi tutulduğunu dile getirir."
+      },
+      "correct": "D",
+      "analysis": "Emile Durkheim'a göre din, önemli fonksiyonlara sahip\ntoplumsal bir olgudur. Bunların bazıları felsefe ve bilim\ntarafından yerine getirilse de insanları bir arada tutma ve\nhayata anlam verme gibi fonksiyonlarını sürdürmeye\ndevam etmektedir (C). Ayrıca Durkheim, kuşakların\ndeğişimiyle birbirlerine aktardıkları ve maddi olmayan bir\ngüç olduğunu kabul ederek ona kolektif bilinç adını\nverir(A). Toplum, kolektif bilincin kendisidir. Dolayısıyla\ntoplum bazı olguları kutsal ve bazılarını da kutsal olmayan\nolgular olarak tanımlayıp dini yaratır (B). Durkheim'a göre\ntotemizm dinin en basit ve en ilkel biçimidir ve ilkel dinler\nzamanla biçim değiştirerek günümüzün kurumsal, evrensel\ndinlerini oluşturmuşlardır (E).",
+      "id": "ds-008",
+      "number": 8
+    },
+    {
+      "topic": "Sosyologlar",
+      "topic_q_num": 4,
+      "year": "2021 KPSS",
+      "stem": "İslam geleneğinde bazı düşünürler, coğrafi faktörlerin toplumsal hayat üzerindeki etkisinden bahseder. Bu düşünürlerden biri, dünyayı yedi iklim bölgesine ayırır ve toplumların gelişmişliklerini bu iklim koşullarına göre değerlendirir. Ona göre coğrafi faktörün etkisi sadece fiziksel koşullar üzerinde değil kişisel kabiliyetler ile dinî, ahlaki ve manevi hayat üzerinde de görülür. Dünyanın yedi iklim bölgesinde ilahi dinlerin doğuşuna en uygun yerlerin kültür ve medeniyete en elverişli noktalar olduğunu savunur.\nBu parçadaki görüşü savunan düşünür aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "İbn Haldun",
+        "B": "İbn Sina",
+        "C": "Farabi",
+        "D": "İbn Tufayl",
+        "E": "İbn Dried"
+      },
+      "correct": "A",
+      "analysis": "İBN HALDUN\n• En önemli eseri MUKADDİME nedir bu eser KİTABUL\nİBER adlı kitabın giriş bölümüdür\n• Geleneksel hikayeci tarih anlayışından ayırarak İLMİ\nUMRAN adını verdiği yeni bir bilimin temellerini atmış ve\nyeni bilimin konusu insan medeniyeti ve insan toplumu olarak\nbelirlenmiştir\n• İLMİ UMRAN insan toplumunun incelemesi olarak\naçıklayan AGUSTE COMTE’TAN yaklaşık 5 asır önce\nsosyoloji kurucusu olmaya kazanmaktadır\n• Coğrafi faktörler toplumun hayatını üzerinde büyük etkiler\noluşturduğunu ifade etmiştir\n• Ona göre dünyanın 7 iklim bölgesinde medeniyette en uygun\nbölge aynı zamanda büyük ve ilahi dinlerdin de ortaya çıktığı\nbölgedir bu bölgeden uzaklaştıkça din ve dindarlık açısından\nzayıflama vee sorunlarla karşılanmaktadır",
+      "id": "ds-009",
+      "number": 9
+    },
+    {
+      "topic": "Sosyologlar",
+      "topic_q_num": 5,
+      "year": "2022 ÖABT",
+      "stem": "Asabiyet İbn Haldun'un sosyal dayanışmayı açıklamak amacıyla geliştirdiği bir kavramdır. O, asabiyeti sebep ve nesep asabiyeti olmak üzere ikiye ayırır. Sebep asabiyetini aynı kültür ortamında yaşamaktan kaynaklanan ve ortak bir ideal için bir araya gelen bireylerin oluşturduğu birliktelik olarak tanımlar.\nBuna göre\nI. siyasi parti,\nII. futbol kulübü,\nIII. klan,\nIV. dernek Üyeliklerinden hangileri sebep asabiyeti kapsamında değerlendirilir?",
+      "options": {
+        "A": "I ve Ill",
+        "B": "II ve IV",
+        "C": "I, II ve III",
+        "D": "I, II ve IV",
+        "E": "II, III ve IV"
+      },
+      "correct": "D",
+      "analysis": "Klan/Boy; ortak bir atadan geldiklerine, aralarında kan bağı\nolduğuna inanan ve bu yüzden kendi aralarında evlenmeyen\nhem ana hem baba soyuna göre birbirleriyle akraba birkaç\nbüyük ailenin bir araya gelmesi sonucu oluşan, geleneksel,\ntoplumsal birlik\nASABİYET: İBN HALDUN asabiyet kavramıyla grup\ndayanışmasını kastetmektedir asabiyet kan bağı sayesinde\noluşan nesep bağının yanı sıra her türlü manevi varlığı ve arada\ndin bağını içermektedir özellikle dine bağlı bir toplumu birleşip\nbütünleşmesini en etkili rollerden birini oynayan temel faktör\nolup toplumun ve onun idaresini üzerine almış bulunan\nidarecilerin sağlam bir şekilde ayakta kalmalarında büyük bir\nrol oynar. Bu nedenle dini güçle desteklenen asabiyet bir\ntoplumun devamı için en önemli enerji kaynağıdır\nASABİYET TEORİSİ sebep ve nesep asabiyeti olarak 2\nşekilde ortaya çıkar ne nesep kan bağıyla oluşan beraberlik\nsebep ise aynı kültür ortamında yaşamaktan ortaya çıkan\nberaberlik",
+      "id": "ds-010",
+      "number": 10
+    },
+    {
+      "topic": "Sosyologlar",
+      "topic_q_num": 6,
+      "year": "2015 KPSS-DKAB",
+      "stem": "Ibn Haldun toplumu, göçebe (bedevi) ve yerleşik (hadari) topluluklar arasındaki etki ve tepkilerin ürünü olarak görür. Göçebe ve yerleşik gruplar arasında nasıl bir egemenlik mücadelesi varsa aynı şekilde toplumlar arasında da vardır. Bu mücadelede bir toplum ya da kavim diğerine karşı üstünlük sağladığında artık onun egemenliği başlamış olur.\nBu parçaya göre aşağıdakilerden hangisi söylenemez?",
+      "options": {
+        "A": "Toplum, gruplar arası mücadelenin bir sonucudur.",
+        "B": "İktidarı toplumdaki çatışmaların seyri belirler.",
+        "C": "Göçebe ve yerleşik gruplar toplumsal yapının temel unsurlarıdır.",
+        "D": "Coğrafi şartlar, toplumsal hayatın seyrini belirler.",
+        "E": "Toplumdaki çatışma siyasette de etkisini hissettirir."
+      },
+      "correct": "D",
+      "analysis": "Ibn Haldun toplumu, göçebe (bedevi) ve yerleşik (hadari)\ntopluluklar arasındaki etki ve tepkilerin ürünü olarak\ngörür (A-C). Göçebe ve yerleşik gruplar arasında nasıl bir\negemenlik mücadelesi varsa aynı şekilde toplumlar\narasında da vardır (B). Bu mücadelede bir toplum ya da\nkavim diğerine karşı üstünlük sağladığında artık onun\negemenliği başlamış olur (E).",
+      "id": "ds-011",
+      "number": 11
+    },
+    {
+      "topic": "Sosyologlar",
+      "topic_q_num": 7,
+      "year": "2022 ÖABT",
+      "stem": "Türkiye'de din sosyolojisi alanında;\n• ekonomi-din ilişkisi bağlamında Weberci yöntemi izleyen,\n• Weber'in tezini İslam açısından değerlendirme konusu yapan,\n• zihniyet ve din ilişkisi üzerine çalışmaları bulunan,\n• toplumsal dönüşümün başlangıçlarında kaynağını önemli ölçüde dinden alan bir iktisat ahlakının etkili olduğunu savunan Düşünür aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Ziya Gökalp",
+        "B": "Nurettin Topçu",
+        "C": "Sabri F. Ülgener",
+        "D": "Hilmi Ziya Ülken",
+        "E": "Cemil Meriç"
+      },
+      "correct": "C",
+      "analysis": "• SABRİ F. ÜLGENER Weber ’in ülkemizdeki temsilcisi\nsayılan ve asıl ilgi alanı ekonomi olan Sabri F. Ülgener, ‘iktisat\nzihniyeti’ adını verdiği bir tutum ahlakından söz etmektedir. Bu\nahlakın oluşmasında dinin işlevini açıklıyor olması, onu din\nsosyolojisi yapmaya yöneltmiştir. Ülgener ’in eserleri\n➢\narasında, Darlık Buhranları, İktisadi Çözülmenin Ahlak ve\nZihniyet Dünyası, Zihniyet ve Din: İslam, Tasavvuf ve\nÇözülme Devri İktisat Ahlakı gibi çalışmaları sayılabilir.\n➢\nOna göre, toplumsal oluşum ve dönüşümün\nbaşlangıçlarında önemli ölçüde dinden kaynağını alan bir\n‘iktisat ahlakı’ vardı\n• NURETTİN TOPÇUYA göre ölçümüz toplum değil, Tanrı\nolmalıdır. Bu noktada Durkheim ile zıt görüştedir. Çünkü\nDurkheim; toplumun kurallarına göre hareket etmemizi söyler.\nMerkeze, toplumu değil; dini ve metafiziği koymamız\ngerektiğini de savunur. Bozulan toplum yapısı ancak\nmetafiziğe önem verilerek düzeltilebilir.\nAnti pozitivist bir sosyoloji anlayışını benimseyen Topçu,\ntoplumun, tanrılaştırılmasına karşıdır.\nNurettin Topçu'nun perspektifinden bakacak olursak; organik\ndayanışma bireyi köleleştirir. Çünkü, var olan iş bölümü,\nbireyin iradesini ortadan kaldırır. Birey, topluma karşı değil;\nTanrıya karşı sorumlu olmalıdır\n• CEMİL MERİÇ sosyolojiyi içtimai fizik veya fizyoloji\nadları ile temelini Saint Simon’un attığı bir bilgi dalı olarak\nkabul eder ona göre ÜMRAN adını verdiği sosyoloji biliminin\ngerçek kurucusu İBN HALDUN’DUR\n• HİLMİ ZİYA ÜLKEN din sosyoloji biliminin Cumhuriyet\ndöneminde ilk müstakil eseri olan din sosyoloji adında ilk\nsistematik din sosyolojisi kitabını yayınlanır yönteminin\nDUKHEİMCİ bir çizgi izlediğini belirten ülken eserinde\npozitivist devrine geleneği sürdürür\n• ZİYA GÖKALP emile Durkheim’in sosyolojisinin\nTürkiye’deki temsilcisi olup din anlayışının onun etkisinde\nkalmıştır dinin toplumsal özelliklerini ve işlevlerine üzerinde\ndurmuştur",
+      "id": "ds-012",
+      "number": 12
+    },
+    {
+      "topic": "Sosyologlar",
+      "topic_q_num": 8,
+      "year": "2023 KPSS-İHL",
+      "stem": "Din sosyolojisinde;\n• inşacı geleneğin önemli teorisyenlerinden olan,\n• din ve toplum ilişkisini Kutsal Şemsiye adlı kitabında inceleyen,\n• toplumu, insanların özel bir biçimde bir araya gelmesiyle inşa edilen insani bir ürün olarak gören,\n• dini, insanları çepeçevre saran anlamlar dizgesi olarak niteleyen\ndüşünür aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Max Weber",
+        "B": "Peter L. Berger",
+        "C": "Joachim Wach",
+        "D": "Gabriel Le Bras",
+        "E": "Clifford Geertz"
+      },
+      "correct": "B",
+      "analysis": "PETER BERGER\nDinin sosyal gerçekliği, Luckmann ile aynı görüştedir, Din ve\ntoplumu KUTSAL ŞEMSİYE eserinde inceler, Toplum insanların\nözel bir biçimde bir araya gelmesiyle inşa edilen insani üründür, Din\ninsanları çepeçevre saran anlamlar dizgesidir\nMAX WEBER\n฀Anlayıcı sosyoloji din olaylarını nedenleri ve etkilerini anlama\n฀Doğu tipi şehir (PEKİN) İnanç ve alışkanlıklar getirir ve uyum\nsağlayamaz\n฀Batı tipi şehir Alışkanlık ve inanç değişir ve uyum sağlar\n฀Toplum rasyonelleşir (ussulaşır)\n฀Protestan ahlakı ve kapitalizmin ruhu eseri\nJOACHİM WACH\n฀Asıl sistematik din sosyolojisi Birinci Dünya Savaşı’nda izleyen\nyıllarda maksimum evler en öğrencisi Joachim Wach tarafından\nkurulmuştur\n฀Tipolojik bir dindarlık tasnifini üçe ayırır Teorik (inanç), pratik\n(ibadet), sosyolojik (dini topluluk)\nGABRİEL LE BRAS\n฀Morfolojik din sosyolojisi kurucusudur\n฀Fransa’da dini sosyoloji gelişiminde öncülük etmiştir ideali\nbütün dinleri araştırma",
+      "id": "ds-013",
+      "number": 13
+    },
+    {
+      "topic": "Sosyologlar",
+      "topic_q_num": 9,
+      "year": "2023 KPSS-DKAB",
+      "stem": "Din sosyolojisi alanında çalışma yapan M. Müller, E. Durkheim, A. Comte, H. Spencer ve E. B. Taylor gibi ilk düşünürlerin çoğu antropoloji vb. farklı alanlarda uzmandı. Dolayısıyla bu düşünürler din sosyolojisine de kendi bilim dallarına ve bakış açılarına uygun olarak yaklaşmışlar ve genellikle dinin kökeni ve kaynağı ile ilgilenmişlerdir. Ayrıca bu kişiler dinin kaynağının ilahi olmadığını savunmuş ve bu konuda çeşitli görüşler ileri sürmüşlerdir.\n\nAşağıdakilerden hangisi bu kişilerin dinin kökeniyle ilgili öne sürdükleri görüşler arasında yer almaz?",
+      "options": {
+        "A": "İlkel toplulukların, kendilerinin atası saydıkları hayvan veya bitkiyi kutsallaştırması sonucu ortaya çıkmıştır.",
+        "B": "Tabiata tapınma yani fiziki çevrede rastlanan güçlerin tanrılaştırılması şeklinde oluşmuştur.",
+        "C": "Tabiata veya eşyaya aktarılan ruh fikrinden doğmuştur.",
+        "D": "Belirli evrelerden geçerek ortaya çıkmıştır ve zamanla yerini modern düşünce veya ideolojilere bırakacaktır.",
+        "E": "Egemen güçlerin yönetimlerini meşrulaştırmak için yetkilerini ilahi bir güce dayandırmaları sonucu ortaya çıkmıştır."
+      },
+      "correct": "E",
+      "analysis": "Animizm (Canlandırmacılık): 1. Doğanın bir bütün olarak ve\nher varlığın teker teker maddi varlığının ötesinde bir de ruha\nsahip olduğunu kabul eden görüş. 2. Doğal olaylar, hayvanlar\nya da doğada var olan başka nesnelere bir ruh izafe ederek\nbunlara tapınma temeline dayanan din anlayışı\nNATURİZM: Doğayı kutsama ve yüceltme tutumu. Dinin\nkökenini ay, güneş, ateş, fırtına gibi çarpıcı nesnelerin\nkişileştirilmesine ve yüceltilmesine bağlayan tarih görüşü\nTOTEMİZM: Totem, bazı ilkel klan ve kabilelerden, onların\natası sayılan hayvan veya bitkiye verilen isimdir. Bu totemleri\nkutsal sayan dini/felsefi görüşe ise Totemizm denmektedir. Bu\nsözcük kabile dilinde nişan veya âlamet anlamına gelir.\nEvrim, modern biyolojinin temel taşıdır. Bu teoriye göre\nhayvanlar, bitkiler ve Dünya'daki diğer tüm canlıların kökeni\nkendilerinden önce yaşamış türlere dayanır ve ayırt edilebilir\nfarklılıklar, başarılı nesillerde meydana gelmiş genetik\ndeğişikliklerin bir sonucudur.\nATALAR KÜLTÜ: Özellikle ilkel dinlerde görülen ata ve\necdat ruhlarına tapınma",
+      "id": "ds-014",
+      "number": 14
+    },
+    {
+      "topic": "Toplumsal Değişim ve Din",
+      "topic_q_num": 1,
+      "year": "2014 KPSS-DKAB",
+      "stem": "Hz. Muhammed'in hicreti sonrasında Medine'de yeni bir toplumun temelleri atılmış; aile, ahlak, hukuk, siyaset ve ekonomi gibi alanlarda gerçekleştirilen uygulamalar köklü değişimlerin yaşanmasını da beraberinde getirmiştir.\nBu gelişmelerle ilgili olarak aşağıdakilerden hangisi söylenebilir?",
+      "options": {
+        "A": "Toplumsal değişme, dini doğrudan etkilemiştir.",
+        "B": "Din, toplumsal değişmede temel etkendir.",
+        "C": "Toplumsal değişme ve din, birbirini aynı düzeyde etkilemiştir.",
+        "D": "Din, toplumsal değişmeye engel olmuştur.",
+        "E": "Din ve toplumsal değişme birbirinden bağımsızdır."
+      },
+      "correct": "B",
+      "analysis": "• Dinin toplum üzerindeki etkisi ile toplumun temelleri atılmış\nAile, ahlak, hukuk, siyaset ve ekonomi gibi alanlarda\ngerçekleştirilen uygulamalar köklü değişimlerin yaşanmasını\nda beraberinde getirmiştir.",
+      "id": "ds-015",
+      "number": 15
+    },
+    {
+      "topic": "Toplumsal Değişim ve Din",
+      "topic_q_num": 2,
+      "year": "2015 KPSS-DKAB",
+      "stem": "Max Weber'e göre din, insan davranışlarının şekillenmesinde önemli işlevlere sahip bir olgudur. Bu işlevlerin en dikkat çekenlerinden biri de dinin, insanların günlük hayatta başlarına gelen ve kendilerini çaresiz hissettikleri olayları kabullenmelerini kolaylaştırmasıdır. Öyle ki insanların, içine düştükleri sosyal ve ekonomik sıkıntıların tanrının takdiri ile gerçekleştiğine inanmaları, bu türden olumsuzlukları olgunlukla karşılayabilmelerini sağlar.\nBu parçada dinin hangi özelliğinden bahsedilmektedir?",
+      "options": {
+        "A": "Meşrulaştırma",
+        "B": "Anlamlandırma",
+        "C": "Çarpıtma",
+        "D": "İçselleştirme",
+        "E": "Yabancılaştırma"
+      },
+      "correct": "A",
+      "analysis": "Dinin İşlevleri\n1. Zihniyet Kazandırma\n2. Bütünleştirme\n3. Çatıştırma\n4. Organizasyon (Cemaat, Siyasi Parti)\n5. Sosyalizasyon (Sosyal Rollerin Benimsenmesi)\n6. Yapılandırma ve Düzenleme (Kast Sistemi)\n7. Kimlik Kazandırma\n8. Meşrulaştırma\n9. Hayata Anlam Kazandırma\n10. Aracı Kurumluk (Din-Devlet-Toplum Arasında)\n11. Değerler Hiyerarşisi Sağlama\nTarihsel olarak ve günümüzde bakıldığında görülür ki dini\nmeşrulaştırma aracılığıyla sorumluluk veya mükellefiyetler,\nkutsal görevler olarak geçerlilik elde eder; savaşlar, kutsal\nsavaşlar olarak haklılaştırılır; üstünlük, güç, baskı veya\negemenlik, İlahi Krallık olarak haklılık payesine kavuşturulur",
+      "id": "ds-016",
+      "number": 16
+    },
+    {
+      "topic": "Toplumsal Değişim ve Din",
+      "topic_q_num": 3,
+      "year": "2016 KPSS-DKAB",
+      "stem": "\"Her din önce bireylerde yerleşip kökleşir. Daha sonra bireyden bireye köprü olarak topluma mal olup sosyalleşir ve sonuçta insanlar için bir norm hâline gelir.\"\nDiyen bir din sosyoloğu dinin aşağıdaki süreçlerinin hangisinden bahsetmektedir?",
+      "options": {
+        "A": "Öznelleşme",
+        "B": "Aşkınlaşma",
+        "C": "Nesnelleşme",
+        "D": "Gelenekselleşme",
+        "E": "Yerelleşme"
+      },
+      "correct": "C",
+      "analysis": "NESNELLEŞME: \"Her din önce bireylerde yerleşip kökleşir.\nDaha sonra bireyden bireye köprü olarak topluma mal olup\nsosyalleşir ve sonuçta insanlar için bir norm hâline gelir.\"\nİLE NESNELLİĞİ ELE ALIR",
+      "id": "ds-017",
+      "number": 17
+    },
+    {
+      "topic": "Toplumsal Değişim ve Din",
+      "topic_q_num": 4,
+      "year": "2023 KPSS-DKAB",
+      "stem": "Din ile toplum ilişkilerini analiz etmek isteyen bir araştırmacı çalışmalarında belli bir din tanımını esas alması gerekir. Din sosyolojisiyle ilgilenen ilk düşünürler de bu konuya önem vermiş ve kendi sosyoloji yaklaşımlarını yansıtan din tanımları yapmışlardır. Örneğin Durkheim'a göre din, sosyal tecrübenin bir yansımasıdır. Toplumun kolektif şuurunun temelini de dinî inançlar oluşturur. Din, sosyal dayanışmanın en önemli faktörüdür ve dolayısıyla toplumsal kurumların kaynağıdır. Diğer bir sosyal bilimci Yinger ise dini \"Bir grup insanın, hayatın temel problemlerine çözümler bulmak amacıyla vasıta olarak kullandığı inanç ve pratikler sistemi.\" olarak tarif etmiştir. Görüldüğü gibi her iki düşünür de yaptıkları tanımlarda dinin günlük hayata ve bireyin anlam dünyasına yansıyan yönünü öne çıkarmıştır.\n\nDin hakkında yapılan bu tanımlar aşağıdaki kavramlardan hangisiyle nitelendirilebilir?",
+      "options": {
+        "A": "İşlevsel",
+        "B": "Spiritüalist",
+        "C": "Tecrübi",
+        "D": "Özsel",
+        "E": "Normatif"
+      },
+      "correct": "A",
+      "analysis": "DİNİN İŞLEVLERİ\nTarihsel olarak ve günümüzde bakıldığında görülür ki dini\nmeşrulaştırma aracılığıyla sorumluluk veya mükellefiyetler,\nkutsal görevler olarak geçerlilik elde eder; savaşlar, kutsal\nsavaşlar olarak haklılaştırılır; üstünlük, güç, baskı veya\negemenlik, İlahi Krallık olarak haklılık payesine kavuşturulur\n1. Zihniyet Kazandırma\n2. Bütünleştirme\n3. Çatıştırma\n4. Organizasyon (Cemaat, Siyasi Parti)\n5. Sosyalizasyon (Sosyal Rollerin Benimsenmesi)\n6. Yapılandırma ve Düzenleme (Kast Sistemi)\n7. Kimlik Kazandırma\n8. Meşrulaştırma\n9. Hayata Anlam Kazandırma\n10. Aracı Kurumluk (Din-Devlet-Toplum Arasında)\n11. Değerler Hiyerarşisi Sağlama",
+      "id": "ds-018",
+      "number": 18
+    },
+    {
+      "topic": "Toplumsal Değişim ve Din",
+      "topic_q_num": 5,
+      "year": "2023 KPSS-İHL",
+      "stem": "Dinin, kendisine inananlara çeşitli durumlar ve olaylar karşısında benimseyecekleri tutum ve davranışları kazandırmasını ifade eden işlevi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Meşruiyet sağlama",
+        "B": "Sosyalizasyon",
+        "C": "Çatıştırma",
+        "D": "Bütünleştirme",
+        "E": "Zihniyet kazandırma"
+      },
+      "correct": "E",
+      "analysis": "DİNİN İŞLEVLERİ\nTarihsel olarak ve günümüzde bakıldığında görülür ki dini\nmeşrulaştırma aracılığıyla sorumluluk veya mükellefiyetler,\nkutsal görevler olarak geçerlilik elde eder; savaşlar, kutsal\nsavaşlar olarak haklılaştırılır; üstünlük, güç, baskı veya\negemenlik, İlahi Krallık olarak haklılık payesine kavuşturulur\n1. Zihniyet Kazandırma\n2. Bütünleştirme\n3. Çatıştırma\n4. Organizasyon (Cemaat, Siyasi Parti)\n5. Sosyalizasyon (Sosyal Rollerin Benimsenmesi)\n6. Yapılandırma ve Düzenleme (Kast Sistemi)\n7. Kimlik Kazandırma\n8. Meşrulaştırma\n9. Hayata Anlam Kazandırma\n10. Aracı Kurumluk (Din-Devlet-Toplum Arasında)\n11. Değerler Hiyerarşisi Sağlama",
+      "id": "ds-019",
+      "number": 19
+    },
+    {
+      "topic": "Toplum ve Kuramlar",
+      "topic_q_num": 1,
+      "year": "2013 KPSS-DKAB",
+      "stem": "Toplumsal değişme, zıtların etkileşimi üzerine kuruludur. İnsanlık tarihinin her aşaması, bir sonraki aşamanın tohumlarını bünyesinde barındırmakta, her yeni aşama da bir öncekinin karşıtı olarak varlık bulmaktadır.\nBu parçada bahsedilen sosyal değişme modeli aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Evrimci",
+        "B": "Organizmacı",
+        "C": "Diyalektik",
+        "D": "Yapısalcı",
+        "E": "Çatışmacı"
+      },
+      "correct": "C",
+      "analysis": "Evrimci-Tekâmülcü (Sürekli Gelişim ve İlerleme) Kuramları:\n•\nİnsanlık tarihini, genellikle kendi içinden meydana gelen birikimler\nsonunda ortaya koyduğu gelişmenin bir sonucu olarak gören yaklaşımlar,\nevrimci modeller olarak bilinir.\nYapısal-İşlevsel (Fonksiyonel) Yaklaşım: Bu yaklaşıma göre toplum,\n•\nbirbirlerine bağımlı olan ve her biri, meydana getirdiği bütünün daha iyi\nuyumunu sağlamak için belli işlevlere sahip olan ögelerden meydana gelir.\nMezkur ögeler, işlevsel bir bütünleşme içinde toplumu meydana getirir.\nTALCOT PARSONS\nÇatışmacı Yaklaşım: Yapısal-işlevselci yaklaşımın dengeci ve\n•\nuyumculuğunun aksine, toplumu birbiriyle çatışan unsurlardan meydana\ngelmiş bir bütün olarak ele alan yaklaşımdır\nDiyalektik Kuram: Karl Marx’ın değişim kuramı, diyalektik ilişkiye\n•\ndayalı tarihî maddecilik üzerine temellenir.\nDiyalektik yaklaşım, toplumsal alanda her varlığın zıtlarını bünyesinde\n•\nbarındırdığını, bu zıtların çatışmasıyla yeni bir durumun biçimlendiğini ve\nbu sürecin aynı tarzda devam ettiğini ileri sürmektedir.\nMarx’ın düşüncesinde: “Şimdiye kadar ki bütün cemiyet tarihi, bir sınıf\n•\nmücadeleleri tarihinden ibarettir.” Marx’a göre çatışma olmadan\n•\nilerleme olmaz. Marx’a göre tarihsel maddecilikle diyalektik çatışma\n•\nöncelikle ekonomik alanda cereyan etmektedir\n• Etnometodoloji Harold Garfinkel tarafından Fenomenolojik\ndüşüncelerin toplumsal araştırmalara uygulanmasıyla geliştirilen bir\nteoridir. Etnometodoloji’nin temel amacı, insanların toplumsal dünyayı\nanlamlandırmak için kullandıkları yöntemleri inceleyerek gündelik hayatın\nilk bakışta görünmeyen yanlarını ortaya koymaktır\n• Sembolik Etkileşimcilik ve Din: George Herbert Mead (1863-1931)\nPsikolojik gelenekten doğan ve Amerikan sosyolojisi ekolü olan sembolik\netkileşimcilik özellikle sosyal eylem ve bu eylemlere fertlerin yükledikleri\nanlamlar üzerinde duran mikro sosyolojik bir teoridir. Bu yaklaşımda\nbireylerin kullandıkları dil, etkileşim için büyük önem taşır. Bir diğer\nönemli kavram olan sembol ise birey için anlamı olan herhangi bir şeydir.\n• Fenomenolojik Din Teorisi – Peter L. Berger (1929-…) ve Thomas\nLuckmann (1927-…) Berger ve Luckmann gerek birlikte yazdıkları\nkitaptan gerek her birinin ayrı ayrı yaptıkları çalışmalarıyla sosyal aksiyon\nya da mikro sosyolojik din teorileri alanında din sosyolojisine katkıda\nbulunmuş önemli sosyologlardır. Her iki din sosyoloğu da dini, insanların\netraflarındaki fiziki ve sosyal dünyayı anlamlandırmalarında başvurdukları\nönemli bir kurum olarak görmektedir Berger din ile ilgili analizlerini\nLuckmann’la birlikte geliştirdiği ‘realitenin sosyal inşası’ perspektifi\nçerçevesinde yapmıştır. Buna göre öznel bilinçlilik ile sosyal kültürel\ndünya arasındaki karşılıklı bağımlılık ilişkisi bir çeşit süre giden\ndiyalektik süreç olarak analiz edilir. Bu süreçte insan sosyo-kültürel\ndünyayı diğerleri ile etkileşim yoluyla meydana getirir.\n• Sosyal aksiyon ya da anlayıcı perspektifler denilen mikro teoriler\niçerisinde; insan davranışlarını anlamlara ve motiflere göre açıklayan\nsosyal aksiyon teorisidir",
+      "id": "ds-020",
+      "number": 20
+    },
+    {
+      "topic": "Toplum ve Kuramlar",
+      "topic_q_num": 2,
+      "year": "2018 KPSS-DKAB",
+      "stem": "Genel idare içinde yer alan Diyanet İşleri Başkanlığı, laiklik ilkesi doğrultusunda, bütün siyasi görüş ve düşüncelerin dışında kalarak ve milletçe dayanışma ve bütünleşmeyi amaç edinerek özel kanununda gösterilen görevleri yapar. Diyanet İşleri Başkanlığına yüklenen bu görev, aşağıdaki din sosyolojisi yaklaşımlarından hangisi kapsamında değerlendirilebilir?",
+      "options": {
+        "A": "Etnometodolojik",
+        "B": "Sosyal aksiyon",
+        "C": "Sembolik etkileşimci",
+        "D": "İşlevselci",
+        "E": "Çatışmacı"
+      },
+      "correct": "D",
+      "analysis": "",
+      "id": "ds-021",
+      "number": 21
+    },
+    {
+      "topic": "Toplum ve Kuramlar",
+      "topic_q_num": 3,
+      "year": "2019 KPSS-İHL",
+      "stem": "Talcott Parsons, toplumsal sistemin birbiriyle ilişkili unsurlardan meydana geldiğine, bu unsurların karşılıklı uyum içinde oldukça ve birbirleri lehine olumlu fonksiyonlar yerine getirdikçe toplumsal sistemin nispeten dengede ve nihayet istikrarlı olacağına ilişkin bir görüş benimser. O, dini tüm toplumlarda meydana gelen çeşitli sosyal problemler hakkında çözüm önerileri sunan bir kurum olarak görür. Parsons'ın bu yaklaşımı aşağıdaki din teorilerinden hangisiyle ifade edilir?",
+      "options": {
+        "A": "Yapısal-işlevselci",
+        "B": "Fenomenolojik",
+        "C": "Sembolik etkileşimci",
+        "D": "Sosyal aksiyon",
+        "E": "Çatışmacı"
+      },
+      "correct": "A",
+      "analysis": "",
+      "id": "ds-022",
+      "number": 22
+    },
+    {
+      "topic": "Toplum ve Kuramlar",
+      "topic_q_num": 4,
+      "year": "2018 KPSS-DKAB",
+      "stem": "I. Dinî hayat düşüşte, seküler ve materyalist kültür yükseliştedir.\nII. Dinin yerine bireysel tinsellik ön plandadır.\nIII. Örgütlü din güçlü ve etki Özellikleri verilen bu toplum tipleri sırasıyla aşağıdakilerden hangisidir?\nI II III",
+      "options": {
+        "A": "Postmodern Geleneksel Modem",
+        "B": "Geleneksel Postmodern Modem",
+        "C": "Postmodern Modem Geleneksel",
+        "D": "Modern Geleneksel Postmodem",
+        "E": "Modern Postmodem Geleneksel"
+      },
+      "correct": "E",
+      "analysis": "GELENEKSEL DÖNEM\n• avrupa'da görülen bir dönem\n• siyasi meşruiyet dine dayandırılmıştır\n• sosyal değişme zafer yavaştır\n• durağan bir nüfus vardır\n• dini ve geleneksel eğitim vardır\n• düşük teknolojiye sahiptirler\n• bilim dinin hizmetindedir\n• dinin sosyal değişikliğine ruhi işlevleri vardır\n• tarımsal ekonomi vardır\n• krallık aristokrat sınıf etkinliği\n• feodal ekonomik yapı\nMODERN DÖNEM\n• akıl birey eleştiri vardır\n• hızlı nüfus artışı kentleşme\n• okur yazar artışı\n• sanayi ve seri üretim\n• siyasette demokrasiye\n• ulus devlet milliyetçiliği ideolojisi vardır\n• gelenek düşmanlığı yaygındır\n• din ve bilim çatışması görülür bilim hakimiyeti söz konusudur\n• kiliselerin gücünün azalması sekülarizm (dine benzeyen şeylerin\netkisinin azalması dünyevileşme)\nPOST MODERN DÖNEM\n• 1960 lardan sonra modern dönemden farklı bir üst düzeye\ngecilmiştir\n• devletlerin birleşmesi görülür Birleşmiş Milletler Avrupa Birliği\ngibi\n• evrensel ideoloji (evren insan haklarını vb)\n• çoğulculuk düşüncesi vardır\n• geleneğe yeniden yöneliş vardır\n• Rölavite/görecelik vardır\n• Bilim ve din arasında barışçıl yaklaşım\n• Dinin yeniden bütün dünyada güç kazanmaya başlaması ve\nmaneviyat arayışı\n• küresel pazarın doğuşu\n• ulaşım ve iletişimde hızın artması ve maliyet düşüşü\n• sanal dünyada hayat",
+      "id": "ds-023",
+      "number": 23
+    },
+    {
+      "topic": "Toplum ve Kuramlar",
+      "topic_q_num": 5,
+      "year": "2019 KPSS-DKAB",
+      "stem": "Hayri Hoca, din sosyolojisi dersinde dinin toplumdaki etkinliğine göre toplumları sınıflandırmış ve projeksiyon cihazıyla şu özellikleri perdeye yansıtmıştır:\n• Kutsal ile kutsal dışı, semavi bir kaynağa dayanır ve birbiriyle iç içe geçmiş bir yapıda bulunur.\n• İktidar, aile, akrabalık gibi yapılar dini bir nitelik taşır.\n• Toplum üyelerinden hem toplum hem de din adına empoze edilen normlara ve davranış modellerine uymaları beklenir.\nBuna göre Hayri Hoca, aşağıdaki toplum tiplerinin hangisinden söz etmektedir?",
+      "options": {
+        "A": "Modern",
+        "B": "Post-modern",
+        "C": "Tranzisyonel (Geçiş)",
+        "D": "Geleneksel",
+        "E": "İlkel"
+      },
+      "correct": "D",
+      "analysis": "",
+      "id": "ds-024",
+      "number": 24
+    },
+    {
+      "topic": "Toplum ve Kuramlar",
+      "topic_q_num": 6,
+      "year": "2016 KPSS-DKAB",
+      "stem": "Dinin toplum üzerindeki etkisi, tarihin her döneminde aynı olmamıştır. Geleneksel toplumda siyasetten ekonomiye, sanattan eğlenceye kadar günlük hayatın hemen her alanını kuşatan dinin, modern topluma geçişle birlikte işlevlerinde önemli değişiklikler yaşanmıştır. Dinin işlevleriyle ilgili bu değişiklikler arasında aşağıdakilerden hangisi yer almaz?",
+      "options": {
+        "A": "Kişilerin iç dünyasına yoğunlaşmıştır.",
+        "B": "Toplumsal alandaki görünürlüğü azalmıştır.",
+        "C": "İnsanın anlam arayışı karşısında yetersiz kalmıştır.",
+        "D": "Din ve din dişi ayrımı ortaya çıkmıştır.",
+        "E": "Çoğulculuk üzerine kurulu bir anlayış gelişmiştir."
+      },
+      "correct": "C",
+      "analysis": "",
+      "id": "ds-025",
+      "number": 25
+    },
+    {
+      "topic": "Toplum ve Kuramlar",
+      "topic_q_num": 7,
+      "year": "2022 ÖABT",
+      "stem": "Günümüzde bazı sosyologlar, özellikle Avrupa'da kurumsal dinlerin toplum üzerindeki etkisinin zayıfladığını ve toplumun çeperine doğru itildiğini iddia etmektedir. Onlara göre günümüzün toplumsal ve kültürel yapıları, dini kurum ve sembollerin baskısından kurtulma çabası içerisindedir.\nBu parçada bahsedilen süreç, aşağıdaki kavramlardan hangisiyle açıklanmaktadır?",
+      "options": {
+        "A": "Marjinalleşme",
+        "B": "Muhafazakarlaşma",
+        "C": "Sekülerleşme",
+        "D": "Liberalleşme",
+        "E": "Kutsallaşma"
+      },
+      "correct": "C",
+      "analysis": "MARJİNALLEŞME: Aykırılaşma. Bir kültürün fanatik taraftarları\nvarsa, yeni gelen kültürün argümanlarına karşı kendi tezlerini\ngeliştiremezler. Geliştiremedikleri için yeni gelen kültür kök\nsalmaya başlar ve eski kültür marjinalleşir. Aborjinler ve dünyadaki\nbazı dini gruplar teknolojiye karşı çıktıkları için\nmarjinalleşmişlerdir.\nLİBERALLEŞME; bireysel özgürlük üzerine kurulan bir siyasi\nfelsefe veya dünya görüşüdür\nSEKÜLARİZM din ve dine benzeyen şeylerin etkisinin azalması\ndünyevileşme kutsaldan kopuş. Tersi KUTSALLAŞMA\nMUHAFAZAKÂRLIK veya tutuculuk, geleneksel toplumsal\netmenlerin korunmasını destekleyen politik ve toplumsal felsefedir.\nDaha belirgin bir anlamda ilgili toplumun içinde bulunduğu çağın\ngereklerini göz ardı etmeksizin, geçmişten gelen tarihsel, kültürel\nve uygar birikimlerini kaybetmeden, kısaca öz dinamiklerinin\ndeğişmesine karşı direnç gösteren, toplumsal-kültürel değerlerin\nkorunmasını savunan politik bir görüştür.",
+      "id": "ds-026",
+      "number": 26
+    },
+    {
+      "topic": "Toplum ve Kuramlar",
+      "topic_q_num": 8,
+      "year": "2019 KPSS-İHL",
+      "stem": "Din dışında kalan sebeplerle ve dinin ortaya çıkışından önce mevcut olan grupların dinin taşıyıcısı olma hâline doğal dini gruplar denir.\nBuna göre;\nI. aile,\nII. klan ve kabile,\nIII. milli veya mahalli birlik,\nIV. tarikat Birlikteliklerinden hangileri doğal dini grup kategorisinde yer alabilir?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "II ve III",
+        "C": "IIl ve IV",
+        "D": "I, Il ve Ill",
+        "E": "I, II ve IV"
+      },
+      "correct": "D",
+      "analysis": "1-Doğal Dini Gruplar: Bunlar doğrudan dinin yönlendirilmesi ve\nayrıca varlığı olan bir grup değildir. Bunlar zaten bir gruptur ve\nkendiliğinden grubun içerisinde ‘din’ oldukça etkilidir. Dinin etkili\nolduğu yapılardır. Bunlar daha çok geleneksel, sanayi öncesi\ntoplumların yapısıdır. Geleneksel toplumlarda ‘din’ aile içinde çok\nönemlidir.\nSoy=>Sop=>Sülale=>il=>Ok=>Aşiret=>Devlet Yapısı\n2-Sırf Dini Gruplar:\nA-Tarikatvâri Yapılar: Kutsal bir soy vardır. Sürekliliği denenmiş\nuyguladığı ibadetleri vardır (Evrâd-ü Ezkar). İnsan kazanma yöntemleri\nbasittir. Şeyhin enerjisi ve onun etrafındaki kelebekler gibidir. Farklı\nyollar aramaya gerek yoktur. Birilerini ikna çabaları yoktur. Ancak\ngünümüz tarikatları bunu yapmıyor. Çünkü kendi durumlarıyla modern\ndönem arasında kriz yaşamaktadırlar\nB-Hizmet Temelli Yapılar: Modern gruptur. Devlete paralel onun açık\nbıraktığı sosyal hizmetleri tamamlama iddiasında olanlardır. Merkezi\nniyetleri hizmet odaklıdır. Eğitim, okul, dershane, kütüphane vb. Bundan\nmaksatları devleti arkadan dolanıp vatandaşa, halka ‘Devletin\nyapamadığını biz yaparız, devlete bir şey olursa korkmayın biz buradayız’\nmesajını vermektir. Mısırdaki ‘ihvan hareketi’ örnek verilebilir.\nC-Radikal Dini Gruplar: Bu hareketler genellikle yoksunluk, yoksulluk\nvb. özgürlüğe dair yaşadıkları ağır travmalar, ailevi problemler, çocukluk\ndöneminde şiddet gören insanların oluşturduğu gruptur.",
+      "id": "ds-027",
+      "number": 27
+    },
+    {
+      "topic": "Toplum ve Kuramlar",
+      "topic_q_num": 9,
+      "year": "2016 KPSS-DKAB",
+      "stem": "\"Hep birlikte Allah'ın ipine sımsıkı sarılın; parçalanmayın. Allah'ın size olan nimetini hatırlayın. Hani siz birbirinize düşman kişiler idiniz de O, gönüllerinizi birleştirmişti. Ve O'nun nimeti sayesinde kardeş kimseler olmuştunuz. Yine siz bir ateş çukurunun tam kenarında iken oradan da sizi O kurtarmıştı...\" (Ali İmran, 3:103).\nBu ayette vurgulanan husus, aşağıdakilerden hangisiyle ifade edilebilir?",
+      "options": {
+        "A": "Sosyal değişme",
+        "B": "Sosyal bütünleşme",
+        "C": "Sosyal gelişme",
+        "D": "Sosyal çözülme",
+        "E": "Sosyal çatışma"
+      },
+      "correct": "B",
+      "analysis": "Sosyal çözülme: bir topluluğu meydana getiren\nsosyal ilişkilerin bütünlüğünü bozacak şekilde\ngevşemesi,\nSosyal Gelişme: Bir toplumda ekonomik gelişme ve\nbüyüme ile sosyal ve kültürel düzeyin yükselmesidir.\nSosyal Çatışma: Bir toplumda meydana gelen\nanlayış ve yaşayıştaki uyumsuzluktur.\nSosyal Kutuplaşma: Toplumun belirli seviyelerde\nfarklı gruplara bölünmesidir.\nSosyal Farklılaşma: Bu farklılaşmaya Din, Cinsiyet,\nZekâ, Vücut, Nesep, Servet, Eğitim vb. sebep\nolabilir.\nSosyal Bütünleşme: Toplumun her anlamda tek\nvücut olmasına denmektedir",
+      "id": "ds-028",
+      "number": 28
+    },
+    {
+      "topic": "Toplum ve Kuramlar",
+      "topic_q_num": 10,
+      "year": "2017 KPSS-DKAB",
+      "stem": "• \"Göklerin ve yerin yaratılması, dillerinizin ve renklerinizin çeşitli olması da O'nun varlığının ve kudretinin delillerindendir. Şüphesiz bunda bilenler için ibretler vardır.\" (Rum, 30:22)\n• \"...Allah dileseydi hepinizi bir tek ümmet yapardı. Fakat size verdiği nimetler içinde sizi sınamak istedi.\" (Maide, 5:48)\nBu ayetlerde aşağıdakilerin hangisine dikkat çekildiği söylenebilir?",
+      "options": {
+        "A": "Sosyal gelişme",
+        "B": "Sosyal çatışma",
+        "C": "Sosyal kutuplaşma",
+        "D": "Sosyal farklılaşma",
+        "E": "Sosyal değişme"
+      },
+      "correct": "D",
+      "analysis": "",
+      "id": "ds-029",
+      "number": 29
+    },
+    {
+      "topic": "Toplum ve Kuramlar",
+      "topic_q_num": 11,
+      "year": "2019 KPSS-DKAB",
+      "stem": "\"Ey insanlar! Biz sizi bir erkek ve bir kadından yarattık ve sizi kavimler ve kabileler hâline getirdik ki birbirinizi tanıyabilesiniz. Şüphesiz, Allah katında en üstün olanınız, O'na karşı derin sorumluluk (takva) bilincine sahip olanınızdır. Allah her şeyi bilir, her şeyden haberdardır.\" (Hucurat, 49:13)\nAşağıdakilerden hangisi bu ayette vurgulanan hususlardan biridir?",
+      "options": {
+        "A": "Sosyal gelişme",
+        "B": "Sosyal değişme",
+        "C": "Sosyal bütünleşme",
+        "D": "Sosyal çatışma",
+        "E": "Sosyal çözülme"
+      },
+      "correct": "C",
+      "analysis": "",
+      "id": "ds-030",
+      "number": 30
+    },
+    {
+      "topic": "Toplum ve Kuramlar",
+      "topic_q_num": 12,
+      "year": "2014 KPSS-DKAB",
+      "stem": "Küreselleşme ve din ilişkisi söz konusu olduğunda, öncelikle dikkat çekmemiz gereken husus, hemen her dinin küresel iddialara sahip olduğudur. Öyle ki, dinlerin neredeyse tamamının evrensel tezlere sahip olduğu, bütün insanları bu tezleri kabul etmeye çağırdıkları genel kabul gören bir hakikat durumundadır. Bu açıdan dinler, kendi değerlerini insanların tamamına duyurma yolunda, küreselleşmenin olgusal imkanlarından yararlanabilirler. Böylece küreselleşme, \"din yayma\" faaliyetinin şeklini değiştirerek, hızını ve etkisini artırma işlevi görebilir.\nBu parçadan yola çıkarak aşağıdaki sonuçlardan hangisine ulaşılamaz?",
+      "options": {
+        "A": "Dinler küresel iddialara sahiptir.",
+        "B": "Dinlerin evrensel içeriğe sahip tezleri vardır.",
+        "C": "Dinler yayılma faaliyetlerinde küreselleşmeden yararlanabilirler.",
+        "D": "Bütün dinler küreselleşme taraftandır.",
+        "E": "Dinlerin değerleri küreselleşme ile daha kolay duyurulabilir."
+      },
+      "correct": "D",
+      "analysis": "Küreselleşme;\nDünyanın birbirine benzemesi sürecidir. Yani dünyanın küçük bir\n•\nköy haline gelmesidir. (Dünyanın belli merkezlerinde bulunan\ndüşünce, kültür, giysi gibi şeylerin her yerde yaygınlaşıp benzerlik\ngöstermesidir.)\nKüreselleşmeye neden olan en önemli 2 etken şunlardır; İletişim\n•\nteknolojileri gelişimi, bilişim teknolojileri gelişimi",
+      "id": "ds-031",
+      "number": 31
+    },
+    {
+      "topic": "Toplum ve Kuramlar",
+      "topic_q_num": 13,
+      "year": "2017 KPSS-DKAB",
+      "stem": "Dede Garkın sayesinde Vefailik Tarikatı, Alaeddin Keykubad'ın takdirini kazanmış ve bu sayede oldukça güçlenmiştir. Ancak onun halifelerinden Baba İlyas'ın sürekli Anadolu Selçuklu yönetimini eleştirmesi ve özellikle dinî bilgisi zayıf kişileri etkileyerek dini-siyasi bir isyan başlatması tarikat için dönüm noktası olmuştur.\nBu olay bir taraftan devletin güçsüz düşerek Moğolların Anadolu'yu istilasına zemin hazırlarken diğer taraftan da tarikatın devlet tarafından takibe uğrayarak zayıflamasına ve etkisini kaybetmesine yol açmıştır.\nBu parçaya göre, dini duyguları kullanarak insanları etkilemeye çalışan kişilerle ilgili aşağıdakilerin hangisi söylenemez?",
+      "options": {
+        "A": "Yöneticilerin iyi niyetlerini istismar edebilirler.",
+        "B": "Dini konularda bilgisi az olan kişiler üzerinde daha etkilidirler.",
+        "C": "Dini, dünyevi menfaatlerine ve siyasi emellerine araç olarak kullanırlar.",
+        "D": "Genellikle gerçek niyetlerini belirli bir güce ulaşana kadar açığa çıkarmazlar.",
+        "E": "Dindar insanların zulme maruz kaldığı dönemlerde daha etkilidirler."
+      },
+      "correct": "E",
+      "analysis": "Dede Garkın sayesinde Vefailik Tarikatı, Alaeddin Keykubad'ın\ntakdirini kazanmış ve bu sayede oldukça güçlenmiştir (A).\nAncak onun halifelerinden Baba İlyas'ın sürekli Anadolu\nSelçuklu yönetimini eleştirmesi ve özellikle dinî bilgisi zayıf\nkişileri etkileyerek dini-siyasi bir isyan başlatması tarikat için\ndönüm noktası olmuştur (B). Bu olay bir taraftan devletin\ngüçsüz düşerek Moğolların Anadolu'yu istilasına zemin\nhazırlarken diğer taraftan da tarikatın devlet tarafından takibe\nuğrayarak zayıflamasına ve etkisini kaybetmesine yol açmıştır\n(C-D).",
+      "id": "ds-032",
+      "number": 32
+    },
+    {
+      "topic": "Toplum ve Kuramlar",
+      "topic_q_num": 14,
+      "year": "2023 KPSS-DKAB",
+      "stem": "Sosyologlar, toplumsal değişimin yasalarını ifade etmek için çeşitli yaklaşımlar geliştirmiştir. Bunlardan biri, toplumların döngüsel bir süreçte doğduğunu, büyüdüğünü ve sonunda ortadan kalktığını savunarak tarihin hareketinin de döngüsel olduğunu; toplumların yükseliş ve çöküşlerinin sürekli dairevi bir hareket izlediğini ifade eder.\n\nBu parçada bahsedilen toplumsal değişim kuramı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Organizmacı",
+        "B": "Evrimsel",
+        "C": "Diyalektik",
+        "D": "Doğrusal",
+        "E": "Modernleşmeci"
+      },
+      "correct": "A",
+      "analysis": "YAKLAŞIMLAR\nEvrimci-Tekâmülcü (Sürekli Gelişim ve İlerleme) Kuramları:\nİnsanlık tarihini, genellikle kendi içinden meydana gelen birikimler\nsonunda ortaya koyduğu gelişmenin bir sonucu olarak gören\nyaklaşımlar, evrimci modeller olarak bilinir.\nYapısal-İşlevsel (Fonksiyonel) Yaklaşım: Bu yaklaşıma göre\ntoplum, birbirlerine bağımlı olan ve her biri, meydana getirdiği\nbütünün daha iyi uyumunu sağlamak için belli işlevlere sahip olan\nögelerden meydana gelir. Mezkur ögeler, işlevsel bir bütünleşme\niçinde toplumu meydana getirir. TALCOT PARSONS\nÇatışmacı Yaklaşım: Yapısal-işlevselci yaklaşımın dengeci ve\nuyumculuğunun aksine, toplumu birbiriyle çatışan unsurlardan\nmeydana gelmiş bir bütün olarak ele alan yaklaşımdır\nDiyalektik Kuram: Karl Marx’ın değişim kuramı, diyalektik\nilişkiye dayalı tarihî maddecilik üzerine temellenir.\nDiyalektik yaklaşım, toplumsal alanda her varlığın zıtlarını\n•\nbünyesinde barındırdığını, bu zıtların çatışmasıyla yeni bir durumun\nbiçimlendiğini ve bu sürecin aynı tarzda devam ettiğini ileri\nsürmektedir.\nMarx’ın düşüncesinde: “Şimdiye kadar ki bütün cemiyet tarihi,\n•\nbir sınıf mücadeleleri tarihinden ibarettir.” Marx’a göre çatışma\n•\nolmadan ilerleme olmaz. Marx’a göre tarihsel maddecilikle\n•\ndiyalektik çatışma öncelikle ekonomik alanda cereyan etmektedir\nOrganizmacı kuram: Toplum döngüsel süreçtedir, Toplum büyür\nsonra ortadan kalkar, Yükseliş ve çöküş süreklidir",
+      "id": "ds-033",
+      "number": 33
+    },
+    {
+      "topic": "Toplum ve Kuramlar",
+      "topic_q_num": 15,
+      "year": "2016 KPSS",
+      "stem": "Toplum hâlinde yaşamanın bir ihtiyaç ve yaratılışın gereği olduğunu savunan Farabi, insanı da toplumsal bir varlık olarak tanımlamıştır. O, insanlar arasında fark gözetmeyen, evrensel insani değerler üzerine kurulmuş ve aydınlar tarafından yönetilen bir toplumu en mükemmel toplum olarak nitelendirmiş, gerçek mutluluğun ise ancak bu türden bir toplumda elde edilebileceğini ileri sürmüştür.\n\nFarabi, bu toplumu aşağıdakilerden hangisiyle adlandırmaktadır?",
+      "options": {
+        "A": "İslami",
+        "B": "Manevi",
+        "C": "Felsefi",
+        "D": "Erdemli",
+        "E": "Ahlaklı"
+      },
+      "correct": "D",
+      "analysis": "FARABİ insanın gerçek mutluluğunun ancak erdemli bir devlet\niçinde gerçekleşebileceğini tezini işler ve bu tezi islam toplum ve\nsiyaset yapısını uydurmaya çalışır\nEL MEDİNETÜL FAZILA (erdemli devlet) isimli meşhur\neserinde devletin menşei meselesi üzerinde durmuş ve devlet yapısı\nfikrinin insan topluluklarında nasıl oluştuğu meselesine kafa\nyormuştur bu bağlamda anlayışı öne çıkarır\nilgisini erdemli devlete yoğunlaştıran FARABİ bu devleti sağlıklı\nbir bedene benzetir eğer bir organın kendine has fonksiyonunu en\niyi şekilde yerine getirildiği bir beden gibi ideal devlette bir kurum\nve kuruluşların bu uyum içinde çalışması gerekir bedeninde\nbulunan kalp organına karşılık olarak ideal devlette devlet\nbaşkanını koyar",
+      "id": "ds-034",
+      "number": 34
+    },
+    {
+      "topic": "Toplum ve Kuramlar",
+      "topic_q_num": 16,
+      "year": "2020 KPSS",
+      "stem": "Hadariler, huzur ve rahatlık döşeğine sere serpe uzanmışlar, nimet ve refah denizine dalmışlar; mallarını ve canlarını savunma işini kendilerini idare eden valilerine ve hükümdarlarına havale etmişlerdir. Onların bu hâli, nesilden nesile sürüp gitmiş ve bu durum tabiatlarında mevcut bir huy ve karakter hâline gelmiştir. Bedeviler ise toplumdan ayrı kalıp tek başlarına yaşadıkları arazide vahşi ve yabani bir duruma geldikleri, koruyucudan uzak kaldıkları, surlar ve kapılarla muhafaza edilen yerlerde yaşamadıkları için kendilerini muhafaza işi ile bizzat meşgul olmuşlardır.\n\nBu parçada aşağıdakilerden hangisi vurgulanmaktadır?",
+      "options": {
+        "A": "Birey ve toplumun karakterinde yaşam şartları etkili olmaktadır.",
+        "B": "Hadarilik ve bedevilik, ırksal bir olgudur.",
+        "C": "Güvenlik kaygısı, medeni bir toplum inşasına engel olmaktadır.",
+        "D": "Çevresel faktörlerin medenileşmeye etkisi sınırlıdır.",
+        "E": "Birey ve toplum arasındaki uyum, medeniyete kapı aralamaktadır."
+      },
+      "correct": "A",
+      "analysis": "Hadariler yaşadığı toplum huzur ve rahatlık içinde olduğu için\nyapıları da sakindir\nBedeviler ise toplumdan ayrı kalıp tek yaşadıkları için arazide\ntek başına yaşayıp vahşi ortamda oldukları için yapıları serttir\nBuna göre birey ve toplumun karakteri yaşam şartları etkilidir",
+      "id": "ds-035",
+      "number": 35
+    },
+    {
+      "topic": "Toplum ve Kuramlar",
+      "topic_q_num": 17,
+      "year": "2021 KPSS",
+      "stem": "Küreselleşme, öncelikle kitle iletişim teknolojilerinin de etkisiyle ekonomik alanda liberalleşmeyi beraberinde getirmiştir. Daha sonra sosyal bilimlerin diğer alanlarında da benzer değişimlere yol açmıştır. Örneğin bu süreçte dinler ulusal sınırları aşarak uluslararası düzeyde etkileşimlere girmiş, dinî inanç ve din anlayışlarıyla ilgili özgürlükçü yorumlar ve algılar ortaya çıkmaya başlamıştır.\n\nBu parçadan hareketle küreselleşmeyle ilgili aşağıdakilerin hangisi söylenemez?",
+      "options": {
+        "A": "Yeni dinî hareketlerin yaygınlaşmasına katkıda bulunmuştur.",
+        "B": "Kurumsal dinî yapıları güçlendirmiştir.",
+        "C": "Dinler arası etkileşimlere uygun bir ortam oluşturmuştur.",
+        "D": "Dinî çoğulculuk düşüncesine zemin hazırlamıştır.",
+        "E": "Toplumun diğer ögelerinde olduğu gibi din üzerinde de etkili olmuştur."
+      },
+      "correct": "B",
+      "analysis": "Küreselleşme;\nDünyanın birbirine benzemesi sürecidir. Yani dünyanın küçük bir\n•\nköy haline gelmesidir. (Dünyanın belli merkezlerinde bulunan\ndüşünce, kültür, giysi gibi şeylerin her yerde yaygınlaşıp benzerlik\ngöstermesidir.)\nKüreselleşmeye neden olan en önemli 2 etken şunlardır; İletişim\n•\nteknolojileri gelişimi, bilişim teknolojileri gelişimi",
+      "id": "ds-036",
+      "number": 36
+    }
+  ]
+}
