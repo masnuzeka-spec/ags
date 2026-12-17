@@ -11,7 +11,7 @@
       "number": 1,
       "topic": "Medler",
       "year": "2018 DHBT-1",
-      "stem": "Uzatma harfleri olan vav (و ), ya (ى ), elif (ا)\nharflerinden herhangi birisinin bulunduğu yerde tabii meddin\nuzatma ölçüsünden daha fazla uzatmayı gerektiren bir sebep\nolursa buna fer-i med denir. Fer-i medlerin oluşmasının\nhemze ve sükûn olmak üzere iki sebebi vardır.\nBuna göre;\nI. medd-i lazım,\nIl. Medd-i munfasıl,\nIII: medd-i Lin,\nIV.medd-i muttasıl\nFer-i medlerinden hangilerinin uzatma sebebi hemzedir?",
+      "stem": "Uzatma harfleri olan vav (و ), ya (ى ), elif (ا) harflerinden herhangi birisinin bulunduğu yerde tabii meddin uzatma ölçüsünden daha fazla uzatmayı gerektiren bir sebep olursa buna fer-i med denir. Fer-i medlerin oluşmasının hemze ve sükûn olmak üzere iki sebebi vardır.\nBuna göre;\nI. medd-i lazım,\nIl. Medd-i munfasıl, III: medd-i Lin,\nIV.medd-i muttasıl Fer-i medlerinden hangilerinin uzatma sebebi hemzedir?",
       "options": {
         "A": "II ve IV",
         "B": "II ve III",
@@ -20,14 +20,14 @@
         "E": "I, II ve IV"
       },
       "correct": "A",
-      "analysis": "Medd-i Muttasıl: Harf-i med “den sonra aynı\nkelimede, sebeb-i medden hemze bitişik olarak gelirse,\nMedd-i Muttasıl olur. Dört elif miktarı uzatılır.\nUzatılması vaciptir.\nMedd-i Munfasıl: Harf-i medden sonra ayrı kelimede\nsebeb-i medden hemze bulunursa, Medd-i Munfasıl\nolur. Dört elif miktarı uzatılır. Uzatılması caizdir.\nMedd-i Lâzım: Harf-i medden sonra aynı kelimede,\nsebeb-i medden lâzım sükun bulunursa, Medd-i\nLâzım meydana gelir. Dört elif miktarı uzatılır.\nUzatılması vaciptir.\nMedd-i Lin: Harf-i Lin’den sonra aynı kelimede\nsebeb-i med olarak sükûn bulunursa Medd-i Lin\nmeydana gelir. Harf-i Lin, üzerinde cezim vav ve ye\nbulunandır. Ancak, kendilerinden önceki harfin\nüstünlü olma şartı vardır. Uzatma, Lin harfi üzerinde\nyapılır, harekede değil.\nNot: Harf-i Lin’den sonra sebeb-i med olarak gelen\nsükûn, ârızî sükûn ise; bu taktirde medd-i Lin, medd-i\nârız’a benzer.\nHarf-i Lin’den sonra sebeb-i med olarak gelen sükûn,\nlâzım sükûn olursa; o zaman medd-i Lin, medd-i\nlâzım’a benzer.\nMedd-i Ârız: Harf-i medden sonra aynı kelimede,\nârızî sükun bulunursa, Medd-i Ârız meydana gelir. İki\nya da dört elif miktarı uzatmak câizdir.\nTabii Med (Medd-i Tabii): Bir harfin önüne harf-i\nmed gelirse, o harf uzatılarak okunur. Buna, medd-i\ntabii; yani tabii med denir. Hareke uzunluğunun iki\nkatı uzatılır. Buna bir elif miktarı denir."
+      "analysis": "Medd-i Muttasıl: Harf-i med “den sonra aynı kelimede, sebeb-i medden hemze bitişik olarak gelirse, Medd-i Muttasıl olur. Dört elif miktarı uzatılır. Uzatılması vaciptir. Medd-i Munfasıl: Harf-i medden sonra ayrı kelimede sebeb-i medden hemze bulunursa, Medd-i Munfasıl olur. Dört elif miktarı uzatılır. Uzatılması caizdir. Medd-i Lâzım: Harf-i medden sonra aynı kelimede, sebeb-i medden lâzım sükun bulunursa, Medd-i Lâzım meydana gelir. Dört elif miktarı uzatılır. Uzatılması vaciptir. Medd-i Lin: Harf-i Lin’den sonra aynı kelimede sebeb-i med olarak sükûn bulunursa Medd-i Lin meydana gelir. Harf-i Lin, üzerinde cezim vav ve ye bulunandır. Ancak, kendilerinden önceki harfin üstünlü olma şartı vardır. Uzatma, Lin harfi üzerinde yapılır, harekede değil.\nNot: Harf-i Lin’den sonra sebeb-i med olarak gelen sükûn, ârızî sükûn ise; bu taktirde medd-i Lin, medd-i ârız’a benzer. Harf-i Lin’den sonra sebeb-i med olarak gelen sükûn, lâzım sükûn olursa; o zaman medd-i Lin, medd-i lâzım’a benzer. Medd-i Ârız: Harf-i medden sonra aynı kelimede, ârızî sükun bulunursa, Medd-i Ârız meydana gelir. İki ya da dört elif miktarı uzatmak câizdir. Tabii Med (Medd-i Tabii): Bir harfin önüne harf-i med gelirse, o harf uzatılarak okunur. Buna, medd-i tabii; yani tabii med denir. Hareke uzunluğunun iki katı uzatılır. Buna bir elif miktarı denir."
     },
     {
       "id": "tc-002",
       "number": 2,
       "topic": "Medler",
       "year": "2019 KPSS-İHL",
-      "stem": "Tecvid kaidelerinden uzatma ile ilgili\nolanlar\nArasında;\nI. Medd-i lazım,\nII. Medd-i tabii,\nIII. Medd-i munfasıl,\nIV. Medd-i ariz\nŞeklindeki medlerin hangilerinin gerçekleşmesi için\nUzatma harfinden sonra sebeb-i medden sükun gelmesi\ngerekir?",
+      "stem": "Tecvid kaidelerinden uzatma ile ilgili olanlar Arasında;\nI. Medd-i lazım,\nII. Medd-i tabii,\nIII. Medd-i munfasıl,\nIV. Medd-i ariz Şeklindeki medlerin hangilerinin gerçekleşmesi için Uzatma harfinden sonra sebeb-i medden sükun gelmesi gerekir?",
       "options": {
         "A": "Yalnız III",
         "B": "I ve IV",
@@ -43,7 +43,7 @@
       "number": 3,
       "topic": "Medler",
       "year": "2022 KPSS",
-      "stem": "Bir tilavet esnasında;\nI. Med harfinden sonra hemze (ء ) farklı kelimede\nharekeli olarak,\nII. Med harfinden sonra sükun (ه) lazımi olarak,\nIII. Fethalı bir harften sonra Vav (و ) sakin ve sonraki\nharfin de sakin olarak\nGelmesi durumunda oluşan tecvitler aşağıdakilerin\nhangisidir?\nI II III",
+      "stem": "Bir tilavet esnasında;\nI. Med harfinden sonra hemze (ء ) farklı kelimede harekeli olarak,\nII. Med harfinden sonra sükun (ه) lazımi olarak,\nIII. Fethalı bir harften sonra Vav (و ) sakin ve sonraki harfin de sakin olarak Gelmesi durumunda oluşan tecvitler aşağıdakilerin hangisidir?\nI II III",
       "options": {
         "A": "Muttasıl Ariz Lin",
         "B": "Munfasıl Ariz Lazım",
@@ -59,13 +59,13 @@
       "number": 4,
       "topic": "Medler",
       "year": "2020 KPSS-İHL",
-      "stem": "Harf-i medden sonra sebeb-i medd\nolan hemze aynı Kelimede yan yana bulunursa aşağıdaki\ntecvit\nKaidelerinden hangisi meydana gelir?",
+      "stem": "Harf-i medden sonra sebeb-i medd olan hemze aynı Kelimede yan yana bulunursa aşağıdaki tecvit Kaidelerinden hangisi meydana gelir?",
       "options": {
-        "A": "Medd-i Lin",
-        "B": "Medd-i Muttasıl",
-        "C": "Medd-i Ariz",
-        "D": "Medd-i Lazım",
-        "E": "Medd-i Munfasıl"
+        "A": "Meddi Lin",
+        "B": "Meddi Muttasıl",
+        "C": "Meddi Ariz",
+        "D": "Meddi Lazım",
+        "E": "Meddi Munfasıl"
       },
       "correct": "B",
       "analysis": ""
@@ -75,7 +75,7 @@
       "number": 5,
       "topic": "İdgam Çeşitleri",
       "year": "2019 KPSS-İHL",
-      "stem": "Sakin nun’dan sonra;\nI. Lam,\nII. Mim,\nIII. Fe,\nIV. Ra\nHarflerinden hangileri gelirse idğam ile okunur?",
+      "stem": "Sakin nun’dan sonra;\nI. Lam,\nII. Mim,\nIII. Fe,\nIV. Ra Harflerinden hangileri gelirse idğam ile okunur?",
       "options": {
         "A": "I ve II",
         "B": "I ve III",
@@ -84,30 +84,30 @@
         "E": "II, III ve IV"
       },
       "correct": "D",
-      "analysis": "İdgam, katmak, bir araya getirmek\nSAKİN NUN VE TENVİNDEN SONRA\nİzhar [ خ غ ح ع ـه أ] harfleri ile\nİdgam Meal gunne [و ن م ى] harfleri ile\nİDGAM+GUNNE\nİdgam Bila-gunne [ر ل] harfleri ile\nİDGAM+GUNNESİZ\nİklab[ب] harfi ile\nİhfa [Geriye kalan 15 harfle] Tenvin veya nûn-i\nsakin’den sonra ihfâ harflerinden biri gelirse, tenvin\nveya nûn-i sakinin gunnesi tutularak okunur. Buna ihfâ\ndenir."
+      "analysis": "İdgam, katmak, bir araya getirmek SAKİN NUN VE TENVİNDEN SONRA İzhar [ خ غ ح ع ـه أ] harfleri ile İdgam Meal gunne [و ن م ى] harfleri ile İDGAM+GUNNE İdgam Bila-gunne [ر ل] harfleri ile İDGAM+GUNNESİZ İklab[ب] harfi ile İhfa [Geriye kalan 15 harfle] Tenvin veya nûn-i sakin’den sonra ihfâ harflerinden biri gelirse, tenvin veya nûn-i sakinin gunnesi tutularak okunur. Buna ihfâ denir."
     },
     {
       "id": "tc-006",
       "number": 6,
       "topic": "İdgam Çeşitleri",
       "year": "2022 KPSS",
-      "stem": "İdğam; çeşitli açılardan aralarında yakınlık\nbulunan harfler yan yana geldiğinde ve bunlardan ilki sakin,\nikincisi harekeli olduğunda ilk harfin ikincisine katılarak\nokunmasıdır. İdğam kendi içinde türlere ayrılır. Bunlardan\nbiri mahreçleri veya sıfatları yahut hem mahreçleri hem\nsıfatları bakımından birbiriyle yakınlığı olan harflerin bir\naraya geldiği durumlarda birincisinin ikincisine idğam\nyapılmasıdır.\nBu parçada bahsedilen idğam türü aşağıdakilerden\nhangisidir?",
+      "stem": "İdğam; çeşitli açılardan aralarında yakınlık bulunan harfler yan yana geldiğinde ve bunlardan ilki sakin, ikincisi harekeli olduğunda ilk harfin ikincisine katılarak okunmasıdır. İdğam kendi içinde türlere ayrılır. Bunlardan biri mahreçleri veya sıfatları yahut hem mahreçleri hem sıfatları bakımından birbiriyle yakınlığı olan harflerin bir araya geldiği durumlarda birincisinin ikincisine idğam yapılmasıdır.\nBu parçada bahsedilen idğam türü aşağıdakilerden hangisidir?",
       "options": {
-        "A": "idğam-i misleyn",
-        "B": "idğam-i mütecaniseyn",
-        "C": "idğam-l bila-gunne",
-        "D": "idğam-i mütekaribeyn",
-        "E": "idğam-i semsiyye"
+        "A": "idğami misleyn",
+        "B": "idğami mütecaniseyn",
+        "C": "idğaml bilagunne",
+        "D": "idğami mütekaribeyn",
+        "E": "idğami semsiyye"
       },
       "correct": "D",
-      "analysis": "İDĞAM-I BİLÂ GUNNE (Gunnesiz İdgam):\nTenvin veya nûn-i sâkinden sonra LAM VE RA\nharfleri gelirse gunnesiz idgam yapılır. İdgam, katmak\ndemektir. Gunne, genizden gelen sese denir.\nİDĞAM-I MÜTECANİSEYN: Cinsleri aynı olan\nharflerin birbirlerine idgam edilmeleridir. Cinsleri aynı\nolan harfler 8 tanedir. Üç gruba ayrılırlar: Tı, Te, Dal\nmahreci, Zel, Se, Zı mahreci, Ba, mim mahreci\nİDĞAM-I MÜTEKARİBEYN: Birbirlerine yakınlığı\nolan harflerin idgam edilmesidir. Birbirlerine yakınlığı\nolan harfler 4 tanedir. İki gruba ayrılırlar: LAM VE\nRE, GAF VE KEF\nİDĞAM-İ ŞEMSİYE: harfleri on dört harftir. ذ د ث ت\nن ل ظ ط ض ص ش ،س ز ر\nLâm-i tarif adı verilen lâm ile elif bu on dört harften\nbirine uğradığı vakit (Tecvîd hükmü) idğâm-i\nşemsiyye olur.\nİDGAM-I MİSLEYN: Sakin olan bir harfi, kendi gibi\naynı cinsten olan diğer bir harfe şeddetleyip okumak\ndemektir. Yani, mahrecleri (çıkış yerleri) ve sıfatları\naynı olan iki harfin birleştirilmesi ve şeddeli\nokunmasına (Tecvîd dilinde) idgâm-ı misleyn denir."
+      "analysis": "İDĞAM-I BİLÂ GUNNE (Gunnesiz İdgam):\nTenvin veya nûn-i sâkinden sonra LAM VE RA harfleri gelirse gunnesiz idgam yapılır. İdgam, katmak demektir. Gunne, genizden gelen sese denir. İDĞAM-I MÜTECANİSEYN: Cinsleri aynı olan harflerin birbirlerine idgam edilmeleridir. Cinsleri aynı olan harfler 8 tanedir. Üç gruba ayrılırlar: Tı, Te, Dal mahreci, Zel, Se, Zı mahreci, Ba, mim mahreci İDĞAM-I MÜTEKARİBEYN: Birbirlerine yakınlığı olan harflerin idgam edilmesidir. Birbirlerine yakınlığı olan harfler 4 tanedir. İki gruba ayrılırlar: LAM VE RE, GAF VE KEF İDĞAM-İ ŞEMSİYE: harfleri on dört harftir. ذ د ث ت ن ل ظ ط ض ص ش ،س ز ر Lâm-i tarif adı verilen lâm ile elif bu on dört harften birine uğradığı vakit (Tecvîd hükmü) idğâm-i şemsiyye olur. İDGAM-I MİSLEYN: Sakin olan bir harfi, kendi gibi aynı cinsten olan diğer bir harfe şeddetleyip okumak demektir. Yani, mahrecleri (çıkış yerleri) ve sıfatları aynı olan iki harfin birleştirilmesi ve şeddeli okunmasına (Tecvîd dilinde) idgâm-ı misleyn denir."
     },
     {
       "id": "tc-007",
       "number": 7,
       "topic": "İdgam Çeşitleri",
       "year": "2022 KPSS DİKAB",
-      "stem": "Kur’an-i Kerim’deki bazı harfler,\nokuyuşta kolaylık Sağlamak için çeşitli kurallar\ndoğrultusunda birbirine Katılarak okunur. İdğam olarak\nisimlendirilen bu\nKuralın gerçekleşmesi harfler arasındaki birtakım\nİlişkilerin varlığına bağlıdır.\nBuna göre\nI. Mütenakiz,\nII. Mütekarib,\nIII. Mütebayin,\nIV. Mütecanis\nKavramlarından hangileri harfler arasındaki bu ilişkiye\nGöstermek için kullanılır?",
+      "stem": "Kur’an-i Kerim’deki bazı harfler, okuyuşta kolaylık Sağlamak için çeşitli kurallar doğrultusunda birbirine Katılarak okunur. İdğam olarak isimlendirilen bu Kuralın gerçekleşmesi harfler arasındaki birtakım İlişkilerin varlığına bağlıdır.\nBuna göre\nI. Mütenakiz,\nII. Mütekarib,\nIII. Mütebayin,\nIV. Mütecanis Kavramlarından hangileri harfler arasındaki bu ilişkiye Göstermek için kullanılır?",
       "options": {
         "A": "I ve II",
         "B": "I ve III",
@@ -116,36 +116,36 @@
         "E": "III ve IV"
       },
       "correct": "D",
-      "analysis": "İDĞAM-I MÜTECANİSEYN: Cinsleri aynı olan\nharflerin birbirlerine idgam edilmeleridir. Cinsleri aynı\nolan harfler 8 tanedir. Üç gruba ayrılırlar: Tı, Te, Dal\nmahreci, Zel, Se, Zı mahreci, Ba, mim mahreci\nİDĞAM-I MÜTEKARİBEYN: Birbirlerine yakınlığı\nolan harflerin idgam edilmesidir. Birbirlerine yakınlığı\nolan harfler 4 tanedir. İki gruba ayrılırlar: LAM VE\nRE, GAF VE KEF"
+      "analysis": "İDĞAM-I MÜTECANİSEYN: Cinsleri aynı olan harflerin birbirlerine idgam edilmeleridir. Cinsleri aynı olan harfler 8 tanedir. Üç gruba ayrılırlar: Tı, Te, Dal mahreci, Zel, Se, Zı mahreci, Ba, mim mahreci İDĞAM-I MÜTEKARİBEYN: Birbirlerine yakınlığı olan harflerin idgam edilmesidir. Birbirlerine yakınlığı olan harfler 4 tanedir. İki gruba ayrılırlar: LAM VE RE, GAF VE KEF"
     },
     {
       "id": "tc-008",
       "number": 8,
       "topic": "Vakıf, İbtida ve İşaretler",
       "year": "2019 KPSS-DKAB",
-      "stem": "Kur’an okuma ve tecvit dersinde\nMehmet\nÖğretmen, vakıf kurallarını anlattıktan sonra\nÖğrencilerin konuyu kavrayıp kavramadıklarını\nGörmek istemiştir. Bu maksatla Kur’an tilaveti\nEsnasında bir kelimede vakıf yapmış ve sonrasında\nKaldığı yerden tilavetine devam etmiştir. Bu şekilde\nYapılmadığında mananın bozulacağını, dolayısıyla\nMutlaka bu durakta durulması gerektiğini anlatmıştır.\nBu parçaya göre Mehmet Öğretmen’in vakıf yaptığı\nDurak aşağıdakilerden hangisidir?",
+      "stem": "Kur’an okuma ve tecvit dersinde Mehmet Öğretmen, vakıf kurallarını anlattıktan sonra Öğrencilerin konuyu kavrayıp kavramadıklarını Görmek istemiştir. Bu maksatla Kur’an tilaveti Esnasında bir kelimede vakıf yapmış ve sonrasında Kaldığı yerden tilavetine devam etmiştir. Bu şekilde Yapılmadığında mananın bozulacağını, dolayısıyla Mutlaka bu durakta durulması gerektiğini anlatmıştır. Bu parçaya göre Mehmet Öğretmen’in vakıf yaptığı Durak aşağıdakilerden hangisidir?",
       "options": {
-        "A": "Vakf-i la",
-        "B": "Vakf-i caiz",
-        "C": "Vakf-i lazım",
-        "D": "Vakf-i murahhas",
-        "E": "Vakf-i mūcevvez"
+        "A": "Vakfi la",
+        "B": "Vakfi caiz",
+        "C": "Vakfi lazım",
+        "D": "Vakfi murahhas",
+        "E": "Vakfi mūcevvez"
       },
       "correct": "C",
-      "analysis": "Vakf-i la: (ﻻ) Bulunduğu yerin her iki tarafı da, mana\nyönüyle birbiriyle alakalı olduğunda bu işaret görülür.\nÂyet ortasında bulunduğunda; Burada durma! Eğer\nzaruret gereği durursan, biraz geriden alarak devam et,\nanlamı taşır.\nÂyet sonunda bulunduğunda; Durabilirsin, fakat\nokuyuşu burada bitirme, geriye gelmeden bir sonraki\nayete devam et, mananın tamam olduğu bir yere kadar\ngit, anlamı taşır.\n(م) Vakfı Lâzım: Geçildiğinde (Vasıl yapıldığında)\nmana bozulabilir gerekçesiyle, vakıf yapılması önemle\nistenen ve geçilmemesi gerekli yerde bulunur. Bununla\nbirlikte, geçmek, haram işlemek ve günah kazanmak\ndemek değildir.\n(ط) Vakfı Mutlak: Geçmek için bir gerekçe yoktur,\ndurulmalıdır anlamı taşır. Durulduğunda, her iki tarafın\nda mana yönüyle birbirinden bağımsız olabileceği\nyerlerde bulunur.\n(ج) Vakfı Câiz: Hem vakfın, hem de vaslın\n(geçmenin) mümkün olabileceği, bununla birlikte,\nvakfı tercih etmenin öngörüldüğü yerde bulunur.\n(ص) Vakfı Murahhas: Nefesin yetişmemesi gibi\ndurumlarda, vakıf yapmaya ruhsat vermek için\nkonmuştur. Aksi halde geçmek daha uygundur.\n(ز ) Vakfı Mūcevvez: Aynı şekilde hem vakfın, hem\nde vaslın mümkün olabileceği, bununla birlikte, vaslı\ntercih etmenin öngörüldüğü yerde bulunur.\n( :. :. ) Vakfı Mu ‘âneka: Birbirine yakın iki ayrı yere\nkonan, üçer noktadan ibarettir. Hangisinde durmak\ntercih edilecekse, diğerinde geçmeyi öngörür.\nAYN DURAĞI (ع): Ayn durağı, görüldüğü yerde\ndurulması gereken duraklardan bir tanesidir. Satırdan\nziyade ayet sonlarında yer almaktadır. Ayn durağı, bir\nönceki ayetlerde anlatılmakta olan konunun veya\naktarılmakta olan kıssanın bittiği yere işaret etme\namacıyla konulur."
+      "analysis": "Vakf-i la: (ﻻ) Bulunduğu yerin her iki tarafı da, mana yönüyle birbiriyle alakalı olduğunda bu işaret görülür. Âyet ortasında bulunduğunda; Burada durma! Eğer zaruret gereği durursan, biraz geriden alarak devam et, anlamı taşır. Âyet sonunda bulunduğunda; Durabilirsin, fakat okuyuşu burada bitirme, geriye gelmeden bir sonraki ayete devam et, mananın tamam olduğu bir yere kadar git, anlamı taşır. (م) Vakfı Lâzım: Geçildiğinde (Vasıl yapıldığında) mana bozulabilir gerekçesiyle, vakıf yapılması önemle istenen ve geçilmemesi gerekli yerde bulunur. Bununla birlikte, geçmek, haram işlemek ve günah kazanmak demek değildir. (ط) Vakfı Mutlak: Geçmek için bir gerekçe yoktur, durulmalıdır anlamı taşır. Durulduğunda, her iki tarafın da mana yönüyle birbirinden bağımsız olabileceği yerlerde bulunur. (ج) Vakfı Câiz: Hem vakfın, hem de vaslın (geçmenin) mümkün olabileceği, bununla birlikte, vakfı tercih etmenin öngörüldüğü yerde bulunur. (ص) Vakfı Murahhas: Nefesin yetişmemesi gibi durumlarda, vakıf yapmaya ruhsat vermek için konmuştur. Aksi halde geçmek daha uygundur. (ز ) Vakfı Mūcevvez: Aynı şekilde hem vakfın, hem de vaslın mümkün olabileceği, bununla birlikte, vaslı tercih etmenin öngörüldüğü yerde bulunur. ( :. :. ) Vakfı Mu ‘âneka: Birbirine yakın iki ayrı yere konan, üçer noktadan ibarettir. Hangisinde durmak tercih edilecekse, diğerinde geçmeyi öngörür. AYN DURAĞI (ع): Ayn durağı, görüldüğü yerde durulması gereken duraklardan bir tanesidir. Satırdan ziyade ayet sonlarında yer almaktadır. Ayn durağı, bir önceki ayetlerde anlatılmakta olan konunun veya aktarılmakta olan kıssanın bittiği yere işaret etme amacıyla konulur."
     },
     {
       "id": "tc-009",
       "number": 9,
       "topic": "Vakıf, İbtida ve İşaretler",
       "year": "2021 KPSS",
-      "stem": "Kur’an-ı Kerim’de yer alan vakıf\nişaretlerinden bazılarında durmak da geçmek de caizdir.\nAşağıdaki durak işaretlerinden hangisi bunlara örnek\noluşturmaz?",
+      "stem": "Kur’an-ı Kerim’de yer alan vakıf işaretlerinden bazılarında durmak da geçmek de caizdir.\nAşağıdaki durak işaretlerinden hangisi bunlara örnek oluşturmaz?",
       "options": {
-        "A": "Vakf-i mutlak(ط)",
-        "B": "Vakf- caiz(ج)",
-        "C": "Vakf-i murahhas (ص)",
-        "D": "Vakf-i mūcevvez(ز )",
-        "E": "Vakf-i lazım(م )"
+        "A": "Vakfi mutlak(ط)",
+        "B": "Vakfcaiz(ج)",
+        "C": "Vakfi murahhas (ص)",
+        "D": "Vakfi mūcevvez(ز )",
+        "E": "Vakfi lazım(م )"
       },
       "correct": "E",
       "analysis": ""
@@ -155,13 +155,13 @@
       "number": 10,
       "topic": "Vakıf, İbtida ve İşaretler",
       "year": "2021 KPSS",
-      "stem": "Kur’an-ı Kerim’de, peş peşe gelip birinde\ndurulduğunda diğerinde geçilmesi gereken ve genellikle\ndiğer vakıf harflerinden birine üç nokta koyularak\ngösterilen vakıf çeşidi aşağıdakilerden hangisidir?",
+      "stem": "Kur’an-ı Kerim’de, peş peşe gelip birinde durulduğunda diğerinde geçilmesi gereken ve genellikle diğer vakıf harflerinden birine üç nokta koyularak gösterilen vakıf çeşidi aşağıdakilerden hangisidir?",
       "options": {
-        "A": "Vakf-i mutlak",
-        "B": "Vakf-i mūcevvez",
-        "C": "Vakf-i muaneka",
-        "D": "Vakf-i caiz",
-        "E": "Vakf-i lazım"
+        "A": "Vakfi mutlak",
+        "B": "Vakfi mūcevvez",
+        "C": "Vakfi muaneka",
+        "D": "Vakfi caiz",
+        "E": "Vakfi lazım"
       },
       "correct": "C",
       "analysis": ""
@@ -171,7 +171,7 @@
       "number": 11,
       "topic": "Vakıf, İbtida ve İşaretler",
       "year": "2023 MBSTS",
-      "stem": "Hafızlık eğitimi alan ve Arapça bilen Mehmet, gittiği bir camide imamın namazda okuduğu yerleri dinlerken anlamları üzerinde düşünür. İmamın kıyam hâlinde Bakara Suresi'nin 59. ayetini okuyup 60. ayete geçtiğinde rükû yapmaması üzerine Mehmet, önceki ayette bahsedilen konunun tamamlandığını ve bir başka konunun başladığını; bu iki ayetin konularının birbirinden farklı olması sebebiyle rükû yapılmasının daha iyi olacağını düşünür.\n\nMehmet'in fark ettiği bu durum Kur'an-ı Kerim'de aşağıdaki vakf işaretlerinden hangisiyle gösterilir?",
+      "stem": "Hafızlık eğitimi alan ve Arapça bilen Mehmet, gittiği bir camide imamın namazda okuduğu yerleri dinlerken anlamları üzerinde düşünür. İmamın kıyam hâlinde Bakara Suresi'nin 59. ayetini okuyup 60. ayete geçtiğinde rükû yapmaması üzerine Mehmet, önceki ayette bahsedilen konunun tamamlandığını ve bir başka konunun başladığını; bu iki ayetin konularının birbirinden farklı olması sebebiyle rükû yapılmasının daha iyi olacağını düşünür. Mehmet'in fark ettiği bu durum Kur'an-ı Kerim'de aşağıdaki vakf işaretlerinden hangisiyle gösterilir?",
       "options": {
         "A": "ز",
         "B": "ع",
@@ -187,7 +187,7 @@
       "number": 12,
       "topic": "Özel Okuyuşlar (İmale, İşmam, Sekte, Zamir)",
       "year": "2019 MBSTS",
-      "stem": "Ayşe Öğretmen Kur’an kursunda verdiği\nderslerin birinde Fethanın kesraya, elifin ya harfine\nyaklaştırılarak okunduğu bir Tecvit uygulamasından\nbahsetmiştir. Nafi kıraatinin Verş\nRivayetinde “Musa” ve “İsa” kelimelerinin, Asim kıraatinin\nHafs Rivayetinde ise “Mecreha” kelimesinin bu tür bir\nuygulamaya Örnek olduğunu Söylemiştir.\nAyşe Öğretmenin bahsettiği bu uygulama\naşağıdakilerden hangisidir?",
+      "stem": "Ayşe Öğretmen Kur’an kursunda verdiği derslerin birinde Fethanın kesraya, elifin ya harfine yaklaştırılarak okunduğu bir Tecvit uygulamasından bahsetmiştir. Nafi kıraatinin Verş Rivayetinde “Musa” ve “İsa” kelimelerinin, Asim kıraatinin Hafs Rivayetinde ise “Mecreha” kelimesinin bu tür bir uygulamaya Örnek olduğunu Söylemiştir. Ayşe Öğretmenin bahsettiği bu uygulama aşağıdakilerden hangisidir?",
       "options": {
         "A": "Teshil",
         "B": "işmam",
@@ -196,14 +196,14 @@
         "E": "Ihfa"
       },
       "correct": "D",
-      "analysis": "İşmam: tecvit literatüründe İşmam, sükûndan sonra\nötreye işaret etmek üzere dudakları önde yummaktır.)”\nşeklinde tanımlanır. Tanımdan da anlaşıldığı gibi\nişmam sadece ötrede yapılır İşmamda ses yoktur.\nHarekeyi duyma imkanına sahip olamayanlar\nişmamdaki dudak hareketi sayesinde harekeyi\nanlayabilirler\nRevm: tecvit literatüründe (Revm, harekeyi hafif bir\nsesle belirtmektir.)” şeklinde tarif edilmiştir. Harekeyi"
+      "analysis": "İşmam: tecvit literatüründe İşmam, sükûndan sonra ötreye işaret etmek üzere dudakları önde yummaktır.)” şeklinde tanımlanır. Tanımdan da anlaşıldığı gibi işmam sadece ötrede yapılır İşmamda ses yoktur. Harekeyi duyma imkanına sahip olamayanlar işmamdaki dudak hareketi sayesinde harekeyi anlayabilirler\nRevm: tecvit literatüründe (Revm, harekeyi hafif bir sesle belirtmektir.)” şeklinde tarif edilmiştir. Harekeyi"
     },
     {
       "id": "tc-013",
       "number": 13,
       "topic": "Özel Okuyuşlar (İmale, İşmam, Sekte, Zamir)",
       "year": "2020 KPSS-DKAB",
-      "stem": "Kur’an okuma ve tecvit dersinde\nöğretmen, Fatiha Suresi’ni okurken نَسْتَعِينُ (nesteînu)\nkelimesinin sonunda sükûn üzere durmuştur. Son harfin\nharekesinin ötre olduğunu göstermek için dudaklarını ileriye\ngötürmüştür.\nÖğretmenin bu uygulaması aşağıdakilerden hangisidir?",
+      "stem": "Kur’an okuma ve tecvit dersinde öğretmen, Fatiha Suresi’ni okurken نَسْتَعِينُ (nesteînu) kelimesinin sonunda sükûn üzere durmuştur. Son harfin harekesinin ötre olduğunu göstermek için dudaklarını ileriye götürmüştür. Öğretmenin bu uygulaması aşağıdakilerden hangisidir?",
       "options": {
         "A": "Sekte",
         "B": "Teshil",
@@ -212,14 +212,14 @@
         "E": "Gunne"
       },
       "correct": "C",
-      "analysis": "belirtmekten maksat harekenin üçte birinin telaffuz\nedilmesidir. Ayrıca revm hareke hükmünde\nolduğundan sadece kasır vechi ile yapılır. Okuyanı\ngöremeyenlere harekeyi duyurmak için yapılan revm,\nvakıf halinde yalnızca ötre ve esrede yapılır. Revm ve\nişmam yapmaktan maksat, vakıf yapılan kelimenin son\nharfinin harekesini belirtmek olduğu için kendi\nkendine Kur’an okuyan kişinin revm ve işmam\nyapmasına gerek yoktur.\nİmale: Fethada ve onu takip eden elifte ortaya çıkan\ntelaffuz değişikliği. İmâle ile okuyuşun Asım\nkıraatindeki tek örneği “اهَ يرَ جْ مَ ” (Hûd, 11/41) ayetidir.\nBu ayette “ra” harfinin harekesi olan üstün, esreye\nmeylettirilerek okunacağından “ra” harfi de ince\nokunur.\nKasr: Harfi, tabii meddine ilâve yapmaksızın okumak.\nTul: dört elif miktarı kadar uzatarak okumak olarak\nifade edilebilir\nGunne: Kur’ân-ı Kerîm tilâveti sırasında genizden\nçıkarılan belirgin ve melodik ses"
+      "analysis": "belirtmekten maksat harekenin üçte birinin telaffuz edilmesidir. Ayrıca revm hareke hükmünde olduğundan sadece kasır vechi ile yapılır. Okuyanı göremeyenlere harekeyi duyurmak için yapılan revm, vakıf halinde yalnızca ötre ve esrede yapılır. Revm ve işmam yapmaktan maksat, vakıf yapılan kelimenin son harfinin harekesini belirtmek olduğu için kendi kendine Kur’an okuyan kişinin revm ve işmam yapmasına gerek yoktur.\nİmale: Fethada ve onu takip eden elifte ortaya çıkan telaffuz değişikliği. İmâle ile okuyuşun Asım kıraatindeki tek örneği “اهَ يرَ جْ مَ ” (Hûd, 11/41) ayetidir. Bu ayette “ra” harfinin harekesi olan üstün, esreye meylettirilerek okunacağından “ra” harfi de ince okunur.\nKasr: Harfi, tabii meddine ilâve yapmaksızın okumak.\nTul: dört elif miktarı kadar uzatarak okumak olarak ifade edilebilir\nGunne: Kur’ân-ı Kerîm tilâveti sırasında genizden çıkarılan belirgin ve melodik ses"
     },
     {
       "id": "tc-014",
       "number": 14,
       "topic": "Özel Okuyuşlar (İmale, İşmam, Sekte, Zamir)",
       "year": "2022 KPSS 2",
-      "stem": "0.Kur’an-ı Kerim dersinde Mehmet Öğretmen öğrencilerine\nMedd-i arızın tanımı ve çeşitleri hakkında bilgi verdikten\nsonra\nBu meddin okunuş biçimine dair örnekleri uygulamalı olarak\nGöstermiştir. Örneğin bira yeti okuduğu esnada harfin ötre\nOlduğuna işaret etmek için dudaklarını öne doğru toplamıştır.\nBu örnekte Mehmet Öğretmen, medd-i arızın aşağıdaki\nokunuş\nŞekillerinden hangisini öğrencilerine göstermiştir?",
+      "stem": "0.Kur’an-ı Kerim dersinde Mehmet Öğretmen öğrencilerine Medd-i arızın tanımı ve çeşitleri hakkında bilgi verdikten sonra Bu meddin okunuş biçimine dair örnekleri uygulamalı olarak Göstermiştir. Örneğin bira yeti okuduğu esnada harfin ötre Olduğuna işaret etmek için dudaklarını öne doğru toplamıştır. Bu örnekte Mehmet Öğretmen, medd-i arızın aşağıdaki okunuş Şekillerinden hangisini öğrencilerine göstermiştir?",
       "options": {
         "A": "Revm",
         "B": "işmam",
@@ -235,7 +235,7 @@
       "number": 15,
       "topic": "Özel Okuyuşlar (İmale, İşmam, Sekte, Zamir)",
       "year": "2022 KPSS",
-      "stem": "Kur’an-ı Kerim okumasını yeni öğrenmeye\nbaşlayan\nMert, Fussılet Suresi’nin 44. Ayetine geldiğinde “أَأَعْجَمِيٌّ”\nKelimesinin altında bilmediği bir işaret görür. Bunun ne\nAnlama geldiğini öğretmenine sorar. Öğretmeni de ona\n“Burada arka arkaya iki hemze gelmiştir. İkinci hemzeyi,\nHemze ile elif arasında bir sesle okumak gerekir. Fakat\nBu “he” sesi gibi olmamalıdır.” Cevabını verir.\nBu parçada bahsedilen tecvit uygulaması\nAşağıdakilerden hangisidir?",
+      "stem": "Kur’an-ı Kerim okumasını yeni öğrenmeye başlayan Mert, Fussılet Suresi’nin 44. Ayetine geldiğinde “أَأَعْجَمِيٌّ” Kelimesinin altında bilmediği bir işaret görür. Bunun ne Anlama geldiğini öğretmenine sorar. Öğretmeni de ona “Burada arka arkaya iki hemze gelmiştir. İkinci hemzeyi, Hemze ile elif arasında bir sesle okumak gerekir. Fakat Bu “he” sesi gibi olmamalıdır.” Cevabını verir.\nBu parçada bahsedilen tecvit uygulaması Aşağıdakilerden hangisidir?",
       "options": {
         "A": "Sekte",
         "B": "Gunne",
@@ -244,14 +244,14 @@
         "E": "Teshil"
       },
       "correct": "E",
-      "analysis": "Sekte: Kur’an-ı Kerîm’de dört kelime üzerinde sekte\nyapılır. Yani ses kesilerek okunur. Buna sekte denir\nTeshil: Hemzenin yumuşatılarak Hâ harfine (ـه)\nyaklaştırılmasını ifade eden kıraat terimi\nİmale: Fethada ve onu takip eden elifte ortaya çıkan\ntelaffuz değişikliği. İmâle ile okuyuşun Asım\nkıraatindeki tek örneği “اهَ يرَ جْ مَ ” (Hûd, 11/41) ayetidir.\nİşmam: tecvit literatüründe İşmam, sükûndan sonra\nötreye işaret etmek üzere dudakları önde yummaktır.)”\nşeklinde tanımlanır.\nKasr: Harfi, tabii meddine ilâve yapmaksızın okumak.\nIzhar: Tecvid ilminde “iki harfin arasını ayırma”\n(harfi mahrecinde okuma) demektir. Sâkin nûn veya\ntenvinden sonra ـه ،غ ،ع ،خ ،ح ،أ harflerinden birinin\ngelmesi halinde sâkin nûn veya tenvin bu harflerin\nönünde idgam, iklâb veya ihfâ edilmeden izharla\nokunur (هنم ،امً يكح امً يلع gibi).\nMed (دملا); uzatmak"
+      "analysis": "Sekte: Kur’an-ı Kerîm’de dört kelime üzerinde sekte yapılır. Yani ses kesilerek okunur. Buna sekte denir\nTeshil: Hemzenin yumuşatılarak Hâ harfine (ـه) yaklaştırılmasını ifade eden kıraat terimi\nİmale: Fethada ve onu takip eden elifte ortaya çıkan telaffuz değişikliği. İmâle ile okuyuşun Asım kıraatindeki tek örneği “اهَ يرَ جْ مَ ” (Hûd, 11/41) ayetidir.\nİşmam: tecvit literatüründe İşmam, sükûndan sonra ötreye işaret etmek üzere dudakları önde yummaktır.)” şeklinde tanımlanır.\nKasr: Harfi, tabii meddine ilâve yapmaksızın okumak.\nIzhar: Tecvid ilminde “iki harfin arasını ayırma” (harfi mahrecinde okuma) demektir. Sâkin nûn veya tenvinden sonra ـه ،غ ،ع ،خ ،ح ،أ harflerinden birinin gelmesi halinde sâkin nûn veya tenvin bu harflerin önünde idgam, iklâb veya ihfâ edilmeden izharla okunur (هنم ،امً يكح امً يلع gibi). Med (دملا); uzatmak"
     },
     {
       "id": "tc-016",
       "number": 16,
       "topic": "Özel Okuyuşlar (İmale, İşmam, Sekte, Zamir)",
       "year": "2021 KPSS 2",
-      "stem": "3. Kur’an-ı Kerim’i okurken bazı kelimelerin altında küçük\nHarflerle çeşitli kelimelerin veya harflerin yer aldığı\nGörülür. Kelimenin aslına uygun bir şekilde düzgün\nTelaffuz edilebilmesi için okuyucu tarafından bunlara\nDikkat edilmesi gerekir.\nBuna göre aşağıdaki açıklamalardan hangisi\nYanlıştır?",
+      "stem": "3. Kur’an-ı Kerim’i okurken bazı kelimelerin altında küçük Harflerle çeşitli kelimelerin veya harflerin yer aldığı Görülür. Kelimenin aslına uygun bir şekilde düzgün Telaffuz edilebilmesi için okuyucu tarafından bunlara Dikkat edilmesi gerekir.\nBuna göre aşağıdaki açıklamalardan hangisi Yanlıştır?",
       "options": {
         "A": "Kelimedeki ص harfinin altına yazılan س harfi inceltme İçindir.",
         "B": "Kelimedeki ى harfinin altına yazılan مد harfi uzatmak İçindir.",
@@ -267,7 +267,7 @@
       "number": 17,
       "topic": "Sakin Nun / Mim ve Kalkale",
       "year": "2019 KPSS-İHL- 2",
-      "stem": "4.Kur’an-ı Kerim dersinde öğretmen Kur’an okurken sakin\nNun ve tenvinden sonra ba (ب ) harfi geldiği durumlarda\nSakin Nun ve tenvini mim harfine dönüştürerek gunneli Bir\nşekilde okumuştur.\nÖğretmenin uyguladığı bu tecvit kaidesi Aşağıdakilerden\nhangisidir?",
+      "stem": "4.Kur’an-ı Kerim dersinde öğretmen Kur’an okurken sakin Nun ve tenvinden sonra ba (ب ) harfi geldiği durumlarda Sakin Nun ve tenvini mim harfine dönüştürerek gunneli Bir şekilde okumuştur.\nÖğretmenin uyguladığı bu tecvit kaidesi Aşağıdakilerden hangisidir?",
       "options": {
         "A": "İhfa",
         "B": "İklab",
@@ -276,14 +276,14 @@
         "E": "Teshil"
       },
       "correct": "B",
-      "analysis": "İklab: tecvid terimi olarak ba (ب) harfinin önünde\nbulunan sâkin nûn veya tenvinin idgam yapılmaksızın\n“mîm”e dönüşmesini ifade eder.\nİhfa: Tenvin veya sâkin “nûn”dan sonra ،ذ ،د ،ج ،ث ،ت\nك ،ق ،ف ،ظ ،ط ،ض ،ص ،ش ،س ،ز harflerinden birinin\nbulunması durumunda uygulanan bu ihfâ dil ihfâsı\nolup tenvin veya sâkin nûn okunurken dil “nûn”un zâtî\nmahrecinden ayrılarak gunne ile icrâ edilir: ،بٌ يرِ َﻗ حٌ ْتَف\nلَ زَ نَْأ ،رَ كَ شَ نْ مَ gibi.\nİdgam-ı meal gunne: Tenvin veya nûn-i sâkin bu dört\nharften birine uğrarsa (Tecvîd hükmü) idgâm-i meal –\ngunne olur. و ن م ي :(وُنمْ َي)\nMedd-i Lin: Harf-i Lin’den sonra aynı kelimede\nsebeb-i med olarak sükûn bulunursa Medd-i Lin\nmeydana gelir. Harf-i Lin, üzerinde cezim vav ve ye\nbulunandır. Ancak, kendilerinden önceki harfin\nüstünlü olma şartı vardır. Uzatma, Lin harfi üzerinde\nyapılır, harekede değil."
+      "analysis": "İklab: tecvid terimi olarak ba (ب) harfinin önünde bulunan sâkin nûn veya tenvinin idgam yapılmaksızın “mîm”e dönüşmesini ifade eder.\nİhfa: Tenvin veya sâkin “nûn”dan sonra ،ذ ،د ،ج ،ث ،ت ك ،ق ،ف ،ظ ،ط ،ض ،ص ،ش ،س ،ز harflerinden birinin bulunması durumunda uygulanan bu ihfâ dil ihfâsı olup tenvin veya sâkin nûn okunurken dil “nûn”un zâtî mahrecinden ayrılarak gunne ile icrâ edilir: ،بٌ يرِ َﻗ حٌ ْتَف لَ زَ نَْأ ،رَ كَ شَ نْ مَ gibi. İdgam-ı meal gunne: Tenvin veya nûn-i sâkin bu dört harften birine uğrarsa (Tecvîd hükmü) idgâm-i meal – gunne olur. و ن م ي :(وُنمْ َي) Medd-i Lin: Harf-i Lin’den sonra aynı kelimede sebeb-i med olarak sükûn bulunursa Medd-i Lin meydana gelir. Harf-i Lin, üzerinde cezim vav ve ye bulunandır. Ancak, kendilerinden önceki harfin üstünlü olma şartı vardır. Uzatma, Lin harfi üzerinde yapılır, harekede değil."
     },
     {
       "id": "tc-018",
       "number": 18,
       "topic": "Sakin Nun / Mim ve Kalkale",
       "year": "2018 MBSTS 2",
-      "stem": "6.Tecvid kaidelerinden;\nI. İzhar,\nII. İdğam-ı meal Gunne\nIII. Medd-i Lin,\nIV. İklab\nHangilerinin meydana gelmesi için “sakin Nun”\nGereklidir?",
+      "stem": "6.Tecvid kaidelerinden;\nI. İzhar,\nII. İdğam-ı meal Gunne\nIII. Medd-i Lin,\nIV. İklab Hangilerinin meydana gelmesi için “sakin Nun” Gereklidir?",
       "options": {
         "A": "I ve II",
         "B": "II ve III",
@@ -299,29 +299,29 @@
       "number": 19,
       "topic": "Sakin Nun / Mim ve Kalkale",
       "year": "2020 DHBT-1",
-      "stem": "Tecvit dersi alan Ayşe kıraat\nesnasında;\n. Sakin mim’den sonra mim,\n• Sakin nun’dan sonra Ayn,\n•Sakin nun’dan sonra be,\n• Sakin kaftan sonra kef\nHarflerinin geldiğini tespit etmiş ve bu durumların\nTecvitteki karşılığını hocasına sormuştur.\nBuna göre hocanın aşağıdaki kaidelerden hangisi\nHakkında bilgi vermesi beklenmez?",
+      "stem": "Tecvit dersi alan Ayşe kıraat esnasında; . Sakin mim’den sonra mim,\n• Sakin nun’dan sonra Ayn, •Sakin nun’dan sonra be,\n• Sakin kaftan sonra kef Harflerinin geldiğini tespit etmiş ve bu durumların Tecvitteki karşılığını hocasına sormuştur.\nBuna göre hocanın aşağıdaki kaidelerden hangisi Hakkında bilgi vermesi beklenmez?",
       "options": {
-        "A": "İdgam-ı misleyn meal-Gunne",
-        "B": "İdgam-ı mütekaribeyn",
+        "A": "İdgamı misleyn meal-Gunne",
+        "B": "İdgamı mütekaribeyn",
         "C": "İklab",
         "D": "İzhar",
-        "E": "İdgam-ı bila gunne"
+        "E": "İdgamı bila gunne"
       },
       "correct": "E",
-      "analysis": "Sakin mim’den sonra mim → İdgam-ı misleyn meal-\nGunne\nSakin nun’dan sonra Ayn → İzhar\nSakin nun’dan sonra be → İklab\nSakin kaftan sonra kef → İdgam-ı mütekaribeyn\nTENVİN VE SAKİN NUN dan SONRA\nİzhar [ خ غ ح ع ـه أ] harfleri ile\nİdgam Meal gunne [و ن م ى] harfleri ile\nİDGAM+GUNNE\nİdgam Bila-gunne [ر ل] harfleri ile\nİDGAM+GUNNESİZ\nİklab[ب] harfi ile\nİhfa [Geriye kalan 15 harfle] Tenvin veya nûn-i\nsakin’den sonra ihfâ harflerinden biri gelirse, tenvin veya\nnûn-i sakinin gunnesi tutularak okunur. Buna ihfâ denir.\n → Mîm-i sâkine'den sonra BA harfi gelirse, İhfây-i\nşefevî olur. Buna ihfây-i meâl-gunne de denir. Dudak\nihfâsı, Mim harfini dudakta biraz gizlemek (tutmak) ile\nolur."
+      "analysis": "Sakin mim’den sonra mim → İdgam-ı misleyn meal- Gunne Sakin nun’dan sonra Ayn → İzhar Sakin nun’dan sonra be → İklab Sakin kaftan sonra kef → İdgam-ı mütekaribeyn TENVİN VE SAKİN NUN dan SONRA İzhar [ خ غ ح ع ـه أ] harfleri ile İdgam Meal gunne [و ن م ى] harfleri ile İDGAM+GUNNE İdgam Bila-gunne [ر ل] harfleri ile İDGAM+GUNNESİZ İklab[ب] harfi ile İhfa [Geriye kalan 15 harfle] Tenvin veya nûn-i sakin’den sonra ihfâ harflerinden biri gelirse, tenvin veya nûn-i sakinin gunnesi tutularak okunur. Buna ihfâ denir. → Mîm-i sâkine'den sonra BA harfi gelirse, İhfây-i şefevî olur. Buna ihfây-i meâl-gunne de denir. Dudak ihfâsı, Mim harfini dudakta biraz gizlemek (tutmak) ile olur."
     },
     {
       "id": "tc-020",
       "number": 20,
       "topic": "Sakin Nun / Mim ve Kalkale",
       "year": "2022 KPSS",
-      "stem": "Aşağıdaki tecvit kurallarından\nhangisinin Gerçekleşmesi için tenvin veya sakin nun’a\nihtiyaç Duyulmaz?",
+      "stem": "Aşağıdaki tecvit kurallarından hangisinin Gerçekleşmesi için tenvin veya sakin nun’a ihtiyaç Duyulmaz?",
       "options": {
         "A": "İzhar",
         "B": "İhfa",
         "C": "Idgam Bila Gunne",
         "D": "İklab",
-        "E": "İhfa-i şefevi"
+        "E": "İhfai şefevi"
       },
       "correct": "E",
       "analysis": ""
@@ -331,7 +331,7 @@
       "number": 21,
       "topic": "Ra Harfi ve Lafzatullah",
       "year": "2020 MBSTS",
-      "stem": "Ra harfi;\n1. harekesi ötre,\n2.Kendisi sakin, öncesi sakin, daha önceki harfin\nHarekesi esre,\n3.Kendisi sakin, önceki harfin harekesi üstün Olduğu\ndurumlarda nasıl okunur?\n1 2 3",
+      "stem": "Ra harfi;\n1. harekesi ötre, 2.Kendisi sakin, öncesi sakin, daha önceki harfin Harekesi esre, 3.Kendisi sakin, önceki harfin harekesi üstün Olduğu durumlarda nasıl okunur? 1 2 3",
       "options": {
         "A": "Kalın ince kalın",
         "B": "kalın ince ince",
@@ -340,14 +340,14 @@
         "E": "İnce kalın ince"
       },
       "correct": "A",
-      "analysis": "KALIN\nRa harfi (ر) üstün veya ötreli olursa kalın okunur\nRa harfi sakin, kendinden önceki harf üstün veya ötreli\nolursa kalın okunur\nRa harfi ve önceki harf sakin, daha önceki harf üstün\nveya ötreli olursa kalın okunur\nRa harfi cezimli, önceki harf Vasıl Hemzesi (geçişte\nokunmayan elif) olursa Ra harfi kalın okunur.\nRa harfi cezimli, önceki harf esreli fakat Ra ’dan sonra\nkalın bir harf olursa.\nİNCE\nRa harfi (ر) esreli olursa ince okunur.\nRa harfi sakin, kendinden önceki harf esreli olursa ince\nokunur.\nRa harfi ve önceki harf sakin, daha önceki harf esreli\nolursa ince okunur\nRa harfi sakin, kendinden önceki harf cezimli “Yâ”\nolursa ince okunur"
+      "analysis": "KALIN Ra harfi (ر) üstün veya ötreli olursa kalın okunur Ra harfi sakin, kendinden önceki harf üstün veya ötreli olursa kalın okunur Ra harfi ve önceki harf sakin, daha önceki harf üstün veya ötreli olursa kalın okunur Ra harfi cezimli, önceki harf Vasıl Hemzesi (geçişte okunmayan elif) olursa Ra harfi kalın okunur. Ra harfi cezimli, önceki harf esreli fakat Ra ’dan sonra kalın bir harf olursa. İNCE Ra harfi (ر) esreli olursa ince okunur. Ra harfi sakin, kendinden önceki harf esreli olursa ince okunur. Ra harfi ve önceki harf sakin, daha önceki harf esreli olursa ince okunur Ra harfi sakin, kendinden önceki harf cezimli “Yâ” olursa ince okunur"
     },
     {
       "id": "tc-022",
       "number": 22,
       "topic": "Lahn ve Kıraat Usulleri",
       "year": "2020 KPSS-DKAB",
-      "stem": "Kur’an-ı Kerim okurken Kur’an\nokumayı bilen herkesin Fark edebileceği açık hatalara\nlahn-i celî denir.\nBuna göre;\nI. Ba (ب ) harfini, Nun harfi ile karıştırmak,\nII. Medd-i munfasılı bir elif miktarı çekmek,\nIII. Harekesi üstün olan bir harfi esre şeklinde\nokumak,\nIV. İhfa yapılması gereken bir yerde izhar yapmak\nHatalarından hangileri bu kapsamda değerlendirilir?",
+      "stem": "Kur’an-ı Kerim okurken Kur’an okumayı bilen herkesin Fark edebileceği açık hatalara lahn-i celî denir.\nBuna göre;\nI. Ba (ب ) harfini, Nun harfi ile karıştırmak,\nII. Medd-i munfasılı bir elif miktarı çekmek,\nIII. Harekesi üstün olan bir harfi esre şeklinde okumak,\nIV. İhfa yapılması gereken bir yerde izhar yapmak Hatalarından hangileri bu kapsamda değerlendirilir?",
       "options": {
         "A": "Yalnız IV",
         "B": "I ve III",
@@ -356,14 +356,14 @@
         "E": "I, III ve IV"
       },
       "correct": "B",
-      "analysis": "Lahn-i celî (açık yanlış): Harflerin yapısında ve\nözelliklerinde (zat ve sıfat-ı lâzimelerinde) yapılan hata\nolup bu tür hataları Arapça’yı ve Kur’an okumasını bilen\nkişiler fark edebilir. Bu hatalar bir harfi başka bir harfle\ndeğiştirmek, harf ilâve etmek, mevcut bir harfi terketmek\nveya bir harfin harekesini değiştirmek, harekeli harfi\nsâkin kılmak, sâkin bir harfe hareke vermek şeklinde\nolabilir. Kur’an okurken bu tür hatalardan -mânanın\nbozulmaması durumunda bile- sakınılması farz-ı ayın\nkabul edilmiştir"
+      "analysis": "Lahn-i celî (açık yanlış): Harflerin yapısında ve özelliklerinde (zat ve sıfat-ı lâzimelerinde) yapılan hata olup bu tür hataları Arapça’yı ve Kur’an okumasını bilen kişiler fark edebilir. Bu hatalar bir harfi başka bir harfle değiştirmek, harf ilâve etmek, mevcut bir harfi terketmek veya bir harfin harekesini değiştirmek, harekeli harfi sâkin kılmak, sâkin bir harfe hareke vermek şeklinde olabilir. Kur’an okurken bu tür hatalardan -mânanın bozulmaması durumunda bile- sakınılması farz-ı ayın kabul edilmiştir"
     },
     {
       "id": "tc-023",
       "number": 23,
       "topic": "Vakıf, İbtida ve İşaretler",
       "year": "2022 KPSS",
-      "stem": "Kur’an kıraati esnasında okuyuşa güzel\nbir ahenk\nKazandırmak, herhangi bir anlam kaymasına yol\nAçmamak, cümlelerin başlangıçlarını ve sonlarını\nGöstermek üzere yapılan düzenlemeler\nAşağıdaki Kavramlardan hangisiyle ifade\nedilmektedir?",
+      "stem": "Kur’an kıraati esnasında okuyuşa güzel bir ahenk Kazandırmak, herhangi bir anlam kaymasına yol Açmamak, cümlelerin başlangıçlarını ve sonlarını Göstermek üzere yapılan düzenlemeler\nAşağıdaki Kavramlardan hangisiyle ifade edilmektedir?",
       "options": {
         "A": "Tahmis",
         "B": "Fasila",
@@ -372,14 +372,14 @@
         "E": "Tashif"
       },
       "correct": "B",
-      "analysis": "Tahmis: Bir gazelin ya da bir kasidenin her beyitinin\nönüne aynı vezin ve kafiyede üç mısra' eklenerek\nmuhammes haline getirme\nFasila: cümlede mananın tamamlandığını gösteren\ndurak işaretlerindeki birbirine uygun harflerdir.\nFâsıla kendinden sonraki cümleden ayrılan kelimedir.\nBu kelime ayet başlangıcı olduğu gibi, olmayabilir\nde.\nTaşir: Mushaf yazımında Kur’an âyetlerinin onarlı\ngruplara bölünmesi.\nHizb: Mushafın yirmişer sayfadan oluşan otuz\ncüzünden her birinin ayrıldığı dört eşit kısım.\nTashif: Birbirine benzeyen harflerden oluşan\nkelimelerin nokta veya harekelerinin değiştirilerek\nyazılması anlamında terim.\nAşır: Genellikle cemaatle kılınan namazlardan sonra\nveya çeşitli toplantılarda ibadet maksadıyla yapılan\ntilavetlerde okunan on ayet veya orta uzunlukta\nyaklaşık on ayetlik bölüme aşır veya aşr-ı şerif adı\nverilir.\nSecavend: Duraklar\nTecvit: ifrat ve tefrite kaçmadan sıfatlarına uygun\nşekilde harfleri mahreçlerinden çıkarmak"
+      "analysis": "Tahmis: Bir gazelin ya da bir kasidenin her beyitinin önüne aynı vezin ve kafiyede üç mısra' eklenerek muhammes haline getirme\nFasila: cümlede mananın tamamlandığını gösteren durak işaretlerindeki birbirine uygun harflerdir. Fâsıla kendinden sonraki cümleden ayrılan kelimedir. Bu kelime ayet başlangıcı olduğu gibi, olmayabilir de.\nTaşir: Mushaf yazımında Kur’an âyetlerinin onarlı gruplara bölünmesi.\nHizb: Mushafın yirmişer sayfadan oluşan otuz cüzünden her birinin ayrıldığı dört eşit kısım.\nTashif: Birbirine benzeyen harflerden oluşan kelimelerin nokta veya harekelerinin değiştirilerek yazılması anlamında terim.\nAşır: Genellikle cemaatle kılınan namazlardan sonra veya çeşitli toplantılarda ibadet maksadıyla yapılan tilavetlerde okunan on ayet veya orta uzunlukta yaklaşık on ayetlik bölüme aşır veya aşr-ı şerif adı verilir.\nSecavend: Duraklar\nTecvit: ifrat ve tefrite kaçmadan sıfatlarına uygun şekilde harfleri mahreçlerinden çıkarmak"
     },
     {
       "id": "tc-024",
       "number": 24,
       "topic": "Vakıf, İbtida ve İşaretler",
       "year": "2014 DHBT-1",
-      "stem": "Bazı Kur’an ayetlerinde, bir\ncümlenin anlamının bittiğini ve başka bir cümleye\ngeçildiğini belirtmek üzere Kelimelerin üst kısmında\ndurak işaretleri kullanılmıştır.\nBu işaretler aşağıdakilerden hangisiyle ifade\nEdilmektedir?",
+      "stem": "Bazı Kur’an ayetlerinde, bir cümlenin anlamının bittiğini ve başka bir cümleye geçildiğini belirtmek üzere Kelimelerin üst kısmında durak işaretleri kullanılmıştır. Bu işaretler aşağıdakilerden hangisiyle ifade Edilmektedir?",
       "options": {
         "A": "Aşır",
         "B": "Fasıla",
@@ -395,7 +395,7 @@
       "number": 25,
       "topic": "Kıraat İlmi ve Mushaf Tarihi",
       "year": "2020 DHBT-2 Ö.Ö",
-      "stem": "Kitâbü's-Seb'aa adlı eserinde\nsahih kıraatleri yedi\nOlarak belirleyen ve yapmış olduğu tasnif, sonraki\nSüreçte İslam dünyasında büyük oranda kabul gören\nÂlim aşağıdakilerden hangisidir?",
+      "stem": "Kitâbü's-Seb'aa adlı eserinde sahih kıraatleri yedi Olarak belirleyen ve yapmış olduğu tasnif, sonraki Süreçte İslam dünyasında büyük oranda kabul gören Âlim aşağıdakilerden hangisidir?",
       "options": {
         "A": "Ebu Bekr b. Mücahid",
         "B": "Nasr b. Asım",
@@ -404,14 +404,14 @@
         "E": "Yahya b. Ya’mer"
       },
       "correct": "A",
-      "analysis": "KİTÂBÜ’s-SEB ‘A: İbn Mücâhid’in (ö. 324/936)\nkırâat-i seb ‘aya dair eseri.\nKıraat-i seba\nİMAM KURRA RİVAYET\nNâfi' b. Medine Kâlûn ve Verş\nAbdurrah-man\nel-Leysî\nEbû Ma'bed Mekke Bezzî ve Kunbül\nAbdullah b.\nKesîr\nEbû Amr b. Basra Dûri ve Sûsî'\nAlâ el-Basrî\nAb-dullah b. Şam Hişâm b. Ammâr ve\nÂmir el- Ebû Amr İbn\nYahsubî Zekvân\nÂsim b. Kufe Ebû Bekir Şu'be b.\nBehdele Ayyaş ve Hafs b.\nSüleyman\nHamza b. Küfe Hallâd b. Hâlid ve\nHabîb Halef b. Hişâm\nAli b. Hamza Küfe Ebü'l-Hâris ve Dûrî\nel-Kisâî\nEbû Ca'fer Medine İbn Cemmâz ve İbn\nYezîd b. Verdân\nKa'kâ' el-Kârî\nYa'küb el- Basra Ravh ve Ruveys\nHadramî\nHalef b. Hişâm Küfe İdris b. Abdülkerîm\nel-Bezzâr ve İshak b. İbrahim\nel-Verrâk\n → Ülkemizde okunan kıraat, kıraat imamlarından\nAsım kıratının Hafs rivayetidir."
+      "analysis": "KİTÂBÜ’s-SEB ‘A: İbn Mücâhid’in (ö. 324/936) kırâat-i seb ‘aya dair eseri. Kıraat-i seba İMAM KURRA RİVAYET Nâfi' b. Medine Kâlûn ve Verş Abdurrah-man el-Leysî Ebû Ma'bed Mekke Bezzî ve Kunbül Abdullah b. Kesîr Ebû Amr b. Basra Dûri ve Sûsî' Alâ el-Basrî Ab-dullah b. Şam Hişâm b. Ammâr ve Âmir el- Ebû Amr İbn Yahsubî Zekvân Âsim b. Kufe Ebû Bekir Şu'be b. Behdele Ayyaş ve Hafs b. Süleyman Hamza b. Küfe Hallâd b. Hâlid ve Habîb Halef b. Hişâm Ali b. Hamza Küfe Ebü'l-Hâris ve Dûrî el-Kisâî Ebû Ca'fer Medine İbn Cemmâz ve İbn Yezîd b. Verdân Ka'kâ' el-Kârî Ya'küb el- Basra Ravh ve Ruveys Hadramî Halef b. Hişâm Küfe İdris b. Abdülkerîm el-Bezzâr ve İshak b. İbrahim el-Verrâk → Ülkemizde okunan kıraat, kıraat imamlarından Asım kıratının Hafs rivayetidir."
     },
     {
       "id": "tc-026",
       "number": 26,
       "topic": "Kıraat İlmi ve Mushaf Tarihi",
       "year": "2021 KPSS",
-      "stem": "Hicri III. Yüzyıla kadar farklı kıraatler\nşifahi olarak\nAktarılıyordu. Bundan dolayı hangi okumanın sahih\nOlduğu hususunda karışıklık yaşanabiliyordu. Bunun\nÜzerine Ebu Bekr b. Mücahid, Kitabu’s-Seba adlı\neserini\nYazdı. O eserinde yedi kıraat imamının rivayetlerinin\nMütevatir bir senetle Hz. Muhammed’e ulaştığını, Hz.\nOsman mushafına ve Arap dilinin gramerine de uygun\nOlduğunu belirtmiştir. Ondan sonraki süreçte bu\nkıraatler\n“Kıraat-i seba” olarak isimlendirilmiş ve onların\nimamları\nDa en güvenilir kıraat âlimleri kabul edilmiştir.\nAşağıdakilerden hangisi bu kişiler arasında Yer\nalmaz?",
+      "stem": "Hicri III. Yüzyıla kadar farklı kıraatler şifahi olarak Aktarılıyordu. Bundan dolayı hangi okumanın sahih Olduğu hususunda karışıklık yaşanabiliyordu. Bunun Üzerine Ebu Bekr b. Mücahid, Kitabu’s-Seba adlı eserini Yazdı. O eserinde yedi kıraat imamının rivayetlerinin Mütevatir bir senetle Hz. Muhammed’e ulaştığını, Hz. Osman mushafına ve Arap dilinin gramerine de uygun Olduğunu belirtmiştir. Ondan sonraki süreçte bu kıraatler “Kıraat-i seba” olarak isimlendirilmiş ve onların imamları Da en güvenilir kıraat âlimleri kabul edilmiştir. Aşağıdakilerden hangisi bu kişiler arasında Yer almaz?",
       "options": {
         "A": "Nafi",
         "B": "İbn Kesir",
@@ -427,7 +427,7 @@
       "number": 27,
       "topic": "Kıraat İlmi ve Mushaf Tarihi",
       "year": "2018 MBSTS",
-      "stem": "Kıraat-ı seb’a arasında;\nEbu Bekir Şube ve Hafs tarafından rivayet edilen,\nDünyada en yaygın olan,\n• Türkiye’deki Kur’an Mushaflarında da esas alınan\nKıraat aşağıdakilerden hangisidir?",
+      "stem": "Kıraat-ı seb’a arasında;\nEbu Bekir Şube ve Hafs tarafından rivayet edilen, Dünyada en yaygın olan,\n• Türkiye’deki Kur’an Mushaflarında da esas alınan Kıraat aşağıdakilerden hangisidir?",
       "options": {
         "A": "Nafi",
         "B": "İbn Kesir",
@@ -443,7 +443,7 @@
       "number": 28,
       "topic": "Kıraat İlmi ve Mushaf Tarihi",
       "year": "2018 KPSS-DKAB",
-      "stem": "Hz. Muhammed’in Kur’an’ın farklı\nlehçelerde Okunmasına müsaade etmesi, değişik bölgelerde\nfarklı Kıraat biçiminin ortaya çıkmasına sebep olmuştur.\nBunların en yaygın olanlarından birisi Verş rivayeti ile\nGelmiş olan ve Mısır haricindeki tüm Kuzey Afrika\nBölgesinde varlığını sürdüren kıraattir.\nBu kıraat aşağıdakilerden hangisiyle\nİsimlendirilmektedir?",
+      "stem": "Hz. Muhammed’in Kur’an’ın farklı lehçelerde Okunmasına müsaade etmesi, değişik bölgelerde farklı Kıraat biçiminin ortaya çıkmasına sebep olmuştur. Bunların en yaygın olanlarından birisi Verş rivayeti ile Gelmiş olan ve Mısır haricindeki tüm Kuzey Afrika Bölgesinde varlığını sürdüren kıraattir. Bu kıraat aşağıdakilerden hangisiyle İsimlendirilmektedir?",
       "options": {
         "A": "Asım",
         "B": "Ebu Amr",
@@ -459,7 +459,7 @@
       "number": 29,
       "topic": "Lahn ve Kıraat Usulleri",
       "year": "2018 KPSS-DKAB",
-      "stem": "Ahmet, teravih namazında\nKur’an’ı çok hızlı okuyan İmamı takip etmekte\nzorlanmış, ilk defa böyle bir Okumayla karşılaştığı\niçin namaz çıkışında bu okuyuşu\nİmama sormuştur. Imam, Ahmet’e Kur’an’ın sahih\nolan\nVe olmayan okuyuş tarzların bulunduğunu, kendi\nKıraatinin de harflerin mahreç ve sıfatlarına, medlerin\nen\nAz miktarlarına ve tecvit kaidelerine riayet ederek\nYapılan hızlı okuyuş şekli olduğunu söylemiştir.\nİmamın sözünü ettiği bu kıraat tarzı\naşağıdakilerden\nHangisidir?",
+      "stem": "Ahmet, teravih namazında Kur’an’ı çok hızlı okuyan İmamı takip etmekte zorlanmış, ilk defa böyle bir Okumayla karşılaştığı için namaz çıkışında bu okuyuşu İmama sormuştur. Imam, Ahmet’e Kur’an’ın sahih olan Ve olmayan okuyuş tarzların bulunduğunu, kendi Kıraatinin de harflerin mahreç ve sıfatlarına, medlerin en Az miktarlarına ve tecvit kaidelerine riayet ederek Yapılan hızlı okuyuş şekli olduğunu söylemiştir. İmamın sözünü ettiği bu kıraat tarzı aşağıdakilerden Hangisidir?",
       "options": {
         "A": "Hadr",
         "B": "Tedvir",
@@ -468,14 +468,14 @@
         "E": "Hezreme"
       },
       "correct": "A",
-      "analysis": "Tahkik: Sözlükte hakkını vermek, tasdik etmek ve bir\nşeyin hakkını artırıp eksiltmeden yerine getirme\nkonusunda özen göstermek demektir.\nKur’ân’ı her harfin hakkını vererek, medd-i\nmunfasılları dört elif miktarı çekecek şekilde gayet ağır\nbir ahenk ile okumaktır. Tahkik, hız bakımından kıratın\nen yavaş şeklidir. Aynı zamanda bu okuyuş tarzına,\naralarında fark olsa da “tertil” de denir.\nTedvîr: Sözlükte bir şeyi döndürüp çevirmek ve daire\nşeklinde yapmak denektir. Tecvîd ilminde, Tahkik ile\nHadr arasında orta süratte bir okuyuş demektir. Bu\nokuyuşta medd-i munfasılları iki veya üç elif miktarı\nçekilir.\nHadr: Sözlükte bir şeyi hızlıca yapmak, acele etmek\nanlamına gelir. Tecvîd ilminde Kur’ân’ı en hızlı tarzda\nokumaya denir. Bu okuyuşta medd-i tabii, medd-i\nmunfasıl, medd-i arız ve medd-i lînler birer elif, medd-i\nmuttasıl ve medd-i lazımlar, 2-3 elif miktarı çekecek\nşekilde hızlı okunur.\nAsım ve Hamza ile Nafi'nin Verş kıraatleri tahkik;\nİbn Amir, Kisâî ve Halef kıraatleri tedvir;\nKâlûn, İbn Kesîr, Ebu Amr, Ebu Cafer ve Yakub\nkıraatleri hadr tarzında okunur\nHezreme: Kur’ân-ı Kerîm’in tecvid kaidelerinin göz\nardı edilip harfleri birbirine katılarak çok süratli\nokunması."
+      "analysis": "Tahkik: Sözlükte hakkını vermek, tasdik etmek ve bir şeyin hakkını artırıp eksiltmeden yerine getirme konusunda özen göstermek demektir. Kur’ân’ı her harfin hakkını vererek, medd-i munfasılları dört elif miktarı çekecek şekilde gayet ağır bir ahenk ile okumaktır. Tahkik, hız bakımından kıratın en yavaş şeklidir. Aynı zamanda bu okuyuş tarzına, aralarında fark olsa da “tertil” de denir. Tedvîr: Sözlükte bir şeyi döndürüp çevirmek ve daire şeklinde yapmak denektir. Tecvîd ilminde, Tahkik ile Hadr arasında orta süratte bir okuyuş demektir. Bu okuyuşta medd-i munfasılları iki veya üç elif miktarı çekilir.\nHadr: Sözlükte bir şeyi hızlıca yapmak, acele etmek anlamına gelir. Tecvîd ilminde Kur’ân’ı en hızlı tarzda okumaya denir. Bu okuyuşta medd-i tabii, medd-i munfasıl, medd-i arız ve medd-i lînler birer elif, medd-i muttasıl ve medd-i lazımlar, 2-3 elif miktarı çekecek şekilde hızlı okunur. Asım ve Hamza ile Nafi'nin Verş kıraatleri tahkik;\nİbn Amir, Kisâî ve Halef kıraatleri tedvir;\nKâlûn, İbn Kesîr, Ebu Amr, Ebu Cafer ve Yakub kıraatleri hadr tarzında okunur\nHezreme: Kur’ân-ı Kerîm’in tecvid kaidelerinin göz ardı edilip harfleri birbirine katılarak çok süratli okunması."
     },
     {
       "id": "tc-030",
       "number": 30,
       "topic": "Lahn ve Kıraat Usulleri",
       "year": "2019 KPSS-DKAB",
-      "stem": "Seçmeli Kur’an-ı Kerim\ndersinde dört öğrenci Kur’an’ı şu Şekillerde\nokumuşlardır. Ömer, harflerin hakkını vererek Yavaş\nyavaş; Ahmet ne hızlı ne yavaş orta bir okuyuşla;\nMehmet de tecvit kaidelerine uyarak hızlıca Kur’an’ı\nTilavet etmiştir. Ali ise harflerin mahreçlerini\nkaydırarak ve sıfatlarını kaybederek süratlice\nokumuştur. Bunun Üzerine öğretmen, Ali’ye bu\nokuyuş şeklinin caiz\nOlmadığını ifade etmiştir.\nAşağıdakilerden hangisi bu parçada sözü edilen\nOkuma şekillerinden biri değildir?",
+      "stem": "Seçmeli Kur’an-ı Kerim dersinde dört öğrenci Kur’an’ı şu Şekillerde okumuşlardır. Ömer, harflerin hakkını vererek Yavaş yavaş; Ahmet ne hızlı ne yavaş orta bir okuyuşla;\nMehmet de tecvit kaidelerine uyarak hızlıca Kur’an’ı Tilavet etmiştir. Ali ise harflerin mahreçlerini kaydırarak ve sıfatlarını kaybederek süratlice okumuştur. Bunun Üzerine öğretmen, Ali’ye bu okuyuş şeklinin caiz Olmadığını ifade etmiştir. Aşağıdakilerden hangisi bu parçada sözü edilen Okuma şekillerinden biri değildir?",
       "options": {
         "A": "Tahkik",
         "B": "Tedvir",
@@ -491,7 +491,7 @@
       "number": 31,
       "topic": "Lahn ve Kıraat Usulleri",
       "year": "2022 MBSTS",
-      "stem": "Evde arkadaşlarına teravih namazı\nkıldıran Ali; namazın Çabuk bitmesi için sureyi çok\nhızlı bir şekilde, harflerin Mahreçlerine ve sıfatlarına\nriayet etmeden, tecvit\nKurallarına uymadan okur. Selam verdikten sonra\nArkadaşı onu uyarır ve bu okuyuşun caiz olmadığını\nSöyler.\nBu parçada bahsedilen okuyuş şekli\naşağıdakilerden\nHangisidir?",
+      "stem": "Evde arkadaşlarına teravih namazı kıldıran Ali; namazın Çabuk bitmesi için sureyi çok hızlı bir şekilde, harflerin Mahreçlerine ve sıfatlarına riayet etmeden, tecvit Kurallarına uymadan okur. Selam verdikten sonra Arkadaşı onu uyarır ve bu okuyuşun caiz olmadığını Söyler.\nBu parçada bahsedilen okuyuş şekli aşağıdakilerden Hangisidir?",
       "options": {
         "A": "Hezreme",
         "B": "Hadr",
@@ -507,7 +507,7 @@
       "number": 32,
       "topic": "Kıraat İlmi ve Mushaf Tarihi",
       "year": "2019 KPSS-İHL",
-      "stem": "Sahabelerden İbn Mesud ve\nÜbey b. Kab gibi isimler, Bazı ayetleri açıklamak ve\ntefsir etmek maksadıyla\nKendi Mushaflarına çeşitli kelimeler eklemişlerdir.\nBu\nMushaflar, onlar tarafından veya ilave kelimelerin\nMushaf sahibinin notları olduğunu bilen birisi\ntarafından\nOkunduğunda bir sorun ortaya çıkmamıştır. Bununla\nBirlikte zaman içerisinde bu notlar, onları yazanlara\nNispet edilmiş ve eklendiği ayetlerin farklı kıraatleri\nOlarak değerlendirilmiştir.\nBu parçada bahsedilen kıraat türü aşağıdakilerden\nHangisiyle ifade edilmektedir?",
+      "stem": "Sahabelerden İbn Mesud ve Übey b. Kab gibi isimler, Bazı ayetleri açıklamak ve tefsir etmek maksadıyla Kendi Mushaflarına çeşitli kelimeler eklemişlerdir. Bu Mushaflar, onlar tarafından veya ilave kelimelerin Mushaf sahibinin notları olduğunu bilen birisi tarafından Okunduğunda bir sorun ortaya çıkmamıştır. Bununla Birlikte zaman içerisinde bu notlar, onları yazanlara Nispet edilmiş ve eklendiği ayetlerin farklı kıraatleri Olarak değerlendirilmiştir.\nBu parçada bahsedilen kıraat türü aşağıdakilerden Hangisiyle ifade edilmektedir?",
       "options": {
         "A": "Şaz",
         "B": "Mevzu",
@@ -516,14 +516,14 @@
         "E": "Meşhur"
       },
       "correct": "C",
-      "analysis": "Mudrec: Kur’ân-ı Kerîm’in aslından olmadığı halde bazı\nsahâbîlerin açıklama maksadıyla ellerindeki mushaf metni\narasına ilâve ettikleri kelime.\nŞaz: Arap dili kurallarına, yaygın kullanıma, kıyasa aykırı\nolan kelime ve yapılar\nMevzu: uydurma kıraatler\nAhad: Senedi sahîh olmakla beraber, Hz. Osman'ın (r.a.)\nyazımına veya Arap dili gramerine uygunluk arzetmeyen\nkıraatlerdir.\nMeşhur: Sened-i sahih olup, Arap dili gramerine ve yazı\nitibariyle Hz. Osman Mushaflarının hattına uygun, Kurra\narasında meşhur fakat tevatür derecesine ulaşamayan\nkıratlardır.\nSahih: Birinci anlama göre muttasıl ve güvenilir bir senedle\nHz. Peygamber'e ulaşan, Hz. Osman'ın çoğaltıp büyük\nşehirlere gönderdiği mushaflardan birine takdiren de olsa\nuyan, yine bir vecihle de olsa Arap diline uygun düşen\nkıraatler âlimlerin ittifakıyla sahihtir."
+      "analysis": "Mudrec: Kur’ân-ı Kerîm’in aslından olmadığı halde bazı sahâbîlerin açıklama maksadıyla ellerindeki mushaf metni arasına ilâve ettikleri kelime.\nŞaz: Arap dili kurallarına, yaygın kullanıma, kıyasa aykırı olan kelime ve yapılar\nMevzu: uydurma kıraatler\nAhad: Senedi sahîh olmakla beraber, Hz. Osman'ın (r.a.) yazımına veya Arap dili gramerine uygunluk arzetmeyen kıraatlerdir.\nMeşhur: Sened-i sahih olup, Arap dili gramerine ve yazı itibariyle Hz. Osman Mushaflarının hattına uygun, Kurra arasında meşhur fakat tevatür derecesine ulaşamayan kıratlardır.\nSahih: Birinci anlama göre muttasıl ve güvenilir bir senedle Hz. Peygamber'e ulaşan, Hz. Osman'ın çoğaltıp büyük şehirlere gönderdiği mushaflardan birine takdiren de olsa uyan, yine bir vecihle de olsa Arap diline uygun düşen kıraatler âlimlerin ittifakıyla sahihtir."
     },
     {
       "id": "tc-033",
       "number": 33,
       "topic": "Kıraat İlmi ve Mushaf Tarihi",
       "year": "2020 MBSTS",
-      "stem": "Kıraat talebesinin on Mütevatir\nkıraati öğrendikten Sonra bunları birbirine\nkarıştırmadan birini seçip\nOnun kurallarına uyarak hatim yapması aşağıdaki\nKavramlardan hangisiyle ifade edilir?",
+      "stem": "Kıraat talebesinin on Mütevatir kıraati öğrendikten Sonra bunları birbirine karıştırmadan birini seçip Onun kurallarına uyarak hatim yapması aşağıdaki Kavramlardan hangisiyle ifade edilir?",
       "options": {
         "A": "Şaz",
         "B": "Infirad",
@@ -532,14 +532,14 @@
         "E": "Takrib"
       },
       "correct": "B",
-      "analysis": "İnfirâd: Kırâatlar hicrî V. asra kadar her imamın bütün\nvecihlerini ihtiva eden hatimler yapılmak suretiyle okunmuştur\nki, buna \"infirâd metodu\" denilmektedir. Hicrî V. asırdan\nitibaren de bir hatimde on mütevâtir kıraat imamının kıraat\nşekillerini toplamak suretiyle okunmaya başlanmıştır. Buna da\n\"indirâc metodu\" adı verilmiştir. Böylece denilebilir ki, Kur'ân-\nı Kerim ya bir, ya da on imamın kırâatına göre yani ya \"infirâd\"\nveya \"indirâc\" metoduyla okunabilir.\nTakrib: Kıraat ilminin öğretiminde imamların râvilerini ve\nrâvilerin tariklerini iki ile sınırlamak suretiyle uyguladıkları\nkıraat usulleri."
+      "analysis": "İnfirâd: Kırâatlar hicrî V. asra kadar her imamın bütün vecihlerini ihtiva eden hatimler yapılmak suretiyle okunmuştur ki, buna \"infirâd metodu\" denilmektedir. Hicrî V. asırdan itibaren de bir hatimde on mütevâtir kıraat imamının kıraat şekillerini toplamak suretiyle okunmaya başlanmıştır. Buna da \"indirâc metodu\" adı verilmiştir. Böylece denilebilir ki, Kur'ânı Kerim ya bir, ya da on imamın kırâatına göre yani ya \"infirâd\" veya \"indirâc\" metoduyla okunabilir.\nTakrib: Kıraat ilminin öğretiminde imamların râvilerini ve râvilerin tariklerini iki ile sınırlamak suretiyle uyguladıkları kıraat usulleri."
     },
     {
       "id": "tc-034",
       "number": 34,
       "topic": "İdgam Çeşitleri",
       "year": "2021 KPSS",
-      "stem": "Tecvit kaideleri ve bunların\ngerçekleştiği harf gruplarıyla ilgili;\nI.İdgam-i bila gunne: lam(ل) ve Ra (ر).\nIl. İdgam-i mütecaniseyn: gaf (ق) ve kef (ك),\nIll. İdgam-ı mütekaribeyn: be (ب) ve mim (م)\nEşleştirmelerinden hangileri doğrudur?",
+      "stem": "Tecvit kaideleri ve bunların gerçekleştiği harf gruplarıyla ilgili;\nI.İdgam-i bila gunne: lam(ل) ve Ra (ر).\nIl. İdgam-i mütecaniseyn: gaf (ق) ve kef (ك), Ill. İdgam-ı mütekaribeyn: be (ب) ve mim (م) Eşleştirmelerinden hangileri doğrudur?",
       "options": {
         "A": "Yalnız I",
         "B": "Yalnız II",
@@ -548,46 +548,46 @@
         "E": "I ve III"
       },
       "correct": "A",
-      "analysis": "İDĞAM-I MÜTECANİSEYN: Cinsleri aynı olan harflerin\nbirbirlerine idgam edilmeleridir. Cinsleri aynı olan harfler 8\ntanedir. Üç gruba ayrılırlar: Tı, Te, Dal mahreci, Zel, Se, Zı\nmahreci, Ba, mim mahreci\nİDĞAM-I MÜTEKARİBEYN: Birbirlerine yakınlığı olan\nharflerin idgam edilmesidir. Birbirlerine yakınlığı olan harfler 4\ntanedir. İki gruba ayrılırlar: LAM VE RE, GAF VE KEF\nİDĞAM-I BİLÂ GUNNE (Gunnesiz İdgam): Tenvin veya\nnûn-i sâkinden sonra LAM VE RA harfleri gelirse gunnesiz\nidgam yapılır. İdgam, katmak demektir. Gunne, genizden gelen\nsese denir."
+      "analysis": "İDĞAM-I MÜTECANİSEYN: Cinsleri aynı olan harflerin birbirlerine idgam edilmeleridir. Cinsleri aynı olan harfler 8 tanedir. Üç gruba ayrılırlar: Tı, Te, Dal mahreci, Zel, Se, Zı mahreci, Ba, mim mahreci İDĞAM-I MÜTEKARİBEYN: Birbirlerine yakınlığı olan harflerin idgam edilmesidir. Birbirlerine yakınlığı olan harfler 4 tanedir. İki gruba ayrılırlar: LAM VE RE, GAF VE KEF İDĞAM-I BİLÂ GUNNE (Gunnesiz İdgam): Tenvin veya nûn-i sâkinden sonra LAM VE RA harfleri gelirse gunnesiz idgam yapılır. İdgam, katmak demektir. Gunne, genizden gelen sese denir."
     },
     {
       "id": "tc-035",
       "number": 35,
       "topic": "İdgam Çeşitleri",
       "year": "2023 MBSTS",
-      "stem": "Kur'an-ı Kerim dersinde öğretmen, tecvit kurallarından birini anlatırken tahtaya «غَفُورٌ رَحِيمٌ» kelimesini yazar. Kural uygulandıktan sonra kelimenin «غَفُورُرَّحِيمٌ» şeklinde idgam yapılarak okunması gerektiğini ifade eder.\n\nÖğretmenin derste anlattığı bu idgam türü aşağıdakilerden hangisidir?",
+      "stem": "Kur'an-ı Kerim dersinde öğretmen, tecvit kurallarından birini anlatırken tahtaya «غَفُورٌ رَحِيمٌ» kelimesini yazar. Kural uygulandıktan sonra kelimenin «غَفُورُرَّحِيمٌ» şeklinde idgam yapılarak okunması gerektiğini ifade eder. Öğretmenin derste anlattığı bu idgam türü aşağıdakilerden hangisidir?",
       "options": {
         "A": "Mütekaribeyn",
         "B": "Mütecaniseyn",
         "C": "Şemsiyye",
         "D": "Bila gunne",
-        "E": "Meal-gunne"
+        "E": "Mealgunne"
       },
       "correct": "D",
-      "analysis": "İDĞAM-I BİLÂ GUNNE (Gunnesiz İdgam): Tenvin veya\nnûn-i sâkinden sonra LAM VE RA harfleri gelirse gunnesiz\nidgam yapılır. İdgam, katmak demektir. Gunne, genizden gelen\nsese denir.\nİDĞAM-I MÜTECANİSEYN: Cinsleri aynı olan harflerin\nbirbirlerine idgam edilmeleridir. Cinsleri aynı olan harfler 8\ntanedir. Üç gruba ayrılırlar: Tı, Te, Dal mahreci, Zel, Se, Zı\nmahreci, Ba, mim mahreci\nİDĞAM-I MÜTEKARİBEYN: Birbirlerine yakınlığı olan\nharflerin idgam edilmesidir. Birbirlerine yakınlığı olan harfler 4\ntanedir. İki gruba ayrılırlar: LAM VE RE, GAF VE KEF\nİDĞAM-İ ŞEMSİYE: harfleri on dört harftir. ،س ز ر ذ د ث ت\nن ل ظ ط ض ص ش\nLâm-i tarif adı verilen lâm ile elif bu on dört harften birine\nuğradığı vakit (Tecvîd hükmü) idğâm-i şemsiyye olur\nİdgam-ı meal gunne: Tenvin veya nûn-i sâkin bu dört harften\nbirine uğrarsa (Tecvîd hükmü) idgâm-i meal – gunne olur.\nو ن م ي :(وُنمْ َي)"
+      "analysis": "İDĞAM-I BİLÂ GUNNE (Gunnesiz İdgam): Tenvin veya nûn-i sâkinden sonra LAM VE RA harfleri gelirse gunnesiz idgam yapılır. İdgam, katmak demektir. Gunne, genizden gelen sese denir. İDĞAM-I MÜTECANİSEYN: Cinsleri aynı olan harflerin birbirlerine idgam edilmeleridir. Cinsleri aynı olan harfler 8 tanedir. Üç gruba ayrılırlar: Tı, Te, Dal mahreci, Zel, Se, Zı mahreci, Ba, mim mahreci İDĞAM-I MÜTEKARİBEYN: Birbirlerine yakınlığı olan harflerin idgam edilmesidir. Birbirlerine yakınlığı olan harfler 4 tanedir. İki gruba ayrılırlar: LAM VE RE, GAF VE KEF İDĞAM-İ ŞEMSİYE: harfleri on dört harftir. ،س ز ر ذ د ث ت ن ل ظ ط ض ص ش Lâm-i tarif adı verilen lâm ile elif bu on dört harften birine uğradığı vakit (Tecvîd hükmü) idğâm-i şemsiyye olur İdgam-ı meal gunne: Tenvin veya nûn-i sâkin bu dört harften birine uğrarsa (Tecvîd hükmü) idgâm-i meal – gunne olur. و ن م ي :(وُنمْ َي)"
     },
     {
       "id": "tc-036",
       "number": 36,
       "topic": "Medler",
       "year": "2023 KPSS İHL",
-      "stem": "لِإِيلَافِ قُرَيْشٍ (1) إِيلَافِهِمْ رِحْلَةَ [الشِّتَاءِ] وَ[الصَّيْفِ] (2) (Kureyş, 106:1-2)\n\nBu ayetlerdeki altı çizili kelimelerde (الشِّتَاءِ ve الصَّيْفِ) bulunan tecvit kuralları aşağıdakilerin hangisinde verilmiştir?",
+      "stem": "لِإِيلَافِ قُرَيْشٍ (1) إِيلَافِهِمْ رِحْلَةَ [الشِّتَاءِ] وَ[الصَّيْفِ] (2) (Kureyş, 106:1-2) Bu ayetlerdeki altı çizili kelimelerde (الشِّتَاءِ ve الصَّيْفِ) bulunan tecvit kuralları aşağıdakilerin hangisinde verilmiştir?",
       "options": {
-        "A": "Medd-i muttasıl – medd-i lazım",
-        "B": "Medd-i tabii – medd-i lazım",
-        "C": "Medd-i arız – medd-i tabii",
-        "D": "Medd-i arız – medd-i lin",
-        "E": "Medd-i lin – medd-i muttasıl"
+        "A": "Meddi muttasıl – meddi lazım",
+        "B": "Meddi tabii – meddi lazım",
+        "C": "Meddi arız – meddi tabii",
+        "D": "Meddi arız – meddi lin",
+        "E": "Meddi lin – meddi muttasıl"
       },
       "correct": "E",
-      "analysis": "الشِّتَاءِ kelimesinde harf-i medden sonra aynı kelimede hemze geldiği için medd-i muttasıl; الصَّيْفِ kelimesinde harf-i lin olan cezimli yâ'dan sonra duruş sebebiyle ârızî sükûn geldiği için medd-i lin vardır.\n\nMEDD-İ MUTTASIL: \"Harf-i med “den sonra aynı kelimede,\n“sebeb-i med “den \"hemze\" bitişik olarak gelirse, Medd-i\nMuttasıl olur. Medd-i Muttasıl dört elif miktarı uzatılır.\nUzatılması vâciptir.\nMEDD-İ LÂZIM: \"Harf-i med “den sonra aynı kelimede,\n\"sebeb-i med “den \"lâzım sükun\" bulunursa, Medd-i Lâzım\nmeydana gelir. Medd-i Lâzım, dört elif miktarı uzatılır.\nUzatılması vâciptir.\nMEDD-İ ÂRIZ: \"Harf-i med “den sonra aynı kelimede, \"ârızî\nsükun\" bulunursa, Medd-i Ârız meydana gelir. Medd-i Ârız'ı iki\nya da dört elif miktarı uzatmak câizdir.\nMEDD-İ LİYN: \"Harf-i Lin’den sonra aynı kelimede sebeb-i\nmed olarak sükûn bulunursa Medd-i Liyn meydana gelir. Harf-i\nliyn, üzerinde cezim bulunan VAV ve YA dır. Ancak,\nkendilerinden önceki harfin üstünlü olma şartı vardır. \"Medd-i\nliyn “de uzatma, liyn harfi (VAV, YA) üzerinde yapılır, harekede\ndeğil.\nTABİİ MED (MEDD-İ TABİİ): Bir harfin önüne harf-i med\ngelirse, o harf uzatılarak okunur. Buna, medd-i tabii; yani tabii\nmed denir. Tabii med hareke uzunluğunun iki katı uzatılır. Buna\n\"bir elif miktarı\" denir."
+      "analysis": "الشِّتَاءِ kelimesinde harf-i medden sonra aynı kelimede hemze geldiği için medd-i muttasıl; الصَّيْفِ kelimesinde harf-i lin olan cezimli yâ'dan sonra duruş sebebiyle ârızî sükûn geldiği için medd-i lin vardır. MEDD-İ MUTTASIL: \"Harf-i med “den sonra aynı kelimede, “sebeb-i med “den \"hemze\" bitişik olarak gelirse, Medd-i Muttasıl olur. Medd-i Muttasıl dört elif miktarı uzatılır. Uzatılması vâciptir. MEDD-İ LÂZIM: \"Harf-i med “den sonra aynı kelimede, \"sebeb-i med “den \"lâzım sükun\" bulunursa, Medd-i Lâzım meydana gelir. Medd-i Lâzım, dört elif miktarı uzatılır. Uzatılması vâciptir. MEDD-İ ÂRIZ: \"Harf-i med “den sonra aynı kelimede, \"ârızî sükun\" bulunursa, Medd-i Ârız meydana gelir. Medd-i Ârız'ı iki ya da dört elif miktarı uzatmak câizdir. MEDD-İ LİYN: \"Harf-i Lin’den sonra aynı kelimede sebeb-i med olarak sükûn bulunursa Medd-i Liyn meydana gelir. Harf-i liyn, üzerinde cezim bulunan VAV ve YA dır. Ancak, kendilerinden önceki harfin üstünlü olma şartı vardır. \"Medd-i liyn “de uzatma, liyn harfi (VAV, YA) üzerinde yapılır, harekede değil. TABİİ MED (MEDD-İ TABİİ): Bir harfin önüne harf-i med gelirse, o harf uzatılarak okunur. Buna, medd-i tabii; yani tabii med denir. Tabii med hareke uzunluğunun iki katı uzatılır. Buna \"bir elif miktarı\" denir."
     },
     {
       "id": "tc-037",
       "number": 37,
       "topic": "Sakin Nun / Mim ve Kalkale",
       "year": "2023 KPSS İHL",
-      "stem": "I. عَلِيمًا حَكِيمًا – تَرْمِيهِمْ بِحِجَارَةٍ\nII. إِنْ كُنْتُمْ – لَكُمْ دِينُكُمْ\nIII. إِنَّ رَبَّهُمْ بِهِمْ – وَفَتْحٌ قَرِيبٌ\n\nNumaralanmış terkiplerin hangilerinde hem \"ihfa\" hem de \"dudak izharı\" bulunmaktadır?",
+      "stem": "I. عَلِيمًا حَكِيمًا – تَرْمِيهِمْ بِحِجَارَةٍ\nII. إِنْ كُنْتُمْ – لَكُمْ دِينُكُمْ\nIII. إِنَّ رَبَّهُمْ بِهِمْ – وَفَتْحٌ قَرِيبٌ Numaralanmış terkiplerin hangilerinde hem \"ihfa\" hem de \"dudak izharı\" bulunmaktadır?",
       "options": {
         "A": "Yalnız I",
         "B": "Yalnız II",
@@ -596,14 +596,14 @@
         "E": "II ve III"
       },
       "correct": "B",
-      "analysis": "II. öncülde «إِنْ كُنْتُمْ» ifadesinde sakin nun'dan sonra kef ve te geldiği için ihfa, «لَكُمْ دِينُكُمْ» ifadesinde sakin mim'den sonra dal geldiği için dudak izharı vardır.\n\nİHFA: Tenvin veya nûn-i sakin'den sonra ihfâ harflerinden biri\ngelirse, tenvin veya nûn-i sakinin gunnesi tutularak okunur.\nBuna ihfâ denir.\nك ،ق ،ف ،ظ ،ط ،ض ،ص ،ش ،س ،ز ،ذ ،د ،ج ،ث ،ت\nDudak İzharı: Dudak harfinin belirgin bir şekilde okunmasıdır.\nTarifi: Cezimli Mim’den sonra, ( ب) ve (م) dışında, diğer\nharflerden herhangi birinin gelmesiyle Dudak İzharı olur.\nI. ÖNCÜL: İzhar ve Dudak İhfâsı\nII. ÖNCÜL: İhfa ve Dudak izharı\nIII. ÖNCÜL: Dudak İhfâsı ve İzhar"
+      "analysis": "II. öncülde «إِنْ كُنْتُمْ» ifadesinde sakin nun'dan sonra kef ve te geldiği için ihfa, «لَكُمْ دِينُكُمْ» ifadesinde sakin mim'den sonra dal geldiği için dudak izharı vardır.\nİHFA: Tenvin veya nûn-i sakin'den sonra ihfâ harflerinden biri gelirse, tenvin veya nûn-i sakinin gunnesi tutularak okunur. Buna ihfâ denir. ك ،ق ،ف ،ظ ،ط ،ض ،ص ،ش ،س ،ز ،ذ ،د ،ج ،ث ،ت Dudak İzharı: Dudak harfinin belirgin bir şekilde okunmasıdır.\nTarifi: Cezimli Mim’den sonra, ( ب) ve (م) dışında, diğer harflerden herhangi birinin gelmesiyle Dudak İzharı olur.\nI. ÖNCÜL: İzhar ve Dudak İhfâsı\nII. ÖNCÜL: İhfa ve Dudak izharı\nIII. ÖNCÜL: Dudak İhfâsı ve İzhar"
     },
     {
       "id": "tc-038",
       "number": 38,
       "topic": "Özel Okuyuşlar (İmale, İşmam, Sekte, Zamir)",
       "year": "2023 KPSS İHL",
-      "stem": "Öğretmen Kur'an-ı Kerim dersinin sözlü sınavında Yusuf'a: \"Bir şeyi bir tarafa doğru eğmek ve meylettirmek gibi anlamlara gelen bu kelime, fethada ve onu takip eden elifte ortaya çıkan telaffuz değişikliği anlamında bir kıraat terimidir. Diğer bir ifadeyle kıraat ilminde fethayı kesreye ve elifi ya harfine yaklaştırarak seslendirmek anlamına gelmektedir.\" açıklamasını yapmış ve ona bu açıklamaya uygun düşen tecvit kuralının ne olduğunu sormuştur.\n\nBu parçada bahsedilen soruya Yusuf'un vermesi gereken cevap aşağıdakilerden hangisidir?",
+      "stem": "Öğretmen Kur'an-ı Kerim dersinin sözlü sınavında Yusuf'a: \"Bir şeyi bir tarafa doğru eğmek ve meylettirmek gibi anlamlara gelen bu kelime, fethada ve onu takip eden elifte ortaya çıkan telaffuz değişikliği anlamında bir kıraat terimidir. Diğer bir ifadeyle kıraat ilminde fethayı kesreye ve elifi ya harfine yaklaştırarak seslendirmek anlamına gelmektedir.\" açıklamasını yapmış ve ona bu açıklamaya uygun düşen tecvit kuralının ne olduğunu sormuştur.\nBu parçada bahsedilen soruya Yusuf'un vermesi gereken cevap aşağıdakilerden hangisidir?",
       "options": {
         "A": "İmale",
         "B": "Sekte",
@@ -612,14 +612,14 @@
         "E": "İşmam"
       },
       "correct": "A",
-      "analysis": "İMALE; bir şeyi bir tarafa eğmek, meylettirmek anlamındadır.\nTecvîd ilminde, fethayı kesreye ve elif'i yâ'ya meylettirerek\nseslendirmeye denir. Elif-i Mümale, imale olunan elif demektir.\nBu harf, elif ile yâ arasında (elif'i yâ'ya meylettirmek suretiyle)\nokunan bir harftir.\nSEKTE: Kur’an tilâvet ederken iki kelime veya harf arasında\nnefes alıp vermeden çok kısa bir süre duraklamak” demektir.\nSektenin uygulanışı şöyledir: Kur’an okurken sekte yapılacak\nharf veya kelime üzerinde durulur, nefes almadan kısa bir süre\nbeklenir, ardından okumaya devam edilir. Bekleme süresi vakıf\nsüresinden daha azdır ve okuyuş hızına göre değişiklik\ngöstermekle birlikte ortalama iki hareke (bir elif) miktarı\nkadardır.\nREVM: Kur’ân-ı Kerîm tilâvetinde kelime sonlarında icra\nedilen vakıf türlerinden birini ifade eder. Revmin “harekeyi\nhafif bir sesle belli etmek; harekedeki sesi zayıflatmak” gibi\ntarifleri yapılmıştır. Kıraat âlimleri, revmin uygulanması\nsırasında harekenin üçte bir sesle belli edilmesi gerektiği\nkanaatindedir.\nİŞMAM: Harekeye sessizce dudaklarla işaret etmek anlamında\nkıraat terimi.\nİKLÂB: bâ (ب) harfinin önünde bulunan sâkin nûn veya\ntenvinin idgam yapılmaksızın “mîm”e dönüşmesini ifade eder."
+      "analysis": "İMALE; bir şeyi bir tarafa eğmek, meylettirmek anlamındadır. Tecvîd ilminde, fethayı kesreye ve elif'i yâ'ya meylettirerek seslendirmeye denir. Elif-i Mümale, imale olunan elif demektir. Bu harf, elif ile yâ arasında (elif'i yâ'ya meylettirmek suretiyle) okunan bir harftir. SEKTE: Kur’an tilâvet ederken iki kelime veya harf arasında nefes alıp vermeden çok kısa bir süre duraklamak” demektir. Sektenin uygulanışı şöyledir: Kur’an okurken sekte yapılacak harf veya kelime üzerinde durulur, nefes almadan kısa bir süre beklenir, ardından okumaya devam edilir. Bekleme süresi vakıf süresinden daha azdır ve okuyuş hızına göre değişiklik göstermekle birlikte ortalama iki hareke (bir elif) miktarı kadardır. REVM: Kur’ân-ı Kerîm tilâvetinde kelime sonlarında icra edilen vakıf türlerinden birini ifade eder. Revmin “harekeyi hafif bir sesle belli etmek; harekedeki sesi zayıflatmak” gibi tarifleri yapılmıştır. Kıraat âlimleri, revmin uygulanması sırasında harekenin üçte bir sesle belli edilmesi gerektiği kanaatindedir. İŞMAM: Harekeye sessizce dudaklarla işaret etmek anlamında kıraat terimi. İKLÂB: bâ (ب) harfinin önünde bulunan sâkin nûn veya tenvinin idgam yapılmaksızın “mîm”e dönüşmesini ifade eder."
     },
     {
       "id": "tc-039",
       "number": 39,
       "topic": "Ra Harfi ve Lafzatullah",
       "year": "2023 KPSS İHL",
-      "stem": "Tecvit dersinde öğretmen tahtaya «وَ اللهُ» ve «إِنَّ اللهَ» kelimelerini yazarak \"Allah\" lafzındaki lam harfinin nasıl okunması gerektiğini öğrencilere sorar. Öğrencilerden bazıları şu cevapları verir:\n• Begüm: Lafzatullahtan önceki harf kalın olduğu için lam harfi kalın okunmalıdır.\n• Burak: Lafzatullahtaki lam harfinin kendisi ince olduğu için lam harfi ince okunmalıdır.\n• Dilara: Lafzatullahtan önceki harfin harekesi üstün olduğu için lam harfi kalın okunmalıdır.\n• Elif: Lafzatullah hususi bir kelime olduğu için burada herhangi bir kaide aranmaz.\n• Hasan: Lafzatullahtan sonraki harfin harekesi ötre olduğu için lam harfi kalın okunmalıdır.\n\nBuna göre hangi öğrencinin vermiş olduğu cevap doğrudur?",
+      "stem": "Tecvit dersinde öğretmen tahtaya «وَ اللهُ» ve «إِنَّ اللهَ» kelimelerini yazarak \"Allah\" lafzındaki lam harfinin nasıl okunması gerektiğini öğrencilere sorar. Öğrencilerden bazıları şu cevapları verir:\n• Begüm: Lafzatullahtan önceki harf kalın olduğu için lam harfi kalın okunmalıdır.\n• Burak: Lafzatullahtaki lam harfinin kendisi ince olduğu için lam harfi ince okunmalıdır.\n• Dilara: Lafzatullahtan önceki harfin harekesi üstün olduğu için lam harfi kalın okunmalıdır.\n• Elif: Lafzatullah hususi bir kelime olduğu için burada herhangi bir kaide aranmaz.\n• Hasan: Lafzatullahtan sonraki harfin harekesi ötre olduğu için lam harfi kalın okunmalıdır.\nBuna göre hangi öğrencinin vermiş olduğu cevap doğrudur?",
       "options": {
         "A": "Begüm",
         "B": "Burak",
@@ -628,14 +628,14 @@
         "E": "Hasan"
       },
       "correct": "C",
-      "analysis": "LAFZATULLAH'IN OKUNUŞU Lafzatullah; Allah lafzı\nanlamına gelmektedir. Kur'an-ı Kerim'in tilaveti sırasında\n➡\nAllah lafzı lam harfinin almış olduğu harekeye göre kalın veya\nince okunur.\nKALIN → Allah lafzından önceki harfin harekesi üstün veya ötre\nolursa 'Lafzatullah ‘ın lamı kalın\nİNCE → Allah lafzından önceki harfin harekesi esre olursa ince\nokunur."
+      "analysis": "LAFZATULLAH'IN OKUNUŞU Lafzatullah; Allah lafzı anlamına gelmektedir. Kur'an-ı Kerim'in tilaveti sırasında ➡ Allah lafzı lam harfinin almış olduğu harekeye göre kalın veya ince okunur. KALIN → Allah lafzından önceki harfin harekesi üstün veya ötre olursa 'Lafzatullah ‘ın lamı kalın İNCE → Allah lafzından önceki harfin harekesi esre olursa ince okunur."
     },
     {
       "id": "tc-040",
       "number": 40,
       "topic": "Ra Harfi ve Lafzatullah",
       "year": "2023 KPSS İHL",
-      "stem": "Kur'an-ı Kerim dersinde,\n• Can, tahkikle okurken «كَرِيمٌ» kelimesindeki ر harfini uzatarak okumuştur.\n• Zehra, «وَاجْعَلْنَا» kelimesinde ل harfini üstün harekesiyle okumuştur.\n• Ayşe, «كَرِيمًا» kelimesinde «كَرِيمُ» diye durmuştur.\n• Buğra, «أَمِ ارْتَابُوا» kelimesinde ر harfini kalın okumuştur.\n\nBuna göre okuyuş hatası yapanlar aşağıdakilerin hangisinde verilmiştir?",
+      "stem": "Kur'an-ı Kerim dersinde,\n• Can, tahkikle okurken «كَرِيمٌ» kelimesindeki ر harfini uzatarak okumuştur.\n• Zehra, «وَاجْعَلْنَا» kelimesinde ل harfini üstün harekesiyle okumuştur.\n• Ayşe, «كَرِيمًا» kelimesinde «كَرِيمُ» diye durmuştur.\n• Buğra, «أَمِ ارْتَابُوا» kelimesinde ر harfini kalın okumuştur.\nBuna göre okuyuş hatası yapanlar aşağıdakilerin hangisinde verilmiştir?",
       "options": {
         "A": "Can ve Zehra",
         "B": "Ayşe ve Buğra",
@@ -644,14 +644,14 @@
         "E": "Zehra ve Ayşe"
       },
       "correct": "E",
-      "analysis": "CAN → Meddi Tabi olduğu için uzattı DOĞRU\nZEHRA → Lam Harfi CEZM olduğu için YANLIŞ\nAYŞE → Duraklarda Harekesiz ELİF harfinden dolayı TENVİN\nÜSTÜN’E döner YANLIŞ\nBUĞRA → Ra harfi cezimli, önceki harf Vasıl Hemzesi (geçişte\nokunmayan elif) olursa Ra harfi kalın okunur. (Bu durumda\nVasıl Hemzesinin harekesi dikkate alınmaz. Hareke esre de olsa\nyine de kalın okunur. Zira Ra harfinden önce geçiş esnasında\ndüşen elif gelmiştir.) Kuralından dolayı Kalın DOĞRU"
+      "analysis": "CAN → Meddi Tabi olduğu için uzattı DOĞRU ZEHRA → Lam Harfi CEZM olduğu için YANLIŞ AYŞE → Duraklarda Harekesiz ELİF harfinden dolayı TENVİN ÜSTÜN’E döner YANLIŞ BUĞRA → Ra harfi cezimli, önceki harf Vasıl Hemzesi (geçişte okunmayan elif) olursa Ra harfi kalın okunur. (Bu durumda Vasıl Hemzesinin harekesi dikkate alınmaz. Hareke esre de olsa yine de kalın okunur. Zira Ra harfinden önce geçiş esnasında düşen elif gelmiştir.) Kuralından dolayı Kalın DOĞRU"
     },
     {
       "id": "tc-041",
       "number": 41,
       "topic": "Ra Harfi ve Lafzatullah",
       "year": "2023 KPSS DKAB",
-      "stem": "I. قِرْطَاسٍ\nII. مِصْرَ\nIII. اَلطَّيْرُ\nIV. مِرْصَادٌ\n\nVerilen kelimelerin hangilerinde ra harfi hem kalın hem ince okunabilir?",
+      "stem": "I. قِرْطَاسٍ\nII. مِصْرَ\nIII. اَلطَّيْرُ\nIV. مِرْصَادٌ\nVerilen kelimelerin hangilerinde ra harfi hem kalın hem ince okunabilir?",
       "options": {
         "A": "Yalnız I",
         "B": "Yalnız II",
@@ -660,14 +660,14 @@
         "E": "III ve IV"
       },
       "correct": "B",
-      "analysis": "Ra (ر) Harfinin Kalın okunduğu durumlar\n → Ra harfi (ر) üstün veya ötreli olursa kalın okunur.\n → Ra harfi sakin, kendinden önceki harf üstün veya ötreli olursa\nkalın okunur.\n → Ra harfi ve önceki harf sakin, daha önceki harf üstün veya\nötreli olursa kalın okunur.\n → Ra harfi cezimli, önceki harf Vasıl Hemzesi (geçişte\nokunmayan elif) olursa Ra harfi kalın okunur.\n → Ra harfi cezimli, önceki harf esreli fakat Ra ’dan sonra kalın\nbir harf olursa.\nRa (ر) Harfinin İnce Okunduğu Durumlar\n → Ra harfi (ر) esreli olursa ince okunur.\n→ Ra harfi sakin, kendinden önceki harf esreli olursa ince\nokunur.\n → Ra harfi ve önceki harf sakin, daha önceki harf esreli olursa\nince okunur.\n → Ra harfi sakin, kendinden önceki harf cezimli “Yâ” olursa\nince okunur.\nRa (ر) Harfinin Hem Kalın hem İnce Okunduğu Durumlar\n → Ra harfinin kendisi sakin, kendinden önceki harfin harekesi\nesre, kendinden sonraki harfte istila harflerinden biri olup esre\nalmışsa ra hem kalın hem de ince bir şekilde okunabilir.\n → Ra harfinin kendisi sakin ve kendinden önce istila\nharflerinden sad ve Tı harflerinden biri gelirse ve \"ra\"dan iki\nönce ki harfin harekesi esre olursa ra ince veya kalın okunabilir.\n → Kelimenin sonunda bulunan ra harfinde durulduğunda ince\nveya kalın okunması caizdir.\nI, IV ÖNCÜL → İNCE\nII. ÖNCÜL → İNCE VE KALIN\nIII. ÖNCÜL → KALIN"
+      "analysis": "Ra (ر) Harfinin Kalın okunduğu durumlar → Ra harfi (ر) üstün veya ötreli olursa kalın okunur. → Ra harfi sakin, kendinden önceki harf üstün veya ötreli olursa kalın okunur. → Ra harfi ve önceki harf sakin, daha önceki harf üstün veya ötreli olursa kalın okunur. → Ra harfi cezimli, önceki harf Vasıl Hemzesi (geçişte okunmayan elif) olursa Ra harfi kalın okunur. → Ra harfi cezimli, önceki harf esreli fakat Ra ’dan sonra kalın bir harf olursa. Ra (ر) Harfinin İnce Okunduğu Durumlar → Ra harfi (ر) esreli olursa ince okunur. → Ra harfi sakin, kendinden önceki harf esreli olursa ince okunur. → Ra harfi ve önceki harf sakin, daha önceki harf esreli olursa ince okunur. → Ra harfi sakin, kendinden önceki harf cezimli “Yâ” olursa ince okunur. Ra (ر) Harfinin Hem Kalın hem İnce Okunduğu Durumlar → Ra harfinin kendisi sakin, kendinden önceki harfin harekesi esre, kendinden sonraki harfte istila harflerinden biri olup esre almışsa ra hem kalın hem de ince bir şekilde okunabilir. → Ra harfinin kendisi sakin ve kendinden önce istila harflerinden sad ve Tı harflerinden biri gelirse ve \"ra\"dan iki önce ki harfin harekesi esre olursa ra ince veya kalın okunabilir. → Kelimenin sonunda bulunan ra harfinde durulduğunda ince veya kalın okunması caizdir. I, IV ÖNCÜL → İNCE\nII. ÖNCÜL → İNCE VE KALIN\nIII. ÖNCÜL → KALIN"
     },
     {
       "id": "tc-042",
       "number": 42,
       "topic": "İdgam Çeşitleri",
       "year": "2023 KPSS DKAB",
-      "stem": "يَا بُنَيَّ ارْكَبْ مَعَنَا (Hud, 11:42)\nBu ayette, sakin olan ba harfinden sonra harekeli bir mim geldiği için ba, mim'e idgam edilerek okunur.\n\nBu idgam türüne verilen isim aşağıdakilerden hangisidir?",
+      "stem": "يَا بُنَيَّ ارْكَبْ مَعَنَا (Hud, 11:42) Bu ayette, sakin olan ba harfinden sonra harekeli bir mim geldiği için ba, mim'e idgam edilerek okunur. Bu idgam türüne verilen isim aşağıdakilerden hangisidir?",
       "options": {
         "A": "Mütecaniseyn",
         "B": "Mütekaribeyn",
@@ -676,14 +676,14 @@
         "E": "Misleyn"
       },
       "correct": "A",
-      "analysis": "İDGÂM-İ MÜTECANİSEYN: mahreçleri bir, sıfatları\n(sesleri) ayrı olan iki harfin idgâmı demektir. Yani çıkış yerleri\naynı, sesleri ayrı olan iki harfin şeddeli okunmasına idgâm-i\nmütecâniseyn denir.\nMahreçleri bir, sıfatları (sedaları) ayrı olan iki harf yan yana\ngeldiği zaman, sakin olan birinci ikinci harfte idgâm edilip\nşeddeli gibi okunduğu vakit (Tecvîd hükmü) idgâm-i\nmütecâniseyn olur.\n1) “Tı”, “Dal”, “Te”> harfleri\n2) “Zı”, “Zal”, “Se”> harfleri.\n3) “be”, “mim”> harfleri (Be önce gelmek zorunda tersi olursa\ndudak ihfâsı olur)\nİDĞAMI MÜTEKARİBEYN: Mahrecinde (çıkış noktasında)\nve sıfatında yakınlığı olan harfler birbirlerine uğrarsa İdgâmı\nMütekaribeyn olur. İdgâmı Mütekaribeyn harflerini de iki türdür\n1) “Lam “ve “Ra” harfleri. Bu harflerden “Lam “harfi mutlaka\nönce gelir. Lam sakin, “Ra” harfi harekeli olur. Ve lam harfi\n“Ra” harfine çevrilerek okunur\n2) “Kaf” ve “Kef” harfleri. Bu harflerden de “Kaf” harfi “Kef\n“harfinden önce gelir. Bütün idgamlarda olduğu gibi birincisi\nsakindir. İkincisi ise harekelidir. Sakin olan ilk harf daima ikinci\nharfe idğam (katılarak, çevrilerek) okunur. Bu bölümde de\n“Kaf” harfi “Kef “harfine çevrilerek okunacaktır.\nİDĞAMI MAAL ĞUNNE: Tenvin veya nun'u sakinden sonra\n“yemnu” (YA, MİM, VAV, NUN) harflerinden biri gelirse\nidgâmı maal gunne olur.\nİDĞAM-I BİLAĞUNNE: Tenvin veya nunu sakinden sonra\n“lam” ve “ra” harflerinden biri gelirse idgâmı bila gunne olur.\nKardeşlerim burada da idğam var, fakat burada tutulma olmaz\nve hemen süratli bir şekilde geçilir.\nİDĞAMİ MİSLEYN: Aynı harfin iki defa arka arkaya gelerek,\nbirincisinin sakin (cezimli) ikincisinin harekeli olarak gelmesi\ndurumunda birincisi ikincisine katılarak okunur. İşte biz buna\nidgâmı misleyn olur. Ama mim ve nun harfleri birbirleri\narkasından gelirse o zaman idgâmı misleyn maal gunne olur."
+      "analysis": "İDGÂM-İ MÜTECANİSEYN: mahreçleri bir, sıfatları (sesleri) ayrı olan iki harfin idgâmı demektir. Yani çıkış yerleri aynı, sesleri ayrı olan iki harfin şeddeli okunmasına idgâm-i mütecâniseyn denir. Mahreçleri bir, sıfatları (sedaları) ayrı olan iki harf yan yana geldiği zaman, sakin olan birinci ikinci harfte idgâm edilip şeddeli gibi okunduğu vakit (Tecvîd hükmü) idgâm-i mütecâniseyn olur. 1) “Tı”, “Dal”, “Te”> harfleri 2) “Zı”, “Zal”, “Se”> harfleri. 3) “be”, “mim”> harfleri (Be önce gelmek zorunda tersi olursa dudak ihfâsı olur) İDĞAMI MÜTEKARİBEYN: Mahrecinde (çıkış noktasında) ve sıfatında yakınlığı olan harfler birbirlerine uğrarsa İdgâmı Mütekaribeyn olur. İdgâmı Mütekaribeyn harflerini de iki türdür 1) “Lam “ve “Ra” harfleri. Bu harflerden “Lam “harfi mutlaka önce gelir. Lam sakin, “Ra” harfi harekeli olur. Ve lam harfi “Ra” harfine çevrilerek okunur 2) “Kaf” ve “Kef” harfleri. Bu harflerden de “Kaf” harfi “Kef “harfinden önce gelir. Bütün idgamlarda olduğu gibi birincisi sakindir. İkincisi ise harekelidir. Sakin olan ilk harf daima ikinci harfe idğam (katılarak, çevrilerek) okunur. Bu bölümde de “Kaf” harfi “Kef “harfine çevrilerek okunacaktır. İDĞAMI MAAL ĞUNNE: Tenvin veya nun'u sakinden sonra “yemnu” (YA, MİM, VAV, NUN) harflerinden biri gelirse idgâmı maal gunne olur. İDĞAM-I BİLAĞUNNE: Tenvin veya nunu sakinden sonra “lam” ve “ra” harflerinden biri gelirse idgâmı bila gunne olur. Kardeşlerim burada da idğam var, fakat burada tutulma olmaz ve hemen süratli bir şekilde geçilir. İDĞAMİ MİSLEYN: Aynı harfin iki defa arka arkaya gelerek, birincisinin sakin (cezimli) ikincisinin harekeli olarak gelmesi durumunda birincisi ikincisine katılarak okunur. İşte biz buna idgâmı misleyn olur. Ama mim ve nun harfleri birbirleri arkasından gelirse o zaman idgâmı misleyn maal gunne olur."
     },
     {
       "id": "tc-043",
       "number": 43,
       "topic": "Kıraat İlmi ve Mushaf Tarihi",
       "year": "2023 KPSS DKAB",
-      "stem": "Kur'an okuma ve tecvit dersinde kıraatin tanımını yapan Ertuğrul Hoca, daha sonra kıraat çeşitlerini anlatmış ve öğrencilerinin konuyu öğrenip öğrenmediklerini ölçmek için \"Senedi sahih olmakla birlikte yazım bakımından Hz. Osman mushafına veya Arap dili gramerine uygunluk arz etmeyen kıraatlere ne ad verilmektedir?\" şeklinde soru sormuştur.\n\nBu soruya öğrencilerin vermesi beklenen cevap aşağıdakilerden hangisidir?",
+      "stem": "Kur'an okuma ve tecvit dersinde kıraatin tanımını yapan Ertuğrul Hoca, daha sonra kıraat çeşitlerini anlatmış ve öğrencilerinin konuyu öğrenip öğrenmediklerini ölçmek için \"Senedi sahih olmakla birlikte yazım bakımından Hz. Osman mushafına veya Arap dili gramerine uygunluk arz etmeyen kıraatlere ne ad verilmektedir?\" şeklinde soru sormuştur. Bu soruya öğrencilerin vermesi beklenen cevap aşağıdakilerden hangisidir?",
       "options": {
         "A": "Mevzu",
         "B": "Müdrec",
@@ -692,14 +692,14 @@
         "E": "Mütevatir"
       },
       "correct": "D",
-      "analysis": "MÜTEVÂTİR KIRAATLER: Yalan üzerinde ittifak etmeleri\naklen mümkün olmayan bir topluluğun, diğer bir topluluktan\nrivayet ettiği kıratlardır. Cumhura göre mütevâtir kıraatler yedi\nimamın naklettiği kıraatlerdir. Bu kıraatlere inanmak vacip,\ninkâr etmek caiz değildir.\nAHAD KIRAATLER: Senedi sahih olmakla birlikte, yazım\nbakımından Hz. Osman'ın mushafına veya Arap dili gramerine\nuymayan kıraatlerdir.\nMEVZÛ KIRAATLER: Osmani Mushaflara veya Arapçaya\nuygunluğu olsa bile, sened yönünden aslı olmayan, dolayısı ile\nuydurulmuş kıraatlerdir.\nMÜDREC KIRAAT: Âyetlerin arasına veya sonuna tefsir\nkabilinden yapılan ziyadelerdir. Bazı Sahabenin tefsir niyetiyle\nyaptığı bu ziyade herkes tarafından biliniyordu, fakat daha sonra\nbunları da kıraat zannedenler oldu.\nİNFİRAD: Tek başına kalma. Yalnızlık hâli. Kırâatlar hicrî V.\nasra kadar her imamın bütün vecihlerini ihtiva eden hatimler\nyapılmak suretiyle okunmuştur ki, buna \"infirâd metodu\"\ndenilmektedir."
+      "analysis": "MÜTEVÂTİR KIRAATLER: Yalan üzerinde ittifak etmeleri aklen mümkün olmayan bir topluluğun, diğer bir topluluktan rivayet ettiği kıratlardır. Cumhura göre mütevâtir kıraatler yedi imamın naklettiği kıraatlerdir. Bu kıraatlere inanmak vacip, inkâr etmek caiz değildir. AHAD KIRAATLER: Senedi sahih olmakla birlikte, yazım bakımından Hz. Osman'ın mushafına veya Arap dili gramerine uymayan kıraatlerdir. MEVZÛ KIRAATLER: Osmani Mushaflara veya Arapçaya uygunluğu olsa bile, sened yönünden aslı olmayan, dolayısı ile uydurulmuş kıraatlerdir. MÜDREC KIRAAT: Âyetlerin arasına veya sonuna tefsir kabilinden yapılan ziyadelerdir. Bazı Sahabenin tefsir niyetiyle yaptığı bu ziyade herkes tarafından biliniyordu, fakat daha sonra bunları da kıraat zannedenler oldu. İNFİRAD: Tek başına kalma. Yalnızlık hâli. Kırâatlar hicrî V. asra kadar her imamın bütün vecihlerini ihtiva eden hatimler yapılmak suretiyle okunmuştur ki, buna \"infirâd metodu\" denilmektedir."
     },
     {
       "id": "tc-044",
       "number": 44,
       "topic": "Medler",
       "year": "2021 KPSS",
-      "stem": "الم * اَللّٰهُ لَا إِلٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ * (Âl-i İmrân, 3:1-2)\n\nVerilen ayetlerde aşağıdaki medlerden hangisi bulunmamaktadır?",
+      "stem": "الم * اَللّٰهُ لَا إِلٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ * (Âl-i İmrân, 3:1-2)\nVerilen ayetlerde aşağıdaki medlerden hangisi bulunmamaktadır?",
       "options": {
         "A": "Lazım",
         "B": "Arız",
@@ -708,14 +708,14 @@
         "E": "Tabii"
       },
       "correct": "D",
-      "analysis": "Medd-i Lâzım: Harf-i medden sonra aynı kelimede sebeb-i medden lâzım sükûn bulunursa meydana gelir (الم). Dört elif miktarı uzatılır, vaciptir.\nMedd-i Ârız: Harf-i medden sonra ârızî sükûn bulunursa meydana gelir (الْقَيُّومُ).\nMedd-i Munfasıl: Harf-i medden sonra ayrı kelimede hemze bulunursa meydana gelir (لَا إِلٰهَ).\nMedd-i Tabii: Bir harfin önüne harf-i med gelirse bir elif miktarı uzatılır (إِلَّا).\nMedd-i Muttasıl (aynı kelimede harf-i med + hemze) bu ayetlerde bulunmamaktadır."
+      "analysis": "Medd-i Lâzım: Harf-i medden sonra aynı kelimede sebeb-i medden lâzım sükûn bulunursa meydana gelir (الم). Dört elif miktarı uzatılır, vaciptir. Medd-i Ârız: Harf-i medden sonra ârızî sükûn bulunursa meydana gelir (الْقَيُّومُ). Medd-i Munfasıl: Harf-i medden sonra ayrı kelimede hemze bulunursa meydana gelir (لَا إِلٰهَ). Medd-i Tabii: Bir harfin önüne harf-i med gelirse bir elif miktarı uzatılır (إِلَّا). Medd-i Muttasıl (aynı kelimede harf-i med + hemze) bu ayetlerde bulunmamaktadır."
     },
     {
       "id": "tc-045",
       "number": 45,
       "topic": "Medler",
       "year": "2021 MBSTS",
-      "stem": "Tecvit kurallarından medd-i muttasıl;\nI. مَائِدَةً إِلَيْهِ\nII. رَبَّنَا إِنَّكَ\nIII. الْحَاقَّةُ\nifadelerinden hangilerinde yer almaktadır?",
+      "stem": "Tecvit kurallarından medd-i muttasıl;\nI. مَائِدَةً إِلَيْهِ\nII. رَبَّنَا إِنَّكَ\nIII. الْحَاقَّةُ ifadelerinden hangilerinde yer almaktadır?",
       "options": {
         "A": "Yalnız I",
         "B": "Yalnız II",
@@ -731,7 +731,7 @@
       "number": 46,
       "topic": "Medler",
       "year": "2022 KPSS",
-      "stem": "حم (1) عسق (2) كَذٰلِكَ يُوحِي إِلَيْكَ (Şûrâ, 42:1-3)\n\nVerilen ayetlerde aşağıdaki medlerden hangisi bulunmamaktadır?",
+      "stem": "حم (1) عسق (2) كَذٰلِكَ يُوحِي إِلَيْكَ (Şûrâ, 42:1-3)\nVerilen ayetlerde aşağıdaki medlerden hangisi bulunmamaktadır?",
       "options": {
         "A": "Tabii",
         "B": "Lazım",
@@ -747,13 +747,13 @@
       "number": 47,
       "topic": "Medler",
       "year": "2014 DHBT",
-      "stem": "وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌ أُجِيبُ دَعْوَةَ الدَّاعِ إِذَا دَعَانِ فَلْيَسْتَجِيبُوا لِي وَلْيُؤْمِنُوا بِي لَعَلَّهُمْ يَرْشُدُونَ (Bakara, 2:186)\n\nAhmet hoca öğrencilerine bir tecvit konusunu anlatmış, sonra da yukarıdaki ayet üzerinden uygulama yaptırmıştır.\nAhmet hoca öğrencilerine aşağıdakilerden hangisini anlatmıştır?",
+      "stem": "وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌ أُجِيبُ دَعْوَةَ الدَّاعِ إِذَا دَعَانِ فَلْيَسْتَجِيبُوا لِي وَلْيُؤْمِنُوا بِي لَعَلَّهُمْ يَرْشُدُونَ (Bakara, 2:186) Ahmet hoca öğrencilerine bir tecvit konusunu anlatmış, sonra da yukarıdaki ayet üzerinden uygulama yaptırmıştır. Ahmet hoca öğrencilerine aşağıdakilerden hangisini anlatmıştır?",
       "options": {
-        "A": "Medd-i lin",
+        "A": "Meddi lin",
         "B": "İklab",
-        "C": "Medd-i tabii",
-        "D": "Medd-i muttasıl",
-        "E": "Medd-i lazım"
+        "C": "Meddi tabii",
+        "D": "Meddi muttasıl",
+        "E": "Meddi lazım"
       },
       "correct": "C",
       "analysis": "Tabii Med (Medd-i Tabii): Bir harfin önüne harf-i med gelirse, o harf bir elif miktarı uzatılarak okunur. Ayette medd-i lin, iklab, medd-i muttasıl ve medd-i lazım bulunmayıp çok sayıda medd-i tabii örneği yer almaktadır."
@@ -765,21 +765,21 @@
       "year": "2020 MBSTS",
       "stem": "Huruf-ı mukattaadan «كهيعص» ifadesinde aşağıdaki tecvit kaidelerinden hangisi yer almaz?",
       "options": {
-        "A": "Medd-i lazım",
-        "B": "Medd-i lin",
-        "C": "Medd-i tabii",
+        "A": "Meddi lazım",
+        "B": "Meddi lin",
+        "C": "Meddi tabii",
         "D": "İhfa",
-        "E": "Medd-i muttasıl"
+        "E": "Meddi muttasıl"
       },
       "correct": "E",
-      "analysis": "ك (KÂF): Medd-i lazım harfî muhaffef (4 elif uzatılır).\nه (HÂ): Medd-i tabii (1 elif).\nي (YÂ): Medd-i tabii (1 elif).\nع (AYN): Medd-i lin + sondaki sakin nun'dan sonra sad geldiği için ihfa.\nص (SÂD): Medd-i lazım harfî muhaffef + dal harfinde kalkale.\nMedd-i muttasıl yer almaz."
+      "analysis": "ك (KÂF): Medd-i lazım harfî muhaffef (4 elif uzatılır). ه (HÂ): Medd-i tabii (1 elif). ي (YÂ): Medd-i tabii (1 elif). ع (AYN): Medd-i lin + sondaki sakin nun'dan sonra sad geldiği için ihfa. ص (SÂD): Medd-i lazım harfî muhaffef + dal harfinde kalkale. Medd-i muttasıl yer almaz."
     },
     {
       "id": "tc-049",
       "number": 49,
       "topic": "Sakin Nun / Mim ve Kalkale",
       "year": "2022 KPSS",
-      "stem": "Tenvin ve sakin nun'dan sonra «يَمْنُو» harflerinden biri geldiği takdirde ن harfi bu harflerden birine gunne ile idgam edilerek okunur. Ancak şeddeye veya başka bir kelimeye benzemesine sebebiyet verecek yerlerde kelimenin aslını korumak için idgam yerine izhar yapılması gerekir.\n\nAşağıdakilerden hangisi bu parçada bahsedilen izhar durumuna örnektir?",
+      "stem": "Tenvin ve sakin nun'dan sonra «يَمْنُو» harflerinden biri geldiği takdirde ن harfi bu harflerden birine gunne ile idgam edilerek okunur. Ancak şeddeye veya başka bir kelimeye benzemesine sebebiyet verecek yerlerde kelimenin aslını korumak için idgam yerine izhar yapılması gerekir. Aşağıdakilerden hangisi bu parçada bahsedilen izhar durumuna örnektir?",
       "options": {
         "A": "إِنْ تَقُولُ",
         "B": "خَلْقًا مِمَّا",
@@ -795,7 +795,7 @@
       "number": 50,
       "topic": "Vakıf, İbtida ve İşaretler",
       "year": "2022 KPSS",
-      "stem": "Kur'an-ı Kerim dersinde öğretmen, öğrencilerin vakıf işaretlerini öğrenip öğrenmediklerini yoklamak için bir tablo çizer. Öğrencilerden birini çağırarak tabloyu doldurmasını ister. Öğrencinin işaretlediği tablo şu şekildedir:\n• ج : Durulması zorunlu (X)\n• م : Durulması evla, geçilmesi caiz (X)\n• ز : Durulması caiz, geçilmesi evla (X)\n• ص : Durulması caiz, geçilmesi evla (X)\n\nÖğrencinin bu tabloda yanlış işaretlediği vakıf işaretleri aşağıdakilerin hangisinde birlikte verilmiştir?",
+      "stem": "Kur'an-ı Kerim dersinde öğretmen, öğrencilerin vakıf işaretlerini öğrenip öğrenmediklerini yoklamak için bir tablo çizer. Öğrencilerden birini çağırarak tabloyu doldurmasını ister. Öğrencinin işaretlediği tablo şu şekildedir:\n• ج : Durulması zorunlu (X)\n• م : Durulması evla, geçilmesi caiz (X)\n• ز : Durulması caiz, geçilmesi evla (X)\n• ص : Durulması caiz, geçilmesi evla (X) Öğrencinin bu tabloda yanlış işaretlediği vakıf işaretleri aşağıdakilerin hangisinde birlikte verilmiştir?",
       "options": {
         "A": "ج ve ز",
         "B": "م ve ص",
@@ -804,14 +804,14 @@
         "E": "ز ve ص"
       },
       "correct": "C",
-      "analysis": "(ج) Vakf-ı Câiz: Hem vakfın hem vaslın mümkün olduğu, vakfın tercih edildiği yerdir.\n(م) Vakf-ı Lâzım: Geçildiğinde mana bozulabileceği için durulması gereken yerdir.\n(ز) Vakf-ı Mücevvez: Hem vakıf hem vasıl mümkün, geçmek daha uygundur.\n(ص) Vakf-ı Murahhas: Nefes yetmezse durmaya ruhsat vardır, geçmek daha uygundur.\nTabloda ج ile م yer değiştirilerek yanlış işaretlenmiştir."
+      "analysis": "(ج) Vakf-ı Câiz: Hem vakfın hem vaslın mümkün olduğu, vakfın tercih edildiği yerdir. (م) Vakf-ı Lâzım: Geçildiğinde mana bozulabileceği için durulması gereken yerdir. (ز) Vakf-ı Mücevvez: Hem vakıf hem vasıl mümkün, geçmek daha uygundur. (ص) Vakf-ı Murahhas: Nefes yetmezse durmaya ruhsat vardır, geçmek daha uygundur. Tabloda ج ile م yer değiştirilerek yanlış işaretlenmiştir."
     },
     {
       "id": "tc-051",
       "number": 51,
       "topic": "Özel Okuyuşlar (İmale, İşmam, Sekte, Zamir)",
       "year": "2021 KPSS",
-      "stem": "Kur'an tilavetinde iki kelime veya harf arasında nefes alıp vermeden kısa süreliğine duraklamaya sekte denir. Kur'an okurken sekte yapılacak harf veya kelimeye gelindiğinde üzerinde durulur, nefes almadan kısa bir süre beklenerek okumaya devam edilir.\n\nAsım Kıraati'ne göre bu tecvit kuralı aşağıdaki ifadelerin hangisinde uygulanmaz?",
+      "stem": "Kur'an tilavetinde iki kelime veya harf arasında nefes alıp vermeden kısa süreliğine duraklamaya sekte denir. Kur'an okurken sekte yapılacak harf veya kelimeye gelindiğinde üzerinde durulur, nefes almadan kısa bir süre beklenerek okumaya devam edilir. Asım Kıraati'ne göre bu tecvit kuralı aşağıdaki ifadelerin hangisinde uygulanmaz?",
       "options": {
         "A": "Kehf Suresi'nin 1-2. ayetlerinde geçen «عِوَجًا قَيِّمًا» ifadesinde",
         "B": "Yasin Suresi'nin 52. ayetinde geçen «مِنْ مَرْقَدِنَا هٰذَا» ifadesinde",
@@ -859,7 +859,7 @@
       "number": 54,
       "topic": "Sakin Nun / Mim ve Kalkale",
       "year": "2019 KPSS",
-      "stem": "ق، ط، د، ج ve ب (kaf, tı, dal, cim ve ba) harflerinden biri kelimenin ortasında veya sonunda sakin olarak bulunursa kuvvetli bir ses işitilecek şekilde bu harflerin mahreci sarsılarak okunur. Kalkale adı verilen bu okuyuşta bazı hususlara dikkat etmek gerekir.\n\nAşağıdakilerden hangisi bu hususlardan biri değildir?",
+      "stem": "ق، ط، د، ج ve ب (kaf, tı, dal, cim ve ba) harflerinden biri kelimenin ortasında veya sonunda sakin olarak bulunursa kuvvetli bir ses işitilecek şekilde bu harflerin mahreci sarsılarak okunur. Kalkale adı verilen bu okuyuşta bazı hususlara dikkat etmek gerekir. Aşağıdakilerden hangisi bu hususlardan biri değildir?",
       "options": {
         "A": "Kalkalenin kendisinden önceki harfin harekesine uygun yapılması",
         "B": "Kalkale harfine şedde vermiş gibi yapmaktan sakınılması",
@@ -875,12 +875,12 @@
       "number": 55,
       "topic": "Sakin Nun / Mim ve Kalkale",
       "year": "2020 KPSS",
-      "stem": "إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ * فَصَلِّ لِرَبِّكَ وَانْحَرْ * إِنَّ شَانِئَكَ هُوَ الْأَبْتَرُ *\n\nYukarıda verilen surede tecvit kaidelerinden hangisi bulunmamaktadır?",
+      "stem": "إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ * فَصَلِّ لِرَبِّكَ وَانْحَرْ * إِنَّ شَانِئَكَ هُوَ الْأَبْتَرُ * Yukarıda verilen surede tecvit kaidelerinden hangisi bulunmamaktadır?",
       "options": {
         "A": "Kalkale",
-        "B": "Medd-i munfasıl",
+        "B": "Meddi munfasıl",
         "C": "İzhar",
-        "D": "İdgam-ı misleyn meal-gunne",
+        "D": "İdgamı misleyn mealgunne",
         "E": "İhfa"
       },
       "correct": "E",
@@ -891,7 +891,7 @@
       "number": 56,
       "topic": "Özel Okuyuşlar (İmale, İşmam, Sekte, Zamir)",
       "year": "2019 KPSS",
-      "stem": "Asım kıraatine göre kelimenin sonunda yer alan hû (ـه) zamiri;\nI. رَبُّهُ\nII. عِنْدَهُ\nIII. يَعْلَمْهُ\nIV. فَادْعُوهُ\nkelimelerinin hangilerinde uzatılarak okunur?",
+      "stem": "Asım kıraatine göre kelimenin sonunda yer alan hû (ـه) zamiri;\nI. رَبُّهُ\nII. عِنْدَهُ\nIII. يَعْلَمْهُ\nIV. فَادْعُوهُ kelimelerinin hangilerinde uzatılarak okunur?",
       "options": {
         "A": "I ve II",
         "B": "I ve IV",
@@ -907,7 +907,7 @@
       "number": 57,
       "topic": "Vakıf, İbtida ve İşaretler",
       "year": "2022 MBSTS",
-      "stem": "Kur'an-ı Kerim dersinde bir öğretmen kelime sonlarında nasıl durulacağına dair öğrencilerine bilgi verdikten sonra tahtaya aşağıdaki tabloyu çizer. Bu tabloda, bir kelimenin durulduğunda almış olduğu hâli karşısına yazar ve bir öğrencisinden, doğru olan duruş hâllerini işaretlemesini ister.\n• I. Kelime: عَلِيمٌ → Duruş hâli: عَلِيمْ\n• II. Kelime: فِتْنَةٍ → Duruş hâli: فِتْنَهْ\n• III. Kelime: قَوْمًا → Duruş hâli: قَوْمًا\n\nBuna göre öğrencinin cevabının doğru olması için hangilerini işaretlemesi beklenir?",
+      "stem": "Kur'an-ı Kerim dersinde bir öğretmen kelime sonlarında nasıl durulacağına dair öğrencilerine bilgi verdikten sonra tahtaya aşağıdaki tabloyu çizer. Bu tabloda, bir kelimenin durulduğunda almış olduğu hâli karşısına yazar ve bir öğrencisinden, doğru olan duruş hâllerini işaretlemesini ister.\n• I. Kelime: عَلِيمٌ → Duruş hâli: عَلِيمْ\n• II. Kelime: فِتْنَةٍ → Duruş hâli: فِتْنَهْ\n• III. Kelime: قَوْمًا → Duruş hâli: قَوْمًا\nBuna göre öğrencinin cevabının doğru olması için hangilerini işaretlemesi beklenir?",
       "options": {
         "A": "Yalnız I",
         "B": "Yalnız II",
@@ -932,23 +932,23 @@
         "E": "Sakin mim'den sonra vav harfi gelirse"
       },
       "correct": "E",
-      "analysis": "*Sakin NUN dan sonra RA → İDGAM-I BİLA GUNNE\n*Sakin KAF dan sonra sakin KEF → İDĞAM-I\nMÜTEKARİBEYN\n*Sakin LAM dan sonra LAM → İDGAM-I MİSLEYN\nMAAL GUNNE\n*Sakin DAL dan sonra TE → İDĞAMI MÜTECANİSEYN\n*Sakin MİM den sonra VAV → MİMİN İZHARI"
+      "analysis": "*Sakin NUN dan sonra RA → İDGAM-I BİLA GUNNE *Sakin KAF dan sonra sakin KEF → İDĞAM-I MÜTEKARİBEYN *Sakin LAM dan sonra LAM → İDGAM-I MİSLEYN MAAL GUNNE *Sakin DAL dan sonra TE → İDĞAMI MÜTECANİSEYN *Sakin MİM den sonra VAV → MİMİN İZHARI"
     },
     {
       "id": "tc-059",
       "number": 59,
       "topic": "Ra Harfi ve Lafzatullah",
       "year": "2024 MBSTS",
-      "stem": "اَلْحَمْدُ لِلّٰهِ رَبِّ الْعَالَمِينَ (Fatiha, 1:2)\n\nBu ayette yer alan tecvit kurallarıyla ilgili aşağıdakilerden hangisi söylenemez?",
+      "stem": "اَلْحَمْدُ لِلّٰهِ رَبِّ الْعَالَمِينَ (Fatiha, 1:2) Bu ayette yer alan tecvit kurallarıyla ilgili aşağıdakilerden hangisi söylenemez?",
       "options": {
         "A": "ر harfi kalın okunur.",
-        "B": "الْعَالَمِينَ ifadesinde medd-i arız vardır.",
-        "C": "اَلْحَمْدُ ifadesinde izhar-ı kameriye vardır.",
-        "D": "رَبِّ ifadesinde idgam-ı bila gunne vardır.",
+        "B": "الْعَالَمِينَ ifadesinde meddi arız vardır.",
+        "C": "اَلْحَمْدُ ifadesinde izharı kameriye vardır.",
+        "D": "رَبِّ ifadesinde idgamı bila gunne vardır.",
         "E": "لِلّٰهِ ifadesi ince okunur."
       },
       "correct": "D",
-      "analysis": "RÂ HARFİ\nKALIN → RA harfi ÜSTÜN ve ÖTRELİ\nKALIN → Ra harfi SAKİN, kendinden önceki harf\nÜSTÜN veya ÖTRELİ olursa\nKALIN → RA harfi ve önceki harf sakin, daha önceki harf\nüstün veya ötreli\nKALIN → RA harfi CEZİMLİ, önceki harf Vasıl Hemzesi\n(geçişte okunmayan elif) olursa Ra harfi kalın okunur. (Bu\ndurumda Vasıl Hemzesinin harekesi dikkate alınmaz.\nHareke esre de olsa yine de kalın okunur. Zira Ra\nharfinden önce geçiş esnasında düşen elif gelmiştir.)\nKALIN → Ra harfi CEZİMLİ, önceki harf ESRELİ fakat\nRa ’dan sonra KALIN bir harf olursa.\nMEDD-İ ARIZ: (Meddi arızın dört elif miktarı çekilmesi\ncaizdir.)\nHarfi medden sonra sebebi medden SÜKUN’u arız gelirse\nmeddi arız olur. Peki; SÜKUN’u Arız neye derler: Kuran-i\nKerimi okurken, Durulduğu zaman olan ama geçildiği\nzaman olmayan SÜKUN’u SÜKUN’u arız diyoruz. Biz\nbunu örnekle görelim: Mesela Kur’an i Kerim okurken\nduraklar vardır. Biz genelde buralarda dururuz.\nDurduğumuz zaman kelimenin sonu CEZZİMLİ olmuş\nolur. Cezimli olunca da SÜKUN meydana gelmiş olur.\nİZHÂR-İ KAMERİYYE: Lâm-i tarif adı verilen lâm ile\nelif, 14 harften birine uğradığı vakit izhâr-i kâmeriyye\nolur.\nي ه و م ك ق ف غ ع خ ح ج ب ا\nİDĞAM-I BİLÂ GUNNE (Gunnesiz İdgam): Sakin\nNUN ve TENVİN den sonra LAM ve RA harfleri gelir ve\ntenvindeki nun sesi ve NUN harfi, LÂM ve RA harfine\nkatılarak okunur.\nLAFZATULLAH: Allah lafzının (ﷲ ) ikinci Lam’ı Kesra\n(Esre)’den sonra geldiğinde ince okunur.\nAllah lafzının ( ﷲ ) ikinci Lam’ı Fetha (üstün) veya\nDamme (Ötre)’den sonra geldiğinde ise kalın okunur"
+      "analysis": "RÂ HARFİ KALIN → RA harfi ÜSTÜN ve ÖTRELİ KALIN → Ra harfi SAKİN, kendinden önceki harf ÜSTÜN veya ÖTRELİ olursa KALIN → RA harfi ve önceki harf sakin, daha önceki harf üstün veya ötreli KALIN → RA harfi CEZİMLİ, önceki harf Vasıl Hemzesi (geçişte okunmayan elif) olursa Ra harfi kalın okunur. (Bu durumda Vasıl Hemzesinin harekesi dikkate alınmaz. Hareke esre de olsa yine de kalın okunur. Zira Ra harfinden önce geçiş esnasında düşen elif gelmiştir.) KALIN → Ra harfi CEZİMLİ, önceki harf ESRELİ fakat Ra ’dan sonra KALIN bir harf olursa. MEDD-İ ARIZ: (Meddi arızın dört elif miktarı çekilmesi caizdir.) Harfi medden sonra sebebi medden SÜKUN’u arız gelirse meddi arız olur. Peki; SÜKUN’u Arız neye derler: Kuran-i Kerimi okurken, Durulduğu zaman olan ama geçildiği zaman olmayan SÜKUN’u SÜKUN’u arız diyoruz. Biz bunu örnekle görelim: Mesela Kur’an i Kerim okurken duraklar vardır. Biz genelde buralarda dururuz. Durduğumuz zaman kelimenin sonu CEZZİMLİ olmuş olur. Cezimli olunca da SÜKUN meydana gelmiş olur. İZHÂR-İ KAMERİYYE: Lâm-i tarif adı verilen lâm ile elif, 14 harften birine uğradığı vakit izhâr-i kâmeriyye olur. ي ه و م ك ق ف غ ع خ ح ج ب ا İDĞAM-I BİLÂ GUNNE (Gunnesiz İdgam): Sakin NUN ve TENVİN den sonra LAM ve RA harfleri gelir ve tenvindeki nun sesi ve NUN harfi, LÂM ve RA harfine katılarak okunur. LAFZATULLAH: Allah lafzının (ﷲ ) ikinci Lam’ı Kesra (Esre)’den sonra geldiğinde ince okunur. Allah lafzının ( ﷲ ) ikinci Lam’ı Fetha (üstün) veya Damme (Ötre)’den sonra geldiğinde ise kalın okunur"
     },
     {
       "id": "tc-060",
@@ -964,7 +964,7 @@
         "E": "Halil b. Ahmed"
       },
       "correct": "E",
-      "analysis": "KUR’ÂN’IN YAZILMASI, TOPLANMASI,\nÇOĞALTILMASI, NOKTALANMASI VE\nHAREKELENME SÜRECİ\n1- Kur’ân’ın Allah Resulü (asm) zamanında yazılması:\nVahiy kâtipleri, Allah Resulünün (asm) emriyle Kur’ân’ı\nparça parça olarak işlenmiş ince deriler, kürek kemikleri,\nağaç kabukları ve düzgün taş gibi maddelerin üzerine\nyazıyorlardı.\nVahiy Kâtipleri, Sahabe-i Kiram, ezberledikleri âyetleri\nAllah Resulünün (asm) gösterdiği sûrelerin altına\nyazıyorlardı.\n2- Kur’an’ın, Hz. Ebu Bekir (ra) döneminde yazılması:\nHz. Ömer’in (ra) ısrarı, uygun bulmasıyla, Hz. Ebu\nBekir’in (ra) emriyle Zeyd b. Sabit (ra) başkanlığındaki\nbir heyet; Kur’an âyetlerini bir araya toplamıştır. Vahiy\nkatiplerinin yazdıkları dikkate alınarak bir araya getirilen\nâyetler, ilk defa bir Mushaf’ta toplamıştır.\n3- Kur’ân’ın Hz. Osman (ra) döneminde yazılması: İlk\nMushaf Kur’ân’ın okunuşundaki tartışmalara son vermek\ngayesiyle, farklı kıraatleri yansıtacak şekilde Hz. Ebu\nBekir’in topladığı ve Hz. Ömer’in kızı Hafsa ’nın\nkoruduğu nüshaya bağlı kalınarak yazıldı. Bununla ilgili\nolarak Hz. Osman, Zeyd b. Sâbit (ra), Abdullah b. ez-\nZübeyr (ra), Sad b. el-Âs (ra) ve Abdurrahman b. el-Haris\nb. Hişam’ı (ra) görevlendirdi. Bu Mushaf üzerinde\nnoktalama işaretleri ve harekeleri bulunmamaktaydı. Hz.\nOsman (ra) yazılan Kur’ân’ın bir nüshasını saklamış diğer\nnüshaları ise çeşitli İslâm şehirlerine göndermiştir.\n4-Kur’ân’ın harekelenmesi ve noktalanması üç merhalede\ntamamlanmıştır:\nA: Hz. Muaviye b. Ebu Süfyan Ebu’l-Esved’i\ngörevlendirmiş, O da Kur’ân okurken meydana\ngelebilecek okuma hatalarını ortadan kaldırmak amacıyla\nnokta şeklinde hareke işaretleri koymuştur.\nB: Abdülmelik b. Mervan döneminde Kur’ân’daki bazı\nharfleri birbirinden ayırmak için noktalar konulmuştur.\nMervan bu işte el-Haccac b. Yusuf’u görevlendirmiş; o da\nbu işi Nasr b. Âsım ve Hayy b. Yasmur’a havale etmiştir.\nC: Bu dönemde i’rab alâmetleri olan Fetha, Damme,\nKesre ve Sükûn konulmuştur. Bu harekelendirmede Halil\nb. Ahmed el-Ferahîdî’nin yolu izlenmiştir."
+      "analysis": "KUR’ÂN’IN YAZILMASI, TOPLANMASI, ÇOĞALTILMASI, NOKTALANMASI VE HAREKELENME SÜRECİ 1- Kur’ân’ın Allah Resulü (asm) zamanında yazılması:\nVahiy kâtipleri, Allah Resulünün (asm) emriyle Kur’ân’ı parça parça olarak işlenmiş ince deriler, kürek kemikleri, ağaç kabukları ve düzgün taş gibi maddelerin üzerine yazıyorlardı. Vahiy Kâtipleri, Sahabe-i Kiram, ezberledikleri âyetleri Allah Resulünün (asm) gösterdiği sûrelerin altına yazıyorlardı. 2- Kur’an’ın, Hz. Ebu Bekir (ra) döneminde yazılması:\nHz. Ömer’in (ra) ısrarı, uygun bulmasıyla, Hz. Ebu Bekir’in (ra) emriyle Zeyd b. Sabit (ra) başkanlığındaki bir heyet; Kur’an âyetlerini bir araya toplamıştır. Vahiy katiplerinin yazdıkları dikkate alınarak bir araya getirilen âyetler, ilk defa bir Mushaf’ta toplamıştır. 3- Kur’ân’ın Hz. Osman (ra) döneminde yazılması: İlk Mushaf Kur’ân’ın okunuşundaki tartışmalara son vermek gayesiyle, farklı kıraatleri yansıtacak şekilde Hz. Ebu Bekir’in topladığı ve Hz. Ömer’in kızı Hafsa ’nın koruduğu nüshaya bağlı kalınarak yazıldı. Bununla ilgili olarak Hz. Osman, Zeyd b. Sâbit (ra), Abdullah b. ez- Zübeyr (ra), Sad b. el-Âs (ra) ve Abdurrahman b. el-Haris b. Hişam’ı (ra) görevlendirdi. Bu Mushaf üzerinde noktalama işaretleri ve harekeleri bulunmamaktaydı. Hz. Osman (ra) yazılan Kur’ân’ın bir nüshasını saklamış diğer nüshaları ise çeşitli İslâm şehirlerine göndermiştir. 4-Kur’ân’ın harekelenmesi ve noktalanması üç merhalede tamamlanmıştır:\nA: Hz. Muaviye b. Ebu Süfyan Ebu’l-Esved’i görevlendirmiş, O da Kur’ân okurken meydana gelebilecek okuma hatalarını ortadan kaldırmak amacıyla nokta şeklinde hareke işaretleri koymuştur. B: Abdülmelik b. Mervan döneminde Kur’ân’daki bazı harfleri birbirinden ayırmak için noktalar konulmuştur. Mervan bu işte el-Haccac b. Yusuf’u görevlendirmiş; o da bu işi Nasr b. Âsım ve Hayy b. Yasmur’a havale etmiştir. C: Bu dönemde i’rab alâmetleri olan Fetha, Damme, Kesre ve Sükûn konulmuştur. Bu harekelendirmede Halil b. Ahmed el-Ferahîdî’nin yolu izlenmiştir."
     }
   ]
 }

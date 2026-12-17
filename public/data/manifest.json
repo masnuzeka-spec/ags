@@ -1,5 +1,5 @@
 {
-  "version": "1.17.0",
+  "version": "2.0.0",
   "updatedAt": "2026-12-17",
   "questionsPerTest": 20,
   "courses": [
@@ -11,7 +11,9 @@
       "file": "/data/islam-felsefesi.json",
       "questionCount": 39,
       "accent": "#0F5132",
-      "shortTag": "Felsefe"
+      "shortTag": "Felsefe",
+      "group": "din-felsefe",
+      "groupLabel": "Din Bilimleri & Felsefe"
     },
     {
       "id": "sure-muhtevasi",
@@ -21,7 +23,9 @@
       "file": "/data/sure-muhtevasi.json",
       "questionCount": 20,
       "accent": "#0F5132",
-      "shortTag": "Kur'an"
+      "shortTag": "Kur'an",
+      "group": "temel-islam",
+      "groupLabel": "Temel İslam Bilimleri"
     },
     {
       "id": "din-sosyolojisi",
@@ -31,7 +35,9 @@
       "file": "/data/din-sosyolojisi.json",
       "questionCount": 36,
       "accent": "#0F5132",
-      "shortTag": "Sosyoloji"
+      "shortTag": "Sosyoloji",
+      "group": "din-felsefe",
+      "groupLabel": "Din Bilimleri & Felsefe"
     },
     {
       "id": "din-psikolojisi",
@@ -41,7 +47,9 @@
       "file": "/data/din-psikolojisi.json",
       "questionCount": 41,
       "accent": "#0F5132",
-      "shortTag": "Psikoloji"
+      "shortTag": "Psikoloji",
+      "group": "din-felsefe",
+      "groupLabel": "Din Bilimleri & Felsefe"
     },
     {
       "id": "din-felsefesi",
@@ -51,7 +59,9 @@
       "file": "/data/din-felsefesi.json",
       "questionCount": 40,
       "accent": "#0F5132",
-      "shortTag": "Din Felsefesi"
+      "shortTag": "Din Felsefesi",
+      "group": "din-felsefe",
+      "groupLabel": "Din Bilimleri & Felsefe"
     },
     {
       "id": "siyer",
@@ -61,7 +71,9 @@
       "file": "/data/siyer.json",
       "questionCount": 124,
       "accent": "#0F5132",
-      "shortTag": "Siyer"
+      "shortTag": "Siyer",
+      "group": "tarih-kultur",
+      "groupLabel": "Tarih, Mezhepler & Kültür"
     },
     {
       "id": "ilmihal",
@@ -71,7 +83,9 @@
       "file": "/data/ilmihal.json",
       "questionCount": 140,
       "accent": "#0F5132",
-      "shortTag": "İlmihal"
+      "shortTag": "İlmihal",
+      "group": "temel-islam",
+      "groupLabel": "Temel İslam Bilimleri"
     },
     {
       "id": "tecvid",
@@ -81,7 +95,9 @@
       "file": "/data/tecvid.json",
       "questionCount": 60,
       "accent": "#0F5132",
-      "shortTag": "Tecvid"
+      "shortTag": "Tecvid",
+      "group": "temel-islam",
+      "groupLabel": "Temel İslam Bilimleri"
     },
     {
       "id": "hadis",
@@ -91,7 +107,9 @@
       "file": "/data/hadis.json",
       "questionCount": 169,
       "accent": "#0F5132",
-      "shortTag": "Hadis"
+      "shortTag": "Hadis",
+      "group": "temel-islam",
+      "groupLabel": "Temel İslam Bilimleri"
     },
     {
       "id": "tefsir",
@@ -101,7 +119,9 @@
       "file": "/data/tefsir.json",
       "questionCount": 197,
       "accent": "#0F5132",
-      "shortTag": "Tefsir"
+      "shortTag": "Tefsir",
+      "group": "temel-islam",
+      "groupLabel": "Temel İslam Bilimleri"
     },
     {
       "id": "islam-kultur-medeniyeti",
@@ -111,7 +131,9 @@
       "file": "/data/islam-kultur-medeniyeti.json",
       "questionCount": 59,
       "accent": "#0F5132",
-      "shortTag": "Kültür & Sanat"
+      "shortTag": "Kültür & Sanat",
+      "group": "tarih-kultur",
+      "groupLabel": "Tarih, Mezhepler & Kültür"
     },
     {
       "id": "islam-tarihi",
@@ -121,7 +143,9 @@
       "file": "/data/islam-tarihi.json",
       "questionCount": 82,
       "accent": "#0F5132",
-      "shortTag": "İslam Tarihi"
+      "shortTag": "İslam Tarihi",
+      "group": "tarih-kultur",
+      "groupLabel": "Tarih, Mezhepler & Kültür"
     },
     {
       "id": "dinler-tarihi",
@@ -131,7 +155,9 @@
       "file": "/data/dinler-tarihi.json",
       "questionCount": 81,
       "accent": "#0F5132",
-      "shortTag": "Dinler Tarihi"
+      "shortTag": "Dinler Tarihi",
+      "group": "tarih-kultur",
+      "groupLabel": "Tarih, Mezhepler & Kültür"
     },
     {
       "id": "islam-mezhepleri-tarihi",
@@ -141,7 +167,9 @@
       "file": "/data/islam-mezhepleri-tarihi.json",
       "questionCount": 125,
       "accent": "#0F5132",
-      "shortTag": "Mezhepler"
+      "shortTag": "Mezhepler",
+      "group": "tarih-kultur",
+      "groupLabel": "Tarih, Mezhepler & Kültür"
     },
     {
       "id": "egitim-bilimleri",
@@ -151,7 +179,9 @@
       "file": "/data/egitim-bilimleri.json",
       "questionCount": 1007,
       "accent": "#1E40AF",
-      "shortTag": "Eğitim Bilimleri"
+      "shortTag": "Eğitim Bilimleri",
+      "group": "ags-genel",
+      "groupLabel": "AGS Genel & Eğitim"
     },
     {
       "id": "islam-hukuku",
@@ -161,7 +191,9 @@
       "file": "/data/islam-hukuku.json",
       "questionCount": 154,
       "accent": "#0F5132",
-      "shortTag": "İslam Hukuku"
+      "shortTag": "İslam Hukuku",
+      "group": "temel-islam",
+      "groupLabel": "Temel İslam Bilimleri"
     },
     {
       "id": "kelam",
@@ -171,7 +203,9 @@
       "file": "/data/kelam.json",
       "questionCount": 171,
       "accent": "#0F5132",
-      "shortTag": "Kelam"
+      "shortTag": "Kelam",
+      "group": "temel-islam",
+      "groupLabel": "Temel İslam Bilimleri"
     },
     {
       "id": "cografya",
@@ -183,7 +217,9 @@
       "description": "KPSS, AGS, EKYS, EKPSS, TYT, AYT ve MSÜ çıkmış Coğrafya soruları (11 ünite, 42 alt konu, harita ve grafik görselleriyle).",
       "questionCount": 955,
       "testSize": 20,
-      "file": "/data/cografya.json"
+      "file": "/data/cografya.json",
+      "group": "ags-genel",
+      "groupLabel": "AGS Genel & Eğitim"
     }
   ]
 }
