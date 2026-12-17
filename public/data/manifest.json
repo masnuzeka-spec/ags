@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "updatedAt": "2026-12-17",
   "questionsPerTest": 20,
   "courses": [
@@ -12,6 +12,16 @@
       "questionCount": 39,
       "accent": "#0F5132",
       "shortTag": "Felsefe"
+    },
+    {
+      "id": "sure-muhtevasi",
+      "title": "Sure Muhtevası",
+      "category": "alan",
+      "categoryLabel": "Alan Dersleri",
+      "file": "/data/sure-muhtevasi.json",
+      "questionCount": 20,
+      "accent": "#0F5132",
+      "shortTag": "Kur'an"
     }
   ]
 }

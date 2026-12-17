@@ -1,0 +1,330 @@
+{
+  "id": "sure-muhtevasi",
+  "title": "Sure Muhtevası",
+  "category": "alan",
+  "categoryLabel": "Alan Dersleri (DKAB / İHL)",
+  "description": "KPSS, DHBT ve MBSTS çıkmış Sure Muhtevası soruları ve detaylı sure analizleri.",
+  "questionCount": 20,
+  "questions": [
+    {
+      "id": "sm-001",
+      "number": 1,
+      "topic": "Sure Muhtevası",
+      "year": "2016 DHBT-1",
+      "stem": "Cahiliye Arapları; mal, evlat ve akrabalarının çokluğunu bir gurur ve şeref vesilesi olarak görürlerdi. Hatta sayılarını fazla göstermek için kabirlerdeki ölüleri dahi sayarlardı. Onların bu davranışı bir surede ayrıntılı bir şekilde dile getirilerek kınanmıştır.\nBu parçada bahsedilen sure aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Tin",
+        "B": "inşirah",
+        "C": "Beyyine",
+        "D": "Duha",
+        "E": "Tekâsür"
+      },
+      "correct": "E",
+      "analysis": "Tin: Surede bazı önemli varlıklar üzerine yemin edilerek insanın\nyüksek değeri vurgulanmış, kötü ahlâkın bu değeri düşürdüğü ifade\nedilmiştir. İman edip iyi işler yapanlar övülmüş, hesap ve cezayı\nyalan sayanlar kınanmış, hüküm verenlerin en üstününün Allah\nolduğu bildirilmiştir.\nİnşirah: Sûrede Yüce Allah'ın Hz. Peygamber'e mânevî lütufları\nözetlenmekte, her güçlükle birlikte mutlaka bir kolaylığın olduğu\nbildirilerek Mekke'de putperestlerin baskısı yüzünden sıkıntı çeken\nResûlullah ile müslümanlara teselli ve ümit verilmekte; onlardan\nAllah'a ibadet ve itaatlerini sürdürmeleri istenmektedir.\nBeyyine: Surede inkarcıların durumundan, Allah'a inanıp kulluk\ngörevini yerine getirenlerin ebedi cennette kalacaklarından bahseder.\nDuha: Müşriklerin üzücü söz ve davranışlarına karşı bir teselli olmak\nüzere Hz. Peygamber'e, yüce Allah'ın himayesi sayesinde\nçocukluğundan itibaren nice güçlükleri aşarak bugünlere geldiği\nhatırlatılmakta ve kendisinin de yetime, yoksula iyi davranması\nemredilmektedir.\nTekâsür: Sûrede Cahiliye Arapları; mal, evlat ve akrabalarının\nçokluğunu bir gurur ve şeref vesilesi olarak görürlerdi. insanların,\nhayatın aldatıcı yönleriyle meşgul olmalarından, dünya malını\nbiriktirmeye olan düşkünlüklerinden ve âhiret hallerinden söz\nedilmektedir."
+    },
+    {
+      "id": "sm-002",
+      "number": 2,
+      "topic": "Sure Muhtevası",
+      "year": "2020 KPSS-İHL",
+      "stem": "Kur’an-ı Kerim’de; Huneyn Savaşı’nın nasıl gerçekleştiğinden bahseden, Tebük Seferi’nin hazırlıkları ve münafıkların bu sefer esnasındaki tutumlarını anlatan, Kuba Mescidinin karşısına yaptırılan Mescid-i Dırar’a değinen Sure aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Tevbe",
+        "B": "Enfal",
+        "C": "Ahzab",
+        "D": "Haşr",
+        "E": "Teğabūn"
+      },
+      "correct": "A",
+      "analysis": "Tevbe: Mescid-i Harâm çevresinin putperestlerden arındırılması,\nTebük Seferi’ne hazırlık, Tebük’te gidiş ve dönüş sırasında\nmünafıkların sergiledikleri davranışlar, müslümanların böyle sıkıntılı\ndurumlarda hataya düşme ihtimallerinin artması, Ehl-i Kitap’la\nilişkiler, cizye ve zekât hükümleri, bedevî Araplar’ın dinî bildirimler\nkarşısındaki tavırları, yaptığı kötülüklerden samimi pişmanlık\nduyanların tövbelerinin kabulü hususunda yüce Allah’ın ne kadar\nlütufkâr olduğu, Resûlullah’a canla başla destek olan ilk\nmüslümanların ve onların yolunu izleyenlerin Allah katında çok\nüstün bir mertebeye sahip oldukları, Kuba Mescidinin karşısına\nyaptırılan Mescid-i Dırar’a değinen, Hz. Muhammed’in müminlere\nkarşı engin şefkati, bu gerçekleri görmezden gelenlere karşı arşın\nsahibi yüce Allah’a sığınmak, O’na güvenip dayanmak gerektiği.\nEnfal: Sûrede başlıca, savaş, özellikle Bedir savaşı sonrası elde\nedilen ganimetlerle, bunların kimlere ve nasıl pay edileceği konu\nedilmektedir.\nAhzab: Surede Müslümanlar İslamiyet'i yıkmaya çalışanlara karşı\nuyarılmakta ve Hendek Savaşı ile Muhammed'in Zeynep binti Cahş\nile evliliği konu edilmektedir.\nHaşr: Sûrede başlıca, Medine’de yaşamakta olan ve Hz.\nPeygamberle yaptıkları antlaşmaya ihanet ederek İslâm toplumunu\nortadan kaldırmak üzere Mekkeli müşriklerle ittifak yapan\nNadîroğulları'nın Medine'den topluca sürülmesi hadisesi ile\nYahudilerle antlaşma yapan münafıklar konu edilmektedir.\nTeğabūn: Sûrede, başlıca Mü’min olsun, kâfir olsun herkesin\neksiklik ve kusurlarının kıyamet günü açığa çıkacağı konu\nedilmektedir."
+    },
+    {
+      "id": "sm-003",
+      "number": 3,
+      "topic": "Sure Muhtevası",
+      "year": "2020 DHBT-1",
+      "stem": "Müşrikler Hz. Muhammed’i tebliğ görevinden vazgeçirmek için çeşitli tekliflerde bulunmuşlardır. Gerek heyet hâlinde gerekse de tek başına onun yanına giderek mal istiyorsa mal vermeyi, saltanat istiyorsa kendisini lider yapmayı, hasta ise tedavi ettirmeyi önermişlerdir. Hz. Muhammed’in bu tekliflere red cevabi vermesi üzerine “İkimiz de birbirimizin tanrılarını kabul edelim.” Şeklinde bir teklif daha götürmüşlerdir. Ancak bu teklif de doğrudan Kur’an tarafından reddedilmiştir.\nBu olay üzerine nazil olan sure aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Tebbet",
+        "B": "Kureyş",
+        "C": "Kâfirûn",
+        "D": "Asr",
+        "E": "Tekâsür"
+      },
+      "correct": "C",
+      "analysis": "Tebbet: sûrede Hz. Peygamber'in amcası olup ona karşı düşmanca\ndavranışlar sergileyen Ebû Leheb ve karısı eleştirilmekte, onlar gibi\nservet ve gücüne güvenenlerin acı sonu bildirilmektedir.\nKureyş: Sûrede Kureyş'e Câhiliye döneminde sağlanan ticarî\nkolaylıklardan, güvenlik, zenginlik vb. imkânlardan bahsedilmekte,\nbunlardan dolayı yüce Allah'a minnettar olup kulluk etmek\ngerektiğine dikkat çekilmektedir.\nKâfirûn: Sûrede Hz. Peygamber'in inkârcılarla şirk ve sapkınlıkta\nbirleşemeyeceği kesin bir üslûpla ifade edilmekte ve inancın şirkten\nuzak tutulması istenmektedir.\nAsr: İslâm'ın insanlık için getirdiği sistemle, İslâm ümmetinin bütün\nözellikleri ve vazifeleri anlatılmaktadır"
+    },
+    {
+      "id": "sm-004",
+      "number": 4,
+      "topic": "Sure Muhtevası",
+      "year": "2022 DHBT",
+      "stem": "Bizans ve Sasani devletleri birçok Arap kabilesini ve devletini kendilerine bağlamalarına rağmen Mekke daima bağımsız olmuştur. Ayrıca Kâbe, Mekke’de bulunduğu için Arap kabileleri de Mekke’yi kutsal kabul ederek Saygı göstermiştir. Böylece Mekkeliler rahat bir şekilde yaz ve kış mevsiminde ticari yolculuklarını yapmışlar ve güven içinde yaşamışlardır. Kur’an’da bu güven ortamının Allah’ın bir lütfu olduğu dile getirilmiş ve bunun karşılığında insanlar kulluğa çağrılmışlardır.\nBu durumun dile getirildiği sure aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Maun",
+        "B": "Nasr",
+        "C": "Kureyş",
+        "D": "Tebbet",
+        "E": "Fil"
+      },
+      "correct": "C",
+      "analysis": "Maun: sûrede, biri Allah'ın nimetlerini ve hesap gününü inkâr\neden nankör, diğeri amellerini gösteriş için yapan riyakâr\nolmak üzere iki tip insan tasvir edilmektedir.\nNasr: Sûrede Allah'ın Hz. Peygamber'e nasip ettiği zafer, fetih\nve fetih sonrası insanların grup grup İslâm'a girmelerinden\nbahsedilmektedir.\nKureyş: Sûrede Kureyş'e Câhiliye döneminde sağlanan ticarî\nkolaylıklardan, güvenlik, zenginlik vb. imkânlardan\nbahsedilmekte, bunlardan dolayı yüce Allah'a minnettar olup\nkulluk etmek gerektiğine dikkat çekilmektedir.\nFil: Sûrede fil ordusu ile ilgili kıssa anlatılmaktadır. Kâbe'yi\nyıkmak isteyen Yemen'in genel valisi Ebrehe'nin fillerle\nMekke'ye hücumunu, sonuçta yok olup gitmelerini konu\nedinmiştir."
+    },
+    {
+      "id": "sm-005",
+      "number": 5,
+      "topic": "Sure Muhtevası",
+      "year": "2014 KPSS-DKAB",
+      "stem": "Kur’an’da mesajların sunumunda mesellere geniş yer verilir, meseller sayesinde mesaj daha çarpıcı bir nitelik kazanır. Örneğin Kehf Suresi’nin 45. Ayetinde yer alan bir meselde, yağmur suyundan ve bu su sayesinde toprağın yemyeşil bir bitki örtüsüne bürünmesinden, fakat daha sonra yakıcı bir rüzgârla birlikte çer çöp hâline gelmesinden söz edilmiştir.\nBu parçada sözü edilen meselde aşağıdakilerden hangisi anlatılmaktadır?",
+      "options": {
+        "A": "Ölümden sonra diriliş gerçeği",
+        "B": "Malını Allah yolunda harcayanların durumu",
+        "C": "Allah’a eş ve ortak koşanların akıbeti",
+        "D": "Putları yardıma çağıranların ahiretteki vaziyeti",
+        "E": "Dünya hayatının fâniliği ve nimetlerinin geçiciliği"
+      },
+      "correct": "E",
+      "analysis": "Onlara dünya hayatına dair şu örneği de ver: O gökten\nindirdiğimiz su gibidir; o su sayesinde yerdeki bitkiler gelişip\nbirbirine karışır, sonra da bu bitkiler rüzgârın savurduğu çerçöp\nhaline gelir. Allah her şeye muktedirdir. (Kehf 45)\nMekkeli bazı zenginler, mallarının ve oğullarının çokluğu\nsebebiyle şımardıkları için tevhid dinine girmeye tenezzül\netmiyor (Kalem 68/14-15), hayatın sadece dünyadan ibaret\nolduğunu iddia ediyorlardı (bk. Câsiye 45/24). Yüce Allah,\nonların şımarmasına sebep olan dünya hayatının durumunu;\ninsanın içini açan bitki örtüsüne hayat vermekte olan suya\nbenzetiyor; ama bir süre sonra su çekiliyor, bitkiler kuruyor ve\ntoza toprağa karışıyor."
+    },
+    {
+      "id": "sm-006",
+      "number": 6,
+      "topic": "Sure Muhtevası",
+      "year": "2013 KPSS-DKAB",
+      "stem": "Sureler isimlerini, ihtiva ettikleri farklı bir kelimeden veya ayetlere yansıyan herhangi bir içerikten almıştır.\nBuna göre, aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+      "options": {
+        "A": "Ankebut – Kâfirlerin işlerinin örümcek ağına benzetilmesi",
+        "B": "Neml – Hz. Süleyman’ın ordusuna yol veren karıncalardan söz edilmesi",
+        "C": "Mutaffifin-Savaş ganimetlerinden bahsedilmesi",
+        "D": "Maun -Hayra engel olanlardan bahsedilmesi",
+        "E": "Tekâsür-Çoklukla övünmenin eleştirilmesi"
+      },
+      "correct": "C",
+      "analysis": "Mutaffifin: ölçü ve tartıda hile yapmanın kötülüğünden,\nyalancıların, günahkârların, ayetleri inkâr edenlerin\ncezalandırılacaklarından, iyilerin Cennet'e gideceklerinden,\nCennet'in nimetlerinden bahsedilir."
+    },
+    {
+      "id": "sm-007",
+      "number": 7,
+      "topic": "Sure Muhtevası",
+      "year": "2022 MBSTS",
+      "stem": "Aşağıdaki sure adı ve bu adın veriliş gerekçesi eşleştirmelerinden hangisi yanlıştır?",
+      "options": {
+        "A": "Mutaffifin – Ölçü ve tartıda hile yapanların kınanması",
+        "B": "Müddessir-Hz. Muhammed’in vahyin heyecanıyla örtüye sarınıp bürünmesi",
+        "C": "İnşirah-Hz. Muhammed’in göğsünün ferahlatılması",
+        "D": "Beyyine – Allah’ın insanlara açık delil göndermesi",
+        "E": "Tarık – Kıyamet anında yaşanacak olan dehşetten bahsedilmesi"
+      },
+      "correct": "E",
+      "analysis": "Tarık: Sûrede insanın yaratılışı, yapıp ettiklerinin\nkaydedildiği, öldükten sonra dirilmesi, Kur'an'ın muhtevasının\nciddiyet ve önemi, inkârcıların tuzaklarının er geç bozulacağı\ngibi konulara yer verilmiştir."
+    },
+    {
+      "id": "sm-008",
+      "number": 8,
+      "topic": "Sure Muhtevası",
+      "year": "2018 DHBT-1",
+      "stem": "Muavvizeteyn adı verilen Felak ve Nas surelerinde, kendilerinden Allah’a sığınılması gereken bazı hususlardan bahsedilmektedir.\nAşağıdakilerden hangisi bunlardan biri değildir?",
+      "options": {
+        "A": "Karanlık çöktüğü zaman gece",
+        "B": "Düğümlere üfleyenler",
+        "C": "Haset ettiği zaman hasetçi",
+        "D": "İbadetten alıkoyan Şeytan",
+        "E": "insanların kalplerine vesvese verenler"
+      },
+      "correct": "D",
+      "analysis": "İnsanlara birtakım zararlar verebileceklerine inanılan cinlerin\nkötülüğünden Allah'a sığınmayı emretmektedir.\nFelak: De ki: \"Yarattığı şeylerin kötülüğünden, karanlığı\nçöktüğü zaman gecenin kötülüğünden, düğümlere üfleyenlerin\nkötülüğünden, haset ettiği zaman hasetçinin kötülüğünden,\nsabah aydınlığının Rabbine sığınırım.\"\nNas: De ki: \"Cinlerden ve insanlardan; insanların kalplerine\nvesvese veren sinsi vesvesecinin kötülüğünden, insanların\nRabbine, insanların Melik'ine, insanların İlah'ına sığınırım.\""
+    },
+    {
+      "id": "sm-009",
+      "number": 9,
+      "topic": "Sure Muhtevası",
+      "year": "2019 MBSTS",
+      "stem": "Hz. Muhammed ile ilgili;\nI. Eşi Hz. Aişe’nin iftiraya uğraması,\nII. İslam’a davet mektupları göndermesi,\nIII. Ümmi bir topluma gönderilmiş olması Bilgilerinden hangilerine Kur’an-ı Kerim’de değinilmektedir?",
+      "options": {
+        "A": "yalnız I",
+        "B": "Yalnız Il",
+        "C": "I ve lll",
+        "D": "Il ve lll",
+        "E": "I, Il ve Ill"
+      },
+      "correct": "C",
+      "analysis": "• İfk olayı nur suresi 11-26. Ayetler\n• 30 Cuma 62/2 “O'dur ki ümmiler içinde, kendilerinden\nolan ve onlara Allah'ın âyetlerini okuyan, onlar› yücelten,\nonlara Kitab› ve hikmeti öğreten bir elçi gönderdi."
+    },
+    {
+      "id": "sm-010",
+      "number": 10,
+      "topic": "Sure Muhtevası",
+      "year": "2022 MBSTS",
+      "stem": "Kur’an-ı Kerim’de yer alan ahkâm ayetlerinin 500-600civarında olduğu dile getirilmektedir. Bazı âlimler, Kur’an’daki ahkâm ayetlerini merkeze alan tefsirler yazmış ve özellikle içinde bütün ayetlerin çok olduğu surelere yoğunlaşmışlardır.\nAşağıdakilerden hangisi bu tefsirlerin yoğunlaştığı surelere örnek verilemez?",
+      "options": {
+        "A": "Enam",
+        "B": "Nisa",
+        "C": "Maide",
+        "D": "Mülk",
+        "E": "Bakara"
+      },
+      "correct": "D",
+      "analysis": "Ahkâm âyetleri ikiye ayrılır:\n1. İçinde ahkâm bulunduğu tasrih edilmiş olan âyetler (el-\nBakara, en-Nisâ, el-Mâide ve el-En'âm sürelerinde bu çeşit\nâyetler çoktur).\n2. Doğrudan doğruya bir hüküm ifade etmeyen ve ancak\nistinbat* yoluyla hüküm çıkarılabilen âyetler."
+    },
+    {
+      "id": "sm-011",
+      "number": 11,
+      "topic": "Sure Muhtevası",
+      "year": "2019 MBSTS",
+      "stem": "İslam öncesi Arap toplumunda yaygın olan örf ve âdetlerden biri de yemindir. Yüce Allah, muhataplarının dikkatlerini çekmek, konunun önemini vurgulamak ve asıl mesaja yoğunlaşmalarını sağlamak amacıyla bazı surelerin girişinde yemin ifadelerine yer vermiştir.\nAşağıdakilerden hangisi bu surelerden biri değildir?",
+      "options": {
+        "A": "Buruc",
+        "B": "Tarık",
+        "C": "Fecr",
+        "D": "Sems",
+        "E": "Gaşiye"
+      },
+      "correct": "E",
+      "analysis": "Yemin (Kasem) ile başlayan sûreler: 17 sûre yemin ifadesi ile\nbaşlamaktadır. Bunlar Sâffât, Zâriyât, Tûr, Necm, Kıyâme,\nMürselât, Nâziât, Burûc, Târık, Fecr, Beled, Şems, Leyl,\nDuhâ, Tîn, Âdiyât, Asr Süreleridir."
+    },
+    {
+      "id": "sm-012",
+      "number": 12,
+      "topic": "Sure Muhtevası",
+      "year": "2019 MBSTS",
+      "stem": "Aşağıdakilerden hangisi Yusuf Suresi’nde Hz. Yusuf hakkında yer alan bilgilerden biri değildir?",
+      "options": {
+        "A": "idari görevde bulunduğu",
+        "B": "Kardeşleri tarafından kuyuya atıldığı",
+        "C": "Götürüldüğü şehirde köle olarak satıldığı",
+        "D": "Efendisinin eşi tarafından iftiraya uğradığı",
+        "E": "Tekrar babasının yurduna donduğu"
+      },
+      "correct": "E",
+      "analysis": "Mekke döneminde inmiştir. 111 ayettir. Bu sûrede Yûsuf\nPeygamberin hayatta karşılaştığı sıkıntılar ve bunlara\nsabrederek nasıl başarıya ulaştığı anlatılmakta ve inananlar\niçin faydalı öğütler, önemli mesajlar verilmektedir. Kur'an'da\nbaştan sona kadar bir tek konuyu anlatan tek sûre budur.\n﴿10﴾Onlardan biri, “Yusuf’u öldürmeyin, eğer mutlaka\nyapacaksanız, onu (kör) kuyunun dibine bırakın. Nasıl olsa\ngelip geçen kervanlardan biri onu bulup alır” dedi.\n)﴿20﴾Mısır’da) onu yok pahasına, birkaç dirheme sattılar.\nZaten ona pek değer -vermemişlerdi\n﴿26﴾Yûsuf, “Asıl kendisi benimle birlikte olmak istedi” dedi.\nKadının akrabasından biri şöyle bilirkişilik yaptı: “Eğer\n(adamın) gömleği önden yırtılmışsa, kadın doğru söylemiştir;\nadam yalancıdır.\n﴿27﴾Eğer gömleği arkadan yırtılmışsa, kadın yalan\nsöylemiştir; adam doğru söylemektedir.”\n﴿55﴾Yûsuf da, “Beni ülkenin hazinelerine tayin et! Çünkü\nben çok iyi korurum ve bu işi bilirim” dedi.\n﴿56﴾Böylece Yusuf’a orada dilediği gibi hareket etmek üzere\nülke içinde yetki verdik. Biz dilediğimiz kimseye rahmetimizi\neriştiririz. Güzel davrananların mükâfatını zayi etmeyiz."
+    },
+    {
+      "id": "sm-013",
+      "number": 13,
+      "topic": "Sure Muhtevası",
+      "year": "2016 DHBT-1",
+      "stem": "Aşağıdaki peygamberlerden hangisinin ismi sure adı olarak Kuran-ı Kerim'de yer almaz?",
+      "options": {
+        "A": "Hz. Lut",
+        "B": "Hz. İbrahim",
+        "C": "Hz. Yunus",
+        "D": "Hz. Hud",
+        "E": "Hz. Nuh"
+      },
+      "correct": "A",
+      "analysis": "Kuranı Kerim’in altı tane suresi peygamberlerin adını\ntaşımaktadır. Bu sureler şunlardan ibarettir: Nuh, İbrahim,\nYunus, Yusuf, Hud ve Muhammed."
+    },
+    {
+      "id": "sm-014",
+      "number": 14,
+      "topic": "Sure Muhtevası",
+      "year": "2017 MBSTS",
+      "stem": "İslam, sadece bireyi esas alan bir din değildir; en az birey kadar toplumu da merkeze almakta ve bu doğrultuda düzenlemelerde bulunmaktadır. Bu durum, Kur’an-ı Kerim’de de güçlü bir şekilde karşılık bulmuş, pek çok ayette toplumsal ahlaka vurgu yapılmıştır. Bu açıdan Hucurat Suresi dikkat çekicidir. Öyle ki surenin genelinde Müslümanlar, birbirleriyle olan ilişkilerinde gözetmeleri gereken hususlar hakkında uyarılmışlardır.\nAşağıdakilerden hangisi bu hususlardan değildir?",
+      "options": {
+        "A": "Bir bilginin doğru olup olmadığının araştırılması",
+        "B": "Kavga eden iki topluluğun arasının düzeltilmesi",
+        "C": "Gösteriş ve riyadan uzak durulması",
+        "D": "Güzel söz ve sıfatlarla hitap edilmesi",
+        "E": "İnsanların ayıp ve kusurlarının örtülmesi"
+      },
+      "correct": "C",
+      "analysis": "6) Ey iman edenler! Bilmeden birilerine zarar verip de sonra\nyaptığınıza pişman olmamanız için, yoldan çıkmışın biri size\nbir haber getirdiğinde doğruluğunu araştırın.\n9) Eğer müminlerden iki grup birbiriyle kavgaya tutuşursa\nhemen aralarını düzeltin; ikisinden biri diğerinin hakkına\ntecavüz etmiş olursa -Allah’ın emrine geri dönünceye kadar-\nhaksızlığa sapanlara karşı savaşın; dönerlerse aralarındaki\nanlaşmazlığı adaletle çözüme bağlayın ve herkese hakkını\nverin. Allah hakkı yerine getirenleri sever.\n11) Ey iman edenler! Bir topluluk diğer bir toplulukla alay\netmesin; zira onlar kendilerinden daha iyi olabilirler. Kadınlar\nda başka kadınlarla alay etmesinler; çünkü alay edilenler\nedenlerden daha iyi olabilirler. Biriniz diğerinizi\naşağılamayın, birbirinize kötü ad takmayın. İman ettikten\nsonra fâsıklıkla anılmak ne kötüdür! Günahlarına tövbe\netmeyenler yok mu, işte zalimler onlardır.\n12)Ey iman edenler! Zannın çoğundan sakının; çünkü bazı\nzanlar günahtır. Gizlilikleri araştırmayın, birbirinizin\ngıybetini yapmayın; herhangi biriniz, ölmüş kardeşinin etini\nyemekten hoşlanır mı? Tabii ki bundan tiksinir! Allah’a\nitaatsizlikten de sakının. Allah tövbeleri çokça kabul\netmektedir, rahmeti sonsuzdur"
+    },
+    {
+      "id": "sm-015",
+      "number": 15,
+      "topic": "Sure Muhtevası",
+      "year": "2022 KPSS",
+      "stem": "Kur’an-ı Kerim’deki Hz. Adem kıssasında;\nI. İblis ’in secde etmeme gerekçesi,\nII. Hz. Adem’in ve Havva’nın yeryüzünde nereye indiği,\nIII. Meleklerin insanın yaratılışı ile ilgili sözleri,\nIV. Yasak ağacın meyvesinin ismi\nHususlarından hangileri hakkında bilgi yoktur?",
+      "options": {
+        "A": "I ve ll",
+        "B": "III ve IV",
+        "C": "II ve IV",
+        "D": "I, Il ve III",
+        "E": "I, III ve IV"
+      },
+      "correct": "C",
+      "analysis": "• ARAF SURESİ\n11- “Andolsun sizi yarattık, sonra size şekil verdik.”\nAtanız Âdemi çamurdan şekil verilmemiş olarak yarattık,\nsonra da ona şekil verdik. “Sonra da meleklere ‘Âdem’e\nsecde edin’ dedik.” “Bunun üzerine, İblisten başka hepsi\nsecde etti.” “O, secde edenlerden olmadı.”\n12- “Allah dedi: Sana emrettiğimde, seni secde etmekten\nalıkoyan nedir?” “İblis dedi: Ben, ondan hayırlıyım.”\n“Beni ateşten yarattın, onu ise çamurdan yarattın.”\n13- “Allah: ‘İn oradan’ dedi.”\n• BAKARA SURESİ\n30- Hani rabbin meleklere, “Ben yeryüzünde bir halife\nyaratacağım” demişti. Onlar, “Biz seni övgü ile tesbih\nederken ve senin kutsallığını dile getirip dururken orada fesat\nçıkaracak ve kan dökecek birini mi yaratacaksın?” dediler.\nAllah “Şüphe yok ki, ben sizin bilmediklerinizi bilirim”\nbuyurdu."
+    },
+    {
+      "id": "sm-016",
+      "number": 16,
+      "topic": "Sure Muhtevası",
+      "year": "2023 MBSTS",
+      "stem": "Kur'an-ı Kerim'deki bazı ayetler doğrudan o dönemde yaşanmış olaylar üzerine nazil olmuş ve söz konusu olaylar yer aldıkları sureye isim olarak verilmiştir.\n\nAşağıdakilerden hangisi bu surelere örnek verilemez?",
+      "options": {
+        "A": "Abese",
+        "B": "Mümtehine",
+        "C": "Nasr",
+        "D": "Tebbet",
+        "E": "Karia"
+      },
+      "correct": "E",
+      "analysis": "KARİA: \"Bir şeyi diğer bir şeye sert şekilde çarpmak\" anlamındaki kar' kökünden türetilen kâria sözlükte \"çarpan, kapıyı çalan\", mecazi olarak da \"dehşetten yürekleri hoplatan\" mânasına gelir.\nNasr: Sûrede Allah'ın Hz. Peygamber'e nasip ettiği zafer, fetih ve fetih sonrası insanların grup grup İslâm'a girmelerinden bahsedilmektedir.\n\nTebbet: sûrede Hz. Peygamber'in amcası olup ona karşı\ndüşmanca davranışlar sergileyen Ebû Leheb ve karısı\neleştirilmekte, onlar gibi servet ve gücüne güvenenlerin acı\nsonu bildirilmektedir\nAbese sûresi: nüzûl sebebi olarak şu olay nakledilir: Hz.\nPeygamber bir gün, Kureyş kabilesinin ileri gelenlerinden\nUtbe b. Rebîa, Ebû Cehil, Ümeyye b. Halef ve Abbas b.\nAbdülmuttalib ile konuşuyordu; onların müslüman olmalarını\nistiyor ve bu konuda gayret gösteriyordu. Bu sırada âmâ\nsahâbîlerden İbn Ümmü Mektûm yanlarına gelerek Hz.\nPeygamber’den kendisine bir âyet okumasını istedi. “Ey\nAllah’ın elçisi, Allah’ın sana öğrettiklerinden bana da öğret!”\ndedi ve onun başkalarıyla meşgul olduğunu farketmediğinden\nbu sözünü birkaç defa tekrarladı. Konuşmasının\nkesilmesinden dolayı canı sıkılan ve bu hoşnutsuzluğunu yüz\nifadeleriyle açığa vuran Hz. Peygamber, onunla\nilgilenmeyerek yanındakilere döndü ve konuşmasını\nsürdürdü. Konuşmasını bitirip kalkacağı sırada Abese sûresi\nnâzil oldu.\nMÜMTEHİNE: Adını 10. âyette geçen “fe’mtehinûhünne”\n(onları imtihan edin) ibaresinden alır. Bu emir, Hudeybiye\nAntlaşması’ndan sonra Mekke’den kaçarak müslümanlara\nsığınan mümin kadınların niyetlerinin anlaşılması amacına\nyöneliktir. Sûre Mümtehane, İmtihân ve Meveddet olarak da\nanılır."
+    },
+    {
+      "id": "sm-017",
+      "number": 17,
+      "topic": "Sure Muhtevası",
+      "year": "2023 MBSTS",
+      "stem": "Kur'an-ı Kerim'de genellikle ana hatlarıyla değinilen ibadete ve muamelata ilişkin hususların ayrıntıları Hz. Muhammed'in sünneti ve âlimlerin içtihatları sayesinde açıklığa kavuşmuştur.\n\nAşağıdakilerin hangisi bu şekilde açıklığa kavuşan hususlara örnek verilemez?",
+      "options": {
+        "A": "Hangi mallardan zekât verileceği",
+        "B": "Kurban edilecek hayvanların fiziksel özellikleri",
+        "C": "Orucun hangi durumlarda bozulacağı",
+        "D": "Yemin bozmanın kefareti",
+        "E": "Gusül abdestinin nasıl alınacağı"
+      },
+      "correct": "D",
+      "analysis": "KEFARET TABLOSU:\n• Yemin bozma kefareti: 10 yoksul doyurma veya giydirme, 1 köle azat etme, gücü yetmezse 3 gün oruç (Sıraya uyma şart değil — Kaynak: Kur'an, Mâide Suresi 89. ayet).\n• Hatayla bir mümini öldürme: Mümin köle azat etme, 60 gün aralıksız oruç + diyet (Sıra şart — Nisâ 92).\n• Bilerek oruç bozma: Köle azat etme, 60 gün aralıksız oruç (Sıra şart — Sünnet).\n• İhramda tıraş olma: 3 gün oruç, 6 fakir doyurma veya 1 koyun kurban (Sıra şart değil — Bakara 196).\n• Zıhar: 1 köle azat etme, 60 gün aralıksız oruç, 60 fakir doyurma (Sıra şart — Mücâdele 1-4)."
+    },
+    {
+      "id": "sm-018",
+      "number": 18,
+      "topic": "Sure Muhtevası",
+      "year": "2024 MBSTS",
+      "stem": "Mekki surelerle ilgili;\nI. \"Ya eyyühennas\" ibaresinin bulunması,\nII. cihat hükümlerini ihtiva etmesi,\nIII. hudud ve miras paylarını içermesi,\nIV. Âdem ve İblis kıssalarından sıklıkla bahsetmesi\nözelliklerinden hangileri doğrudur?",
+      "options": {
+        "A": "I ve II",
+        "B": "I ve IV",
+        "C": "II ve III",
+        "D": "II ve IV",
+        "E": "III ve IV"
+      },
+      "correct": "B",
+      "analysis": "MEKKİ SÜRELER\n• Mekke’de nâzil olan âyet-i kerimelerin üslûp\nhususiyetlerinden biri de istisnâsı olmakla birlikte, ekseriyâ\nhitâbın “Ey insanlar!” şeklinde olmasıdır.\n• Kur’ân kıssalarının pek çoğu Mekke devrinde nâzil\nolmuştur. Zîrâ “geçmişten ibret alma”, Mekkî âyetlerin en\nçok üzerinde durduğu hususlardandır. İçinde peygamberlerin\nve geçmiş milletlerin kıssalarının anlatıldığı, bilhassa Hz.\nÂdem (As.) ve İblîs kıssasının zikredildiği sûreler,\numûmiyetle Mekkîdir. Bunun tek istisnâsı, Medine’de nâzil\nolan Bakara Suresi’dir.\n• Geçmiş milletlerin başlarından geçen ibretli kıssaların\nanlatılması, Mekke müşriklerine hakkın tebliğinde ve onların\ntedrîcî bir sûrette ıslâhında mühim bir rol oynamıştır.\nKıssaların anlatıldığı bu âyetlerde, “tevhîd inancı” dâimâ ön\nplanda tutulmuştur.\nMEKKİ AYETLER\n• Kur’ân’ın ikinci yarısı ekseriyetle Mekke’de nâzil\nolmuştur. Mekkelilerin çoğu mütekebbir kimseler olduğu için\n“ﱠﻼ كَ : hayır öyle değil” lafzının tekrarı ile onların durumu\nreddedilmiş ve bu mütekebbirler tehdid edilmişlerdir. Bu\nsebeple “kellâ” lafzı geçen sûrelerin tamamı Mekkî’dir ve\nbütün “kellâ” lâfızları Kur’ân-ı Kerîm’in ikinci yarısındadır.\n• Secde âyetlerini ihtivâ eden sûreler de Mekke’de nâzil\nolmuştur. Bu sûretle Allâh’tan başka şeyler önünde secde\neden insanlar, Cenâb-ı Hakk’a secdeye sevk edilmiş ve\nonların derûnî tekâmülleri sağlanmıştır.\n• Mekke’de nâzil olan bu ilk âyetler, eski âdetlerin cehaletin\nkaynaklık ettiği ve tamâmen bâtıl olduğunu beyân etmektedir.\nAynı zamanda evrensel ahlâkî ilkelerin esaslarını ortaya\nkoymaktadır.\n• Mekkî âyetler, Îmân, ahlâk ve fikir cihetinden sıhhatli bir\ncemiyetin temellerini atmıştır. Bu âyetlerde ahlâkî emir ve\nhükümler yer almaktadır. Böylece mü’minlerin kuvvetli bir\nimana sâhip kılınmaları, sabır, sebat, azim, gayret gibi\nhasletlerle teçhiz edilmeleri, bâtıl itikadî ve alışkanlıklardan\narınmaları hedeflenmiştir.\n• Mekkî âyetlerde hukuki mevzular bulunmadığı gibi,\nnamaz hâriç ibadetlere ait hükümler de yer\nalmamaktadır. Meselâ, Yûnus, Ra’d, Furkân, Yâ-sîn, Hadîd\nsûreleri Mekkî olup, bunlarda ahkâm âyetleri mevcut\ndeğildir. Bu sürelerde umûmiyetle İmân esasları, yaratılış,\nAllah’ın sıfatları, peygamberlerin ibret verici kıssaları ve\nkıyamet sahneleri anlatılmaktadır."
+    },
+    {
+      "id": "sm-019",
+      "number": 19,
+      "topic": "Sure Muhtevası",
+      "year": "2024 MBSTS",
+      "stem": "Hudeybiye Antlaşması'na göre müşriklerden biri Mekke'den kaçıp Medine'ye sığınırsa o kişi verilecekti. Nitekim bu şekilde yapanlar geri gönderilmişti. Ancak kadınların durumu antlaşmaya göre belli değildi. Mekke'den kaçan bir kadının Medine'ye sığınması sonucu bu olay tartışılmış ve onların iman etmiş olmaları şartıyla geri gönderilmeyecekleri vahiyle bildirilmiştir.\n\nBu parçada bahsedilen durum aşağıdaki surelerin hangisinde yer almaktadır?",
+      "options": {
+        "A": "Mücadele",
+        "B": "Mümtehine",
+        "C": "Ahzab",
+        "D": "Hucurat",
+        "E": "Mümin"
+      },
+      "correct": "B",
+      "analysis": "MÜMTEHİNE SÜRESİ: temel konusunu Câhiliye devrinde\naynı toplumu oluşturan insanlardan müslüman olanların\nolmayanlarla münasebetleri oluşturur. İki taraf arasındaki\nbazı gizli dostluklar ilâhî beyanın müdahalesine zemin\nhazırlamıştır. Hz. Peygamber seferlerinin hangi cepheye\nyönelik olacağını genellikle gizli tutardı. Medine döneminin\nson yıllarında, daha önce Mekkeliler’le yaptığı Hudeybiye\nAntlaşması’nın içerdiği şartların Mekkelilerce ihlâl edilmesi\nüzerine Mekke’yi fethetme zamanının yaklaştığını\ndüşünüyordu. Bu düşüncesini söylediği sınırlı kişilerden biri\nolan Hatıb b. Ebû Beltea Mekke’deki akrabalarının zarar\ngörmemesi için onları haberdar etmeye teşebbüs etmiş, fakat\nduruma vâkıf olan Resûl-i Ekrem bu haberleşmeyi\nengellemişti. Sûrenin büyük kısmı bu münasebetle nâzil\nolmuştur\nMÜCÂDİLE SÛRESİ: Sûrenin muhtevasını Zıhar,\nyahudiler ve münafıklarla ilgili âyetler olmak üzere üç\nbölümden oluşur.\nAHZAB SIRESİ: müslümanlar, İslâm düşmanlarının\nİslâmiyet’i yıkmaya ve zayıf düşürmeye yönelik saldırılarına\nkarşı uyarılmakta ve onların ayrı din ve milletlerden olsalar\ndahi müslümanlara karşı birlikte harekete geçebilecekleri,\nsilâh ve kuvvet zoruyla müslümanları imhaya\nkalkışabilecekleri belirtilmektedir. Silâh ve kuvvete\nbaşvurmadıkları barış zamanlarında da Hz. Peygamber’in\nşahsı ve aile hayatıyla ilgili iftira ve dedikodular yayarak\nİslâmiyet’i gözden düşürmeye, onu zihinlerden ve\ngönüllerden silmeye çalışacakları ifade edilmektedir. Hz.\nPeygamber’e karşı savaşmak üzere toplanıp Medine’yi\nkuşatmaya gelen ve Hendek Gazvesi’ne sebep olan müttefik\ndüşman kuvvetleri kastedilmiştir. Bu sebeple Hendek\nGazvesi’nin bir adı da Ahzâb Gazvesi ’dir. Bu savaşta\nMedine’yi ele geçirmeyi, Hz. Peygamber’i ortadan kaldırıp\nmüslümanları toptan imha etmeyi hedef alan Yahudilerle\nMekkeli müşriklerin planı, Hz. Peygamber’in Medine\nçevresine kazdırmış olduğu bir hendekle engellendi. Bu\nolaydan sonra müşrikler bir daha müslümanlara karşı taarruza\ngeçemediler. Neticede Müslümanlık Arabistan’da hızla\nyayılmaya başladı\nHUCURAT SURESİ: Peygamber'in ahlâk alanındaki\neğitimcilik göreviyle ilgili bir süredir. Sûrenin muhtevası iki\nbölüm halinde incelenebilir. Birinci bölümde (âyet 1-10) iyi\nhuylara ve erdemli davranışlara dair buyruklar, ikincisinde\n(âyet 11-18) kötü huylar ve çirkin davranışlarla ilgili yasaklar\nyer almaktadır.\nMÜMİN SURESİ: Kur'an'dan, Nuh kavminden Allah'a iman\nedenlerin cennete gireceklerinden, Allah'ı inkâr edenlerin\ncezalandırılacaklarından, Musa Peygamber’den, Firavun'un\nyaptıklarından, kıyamet gününden bahsedilir"
+    },
+    {
+      "id": "sm-020",
+      "number": 20,
+      "topic": "Sure Muhtevası",
+      "year": "2024 MBSTS",
+      "stem": "\"(Münafıklar arasında) bir de (müminlere) zarar vermek, (hakkı) inkâr etmek, müminlerin arasına ayrılık sokmak ve daha önce Allah ve Resulüne karşı savaşmış olan adamı beklemek için bir mescit kuranlar ve: (Bununla) iyilikten başka bir şey istemedik, diye mutlaka yemin edecek olanlar da vardır. Hâlbuki Allah onların kesinlikle yalancı olduklarına şahitlik eder.\" (Tevbe, 9:107)\n\nBu ayette bahsedilen mescit aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Cuma",
+        "B": "Kıbleteyn",
+        "C": "Dırar",
+        "D": "Kuba",
+        "E": "Aksa"
+      },
+      "correct": "C",
+      "analysis": "MESCİD-İ DIRÂR: Münafıklarca Medine'de inşa edilen\nmescit. Müslümanlara zarar verme amacıyla yapıldığı için\nKur'an'da Mescid-i Dırâr olarak nitelenmiş ve daha sonra bu\nadla anılmıştır. Hz. Peygamber (s.a.s), münafıkların amacını\nbildiren vahiy üzerine bu mescidi yaktırarak müslümanlar\narasında fitne kaynağı olmasına izin vermemiştir\nTEVBE SÜRESİ: iman, nifak ve şirkten doğan davranışlar\nanlatılarak bunları benimseyenler psikolojik tahlile tâbi\ntutulmuş, her birine ait hükümler belirtilmiş ve\ndeğerlendirmeler yapılmıştır. Sûrede “cihad”, “kıtâl” ve\n“nefr” kavramlarıyla müslümanlar savaşa teşvik edilmiştir.\nTevbe suresi 107 ayet: O kimseler ki, inananlara zarar\nvermek, tanımazlık etmek, inananların arasını açmak, Allah'a,\npeygamberine karşı savaşacak olanı beklemek için mescit\nedindiler, \"Bizim bundan beklediğimiz yalnız iyiliktir\" diye\nkıyasıya and içtiler, Allah tanıklık eder ki, onlar kesenkes\nyalancıdırlar."
+    }
+  ]
+}
