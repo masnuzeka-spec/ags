@@ -1,0 +1,1306 @@
+{
+  "id": "dinler-tarihi",
+  "title": "Dinler Tarihi",
+  "category": "alan",
+  "categoryLabel": "Alan Dersleri (DKAB / İHL)",
+  "description": "KPSS, DKAB, İHL, DHBT ve MBSTS çıkmış Dinler Tarihine Giriş, Yahudilik, Hristiyanlık, İran Havzası, Hint ve Uzak Doğu Dinleri ile Yeni Dini Hareketler soruları ve konu analizleri.",
+  "questionCount": 81,
+  "questions": [
+    {
+      "id": "dt-001",
+      "number": 1,
+      "topic": "Dinler Tarihine Giriş",
+      "year": "2018DHBT-20.0 0 =",
+      "stem": "ilkel kabile dinleri ile ilgili olarak;\n1. gd¢ ve kuvvete sahip ola eyin tuftulmasinin\ntehlikeli ve yasakli oldu vurgulayara\ndokunulmaziiçina isare n,\nIl. toplum tarafindan önem! farda\nmevcut olduguna inanilan e kuweti i\netmek icin kullanilan,\nIl. ilkel toplumlarda yasayan kisilerin bal\ninden kendilerini iligkilendirdi > Ditki\na hiklari ifade eden\n< $a Gidakile angisinde dogru c\nsira istir? L@)|\nu Sf\nseer",
+      "options": {
+        "A": "mana to S&S . => SONS SY",
+        "B": "Mana ab em PAs) S",
+        "C": "Tabu totem mana - SY S",
+        "D": "Mana totem tabu",
+        "E": "Totem mana @3Bu"
+      },
+      "correct": "A",
+      "analysis": "Tabu: Haram ve yasak anlamına gelir. “Kutsal dünya” ile\n“kutsal olmayan dünya” arasını ayıran toplumda temiz kabul\nedilen ile pis kabul edileni belirten yasaklar sistemidir. Kabile\nreisleri ve sihirbaz hekimler “mana güçlerinden dolayı\ntabudurlar.\nTotem: İlkel kabile mensuplarının kendilerine akraba\nsaydıkları hayvan, bitki veya cansız şeyleri ifade eder. Aynı\ntoteme bağlı kimseler kendi aralarında evlenmezler. Klan\ninancında “totem direkleri” klanın atalarının mirasını temsil\neder.\nMana: “gizli bir güç ve saklı bir enerji”, “kişiliği olmayan\ntabiatüstü ve görünmeyen gücü” ifade etmek için kullanılır.\nKabile reisleri ve sihirbaz hekimlerde bulunur."
+    },
+    {
+      "id": "dt-002",
+      "number": 2,
+      "topic": "Dinler Tarihine Giriş",
+      "year": "2019 MBSTS",
+      "stem": "|\nDinler tarihi genellikle, \"Gecmiste yasamis veya\ngUnUmuzde varliçini sUrdUren tim dinleri, deger\nyargilarindan bagims' sei tiiae karsilastirmal:\nbir yaklasimla incel i idir.\" seklinde\ntanimlanir. me\nBuna gore, bir dinler tarihgisinin aşağıdakilerden\nhangisini soylemesi beklenir?",
+      "options": {
+        "A": "Hz. Isa en ustun peygamberdir",
+        "B": "Tevrat'a inanmayan cennete giremez",
+        "C": "Bilimin golismesi ign dinien ikinc plana atmak gerekir",
+        "D": "Yahudilik yeme-igne konusunda ayrntil: kuraliara saruptir",
+        "E": "Dinier direysellikten kurumsallagmaya dogru gelisim gosterm elidir"
+      },
+      "correct": "D",
+      "analysis": "D şıkkında Yahudilik yeme içme kuralları objektif şekilde\naçıklanmıştır\nDiğer 4 seçenekten A ve B şıkları kendi din mensubu görüşü\nC ve E seçeneği subjektif görüştür"
+    },
+    {
+      "id": "dt-003",
+      "number": 3,
+      "topic": "Dinler Tarihine Giriş",
+      "year": "2018 KPSS-B",
+      "stem": "Hz. Muhammed‘den sonraki sUreg¢te genis bir\ncografyaya yayilan MdslGmanliar, buralarda yerlesik\nbulunan dini, kiltdrel ve fikri akimlarla karsi karsiya\ngelmislerdir. Zaman zaman fikri tartismalarin ve\ngerilimlerin y6n verdigi bu karsilagma, aynt zamanda\ns6z konusu akimlar! anlamaya yénelik bir cabay: da\nberaberinde getirmisti i ‘ca leri kUltGrd ile ilgili\nkiymetli ve objektif bi a8 hig bu t-Tahkik Ma\nlil-Hind adli eser, bu n miladi 11. yOzyilda kaleme\nalinmis önemli S6rnekl en birisidir. Birinci el\nkaynaklara ve yerinde gézlemlere dayanilarak\nhazirlanmis olan bu eser, gUnUmizde de dinler tarihi\narastirmacilarinin vazgecemedigi Sönemli bir kaynak\nhOviyetindedir.\nBu eserin miellifi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Ebu Bekir Razi",
+        "B": "Biruni",
+        "C": "Şehristani",
+        "D": "Ibno'n-Nedim",
+        "E": "İbn Hazm"
+      },
+      "correct": "B",
+      "analysis": "TAHKĪKU mâ li’l-HİND: Bîrûnî’nin (ö. 453/1061 [?]) Hint\ninancı, kültürü ve coğrafyasına dair eseri."
+    },
+    {
+      "id": "dt-004",
+      "number": 4,
+      "topic": "Dinler Tarihine Giriş",
+      "year": "",
+      "stem": "Soru 4\nSultan Mahmud ve oglu Mesud zamaninda Gazne sehri\nbir ilim ve kiltdr merkezi haline gelmistir. Nitekim bu\ndönemde Sultan Mesud’un himayesinde bulunmus\nönemii bir alim, kaleme aldig: Tahkiku ma /i'l-Hind adi\neserinde Hint cografyasi, inanglan ve medeniyeti\nhakkinda önemii bilgiler Gere. Bu eseriyle\nGaznelilerin, Islam‘: Hint kitasina yaymalarina olumlu\nkatkilarda bulunmustur.\nBu parçada bahsedilen alim aşağıdakilerden\nhangisidir?",
+      "options": {
+        "A": "Sehristani",
+        "B": "Firdevsi",
+        "C": "Harezmi",
+        "D": "Biruni",
+        "E": "Kasgarli Mahmud"
+      },
+      "correct": "D",
+      "analysis": "TAHKĪKU mâ li’l-HİND: Bîrûnî’nin (ö. 453/1061 [?]) Hint\ninancı, kültürü ve coğrafyasına dair eseri."
+    },
+    {
+      "id": "dt-005",
+      "number": 5,
+      "topic": "Dinler Tarihine Giriş",
+      "year": "2018 KPSS",
+      "stem": "ORB ET [renee [reaver]\nKitab-1\nwe\n[sihiem | Hingistan of WS [Ai Granth\nTabloda numaralandirilmis yerlere sirasiyla\naşağıdakilerden hangisi getirilmelidir?\n| ul iti",
+      "options": {
+        "A": "Arabistan Ginza Manavira",
+        "B": "Filistin Girea Nanak",
+        "C": "Israil Ahura Mazda Mehavira",
+        "D": "Israel Avesta Gothema",
+        "E": "Fitistin Avesta Nanak"
+      },
+      "correct": "E",
+      "analysis": "DİN Bölge Kurucu Kitap\nHristiyan Filistin Hz. İsa İncil\nZerdüşt İran Zerdüşt Avesta\nSihizm Hindistan Guru Nanak Adi Granth"
+    },
+    {
+      "id": "dt-006",
+      "number": 6,
+      "topic": "Dinler Tarihine Giriş",
+      "year": "2018 MBSTS",
+      "stem": "se ee\np MS. 15- 16. O. 6. asir\nae ac\nPurvalar-\n‘a A Angalar\n[Kurucu | Guru Nnak \"Vardhamana |\nTabloda 6zellikleri verilen dinler aşağıdakilerden\nhangisinde dogGru sirayla verilmistir?\ntt. on",
+      "options": {
+        "A": "Hinduizm Taoizm",
+        "B": "Sintzm Budem",
+        "C": "Hinduzm Caynam",
+        "D": "Caynzm Taozm",
+        "E": "Sinem Caynizm"
+      },
+      "correct": "E",
+      "analysis": "DİN Bölge-Dnm Kurucu Kitap\nSihizm Hindistan Guru Nanak Adi Granth\nMS 15-16\nCaynizm Uzak doğu Vardhamana Purvalar\nMÖ 6 Angalar"
+    },
+    {
+      "id": "dt-007",
+      "number": 7,
+      "topic": "Dinler Tarihine Giriş",
+      "year": "2021 KPSS 7",
+      "stem": "Dinter | Kutsal ~— | Ortaya giktig\n| metinieri yer\ni] i Vedatar Hindistan\n| Kopki-Ninongi | Japonya\nUt | Avesta ~ ran\nBu tabloda ozellikleri verilen dinter aşağıdakilerden\nhangileridir?\nt u Ut",
+      "options": {
+        "A": "Budizm Taozmn Mocustk",
+        "B": "Hinduzm Sak: lk Konfuzyanizm",
+        "C": "Budizm S:ntoizm Sabi b",
+        "D": "Mecusilik Tasizm Konfusyanzm",
+        "E": "Hindu'zm Sinteizm MeasiLk"
+      },
+      "correct": "E",
+      "analysis": "DİN Bölge Kurucu Kitap\nHinduizm Hindistan X Vedalar\nŞintoizm Japonya X Kojiki\nNihongi\nMecusi İran Zerdüşt Avesta\nZerdüşt"
+    },
+    {
+      "id": "dt-008",
+      "number": 8,
+      "topic": "Dinler Tarihine Giriş",
+      "year": "",
+      "stem": "Geleneksel Turk inanclarinda tanri anlayig) merkezt bir\nkonuma sahiptir. Tarklerin imparatoriuk dönemlerine ait\nyazitlarda Gok Tanri, tim azameti ile birinci planda yer\nalir. Bu yazitlardaki ifadelerden kozmik duzenin,\ntoplumun organizasyonunun ve insanin kaderinin\nTanri ya bagli oldugu anlasilmaktadir. Goktiirklerde\nTanri “yaratic.” ve “kadir-i mutlak” olarak algilanmistir.\nEzeli ve ebedi olan, hakanlara kut ve gig veren O'dur.\nBununla birlikte bu inanca dair ibadetler, mabetler, resim\nve heykellerle karsilasilmamistir.\nBu parçadan hareketle geleneksel Tiirk inanci\nhakkinda aşağıdakilerin hangisine ulagilabilir?",
+      "options": {
+        "A": "Tanr! inanct antropomorfik S6geler tagimaktadir",
+        "B": "Kurumsallasmis bir yap: arz etmektedir",
+        "C": "Yayiimaci bir 6zellige sahiptir",
+        "D": "Yoneticiye baglilig: kuvvetlendiren bir fonksiyonu vardir",
+        "E": "Cevre inang ve kilttirlerden etkilenmistir"
+      },
+      "correct": "E",
+      "analysis": "→ Kut anlayışından dolayı yöneticilere ilahi dayanaktan dolayı\nbağlılık artmıştır"
+    },
+    {
+      "id": "dt-009",
+      "number": 9,
+      "topic": "Yahudilik",
+      "year": "2022 KPSS DİKAB",
+      "stem": "Teumy yuna suiguiucn sunra Yahudiler, Kudus’e\ndonmius ve yikilan Suleyman Mabedini onarmistardir.\nBu sayede orada toplu olarak ibadet etme. evillik ve\ncenaze gibi torenlerini uygulama imkani elde etmislerdir.\nAyrica bu surecte kaybolsr Tevrat tekrar yazilmis, sabat\nyasaklar yeniden tesis eviimis ve Yahudilik soy esasli\nbir ozellik kazanmustir.\nBu parçada bahsedilen donem aşağıdakilerden\nhangisidir?",
+      "options": {
+        "A": "Hz Husa",
+        "B": "Krallar",
+        "C": "Hakimier",
+        "D": "Il Kabed",
+        "E": "Mabed"
+      },
+      "correct": "D",
+      "analysis": "II. MABED\n-70 yıllık sürgün sonu\n-PERS kralı KOREŞ Kudüs’e dönüş izni vermesi\n-KOREŞ’e MESİH unvanı verildi\n-Mabed yeniden inşa edildi\n-EZRA (UZEYR) reformları (2. MUSA denir)\na) Tevrat yeniden yazıldı\nb) kutsal toprak yerine kutsal soy anlayışı (soy anneden gelir)\nc) şabat (cumartesi) uygulaması tesis edildi\nd) İSRAİLOĞULLARI yerini YAHUDİ kavramı aldı\n-EZRA sonrası KOHEN (HAHAM)lar liderlik etmeye\nbaşladı\n-Büyük İSKENDER ile Yunan hakimiyeti (MÖ 332)\n-Yunan kültürü dayatıldı Şabat ve sünnet yasağı, Zeus\nheykeli dikildi\n-Mabed yıkıldı ve sürgün dönemi\n-Tevrat Yunancaya çevrildi SEPTUAGİNT (yetmişler)\n-FERİSİ, ESSENİ VE SADUKİ mezhepleri ortaya çıktı"
+    },
+    {
+      "id": "dt-010",
+      "number": 10,
+      "topic": "Yahudilik",
+      "year": "2019 KPSS",
+      "stem": "Yahudi kutsal metinlerinde bir peygamberin karsisina\nkendisini “Tanri adami” olarak isimlendiren birinin\n¢iktiçindan ve onunla giirestiçinden bahsedilir. Kissaya\ngöre bu ikisi sabaha k c birbirlerini yenemezler ve o\nkisi sabah olunca, s iss Waidamberi kutsayarak\nona “Tanri’yla gre asina gelen “lsrail” lakabini\nverir.\nBu parçada s6zu edilen peygamber aşağıdakilerden\nhangisidir?",
+      "options": {
+        "A": "Hz. Davud",
+        "B": "Hz. Sileyman",
+        "C": "Hz. Yakub",
+        "D": "Hz. Uzeyir",
+        "E": "Hz Musa"
+      },
+      "correct": "C",
+      "analysis": "İsrail adı, İbranilerin atalarından biri sayılan Hz.\nYakub’a verilen bir isim veya lakaptır. Yahudi Kutsal\nkitabı Tevrat'ın (Tora) Tekvin bölümünde anlatıldığına\ngöre bu isim ona Tanrı Yehova tarafından verilmiştir.\nKelime İbranicede, Tanrı'yla güreşen veya Tanrı'yla\nmücadele eden anlamına gelmektedir"
+    },
+    {
+      "id": "dt-011",
+      "number": 11,
+      "topic": "Yahudilik",
+      "year": "2019 KPSS-IHt- = =—<“<i<“‘“‘“‘<;}3OUW*“",
+      "stem": "Yasanan bazi tarihi olaylar neticesinde Babil’e sUrgUn\nedilen Yahudi halki, Ezra etrafinda birlesmis ve MO 538\nyilinda KOds’e geri d6nmOsttr. Ezra’nin yaptiklari\nYahudiliçin sistemlesmesinde ve gunUmuz Yahudiliçinin\nolusumunda ¢ok Gne i iptir. Bu nedenile o,\nYahudilik tarihinde e ilen kisilerden biri\nolmus; hatta Hz. scr eponer tution Tevrat'in ona\nverilecegi söylenerek Hz. Musa ile karsilastirilmistir.\nEzra‘ya bu Gnemin verilmesinde etkili olan sebep\naşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Suleyman Mabed ni tekrar inga etmes)",
+        "B": "On ug maddelik Yanudi inan¢g esasiarini olusturmasi",
+        "C": "Yanhudilik e ging qn toren uyguiamas: getimnesi",
+        "D": "Yahudilenn dager millatierden Gstun oldugu anlayryin ortaya aitmasi",
+        "E": "Tevrat'i yeniden yazarak Yanudi gunick hayatina sokmast"
+      },
+      "correct": "A",
+      "analysis": "EZRA (UZEYR) reformları (2. MUSA denir)\na) Tevrat yeniden yazıldı\nb) kutsal toprak yerine kutsal soy anlayışı (soy anneden gelir)\nc) şabat (cumartesi) uygulaması tesis edildi"
+    },
+    {
+      "id": "dt-012",
+      "number": 12,
+      "topic": "Yahudilik",
+      "year": "2015 KPSS",
+      "stem": "Air Yahudinin tannyla ilgili\n|. Yeri, g6gi, görünen ve gértinmeyen her seyi\nyaratandir.\nll. Tarihe midahale etmek istediçinde ete kemige\nbirinerek yeryiziine iner.\nIll, Ruhlar ahlaki durumlarina göre ya dinyaya geri\ngénderir ya da dlimsUzlige kavusturur.\nIV. Tarihin sonunda kral soyundan bir kurtarici\ngénderecektir.\nyargilarindan hangisini kabul etmesi beklenemez?",
+      "options": {
+        "A": "Yalnız Ill",
+        "B": "I vell",
+        "C": "IvelV",
+        "D": "dll Veulll",
+        "E": "Il, Illve IV"
+      },
+      "correct": "D",
+      "analysis": "→ Yahudilik, tektanrıcı bir dindir. Tanrı, her şeyi\nyaratan ve hükmeden yüce bir varlıktır. Ezelî ve\nebedîdir. Onun bedeni, şekli, eşi, benzeri ve ortağı\nyoktur.\n → Yahudilikte Mesih veya Maşiah (Kurtarıcı), dünyaya\nsulh ve barış katkısı sağlayacak kişidir. Peygamberlerin\nsöz ve işaretlerden kurtarıcının geldiği anlaşılacaktır.\nMaşiah dönemi, ´Maşiah Sancıları´ adı verilen ağır bir\nsavaş ve sıkıntı devresinden sonra başlayacaktır.\nHakikat, doğruluk ve iyilik bütün dünyada hâkim\nolduğu zaman, savaşlar ve anlaşmazlıklar ortadan\nkalkacaktır. İnsanlar, tek Tanrı´ya inanacaklar ve huzur\niçinde yaşayacaktır."
+    },
+    {
+      "id": "dt-013",
+      "number": 13,
+      "topic": "Yahudilik",
+      "year": "",
+      "stem": "—— —<—$—- —\nSoru 5: 2016 KPSS\nTevrat’a gore. Hz. Musa énderliçindeki Israiloguilari'nin\nMisir'dan ctkislarindan yedi hafta sonra Sina Dagrnin\nzirvesinde bizzat Tanri tarafindan Musa’ya Once s6zlu\nolarak bildiriten, ardindan da iki tas levha Gzenne yazilip\nverilen emirler “On Emir’ olarak isimlendirilir.\nAgAşağıdakilerden hangisi bu emirlerden biri değildir?",
+      "options": {
+        "A": "Ana babaya sayg! gostereceksin",
+        "B": "Tanri adina resim ve heykel yapmayacaksin",
+        "C": "Dinyaya değil, ahirete önem vereceksin",
+        "D": "Yalan yere sahitlik yapmayacaksin",
+        "E": "Hirsizhk yapmayacaksin"
+      },
+      "correct": "C",
+      "analysis": ".Seni mısır diyarından esirlik evinden çıkaran tanrı benim\n2.Başka ilahlara tapmayacaksın\n3.Tanrın YHVH'nin ismini boş yere anmayacaksın.\n4.Haftanın altı günü üretecek ve Şabat günündeyse bütün\nişlerini bırakacak ve Tanrın YHVH'e ibadet edeceksin.\n5.Annene ve babana hürmet edeceksin.\n6.Öldürmeyeceksin.\n7.Zina etmeyeceksin.\n8.Çalmayacaksın.\n9.Komşuna karşı yalan yere şahitlik yapmayacaksın.\n10.Komşunın, yakınının mülklerine tamah etmeyeceksin."
+    },
+    {
+      "id": "dt-014",
+      "number": 14,
+      "topic": "Yahudilik",
+      "year": "2022 DHBT 0.0",
+      "stem": "Yahudi kutsal metinlerinde tam anlamuyla belirlenmis bir\ninang sistemi bulunmamaktadir. Bu yizden inanilmasi\ngereken hususlar Yahudiler arasinda siirekli tartisma\nkonusu olmustur. Tarihi siiregte bu fikir ayriliklarint\nortadan kaldirmak ve Yahudiliçin temel inang esaslarini\ntespit etmek adina cesitli girisimlerde bulunulmustur.\n12. ylizyilda yagamis olan dnemli bir Yahudi bilgini,\nHristiyanlarin ve Muslomialitenn Yahudilige ydnelik\nelestirilerine cevap vermek amaciyla “Tam bir imanla\ninanirim kil\" ifadesiyle baslayan on tig maddelik bir\ninang sistemi belirlemistir.\nParçada bahsedilen bu Yahudi bilgini\naşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Yesu",
+        "B": "Talut",
+        "C": "Ezra",
+        "D": "Musa b. Meymun",
+        "E": "Theodor Herz!"
+      },
+      "correct": "D",
+      "analysis": "İMAN ESASLARI\nMUSA B. MEYMUN (MEYMONİDES) tarafından\nsisteminize etmiştir\nTANRI, PEYGAMBERLİK, KİTAP, İLAHİ\nYARGI, AHİRET VE MESİH İNANCI"
+    },
+    {
+      "id": "dt-015",
+      "number": 15,
+      "topic": "Yahudilik",
+      "year": "2021 KPSS",
+      "stem": "Aşağıdakilerden hangisi ¥ahusilere göre peygamber\ndeGgildir?",
+      "options": {
+        "A": "Yesu",
+        "B": "Malaki",
+        "C": "Samuel",
+        "D": "Zekeriyya",
+        "E": "Calut"
+      },
+      "correct": "E",
+      "analysis": "Malaki: Yahudiliğe göre son peygamber Mesih\nYeşu: Hz. Musa’dan sonraki peygamber\nPeygamber SAMUEL: 3 Kral tayin eden\n-HZ İBRAHİM ile başlar HZ MUSA zirve MALAKİ\nile son bulur\n- HZ DAVUD VE SÜLEYMAN peygamber değil\nkraldır\n → Calut Hz. Davud ile savaşan kral"
+    },
+    {
+      "id": "dt-016",
+      "number": 16,
+      "topic": "Yahudilik",
+      "year": "2018 MBSTS",
+      "stem": "Yahudi dini literatiiriinde;\ne Tora, Neviim ve Ketuvim bélumlerinden olusan,\ne tamaminin vah ea Gu kabul edilen,\ne Yahudi seriati 1 As Yahudi\npeygamberlere emirleri ihtiva eden\nkutsal metin aşağıdakilerden hangisiyle\nisimlendirilmektedir?",
+      "options": {
+        "A": "Misna",
+        "B": "Gemera",
+        "C": "Talmud",
+        "D": "Tanah",
+        "E": "Mezmuriar"
+      },
+      "correct": "D",
+      "analysis": "TANAH\nTORA NEVİİM KETUVİM\n(TEVRAT) (PEYGAMBERLER) (YAZILAR)\n-Dünya Peygamberler tarihi -Bazı kitaplar\nyaratılışından -Büyük peygamberler -Bayram ve\nHZ MUSA YEŞU, SAMUEL, ibadetler\nvefatına İŞAYA, YEREMYA, MEZMURLAR\nkadar olan EZEKİEL (ZEBUR) bir\ndönem -2 küçük peygamber kısmı HZ\nanlatılır ZEKERİYYA, Dâvud’a\n-Tanrının MALAKİ atfedilir uzun\nhükümleri zaman dilinde\nyazılan dua,\nhamd, öğüt,\nağıt\n-meseller, rut,\nester, Daniel,\nHz. Eyüp, Ezra,\nvaiz"
+    },
+    {
+      "id": "dt-017",
+      "number": 17,
+      "topic": "Yahudilik",
+      "year": "2019 MBSTS",
+      "stem": "Yahudi kutsal kitab1 sadece Hz. Musa’ya geldigi kabul\nedilen vahiylerden olusmamakta; bunun yaninda Yahudi\ntarihi, ilahi vahyin yorumlari ve Yahudilere gelen diger\npek cok peygamberin hi i bolumler de ihtiva\netmektedir. Bunlard id'Peygamber'e geldigi\nkabul edilen Soe Mae Bu bélamde\nyasam, Tanri ve Tanriya nasil dua edilecegi gibi\nkonulari iceren ilahiler yer almaktadir.\nBu boliime verilen isim aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Gemara",
+        "B": "Migsna",
+        "C": "Tesnye",
+        "D": "Mezmurlar",
+        "E": "Tekvin"
+      },
+      "correct": "D",
+      "analysis": "Tevrat’ın mezmurlar (zebur) bölümü bir ilahi ve dua\nkitabıdır. bu ilahiler birkaç sınıfa ayrılabilir: övgü ve\ntapınma ilahileri, ağıtlar; yardım, korunma ve kurtuluş\niçin edilen dualar; bağışlanmak için yalvarışlar;\ntanrı'nın kutsamalarına karşı şükran ilahileri; düşmanın\ncezalandırılması için dilekler."
+    },
+    {
+      "id": "dt-018",
+      "number": 18,
+      "topic": "Yahudilik",
+      "year": "2018 KPSS",
+      "stem": "Yurt disinda okuyan Ali, sinif arkadaslariyla grup\nhalinde 6gle yemedgine gider. Ali'nin 6nerisi Uzerine bir\nTurk restoranini tercih ederler. Garson menUyU\ngetirdiçinde herkes sipan*ing 4 Yeh Yahudi\ninancina mensup sian Ale ah i her seyi\nyiyemeyece@ini ifade\nBuna gore Alex’in aşağıdakilerden hangisini siparis\nvermesi beklenmez?",
+      "options": {
+        "A": "‘Xunu fasulye - Piiay",
+        "B": "Et doner - Yogurt",
+        "C": "Balik - Helva",
+        "D": "Sebze kizartmasi - Domates sosu",
+        "E": "Imembayildi - Bulgur pilav"
+      },
+      "correct": "B",
+      "analysis": "-Hayvan ve hayvansal ürünler ile ilgilidir\n-KEŞRUT kurallarıdır helal=koşer\n-Et ve süt aynı anda tüketilmez ve aynı yerde\nsaklanmaz\n-Böcek, sürüngenler haram\n-Pullu ve yüzgeçli hariç deniz canlıları haram"
+    },
+    {
+      "id": "dt-019",
+      "number": 19,
+      "topic": "Yahudilik",
+      "year": "2013 KPSS",
+      "stem": "« israilogullarinin Misir esaretinden kurtulusiari\nanisina kutlanir,\n* Mayasiz Ekmek Bayram: olarak da adlandinttr.\nOzellikieri verilen Yahudi bayrami aşağıdakilerden\nhangisidir?",
+      "options": {
+        "A": "Fisth",
+        "B": "Savuot",
+        "C": "Hanuka",
+        "D": "Yom Kippur",
+        "E": "Sukkot"
+      },
+      "correct": "A",
+      "analysis": "KUTSAL BİLGİ\nGÜN\nROŞ- -Yılbaşı TIŞRİ (eylül-ekim) ayında\nHAŞANA 2 gün\nYOM -Roş-haşana ile başlar 10 gün sürer\nKİPPUR -En kutsal gündür\n-kefaret günü\n-25 saat oruç, deri ayakkabı\ngiyilmez, yıkanılmaz\n-Günah keçisi ritüeli: günahlar\nkeçiye yüklenir (günümüzde tavuk\nile yapılır)\nSUKOT -Çardaklar bayramı\n-Mısırdan çıkış 40 yıl çölde kalma\nanısına\nSİMHA -Tora sevinci\nTORA -Tora hatim bayramı\nHANUKA -Dini ve milli gündür\n-MÖ 2. Yy da düşmanlara karşı\nmücadelede MENORA (şamdan)\nbir günlük yağla 8 gün yanması\nanısına\n-9 kollu şamdan HANUKİYA\nyakılır (7 kollu şamdan MENORA)\nPURİM -Kurtuluş bayramı\n-Vezir Haman planlarını ESTER\n’in boşa çıkarması anısına\n-ADAR (şubat-mart) ayı 14. gün\n-ESTER kitabı okunur\nPESAH -Mısırdan çıkış anısına kutlanır ve\n(FISIH) hac bayramıdır\n-mayasız ekmek (MATSA) yenir\n-15 nisanda başlar 1 hafta sürer\nŞAVUOT -Haftalar bayramı\n-Tevrat’ın Sina dağında inişi\n-Fısıh bayramı ardından 7 hafta\nsonra 50. Gün kutlanır"
+    },
+    {
+      "id": "dt-020",
+      "number": 20,
+      "topic": "Yahudilik",
+      "year": "2017 KPSS",
+      "stem": "fahudi kutsal ginleri arasinda;\n« Misir'dan giktiktan sonra kirk yil gdide dolasilmas\nanisina kutlanan,\n© sekiz giin suren ve eglence yoni agi basan,\n« evierin bahcesine kurulan gadidarda milli oyunlar\noynanan\nbayram aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Ros-Hasana",
+        "B": "Yom Kippur",
+        "C": "Sukkot",
+        "D": "Simha Tora",
+        "E": "Hanuka"
+      },
+      "correct": "C",
+      "analysis": "KUTSAL BİLGİ\nGÜN\nROŞ- -Yılbaşı TIŞRİ (eylül-ekim) ayında\nHAŞANA 2 gün\nYOM -Roş-haşana ile başlar 10 gün sürer\nKİPPUR -En kutsal gündür\n-kefaret günü\n-25 saat oruç, deri ayakkabı\ngiyilmez, yıkanılmaz\n-Günah keçisi ritüeli: günahlar\nkeçiye yüklenir (günümüzde tavuk\nile yapılır)\nSUKOT -Çardaklar bayramı\n-Mısırdan çıkış 40 yıl çölde kalma\nanısına\nSİMHA -Tora sevinci\nTORA -Tora hatim bayramı\nHANUKA -Dini ve milli gündür\n-MÖ 2. Yy da düşmanlara karşı\nmücadelede MENORA (şamdan)\nbir günlük yağla 8 gün yanması\nanısına\n-9 kollu şamdan HANUKİYA\nyakılır (7 kollu şamdan MENORA)\nPURİM -Kurtuluş bayramı\n-Vezir Haman planlarını ESTER\n’in boşa çıkarması anısına\n-ADAR (şubat-mart) ayı 14. gün\n-ESTER kitabı okunur\nPESAH -Mısırdan çıkış anısına kutlanır ve\n(FISIH) hac bayramıdır\n-mayasız ekmek (MATSA) yenir\n-15 nisanda başlar 1 hafta sürer\nŞAVUOT -Haftalar bayramı\n-Tevrat’ın Sina dağında inişi\n-Fısıh bayramı ardından 7 hafta\nsonra 50. Gün kutlanır"
+    },
+    {
+      "id": "dt-021",
+      "number": 21,
+      "topic": "Yahudilik",
+      "year": "2020 DHBT-2 Ö.L-A",
+      "stem": "“Rabbin geceleyin seni Misir’dan ¢ikardi. ... hayatinin\n| bOGtGn ginlerinde Misir diyarindan ¢iktiçin gina\n| hatirlayasin diye yedi gun mayasiz ekmegi, dUskdnlOk\nekmegini yiyeceksin; SivaiMfh inde sen acele ile\n¢iktin ve yedi gGn bata iri i¢inde senin yaninda\nmaya gorilmeyecek.” ( iye, 16:1-5)\nTevrat'tan alinan bu ifadelerde aşağıdaki Yahudi\nkutsal giinlerinin hangisinden bahsedilmektedir?",
+      "options": {
+        "A": "Fisih",
+        "B": "Hanuka",
+        "C": "Yom Kippur",
+        "D": "Simha Tora",
+        "E": "Sukkot"
+      },
+      "correct": "A",
+      "analysis": "KUTSAL BİLGİ\nGÜN\nROŞ- -Yılbaşı TIŞRİ (eylül-ekim) ayında\nHAŞANA 2 gün\nYOM -Roş-haşana ile başlar 10 gün sürer\nKİPPUR -En kutsal gündür\n-kefaret günü\n-25 saat oruç, deri ayakkabı\ngiyilmez, yıkanılmaz\n-Günah keçisi ritüeli: günahlar\nkeçiye yüklenir (günümüzde tavuk\nile yapılır)\nSUKOT -Çardaklar bayramı\n-Mısırdan çıkış 40 yıl çölde kalma\nanısına\nSİMHA -Tora sevinci\nTORA -Tora hatim bayramı\nHANUKA -Dini ve milli gündür\n-MÖ 2. Yy da düşmanlara karşı\nmücadelede MENORA (şamdan)\nbir günlük yağla 8 gün yanması\nanısına\n-9 kollu şamdan HANUKİYA\nyakılır (7 kollu şamdan MENORA)\nPURİM -Kurtuluş bayramı\n-Vezir Haman planlarını ESTER\n’in boşa çıkarması anısına\n-ADAR (şubat-mart) ayı 14. gün\n-ESTER kitabı okunur\nPESAH -Mısırdan çıkış anısına kutlanır ve\n(FISIH) hac bayramıdır\n-mayasız ekmek (MATSA) yenir\n-15 nisanda başlar 1 hafta sürer\nŞAVUOT -Haftalar bayramı\n-Tevrat’ın Sina dağında inişi\n-Fısıh bayramı ardından 7 hafta\nsonra 50. Gün kutlanır"
+    },
+    {
+      "id": "dt-022",
+      "number": 22,
+      "topic": "Yahudilik",
+      "year": "2022 MBSTS",
+      "stem": "Yahudilikte;\ne¢ yeni yilin birinci giniinden itibaren devam eden on\nginlik t6vbenin sonundaki kefaret giini olarak\nkabul edilen, OSYM\ne diinyeviislerin terkedilip ibadet ve tévbe ile\nmesgul olunan,\n* yaklasik yirmi bes saat oruclu gecirilen\nkutsal giin aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Rogs-Hagana",
+        "B": "Savuot",
+        "C": "Yom Kippur",
+        "D": "Fisih",
+        "E": "Hanuka"
+      },
+      "correct": "C",
+      "analysis": "KUTSAL BİLGİ\nGÜN\nROŞ- -Yılbaşı TIŞRİ (eylül-ekim) ayında\nHAŞANA 2 gün\nYOM -Roş-haşana ile başlar 10 gün sürer\nKİPPUR -En kutsal gündür\n-kefaret günü\n-25 saat oruç, deri ayakkabı\ngiyilmez, yıkanılmaz\n-Günah keçisi ritüeli: günahlar\nkeçiye yüklenir (günümüzde tavuk\nile yapılır)\nSUKOT -Çardaklar bayramı\n-Mısırdan çıkış 40 yıl çölde kalma\nanısına\nSİMHA -Tora sevinci\nTORA -Tora hatim bayramı\nHANUKA -Dini ve milli gündür\n-MÖ 2. Yy da düşmanlara karşı\nmücadelede MENORA (şamdan)\nbir günlük yağla 8 gün yanması\nanısına\n-9 kollu şamdan HANUKİYA\nyakılır (7 kollu şamdan MENORA)\nPURİM -Kurtuluş bayramı\n-Vezir Haman planlarını ESTER\n’in boşa çıkarması anısına\n-ADAR (şubat-mart) ayı 14. gün\n-ESTER kitabı okunur\nPESAH -Mısırdan çıkış anısına kutlanır ve\n(FISIH) hac bayramıdır\n-mayasız ekmek (MATSA) yenir\n-15 nisanda başlar 1 hafta sürer\nŞAVUOT -Haftalar bayramı\n-Tevrat’ın Sina dağında inişi\n-Fısıh bayramı ardından 7 hafta\nsonra 50. Gün kutlanır"
+    },
+    {
+      "id": "dt-023",
+      "number": 23,
+      "topic": "Yahudilik",
+      "year": "2022 KPSS İHL",
+      "stem": "Yahudilikteki mabet ve ibadet anlayistyla ilgili\nasa@idakilerden hangis: soylenemez?",
+      "options": {
+        "A": "Baztibadetler yalnizca Suleyman Mabedi nde yapiiabiir",
+        "B": "Sinagoglarda resim ve hey*el bulunmaz",
+        "C": "Kadinlarin sinagogda ibadete kathimt konusunda farkl goruster bulunmaktadir",
+        "D": "Ibadet ve dualann Ibranice yapilmasi gerekir",
+        "E": "tbadewn toplu yapilmasina ve cemaate katlima ozel onem verimistr"
+      },
+      "correct": "D",
+      "analysis": "-SİNAGOG cemaat, meclis, cemiyet\n-Resim heykel yasak\n-Türkiye ve balkanlarda HAVRA denir\nGÜNLÜK: Evde bireysel veya mabette cemaat il\nyapılır sabah, öğleden sonra, güneş battıktan sonra\nyapılır; erkekler başlarına TALLİT örter, kol ve\nalınlarına TEFİLİN bağlar\nHAFTALIK: ŞABAT günü iş yapılmaz sadece ibadet\nyapılır\n-ŞEMA YİSRAEL (dinle İsrail duası okunur)"
+    },
+    {
+      "id": "dt-024",
+      "number": 24,
+      "topic": "Yahudilik",
+      "year": "2023 MBSTS",
+      "stem": "Yahudilikte;\ne yilbasi olarak kabul edilen ve bir 6nceki yilin\nmuhasebesi yapilan,\ne =kainatin ve insanin xederinin yeniden belirlenisini\nifade eden,\n« ibadetler esnasinda boynuzdan yapilmis Sofar\nuflenen\nkutsal gun/bayram asagrdakilerden hangisidir?",
+      "options": {
+        "A": "Savuot",
+        "B": "Fisth",
+        "C": "Ros-Hasano",
+        "D": "Hanuka",
+        "E": "Yom Kippur"
+      },
+      "correct": "C",
+      "analysis": "KUTSAL BİLGİ\nGÜN\nROŞ- -Yılbaşı TIŞRİ (eylül-ekim) ayında 2\nHAŞANA gün\nYOM -Roş-haşana ile başlar 10 gün sürer\nKİPPUR -En kutsal gündür\n-kefaret günü\n-25 saat oruç, deri ayakkabı giyilmez,\nyıkanılmaz\n-Günah keçisi ritüeli: günahlar keçiye\nyüklenir (günümüzde tavuk ile yapılır)\nSUKOT -Çardaklar bayramı\n-Mısırdan çıkış 40 yıl çölde kalma\nanısına\nSİMHA -Tora sevinci\nTORA -Tora hatim bayramı\nHANUKA -Dini ve milli gündür\n-MÖ 2. Yy da düşmanlara karşı\nmücadelede MENORA (şamdan) bir\ngünlük yağla 8 gün yanması anısına\n-9 kollu şamdan HANUKİYA yakılır\n(7 kollu şamdan MENORA)\nPURİM -Kurtuluş bayramı\n-Vezir Haman planlarını ESTER ’in\nboşa çıkarması anısına\n-ADAR (şubat-mart) ayı 14. gün\n-ESTER kitabı okunur\nPESAH -Mısırdan çıkış anısına kutlanır ve hac\n(FISIH) bayramıdır\n-mayasız ekmek (MATSA) yenir\n-15 nisanda başlar 1 hafta sürer\nŞAVUOT -Haftalar bayramı\n-Tevrat’ın Sina dağında inişi\n-Fısıh bayramı ardından 7 hafta sonra\n50. Gün kutlanır"
+    },
+    {
+      "id": "dt-025",
+      "number": 25,
+      "topic": "Yahudilik",
+      "year": "2023 KPSS İHL",
+      "stem": "1789 Fransiz ihtilali sonras: ortaya gikan disiinceler ve\nYahudilerin icinde bulundugu sosyokiltiirel sartlar,\nYahudi diinyasin: etkilemis ve degistirmistir. Yahudiligi,\ncagdas diinyanin sartlarina uydurma ¢abasinin bir\nsonucu Olarak bazi mezhep ve gruplar ortaya cikmistir.\nBuntardan biri olan Reformistler, Yahudi kutsal\nmetinlerine dayandirian bazi geleneksel inanislarin\nsorgulanmasi ve gézden aacirilmesi gerektiçini\nsavunmustur.\nBuna gore Reformist Yahudiliçin;\n|. sinagogda ibadete yainizca erkeklerin katilmasi,\nIl. ibadet dilinin yalnizca tbranice olmast,\nIll. arz-1 mevud diisdncesi\nhususlarindan hangilerine itiraz etmesi beklenir?",
+      "options": {
+        "A": "Yalniz tl",
+        "B": "ve ll",
+        "C": "I ve IIl",
+        "D": "Ive ill",
+        "E": "Ive ill"
+      },
+      "correct": "E",
+      "analysis": "REFORMİST YAHUDİLİK\n-19. Yy. da Alman Yahudileri ortaya attı\n-Tevrat vahiy mahsulü değil hükmü yok\n-ibadet her dilde olur\n-mabette kadın erkek ayrı yerde olmaz\n-Arz-ı mevud yoktur"
+    },
+    {
+      "id": "dt-026",
+      "number": 26,
+      "topic": "Hristiyanlık",
+      "year": "2021 MBSTS",
+      "stem": "Hristiyanliçin Onemli isimleri arasinda;\n¢ Onceleri Isa ve taraftarlarinin karsisinda yer\nalmasina ragmen Isa'nin dliminden sonra\nyasadiçini söyledigi bir vizyonla Hristiyan olan,\n¢ sonraki sirecte Moses gorevini Gstlenerek\nginah, aklanma jagma kavramlan Gzerine\noturttugu Mesih merkezli bir 6greti gelistiren,\ne gdndmiz Hristiyanliçinin olugsumunda belirleyici\nbir rol oynayan\nkisi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Tomas",
+        "B": "Petrus",
+        "C": "Pavius",
+        "D": "Yuhanna",
+        "E": "Augustin"
+      },
+      "correct": "C",
+      "analysis": "Pavlus'un Hristiyanlık üzerindeki etkisi diğer bütün Hristiyan önderlerinden\ndaha fazla oldu. Pavlus, İsa'nın dinî hukukun sonu olduğunu ve Hristiyan\nKilisesi'nin İsa'nın bedeni olduğunu öğretileri, Kilise kurumu dışında kalan\ndünyayı yargılanacaklar olarak sınıflandırdı.\n → Diğerleri Havaridir"
+    },
+    {
+      "id": "dt-027",
+      "number": 27,
+      "topic": "Hristiyanlık",
+      "year": "2016 OHBT-2/0.0",
+      "stem": "Suya daldimma ve vicudun belisli kisimlarin ytsarna\nseklinde yaritan vattz uygulamasi, Hrisiyantiktaki en\nönemili sakramentlerden biridr ve dine giriçin ik\nasamas! olarak kabul edilir Butiin Hristiyan\nmezheplerinde yer alan bu sakramentten Incillerde\nsikga bahsedilir, hatla He. ls@nin Ordan Nebrinde nasil\nvaftz ecilaiçine dar bilgilere yer verilir.\nBu uygulama, aşağıdakilerden hangisiyle\nSzdeslegmistir?",
+      "options": {
+        "A": "Hz. Meryem",
+        "B": "Pavius",
+        "C": "Hz. Zexeriya",
+        "D": "Hz. Yanya",
+        "E": "Imran"
+      },
+      "correct": "D",
+      "analysis": "Hristiyanlıkta Vaftizci Yahyâ (John the Baptist, Jean-Baptist) ismiyle bilinir.\nİslâmî kaynaklardaki adıyla Yahyâ, Zekeriya’nın oğlu olup annesi Hz.\nMeryem’in teyzesidir. İsa'nın vaftizi, Vaftizci Yahya tarafından peygamber\nİsa'nın Ürdün Nehrinde vaftiz edilmesi olayıdır."
+    },
+    {
+      "id": "dt-028",
+      "number": 28,
+      "topic": "Hristiyanlık",
+      "year": "2013 KPSS",
+      "stem": "Gintimiizde farkli din mensuplannin birbirleriyle\niligkileri baglaminda stk¢a kullanilan “dinler arasi\ndiyalog’ ifadesi bir terim olarak aşağıdakilerin\nhangisinden sonra ortaya gikmistir?",
+      "options": {
+        "A": "Vatikan Konsilt",
+        "B": "Yuzy:l Savaslari",
+        "C": "Birlesmig Milletler insan Haklart Sézlesmesi",
+        "D": "Il, Vatikan Konsili",
+        "E": "Avrupa insan Hakiar: Sézlesmesi"
+      },
+      "correct": "D",
+      "analysis": "KONSİLLER\nİZNİK KONSİLİ\n✓\nBaba oğul aynı cevher aynı öz\nKatolik ve Ortodoks mezhebi doğdu\nEFES KONSİLİ\n✓\nTek kişi 2 tabiat (diofizit)\nKADIKÖY KONSİLİ(Kalkedon)\n✓\n1 kişilikli değil ama 2 tabiat\nKalkedon amentüsü İsa ilahtır\n1. İSTANBUL KONSİLİ\n✓\nBaba oğul Kutsal ruh (3 unsur) aynı cevher aynı öz\n2. İSTANBUL KONSİLİ\n✓\nRed mektupları değerlendirme\n3. İSTANBUL KONSİLİ\n✓\nİsa da tek bir irade doktrini\n1. VATİKAN KONSİLİ\n✓\nPapa yanılmaz\n2. VATİKAN KONSİLİ\n✓\nDinler arası diyalog\nTRENTE KONSİLİ\n✓\nMartin Luther Protestanlık çıktı"
+    },
+    {
+      "id": "dt-029",
+      "number": 29,
+      "topic": "Hristiyanlık",
+      "year": "",
+      "stem": "KPSs\nHristliyan dunyasinda erken dönemden itibaren\nHz. Isa‘nin tabiatiyla ilgili cegith tartigmalar yasannustir\nBir kisim Hristtyan kiliselen onun lati ve besert olmak\nuzere tk! farkl tablata sahip oldugunu savunurken bir\nkismm da tek bir tabiata sahip oldugunu den surmustur\nBu tanismalart sonlandinitk amaciyla diuzentenen bir\nkonsilde Hz Isa’nin hem “ini hem de beseri tabiata\nsahip oldugu yonunde bir karar alinnys ve monofiait\ndusuncelen savunan dogu kiliselert dislanmistir\nBu kararin alindig) konsil aşağıdakilerden\nhangisidir?",
+      "options": {
+        "A": "tstanbul",
+        "B": "Trent",
+        "C": "lzmk",
+        "D": "Vatean",
+        "E": "Kad:koy"
+      },
+      "correct": "E",
+      "analysis": "KONSİLLER\nİZNİK KONSİLİ\n✓\nBaba oğul aynı cevher aynı öz\nKatolik ve Ortodoks mezhebi doğdu\nEFES KONSİLİ\n✓\nTek kişi 2 tabiat (diofizit)\nKADIKÖY KONSİLİ(Kalkedon)\n✓\n1 kişilikli değil ama 2 tabiat\nKalkedon amentüsü İsa ilahtır\n1. İSTANBUL KONSİLİ\n✓\nBaba oğul Kutsal ruh (3 unsur) aynı cevher aynı öz\n2. İSTANBUL KONSİLİ\n✓\nRed mektupları değerlendirme\n3. İSTANBUL KONSİLİ\n✓\nİsa da tek bir irade doktrini\n1. VATİKAN KONSİLİ\n✓\nPapa yanılmaz\n2. VATİKAN KONSİLİ\n✓\nDinler arası diyalog\nTRENTE KONSİLİ\n✓\nMartin Luther Protestanlık çıktı"
+    },
+    {
+      "id": "dt-030",
+      "number": 30,
+      "topic": "Hristiyanlık",
+      "year": "",
+      "stem": "“SoS 450 HKWRT OHO!\n2022 DHBT Ö.L\nRoma'nn Bati Hristiyanlg! uzermdeks cuhani\nhakumyetin zayilatan reform hareketing yonelik Roma\nKalolk Kitsesinde de ba karsi efor hareket olaya\ngikmushe Bu dogrultuda czelhkle Pratestan gqriplarin\ndundeme gebrdin konular 1545-1563 yillan arasinda\nduzentenen bir onside efe alinmiytir Katohk mancinin\ndogrulugunun tekrae vue emg ve Katobiklenn\nProtestaniara yonelk bakry agisinn yekillendi: bu\nkonsil Roma Katolik Kilsesinin merkeztyetg-atonter\nyapisini daha da pehsiumistr\n8u parçada bahsedilen konsil aşağıdakilerden\nhangisidir?",
+      "options": {
+        "A": "lznik",
+        "B": "Vatkan",
+        "C": "Kadikoy",
+        "D": "Trent",
+        "E": "It Vatkan"
+      },
+      "correct": "D",
+      "analysis": "İZNİK KONSİLİ\n✓\nBaba oğul aynı cevher aynı öz\nKatolik ve Ortodoks mezhebi doğdu\nKADIKÖY KONSİLİ(Kalkedon)\n✓\n1 kişilikli değil ama 2 tabiat\nKalkedon amentüsü İsa ilahtır\n1. VATİKAN KONSİLİ\n✓\nPapa yanılmaz\n2. VATİKAN KONSİLİ\n✓\nDinler arası diyalog\nTRENTE KONSİLİ\n✓\nMartin Luther Protestanlık çıktı"
+    },
+    {
+      "id": "dt-031",
+      "number": 31,
+      "topic": "Hristiyanlık",
+      "year": "2018 KPSS",
+      "stem": "F Eski Ahit, Isa Mesih'i mUjdelemesinden dolay:\nHristiyanlarca kutsal kabul edilir.\nIl Bazi Incillerin “sinoptik” olarak adlandirilmasinin\nnedeni Pawus tarafindan yazilmis olmasidir.\nIll. Yeni Ahit; Matta) Mé NA ve Yuhanna\nIncilleri olmak plam dort kitaptan olusur.\nIV. Kilise tarafindan sahih ve otantik kabul edilmeyen\nmetinlere “apokrif’ adi verilir.\nHristiyanlikta kutsal kitap anlayis} ile ilgili olarak\nyukaridaki yargilardan hangileri dogrudur?",
+      "options": {
+        "A": "ivell",
+        "B": "Ivelv",
+        "C": "tive ill",
+        "D": "II ve IIl",
+        "E": "i, Ive WV"
+      },
+      "correct": "B",
+      "analysis": "İZNİK KONSİLİ\n✓\nBaba oğul aynı cevher aynı öz\nKatolik ve Ortodoks mezhebi doğdu\nKADIKÖY KONSİLİ(Kalkedon)\n✓\n1 kişilikli değil ama 2 tabiat\nKalkedon amentüsü İsa ilahtır\n1. VATİKAN KONSİLİ\n✓\nPapa yanılmaz\n2. VATİKAN KONSİLİ\n✓\nDinler arası diyalog\nTRENTE KONSİLİ\n✓\nMartin Luther Protestanlık çıktı"
+    },
+    {
+      "id": "dt-032",
+      "number": 32,
+      "topic": "Hristiyanlık",
+      "year": "2018 DHBT-2/Ö.Lisans",
+      "stem": "Hr nliçin kutsal kita ilgili olarak, <\nI ki Ahit, Tanri’nin Hy Musa ile Sina’da Pa\nlesmeyi simgele edir. we:\naS\ni. it, Kitab-1 ides'te Yeningite eae\nda uma sahiptif?” so\nIll. Yeni ARite @ kanonik olagafekabia euilen d\nincilden olusmaktadir. NO\nyargilarindan hangileri ceggftr",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "correct": "A",
+      "analysis": "İZNİK KONSİLİ\n✓\nBaba oğul aynı cevher aynı öz\nKatolik ve Ortodoks mezhebi doğdu\nKADIKÖY KONSİLİ(Kalkedon)\n✓\n1 kişilikli değil ama 2 tabiat\nKalkedon amentüsü İsa ilahtır\n1. VATİKAN KONSİLİ\n✓\nPapa yanılmaz\n2. VATİKAN KONSİLİ\n✓\nDinler arası diyalog\nTRENTE KONSİLİ\n✓\nMartin Luther Protestanlık çıktı"
+    },
+    {
+      "id": "dt-033",
+      "number": 33,
+      "topic": "Hristiyanlık",
+      "year": "2016 KPSS",
+      "stem": "f~ Ahit’i olusturan metinler arasinda;\n« Hz. Isa’yi, Hz. Musa’nin seriatini tamamlamak\n| Ozere israllogjullarina génderilmis bir peygamber\nolarak tanimlayan,\n| ¢ Hz. |sa’nin dgretilerini, Yahudi kutsal kitabi\n| Torah'in bes kitabini yansitacak şekilde beg ana\n| grupta toplayan,\n¢ Hz. |sa'nin havarilerince yazilmis ve kanonik olarak\n| kabul edilen\n| Incil aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Markus",
+        "B": "Luka",
+        "C": "Matta",
+        "D": "Barnaba",
+        "E": "Yuhanna"
+      },
+      "correct": "C",
+      "analysis": "İZNİK KONSİLİ\n✓\nBaba oğul aynı cevher aynı öz\nKatolik ve Ortodoks mezhebi doğdu\nKADIKÖY KONSİLİ(Kalkedon)\n✓\n1 kişilikli değil ama 2 tabiat\nKalkedon amentüsü İsa ilahtır\n1. VATİKAN KONSİLİ\n✓\nPapa yanılmaz\n2. VATİKAN KONSİLİ\n✓\nDinler arası diyalog\nTRENTE KONSİLİ\n✓\nMartin Luther Protestanlık çıktı"
+    },
+    {
+      "id": "dt-034",
+      "number": 34,
+      "topic": "Hristiyanlık",
+      "year": "2017 MBSTS",
+      "stem": "Hristiyan kutsal metinleri igerisinde;\ne MS. 90-110 yillart arasinda derlendigi tahmin\nedilen, ,\ne kanonik incille Retour edilen,\n© Hz. Isa’ninilah e ve mesih olusuna ézel bir\nvurguda bulunan\nincil aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Yuhanna",
+        "B": "Matta",
+        "C": "Markus",
+        "D": "Thomas",
+        "E": "Luka"
+      },
+      "correct": "A",
+      "analysis": ""
+    },
+    {
+      "id": "dt-035",
+      "number": 35,
+      "topic": "Hristiyanlık",
+      "year": "2014 KPSS",
+      "stem": "fAristiyan anlayiçina göre; Hz. Adem’in isledigi asli sug\nnedeniyle insano@lu ile Tanri arasindaki ahit bozulmus,\nHz. Isa’nin fidye olarak garmihta kaninin dékilmesiyle\nde bu ahit yeniden tesis edilmistir.\nBu parçada Hristiyanliçin hangi Sgretisinden\nbahsedilmektedir?",
+      "options": {
+        "A": "Kefaret",
+        "B": "Vaftiz",
+        "C": "Advent",
+        "D": "Konfirmasyon",
+        "E": "Teslis"
+      },
+      "correct": "A",
+      "analysis": "KEFARET: Asli günah, Adem ile Havva'nın yasak meyveden yemek\nsuretiyle işledikleri ve nesilden nesile bütün insanlığa yayılan suçtur.\nİnsanlığı bu suçtan kurtaran ise kefaret olarak çarmıhta can vermen Mesih\nİsa'dır.\nTESLİS: 3LEME BABA, OĞUL, KUTSAL RUH"
+    },
+    {
+      "id": "dt-036",
+      "number": 36,
+      "topic": "Hristiyanlık",
+      "year": "2017 KPSS",
+      "stem": "(Activanii Miladi 1. yazy:lda Roma hakimiyetinde\nulunan Kudus'te ortaya cikmistir, Yahudi bir cevrede\nortaya gikmasi, ilk inanantarin Yahudi olmasi ve Hz.\nisa‘nin “Ben isratl evinin kaybolmus koyunlarindan\nbagkasina géndenImedim.” ifadesi, Hristiyanliçin bir\nanlamda Yabudiliçin devam: olarak sekillenmesint\nberaberinde getirmigstir. Bu gergevede Yahudilikteki bazs\nibadet ve uygulamalar $ekil deqistirerek Hristyanliga\ntaginmistir. Ornegin, Yahudilikte Tanr ile yapilan ahdin\nsembolu olarak gorulen sunnet uyqulamasi, sekil ve\nmuhteva dodistirereak Hristiyanliga da gogmistir.\nBu uygulamanin Hristiyanhktaki kargiligi\naşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Vaftiz",
+        "B": "Konfirmasyon",
+        "C": "Enduljans",
+        "D": "Komunyon",
+        "E": "Ginah itirafi"
+      },
+      "correct": "A",
+      "analysis": "KEFARET: Asli günah, Adem ile Havva'nın yasak meyveden yemek\nsuretiyle işledikleri ve nesilden nesile bütün insanlığa yayılan suçtur.\nİnsanlığı bu suçtan kurtaran ise kefaret olarak çarmıhta can vermen Mesih\nİsa'dır.\nTESLİS: 3LEME BABA, OĞUL, KUTSAL RUH"
+    },
+    {
+      "id": "dt-037",
+      "number": 37,
+      "topic": "Hristiyanlık",
+      "year": "2020-KPSS-İHL",
+      "stem": "Hristiyan sakramentieri arasinda;\n¢ {sa’nin garmiha gerilmeden énce havarileriyle\nyedigi son aksam yemegi anisina icra edilen,\ne Katolik, Ortod t¥efefiarca pazar ginleri\nyapilan,\ne \"Kutsal KomUnyon” veya \"Ekmek ve Sarap Ayini\"\nolarak da bilinen\nayin aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Vatiz",
+        "B": "Konfirmasyon",
+        "C": "Gonah itiraft",
+        "D": "Rehip takdisi",
+        "E": "Evnanstiya"
+      },
+      "correct": "E",
+      "analysis": ""
+    },
+    {
+      "id": "dt-038",
+      "number": 38,
+      "topic": "Hristiyanlık",
+      "year": "2019 KPSS",
+      "stem": "Hristiyanlik'ta;\n|. Hz. Isa'nin garmiha gerilmeden énce havarileriyle\nyedigi son aksam yemegi anisina icra edilen,\nIl. Hristiyan olan kisilere Kutsal Ruh'un inayetinin\nverilmesini temsi SYM\nIll. suya dalma ve! dun belirli yerlerini yikamak\nsuretiyle yapilan\nsakramentler, aşağıdakilerden hangisinde dogru\nsiralanmistir?\na = ee",
+      "options": {
+        "A": "Konfirmasyon Vahiz Komunyon",
+        "B": "Kominyon Vahiz KKonfirmasyon",
+        "C": "Konfirmasyon Komanyon Vaftiz",
+        "D": "Vaftiz Konfirmasyon omunyon",
+        "E": "Komunyon Konfirmasyon —-Vaftiz"
+      },
+      "correct": "E",
+      "analysis": ""
+    },
+    {
+      "id": "dt-039",
+      "number": 39,
+      "topic": "Hristiyanlık",
+      "year": "2022 MBSTS",
+      "stem": "OGrenci degisim program: kapsaminda Roma’ya giden\nYahya, bir Katolik kilisesi ziyaretinde 12-13 yaslarinda\nbir cocugun, rahibin kutsal metinden söyledigi bazi\nifadeleri tekrarladiçina ve bu esnada da rahibin ellerini\nonun iizerine dogru uzatip cesitli dualar okuduguna\nsahit olur. Oradaki gore lefé\\by uygulamanin amacini\nsordugunda onlar, bunu tsal Ruhun inayetinin\ntemsili olarak aktarilmasi ve kiliseye bagliliklannin\ngiiclendirilmesi anlamina geldiçini söylerler.\nYahya’nin sahit oldugu bu uygulama, aşağıdaki\nkavramlardan hangisiyle isimlendirilir?",
+      "options": {
+        "A": "Inkamasyon",
+        "B": "Konfirmasyon",
+        "C": "Kominyon",
+        "D": "Epifani",
+        "E": "Pentakost"
+      },
+      "correct": "B",
+      "analysis": ""
+    },
+    {
+      "id": "dt-040",
+      "number": 40,
+      "topic": "Hristiyanlık",
+      "year": "2020 MBSTS",
+      "stem": "Hristiyantik ta,\n| Kiçinin temel inane esaslarina aykiri goruslerinden\ndolay! din dist ilan edilmesidir\ni Sahih ve otanuk olarak kabul edilmeyen metiniere\nvenlen isimdir\nWl Isa Mesih in dogusu anisina kutlanan gundur\ngeklinde agiklamalan verilen kavramlar sirasivia\naşağıdakilerden hangisidir?\n| i ut",
+      "options": {
+        "A": "Enduians agnosia parkalya",
+        "B": "Aforvs spoke! nyel",
+        "C": "Afaroz agvonds epifam",
+        "D": "Enduans — apabrt roel",
+        "E": "Aforoz agnosis paskalya"
+      },
+      "correct": "B",
+      "analysis": "Aforoz: Hristiyan geleneğinde belli eylemler nedeniyle bir kişinin, yetkili\ndin adamı veya konsiller tarafından cemaatten çıkarılması ve kilisedeki\nhaklarından mahrum bırakılmasıdır.\nAPOKRİF: KİLİSE TARAFINDAN ORJİNAL VE SAHİH KABUL\nEDİLMEYEN Deuterokanonik"
+    },
+    {
+      "id": "dt-041",
+      "number": 41,
+      "topic": "Hristiyanlık",
+      "year": "2019 KPSS-İHL",
+      "stem": "Hristiyanliktaki dinsel festivallerle ilgili olarak;\n|. 25 Aralik'ta Hz. Isa’nin dogmasi,\nll. Hz. lsa'nin garmtha gerilme hadisesinden Ug gn\nsonra dirilmesi OSYM\nIll. 6 Ocakta Hz. | angsizlara gornmesi\namsina kutlanan giinler aşağıdakilerin hangisinde\ndogru siralanmistir?\n! ul ul",
+      "options": {
+        "A": "Paskalya Noe! Epifani",
+        "B": "Epifani Paskalye Noel",
+        "C": "Noe Epitam Paskelya",
+        "D": "Epitani Noe! Paskelya",
+        "E": "Nos Paskalya Epifani"
+      },
+      "correct": "E",
+      "analysis": "Aforoz: Hristiyan geleneğinde belli eylemler nedeniyle bir kişinin, yetkili\ndin adamı veya konsiller tarafından cemaatten çıkarılması ve kilisedeki\nhaklarından mahrum bırakılmasıdır.\nAPOKRİF: KİLİSE TARAFINDAN ORJİNAL VE SAHİH KABUL\nEDİLMEYEN Deuterokanonik"
+    },
+    {
+      "id": "dt-042",
+      "number": 42,
+      "topic": "Hristiyanlık",
+      "year": "2015 KPSS",
+      "stem": "faiistiyan mezhepler icerisinde,\n« sakramentlerden yalnizca Vaftiz ve Evharistiya'y!\nkabul eden,\n¢ Tann ile inanan arasina kimsenin giremeyecegini\nileri siren,\n« kutsal kitabin tek ve yetkin dini otorite oldugunu\nsavunen\nmezhep aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Protestanlik",
+        "B": "Ortodoksluk",
+        "C": "Katoliklik",
+        "D": "Marunilik ;",
+        "E": "Nesturilik"
+      },
+      "correct": "A",
+      "analysis": "Maruni: Günümüzde LÜBNANDA yaşaysan Hristiyanların çoğunluğu\nMaruni’dir MONOFİZİT anlayışa sahipken 628’de MONOTELESİST (İsa\nMesih tek irade olması) inancını benimsediler Haçlılar ile iyi ilişkileri\nolmuştur ve KATOLİK olmuşlardır Antakya ve Doğunun MARUNİ\nPATRİĞİ UNVANI (PAPA ONAYI İLE)\nKATOLİK: en köklü en büyük mezhep, Roma kilisesi, ruhani lider Papa\nyanılmaz otorite, teslis inancı, papa evlenemez, İncili sadece kilise\nyorumlar, azizler şefaatçi olur\nORTADOKS: anlamı doğru inanç, Bizans kilisesi, ruhani lideri patrik,\nrahip evlenebilir, ilk 7 konsül kabul, Kutsal ruh yalnızca babadan\nNESTURİ: İsa doğuştan tanrı değil\nSonradan LOGOS ona indirildi\nMeryem tanrı annesi değil\nDİYOFİZİT görüşü\nDoğu Süryanileri de denir"
+    },
+    {
+      "id": "dt-043",
+      "number": 43,
+      "topic": "Hristiyanlık",
+      "year": "",
+      "stem": "F Protestanliçin temel Gzellikleriyle ilgili,\n|. Kutsal kitabi yorumlama yetkisi kiliseye aittir.\nIl. Papanin yanilm bul edilemez.\nIll. Ruhban sinifin in tin evienmeleri\nyasaktir.\nIV. Papaziarin gunah gcikarma yetkisi yoktur.\nifadelerinden hangileri dogrudur?",
+      "options": {
+        "A": "Il ve lV",
+        "B": "Yan tl",
+        "C": "Ivelll",
+        "D": "Ilivalv",
+        "E": "lilvetv"
+      },
+      "correct": "A",
+      "analysis": "17 Martin Luther\nÜç sola yalnızca iman-lütuf-kutsal kitap\nKurtuluş için ruhban sınıfına gerek yok\nTek kaynak kutsal kitap\nHerkes kitabı okur ve yorumlayabilir\nPapa yanılmaz değildir\nİbadet ana dil\nSakrementler sadece vaftiz ve Evharistiya\nDini lider yok\nPapazların günah çıkarma yetkisi yoktur\nKiliseler sade yapıdadır\nPROTESTAN İNANCINI BENİMSEYEN KİLİSELER\n1)EVANJELİK KİLİSE\n17. yy. da çıkan hareket\nKutsal kitap lafzi/literal olarak okunur\nMesih inancı vardır\nMisyoner faaliyetlere önem verilir\nAmerika’da en etkili dini grup\n2)BABTİSTLER\n1682’de Peder William Screven kurdu\nVaftiz önemli\nKutsallar cemaati\n3)METODİSTLER\nKurucusu John Wesley\nKutsallar kulübü\n4)PRESBİTYERLER\nKurucu J. Kalvin\nKalvinist mezhep\nİhtiyarlar meclisi\n5)ANGLİKAN KİLİSESİ\nKurucu İngiliz kralı Henry\nKurtuluş sadece imanla mümkün\nİngiltere resmi mezhep\nDini lider İngiliz kralı\nVİA MEDİA orta yol"
+    },
+    {
+      "id": "dt-044",
+      "number": 44,
+      "topic": "Hristiyanlık",
+      "year": "2018 DHBT-2 / Lisans",
+      "stem": "Hristiyanlik i¢indeki ekollerdan;\n¢ Reform hareketinden sonra, 16. yuzyilda\ningiltere'de ortaya cikan,\n» kurtulugun sadece imanla mimkén olacegini ve\nbunun da Tanri'nin merhametiyle\ngergeklesebilecegini savunan,\n* en yetkili ruhani lider olarak “kral/kralige’yi kabul\neden\nmezhep aşağıdakiferden hangisidir?",
+      "options": {
+        "A": "Ortodoksluk",
+        "B": "Angiikanizm",
+        "C": "Presvitervenizn",
+        "D": "Stryanilik on",
+        "E": "Evanjetizm oes"
+      },
+      "correct": "B",
+      "analysis": "17 Martin Luther\nÜç sola yalnızca iman-lütuf-kutsal kitap\nKurtuluş için ruhban sınıfına gerek yok\nTek kaynak kutsal kitap\nHerkes kitabı okur ve yorumlayabilir\nPapa yanılmaz değildir\nİbadet ana dil\nSakrementler sadece vaftiz ve Evharistiya\nDini lider yok\nPapazların günah çıkarma yetkisi yoktur\nKiliseler sade yapıdadır\nPROTESTAN İNANCINI BENİMSEYEN KİLİSELER\n1)EVANJELİK KİLİSE\n17. yy. da çıkan hareket\nKutsal kitap lafzi/literal olarak okunur\nMesih inancı vardır\nMisyoner faaliyetlere önem verilir\nAmerika’da en etkili dini grup\n2)BABTİSTLER\n1682’de Peder William Screven kurdu\nVaftiz önemli\nKutsallar cemaati\n3)METODİSTLER\nKurucusu John Wesley\nKutsallar kulübü\n4)PRESBİTYERLER\nKurucu J. Kalvin\nKalvinist mezhep\nİhtiyarlar meclisi\n5)ANGLİKAN KİLİSESİ\nKurucu İngiliz kralı Henry\nKurtuluş sadece imanla mümkün\nİngiltere resmi mezhep\nDini lider İngiliz kralı\nVİA MEDİA orta yol"
+    },
+    {
+      "id": "dt-045",
+      "number": 45,
+      "topic": "Hristiyanlık",
+      "year": "",
+      "stem": "os\nMartin Luther 1483-1546 yillari arasinda Almanya'da\nyasamis Katolik bir papazdir. Katolik bir egitim almasina\nragmen 0, inayet ve kurtulus konularinda mevcut\nsöylem ve uygulamala is, Kilisenin tavir ve\nisleyisiyle ilgili de pek Bh sani bulunmustur.\nAşağıdakilerden hangisi bu elestiriler arasinda yer\nalmaz?",
+      "options": {
+        "A": "Papanin dinyevi menfaatler için dint soylemler kullanmasi",
+        "B": "Kutsal kitabin yorum yetkisinin sadece papada olmasi",
+        "C": "Incillerin ve ibadet dilinin sadece Latince olmas:",
+        "D": "Esk Ahit olarak isimlendirilen Yahudi kutsal metinlerinin ikinci plana itilmesi",
+        "E": "Papanin gUnahiari bagisiama ve istediçini dinden gikarma gibi yetkilere sahip olmasi"
+      },
+      "correct": "D",
+      "analysis": "17 Martin Luther\nÜç sola yalnızca iman-lütuf-kutsal kitap\nKurtuluş için ruhban sınıfına gerek yok\nTek kaynak kutsal kitap\nHerkes kitabı okur ve yorumlayabilir\nPapa yanılmaz değildir\nİbadet ana dil\nSakrementler sadece vaftiz ve Evharistiya\nDini lider yok\nPapazların günah çıkarma yetkisi yoktur\nKiliseler sade yapıdadır\nPROTESTAN İNANCINI BENİMSEYEN KİLİSELER\n1)EVANJELİK KİLİSE\n17. yy. da çıkan hareket\nKutsal kitap lafzi/literal olarak okunur\nMesih inancı vardır\nMisyoner faaliyetlere önem verilir\nAmerika’da en etkili dini grup\n2)BABTİSTLER\n1682’de Peder William Screven kurdu\nVaftiz önemli\nKutsallar cemaati\n3)METODİSTLER\nKurucusu John Wesley\nKutsallar kulübü\n4)PRESBİTYERLER\nKurucu J. Kalvin\nKalvinist mezhep\nİhtiyarlar meclisi\n5)ANGLİKAN KİLİSESİ\nKurucu İngiliz kralı Henry\nKurtuluş sadece imanla mümkün\nİngiltere resmi mezhep\nDini lider İngiliz kralı\nVİA MEDİA orta yol"
+    },
+    {
+      "id": "dt-046",
+      "number": 46,
+      "topic": "Hristiyanlık",
+      "year": "2016 DHBT-2/LisansSSSOS=~S~S",
+      "stem": "Protestanliçin kurucusu kabul edilen Martin Luther,\niman ve tévbenin kisi ile Tanna arasinda\ngerceklesecegine inanmustr. Bu yuzden papaliçin ve\nkilisenin gunablan bagiglama yetkisinin bulanmadiçint\nsavunmus, kurtulugun tek kaynag! olarak Kutsal Kitap’a\nvurgu yapmisur. Ibadetlerin her Gikenin kendi dilinde\nyapilabilecegini ileri suren Luther, bundan hareketle\nIncil'i ilk defa Almancaya cevirmistir. Luther'in baglattigi\nbu reform hareketi, ilereyen siirecte farkh Ulkelerde\nyanki bulmus ve halen Protestanlik allinda\nsiniflandirilan gok sayida dini aktmin ortaya cikmasina\nyol agmrstir.\nAgsagQidakilerin hangisi bu akimlar arasinda\nyer almaz?",
+      "options": {
+        "A": "Evanjelistler",
+        "B": "Anglikanlar",
+        "C": "Cizvitler",
+        "D": "Presbiteryenler",
+        "E": "Baptistler"
+      },
+      "correct": "C",
+      "analysis": "17 Martin Luther\nÜç sola yalnızca iman-lütuf-kutsal kitap\nKurtuluş için ruhban sınıfına gerek yok\nTek kaynak kutsal kitap\nHerkes kitabı okur ve yorumlayabilir\nPapa yanılmaz değildir\nİbadet ana dil\nSakrementler sadece vaftiz ve Evharistiya\nDini lider yok\nPapazların günah çıkarma yetkisi yoktur\nKiliseler sade yapıdadır\nPROTESTAN İNANCINI BENİMSEYEN KİLİSELER\n1)EVANJELİK KİLİSE\n17. yy. da çıkan hareket\nKutsal kitap lafzi/literal olarak okunur\nMesih inancı vardır\nMisyoner faaliyetlere önem verilir\nAmerika’da en etkili dini grup\n2)BABTİSTLER\n1682’de Peder William Screven kurdu\nVaftiz önemli\nKutsallar cemaati\n3)METODİSTLER\nKurucusu John Wesley\nKutsallar kulübü\n4)PRESBİTYERLER\nKurucu J. Kalvin\nKalvinist mezhep\nİhtiyarlar meclisi\n5)ANGLİKAN KİLİSESİ\nKurucu İngiliz kralı Henry\nKurtuluş sadece imanla mümkün\nİngiltere resmi mezhep\nDini lider İngiliz kralı\nVİA MEDİA orta yol"
+    },
+    {
+      "id": "dt-047",
+      "number": 47,
+      "topic": "Hristiyanlık",
+      "year": "2018 DHBT-2/ 0.0",
+      "stem": "Evanjelizm, Kita Avrupa’sinda Protestanlik içinde ortaya\ngikan ve buradan Amerika'ya yayilan dini bir harekettir.\nBu hareketin teme! motivasyonu, kiliselerin yeniden\ncanlanmasini saglamak ve kisilerin dini bilgilere\nulasmasini kolaylastimaktr.\nAşağıdakilerden hangisi bu parçada bahsedilen\nhareketin temel dzellikleri arasinda yer almaz?",
+      "options": {
+        "A": "Kutsal kitabin otoritesine vurgu yapmasi",
+        "B": "Dinsel 6zgOrl0g0 gelistimeye gabalamasi",
+        "C": "Bireysel dindarliga nem vermesi",
+        "D": "Ibadet dilinin Latince olmasi gerektiçini savunmas",
+        "E": "Incil'in mesajini genis kitlelere duyurmay: hedeflemesi"
+      },
+      "correct": "D",
+      "analysis": ")EVANJELİK KİLİSE\n17. yy. da çıkan hareket\nKutsal kitap lafzi/literal olarak okunur\nMesih inancı vardır\nMisyoner faaliyetlere önem verilir\nAmerika’da en etkili dini grup"
+    },
+    {
+      "id": "dt-048",
+      "number": 48,
+      "topic": "Hristiyanlık",
+      "year": "2018 MBSTS",
+      "stem": "Hristiyan kiliseleri arasinda;\n* 451 yilinda toplanan Kadikéy Konsili‘nde monofizit\nolduklari gerek ilen,\ne kendilerini ilk ee ki Ortodoks\ntopluluk olarak ;\ne iclerinden Yakubi ve Nesturi gibi cemaatler cikaran\nkilise aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Keldani",
+        "B": "Ermeni",
+        "C": "Süryani",
+        "D": "Kıpti",
+        "E": "Baptist"
+      },
+      "correct": "C",
+      "analysis": "SÜRYANİ (YAKUBİ) KİLİSESİ\nMerkez ANTAKYA\nKilise kuruluşunu PETRUS’a dayandırırlar\nYAKUP BARADAY nispetle YAKUBİ\nİsa sadece ilahi tabiat MONOFİZİT\n451 de AFOROZ edildiler\nEn yüksek dini otorite ANTAKYA PATRİĞİ\nMardin’de DEYRUZZAFERAN MANASTIRI"
+    },
+    {
+      "id": "dt-049",
+      "number": 49,
+      "topic": "Hristiyanlık",
+      "year": "2022 DHBT 2 LİSANS",
+      "stem": "MS 451 yilinda Kadikoy'de gerceklestirilen konsilde Isa\nMesih'in hem beseri hem de ilahi olmak Uzere iki tabiata\nsahip oldugu karan alinmistir. Bundan dolay! Isa\nMesih'in tek tabiata sahi| 1 nu savunan kiliseler\n“monofizitier” olarak aaa ive diger Hristiyan\ngruplardan ayrilarak bai iz Kliseler olusturmuslardir.\nAşağıdaki kiliselerden hangisi bunlardan biri\ndeğildir?",
+      "options": {
+        "A": "Habes",
+        "B": "Ermeni",
+        "C": "Yakubi",
+        "D": "Kıptii",
+        "E": "Nesturi"
+      },
+      "correct": "E",
+      "analysis": ")İLK A) → İsa doğuştan tanrı değil → Sonradan LOGOS ona\nNASTU indirildi\nRİ → Meryem tanrı annesi değil → DİYOFİZİT görüşü\n(KELD\n → Doğu Süryanileri de denir\nDÖNEM ANİ)\n1)SÜRYANİ (YAKUBİ) KİLİSESİ\n → Merkez ANTAKYA → Kilise kuruluşunu PETRUS’a\ndayandırırlar\nRELESİLİK → YAKUP BARADAY nispetle YAKUBİ → İsa sadece ilahi tabiat\nDOĞU MONOFİZİT\n → En yüksek dini otorite ANTAKYA PATRİĞİ\n → Mardin’de DEYRUZZAFERAN MANASTIRI\n → İbadetlerde secde ve rükuya benzer uygulamaları vardır\nKLİSELERİ → Kadıköy konsülü itirazdan dolayı 451 de AFOROZ edildiler\n2)ERMENİ/GREGORYAN KİLİSESİ\nTİZİFONOM → Aziz GREGOR önderliğinde 301’de dine giriş\n → Aziz Gregor’a LUSAVORİÇ-aydınlatıcı derler\n → Kilise başkanı KATEGİKOS/KATOLİKOS → Merkez\nEÇMİYAZİN\n3)KIPTİ KİLİSESİ\n → Kökenini MARKOS’A dayandırırlar → 7 sakrementi kabul eder\n → İlk patrik aziz Markos → Patrik kendisini Afrika Hristiyan lideri\n)B sayar\n → İskenderiye ve Aziz Markos kilisesi patriği → Merkez KAHİRE\n4)HABEŞ KİLİSESİ\n → 1959 yılında Kıpti kilisesinden ayrıldı → Yahudi etkisi var\n → Pazar ve Şabat günü ibadet\n1)İLK\nDÖNEM\nDOĞU\nKLİSELERİ A)\nNASTU\nRİ\n(KELD\nANİ) → İsa doğuştan tanrı değil → Sonradan LOGOS ona\nindirildi\n → Meryem tanrı annesi değil → DİYOFİZİT görüşü\n → Doğu Süryanileri de denir\nRELESİLİK\nTİZİFONOM\n)B 1)SÜRYANİ (YAKUBİ) KİLİSESİ\n → Merkez ANTAKYA → Kilise kuruluşunu PETRUS’a\ndayandırırlar\n → YAKUP BARADAY nispetle YAKUBİ → İsa sadece ilahi tabiat\nMONOFİZİT\n → En yüksek dini otorite ANTAKYA PATRİĞİ\n → Mardin’de DEYRUZZAFERAN MANASTIRI\n → İbadetlerde secde ve rükuya benzer uygulamaları vardır\n → Kadıköy konsülü itirazdan dolayı 451 de AFOROZ edildiler\n2)ERMENİ/GREGORYAN KİLİSESİ\n → Aziz GREGOR önderliğinde 301’de dine giriş\n → Aziz Gregor’a LUSAVORİÇ-aydınlatıcı derler\n → Kilise başkanı KATEGİKOS/KATOLİKOS → Merkez\nEÇMİYAZİN\n3)KIPTİ KİLİSESİ\n → Kökenini MARKOS’A dayandırırlar → 7 sakrementi kabul eder\n → İlk patrik aziz Markos → Patrik kendisini Afrika Hristiyan lideri\nsayar\n → İskenderiye ve Aziz Markos kilisesi patriği → Merkez KAHİRE\n4)HABEŞ KİLİSESİ\n → 1959 yılında Kıpti kilisesinden ayrıldı → Yahudi etkisi var\n → Pazar ve Şabat günü ibadet"
+    },
+    {
+      "id": "dt-050",
+      "number": 50,
+      "topic": "Hristiyanlık",
+      "year": "2021 KPSS",
+      "stem": "Hristiyanhk içinde;\n¢ gelenekten ziyade kutsal kitabt merkeze alan,\nkiliselerinde resim ve heykele karsi cikan,\n| © papanin aloritesini reddéden,\n« sakramentlerden sadece vaftiz ve kominyonu\nkulsal kabul eden\nmezhep aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Ortodoks",
+        "B": "Protestan",
+        "C": "Katolik",
+        "D": "Gregoryan",
+        "E": "Kipu"
+      },
+      "correct": "B",
+      "analysis": "KATOLİK: en köklü en büyük mezhep, Roma kilisesi, ruhani lider Papa yanılmaz\notorite, teslis inancı, papa evlenemez, İncili sadece kilise yorumlar, azizler şefaatçi\nolur\nORTADOKS: anlamı doğru inanç, Bizans kilisesi, ruhani lideri patrik,\nrahip evlenebilir, ilk 7 konsül kabul, Kutsal ruh yalnızca babadan\nERMENİ/GREGORYAN KİLİSESİ: Aziz GREGOR önderliğinde\n301’de dine giriş, Aziz Gregor’a LUSAVORİÇ-aydınlatıcı derler\nKilise başkanı KATEGİKOS/KATOLİKOS, Merkez EÇMİYAZİN\nKIPTİ KİLİSESİ: Kökenini MARKOS’A dayandırırlar\n7 sakrementi kabul eder, İlk patrik aziz Markos, Patrik kendisini Afrika Hristiyan\nlideri sayar, İskenderiye ve Aziz Markos kilisesi patriği, Merkez KAHİRE\nPROTESTAN: 1517 Martin Luther, Üç sola yalnızca iman-lütuf-kutsal\nkitap, Kurtuluş için ruhban sınıfına gerek yok, Tek kaynak kutsal kitap,\nHerkes kitabı okur ve yorumlayabilir\nPapa yanılmaz değildir, İbadet ana dil\nSakrementler sadece vaftiz ve Evharistiya\nDini lider yok, Papazların günah çıkarma yetkisi yoktur\nKiliseler sade yapıdadır"
+    },
+    {
+      "id": "dt-051",
+      "number": 51,
+      "topic": "Hristiyanlık",
+      "year": "",
+      "stem": "5999 KPss DİKAB\nlsa dogdugunda Tann değildir. Sonradan Logos/Kelam\nona inmistir. Boylece insani tabiatinin yaninda ilahi bir\ntabiat da kazanmistir. Isa Mesih dogdugunda insan\noldugu için annesi Meryem, Teotokos (Tanri annesi)\nolarak kabul edilemez. Shoshienn, beser tarafindan\ndogurulamaz.\nBu gériigsi savunduklart için 431 yilinda gerceklesen\nEfes Konsili'nde aforoz edilen kilise aşağıdakilerden\nhangisidir?",
+      "options": {
+        "A": "Nesturi",
+        "B": "Kipti",
+        "C": "Habes",
+        "D": "Suryani",
+        "E": "Ermeni"
+      },
+      "correct": "A",
+      "analysis": "KATOLİK: en köklü en büyük mezhep, Roma kilisesi, ruhani lider Papa yanılmaz\notorite, teslis inancı, papa evlenemez, İncili sadece kilise yorumlar, azizler şefaatçi\nolur\nORTADOKS: anlamı doğru inanç, Bizans kilisesi, ruhani lideri patrik,\nrahip evlenebilir, ilk 7 konsül kabul, Kutsal ruh yalnızca babadan\nERMENİ/GREGORYAN KİLİSESİ: Aziz GREGOR önderliğinde\n301’de dine giriş, Aziz Gregor’a LUSAVORİÇ-aydınlatıcı derler\nKilise başkanı KATEGİKOS/KATOLİKOS, Merkez EÇMİYAZİN\nKIPTİ KİLİSESİ: Kökenini MARKOS’A dayandırırlar\n7 sakrementi kabul eder, İlk patrik aziz Markos, Patrik kendisini Afrika Hristiyan\nlideri sayar, İskenderiye ve Aziz Markos kilisesi patriği, Merkez KAHİRE\nPROTESTAN: 1517 Martin Luther, Üç sola yalnızca iman-lütuf-kutsal\nkitap, Kurtuluş için ruhban sınıfına gerek yok, Tek kaynak kutsal kitap,\nHerkes kitabı okur ve yorumlayabilir\nPapa yanılmaz değildir, İbadet ana dil\nSakrementler sadece vaftiz ve Evharistiya\nDini lider yok, Papazların günah çıkarma yetkisi yoktur\nKiliseler sade yapıdadır"
+    },
+    {
+      "id": "dt-052",
+      "number": 52,
+      "topic": "Hristiyanlık",
+      "year": "2023 KPSS DKAB",
+      "stem": "1. Isa Mesih‘in insani ve ilahi olmak Uzere iki tabiata\n(diofizit) sahip olduguna inanirlar.\nll. Ibadetlerinde secde ve rukiiya benzer uygulamalar\nvardir.\nIll. Kadik6éy Konsilinde attnan kararlara itiraz etmis ve\nbagimsiz bir kilise olarak varliklarini\nsurddrmisterdir.\nVerilen bilgilerden hangileri Sdryanilik ite ilgili\ndogrudur?",
+      "options": {
+        "A": "Yalniz",
+        "B": "Yalnz ll",
+        "C": "I ve II",
+        "D": "ll ve Ill",
+        "E": "Itve Il"
+      },
+      "correct": "D",
+      "analysis": "SÜRYANİ (YAKUBİ) KİLİSESİ\n → Merkez ANTAKYA\n → Kilise kuruluşunu PETRUS’a dayandırırlar\n → YAKUP BARADAY nispetle YAKUBİ\n → İsa sadece ilahi tabiat MONOFİZİT\n → İbadetlerde secde ve rükuya benzer uygulamaları vardır\n → Kadıköy konsülü itirazdan dolayı 451 de AFOROZ edildiler\n → En yüksek dini otorite ANTAKYA PATRİĞİ\n → Mardin’de DEYRUZZAFERAN MANASTIRI"
+    },
+    {
+      "id": "dt-053",
+      "number": 53,
+      "topic": "Hristiyanlık",
+      "year": "",
+      "stem": "Aşağıdakilerden hangisi Hristiyanliçin kutsal\nYeni Ahit’in béliimlerinden biri değildir?",
+      "options": {
+        "A": "Matta, Markos, Luka ve Yuhanna incilleri",
+        "B": "Ik yedi konsulun karariari",
+        "C": "Pavlus’a ait olan mektuplar",
+        "D": "isa sonrasinda havarilerin yagadiklan olaylar aniatan Resullerin Islen",
+        "E": "Vahiy Kitab:"
+      },
+      "correct": "B",
+      "analysis": "-2024 MBSTS\nYENİ AHİT BÖLÜMLER: Matta, Markos, Luka ve Yunanna İncilleri Yeni\nAhit'in ilk dört bölümünü oluşturur. İncillerin ardından Elçilerin İşleri,\nmektuplar ve Vahiy bölümleri gelir."
+    },
+    {
+      "id": "dt-054",
+      "number": 54,
+      "topic": "İran Havzası Dinleri",
+      "year": "2018 DHBT-2 / 6. Lisans",
+      "stem": "islamiyetten 6nce var olan dinter arasinda:\n¢ jran‘in eski nang ve geleneklerinden etkilenerek\nortaya ¢ikan,\n* Sasani imparatorlugu tarafindan resmi din olarak\nbenimsenen.\n* monoteist bir yapiya sahipken sonra dialist bir\nozellik kazanan.\n« fran'in yan sira Bahreyn, Yemen ve Umman gibi\nbolgelere de yayilan\ninang sistemi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Taoizm",
+        "B": "Caynizm",
+        "C": "Mecusilik",
+        "D": "Sabuhk",
+        "E": "Putperestlk -*-"
+      },
+      "correct": "C",
+      "analysis": "İRAN HAVZASI DİNLERİ\nORTAK ÖZELLİK DUALİST TANRI ANLAYIŞI\nDİN KURUCU KUTSAL ANAHTAR KAVRAM\nKİTAP\nMECUSİ ZERDÜŞT AVESTA -BAŞLANGIÇDA\nMAZDEİZM MONOTEİST SONRA\nDÜALİST\n-İRAN ESKİ İNAN\nGELENEKLERDEN\nETKİLENME\n-İRAN, BAHREYN, YEMEN,\nUMMAN\n-ZERDÜŞT MAZDEİZM\n-KURAN’DA İSMEN GEÇER\n-SASANİ İMP. RESMİ DİN\n-AHURA MAZDA (iyilik\ntanrısı)-ANGRA MAİNYU\n(kötülük tanrısı)\n-ŞAOŞYANT=kurtarıcı\n-DAHME=sessizlik kuleleri\nölüler için\n-ATEŞ=kutsal\n-FARAVAHAR=SEMBOL\n-3 İLKE=İYİ düşünce, söz,\ndavranış\nMANİHEİZM MANİ ARZHANG -GELİŞMİŞ MİSYONERLİK\nTEŞKİLATI\n-İRANDAN ÇİNE KADAR\nYAYILMIŞ (XIII YY)\n-IŞIK-KARANLIK VEYA\nİYİ-KÖTÜ DÜELİZM TANRI\nANLAYIŞI\n-GÜNÜMÜZDE İNANANI\nYOK\n-MANİHEİZM, ZERDÜŞT,\nBUDİZM, HRİSTİYAN=\nSENKRETİK\n-5 EMİR 3 MÜHÜR\n-IŞIK TANRISI\nSABİİLİK HZ. ÂDEM (HAZİNE) GİNZA -VAFTİZ KAVRAMI\nMANDEİZM ÖNEMLİ\nYAHYA -VAZTİFCİ\nKİTABI HRİSTİYANLARI\n(Hristiyanlar tanımlar)\n-KURANDA 3 AYETTE\nGEÇER (Bakara.62-\nMaide.569-Hac.17)\n-MALKA D NUHURA (ışık\nkralı)-MALKA D HŞUKA\n(karanlık k.)\n-HZ YAHYA ÜRDÜN\nVAFTİZ\n-IŞIK ALEMİ yüce hayat-\nKRANLIK ALEMİ ur veya\nbüyük canavar\n-MANDAYE VE NASURİYE\nCEMAATLERİ"
+    },
+    {
+      "id": "dt-055",
+      "number": 55,
+      "topic": "İran Havzası Dinleri",
+      "year": "2014 KPSS-E",
+      "stem": "f « fran‘dan Cin’e kadar Ipekyolu Gzerinde tum Asya\nkitasinda yayitmig, XIII. ylzyildan sonra bdlgede\netkisini kaybetmistir.\n« Tann anlayisinin temelinde isik-karanlik diializmi\nbulunmaktadir.\n« Zerdustilik, Budizm ve Hristiyanlikla ilgili inanglari\nsenkretik bir tarzda birlestirmistir.\nOzeltikleri verilen bu din agaQidakilerden hangisidir?",
+      "options": {
+        "A": "Caynizm",
+        "B": "Brahmanizm",
+        "C": "Hinduizm",
+        "D": "Sihizm",
+        "E": "Maniheizm ;"
+      },
+      "correct": "E",
+      "analysis": "İRAN HAVZASI DİNLERİ\nORTAK ÖZELLİK DUALİST TANRI ANLAYIŞI\nDİN KURUCU KUTSAL ANAHTAR KAVRAM\nKİTAP\nMECUSİ ZERDÜŞT AVESTA -BAŞLANGIÇDA\nMAZDEİZM MONOTEİST SONRA\nDÜALİST\n-İRAN ESKİ İNAN\nGELENEKLERDEN\nETKİLENME\n-İRAN, BAHREYN, YEMEN,\nUMMAN\n-ZERDÜŞT MAZDEİZM\n-KURAN’DA İSMEN GEÇER\n-SASANİ İMP. RESMİ DİN\n-AHURA MAZDA (iyilik\ntanrısı)-ANGRA MAİNYU\n(kötülük tanrısı)\n-ŞAOŞYANT=kurtarıcı\n-DAHME=sessizlik kuleleri\nölüler için\n-ATEŞ=kutsal\n-FARAVAHAR=SEMBOL\n-3 İLKE=İYİ düşünce, söz,\ndavranış\nMANİHEİZM MANİ ARZHANG -GELİŞMİŞ MİSYONERLİK\nTEŞKİLATI\n-İRANDAN ÇİNE KADAR\nYAYILMIŞ (XIII YY)\n-IŞIK-KARANLIK VEYA\nİYİ-KÖTÜ DÜELİZM TANRI\nANLAYIŞI\n-GÜNÜMÜZDE İNANANI\nYOK\n-MANİHEİZM, ZERDÜŞT,\nBUDİZM, HRİSTİYAN=\nSENKRETİK\n-5 EMİR 3 MÜHÜR\n-IŞIK TANRISI\nSABİİLİK HZ. ÂDEM (HAZİNE) GİNZA -VAFTİZ KAVRAMI\nMANDEİZM ÖNEMLİ\nYAHYA -VAZTİFCİ\nKİTABI HRİSTİYANLARI\n(Hristiyanlar tanımlar)\n-KURANDA 3 AYETTE\nGEÇER (Bakara.62-\nMaide.569-Hac.17)\n-MALKA D NUHURA (ışık\nkralı)-MALKA D HŞUKA\n(karanlık k.)\n-HZ YAHYA ÜRDÜN\nVAFTİZ\n-IŞIK ALEMİ yüce hayat-\nKRANLIK ALEMİ ur veya\nbüyük canavar\n-MANDAYE VE NASURİYE\nCEMAATLERİ"
+    },
+    {
+      "id": "dt-056",
+      "number": 56,
+      "topic": "İran Havzası Dinleri",
+      "year": "",
+      "stem": "islamiyetten once var olan inang gruplari arasinda;\n¢ MS U¢iincu yizyilda senkretik bir yaplya sahip\nolarak Guney Iran ve Mezopotamya'da ortaya\ngikan.\n¢ “iyi ve Kotu\" veya “igik ve karanlik” seklinde dualist\nbir tanri anlayisina’sahip olan,\n+ Turkistan, Kuzey Hindistan, Bati Cin ve Tibet'e\nkadar yayilan,\n¢ islam'n aralarinda yayilmas! ve miintesiplerinin\nbuylk oranda Musluman olmasiyla ganumuzde\ninanan kaimayan\ninang sistemi aşağıdakilerden hangisidir? \\",
+      "options": {
+        "A": "Hinduizm",
+        "B": "Maniheizm",
+        "C": "Sabiilik | ae",
+        "D": "Mecusilik",
+        "E": "Budizm ="
+      },
+      "correct": "B",
+      "analysis": "İRAN HAVZASI DİNLERİ\nORTAK ÖZELLİK DUALİST TANRI ANLAYIŞI\nDİN KURUCU KUTSAL ANAHTAR KAVRAM\nKİTAP\nMECUSİ ZERDÜŞT AVESTA -BAŞLANGIÇDA\nMAZDEİZM MONOTEİST SONRA\nDÜALİST\n-İRAN ESKİ İNAN\nGELENEKLERDEN\nETKİLENME\n-İRAN, BAHREYN, YEMEN,\nUMMAN\n-ZERDÜŞT MAZDEİZM\n-KURAN’DA İSMEN GEÇER\n-SASANİ İMP. RESMİ DİN\n-AHURA MAZDA (iyilik\ntanrısı)-ANGRA MAİNYU\n(kötülük tanrısı)\n-ŞAOŞYANT=kurtarıcı\n-DAHME=sessizlik kuleleri\nölüler için\n-ATEŞ=kutsal\n-FARAVAHAR=SEMBOL\n-3 İLKE=İYİ düşünce, söz,\ndavranış\nMANİHEİZM MANİ ARZHANG -GELİŞMİŞ MİSYONERLİK\nTEŞKİLATI\n-İRANDAN ÇİNE KADAR\nYAYILMIŞ (XIII YY)\n-IŞIK-KARANLIK VEYA\nİYİ-KÖTÜ DÜELİZM TANRI\nANLAYIŞI\n-GÜNÜMÜZDE İNANANI\nYOK\n-MANİHEİZM, ZERDÜŞT,\nBUDİZM, HRİSTİYAN=\nSENKRETİK\n-5 EMİR 3 MÜHÜR\n-IŞIK TANRISI\nSABİİLİK HZ. ÂDEM (HAZİNE) GİNZA -VAFTİZ KAVRAMI\nMANDEİZM ÖNEMLİ\nYAHYA -VAZTİFCİ\nKİTABI HRİSTİYANLARI\n(Hristiyanlar tanımlar)\n-KURANDA 3 AYETTE\nGEÇER (Bakara.62-\nMaide.569-Hac.17)\n-MALKA D NUHURA (ışık\nkralı)-MALKA D HŞUKA\n(karanlık k.)\n-HZ YAHYA ÜRDÜN\nVAFTİZ\n-IŞIK ALEMİ yüce hayat-\nKRANLIK ALEMİ ur veya\nbüyük canavar\n-MANDAYE VE NASURİYE\nCEMAATLERİ"
+    },
+    {
+      "id": "dt-057",
+      "number": 57,
+      "topic": "İran Havzası Dinleri",
+      "year": "",
+      "stem": "9097 KPss DiKAB\n¢ lyi-igik ve Kotu-karanttk olmak uzere iki ezeli ikeye\ndayanan dualist bir antayiga sahiptir\n¢ = OGretilerinin sektlenmesinde fark dintere ait\nunsurlar etkili olmustur\n¢ Sasa Imparatorut. Turkistan ve Hint\nbolgelerine kadar u'.1,mus: bell bir sure Uygurtarin\nresmi dini haline de geinustir\nBazi ozellikleri verilen din aşağıdakilerden\nhangisidir?",
+      "options": {
+        "A": "Satit«",
+        "B": "Zerdusthk",
+        "C": "Hrstyachk",
+        "D": "Maniherzm",
+        "E": "Bodie y"
+      },
+      "correct": "D",
+      "analysis": ""
+    },
+    {
+      "id": "dt-058",
+      "number": 58,
+      "topic": "İran Havzası Dinleri",
+      "year": "2017 KPSS-D",
+      "stem": "Kur’an-1 Kerim’de ismi gegen inang gruplari\narasinda;\n¢ birbirleriyle rekabet halinde oldugu kabul\nedilen dialist bir tanri anlayisini benimseyen,\ne dini yikanma/vaftiz uygulamasina oldukga önem\nveren,\ne Ginza adi verilen kutsal kitabi bulunan\ndin aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Mecusilik",
+        "B": "Yahudilik",
+        "C": "Putperestlik",
+        "D": "Sabiilik",
+        "E": "Hristiyanlik"
+      },
+      "correct": "D",
+      "analysis": ""
+    },
+    {
+      "id": "dt-059",
+      "number": 59,
+      "topic": "İran Havzası Dinleri",
+      "year": "2023KPSSDKABsS~—SsSCS—‘“sSOSSS",
+      "stem": "Orta Dogu bölgesi dini cesitlilik bakimindan olduk¢a\nzengindir. Bu bölgede ortaya ¢ikan dinlerden biri gnostik\nOzelligiyle dikkat cekmektedir. Bu baglamda isk alemi\nve karanltk alem seklinde dualist bir anlayisa sahiptir.\nBu dine göre yasamin temel hedefi, yeryuziinde\nhapsolmus ruhun arindirilarak isik alemine ulasmasidir.\nBu cercevede önemii bir ritdel olarak vaftiz uygulamast\nbulunmaktadir. Vaftiz olan kisinin içinde bulundugu\nmanevi kirden arinacagina ve ilahi bilgiye ulasacagina\ninaniltr.\nBu parçada bahsedilen din aşağıdakilerden\nhangisidir?",
+      "options": {
+        "A": "Caynizm",
+        "B": "Sabiitik",
+        "C": "Yahudilik",
+        "D": "Hnstyanlik",
+        "E": "Taoizm"
+      },
+      "correct": "B",
+      "analysis": "SABİİLİK MANDEİZM: HZ. YAHYA, GİNZA (HAZİNE)\nÂDEM KİTABI\n-VAFTİZ KAVRAMI ÖNEMLİ\n-VAZTİFCİ HRİSTİYANLARI (Hristiyanlar tanımlar)\n-KURANDA 3 AYETTE GEÇER (Bakara.62-Maide.569-Hac.17)\n-MALKA D NUHURA (ışık kralı)-MALKA D HŞUKA (karanlık k.)\n-HZ YAHYA ÜRDÜN VAFTİZ\n-IŞIK ALEMİ yüce hayat-KRANLIK ALEMİ ur veya büyük canavar\n-MANDAYE VE NASURİYE CEMAATLERİ\nCAYNİZM: VARDMARA MAHAVİRA, Evreni yaratan tanrı yok,\nEn yüce tanrı bütün yanlışların üstesinden gelen, CİNA -\nPURVALAR-ANGALAR-ANGABAHYA\n-ASKETİK YAŞAM: Dünya ve aileden feragat çıplaklık ve çöpten beslenme\n10 yıl sonra nirvanaya ulaşıp cina olmuştur\n-TRİRATNA: (3 MÜCEVHER) DOĞRU iman, bilgi, davranış\n-AHİMSA: Söz ve eylem ile canlı ve cansız hiçbir şeye zarar vermemek\n-SATYA: Doğru söz -SALLEKHANA: Ölüm orucu\n-KARMA, TENASÜH\nKATURMAS:4 aylık yağmurlu dönem DİWALİ: Işık festivali\nMAHAVİRA JAYANTİ: Mhavira doğum günü\nSEMBOLLER: SVASTİKA (refah çarkı) dünyevi varlığın aşamaları, AÇIK\nAVUÇ: Ahimsayı sembolize eder\nTAOİZM: TAO-yaratıcı ilke yol TE-erdem KİNG-kitap ZHUANGZİ\nÇİN, -AHİRET ANLAYIŞI YOK -WU-WEİ: hiçbir şey yapmama\n-Kİ (Çİ): evrensel enerji"
+    },
+    {
+      "id": "dt-060",
+      "number": 60,
+      "topic": "İran Havzası Dinleri",
+      "year": "",
+      "stem": "Bircok dini gelenekte cenaze ile ilgili farkli ritiieller\ngerceklestirilmektedir. Bu kapsamda dini geleneklerin\nbirinde cenaze toreninde rahipler tarafindan Avesta‘dan\nilahiler ve parcalar okunur, Sunu ve kurbanlar takdim\nedilir. Bu rituelden sonra ruhun terk ettigi bedenin kirli\noldugu ve dolayisiyla ona temas etmenin maddi ve\nmanevi kirliligi beraberinde getirecegi kabul edilir. Bu\nyiizden ceset, sessizlik kuleleri (Dahme) adi verilen\nyuksek tepelerin basinda, dairevi bir duvarla Orilii alan\nigerisinde yirtici kuslarin tiketimine sunulur.\nGiniimiizde az da olsa Iran ve Hindistan'da bu téreni\nsurdurenler bulunmaktadir.\nBu parçada bahsedilen cenaze téreni aşağıdaki dini\ngeleneklerden hangisine aittir?",
+      "options": {
+        "A": "Mecusthk",
+        "B": "Saillik",
+        "C": "Maniherzm",
+        "D": "Taoizm",
+        "E": "Sintoizm"
+      },
+      "correct": "A",
+      "analysis": "-2024 MBSTS\nMECUSİ-MAZDEİZM\nKURUCU → ZERDÜŞT\nKUTSAL KİTAP → AVESTA\n-BAŞLANGIÇDA MONOTEİST SONRA DÜALİST\n-İRAN ESKİ İNAN GELENEKLERDEN ETKİLENME\n-İRAN, BAHREYN, YEMEN, UMMAN\n-ZERDÜŞT MAZDEİZM\n-KURAN’DA İSMEN GEÇER\n-SASANİ İMP. RESMİ DİN\n-AHURA MAZDA (iyilik tanrısı)-ANGRA MAİNYU (kötülük tanrısı)\n-ŞAOŞYANT=kurtarıcı\n-DAHME=sessizlik kuleleri ölüler için\n-ATEŞ=kutsal\n-FARAVAHAR=SEMBOL\n-3 İLKE=İYİ düşünce, söz, davranış"
+    },
+    {
+      "id": "dt-061",
+      "number": 61,
+      "topic": "Hint Dinleri",
+      "year": "2014DHBT200",
+      "stem": "Hinduizm’de “Ne ekersen onu bigersin.” anlayigtnin\nkavramsal kargsilgi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Samsara",
+        "B": "Nirvana",
+        "C": "Sanatana Dharma",
+        "D": "Reenkarnasyon",
+        "E": "Karma"
+      },
+      "correct": "E",
+      "analysis": ""
+    },
+    {
+      "id": "dt-062",
+      "number": 62,
+      "topic": "Hint Dinleri",
+      "year": "2020 KPSS",
+      "stem": "” Bir kurtaricinin gelerek kotulukleri ortadan kaldiracag!\ninanct pek ¢ck dinde oldugu gibi Hinduizm'de de vardir\nAncak bu dinde, diger dinlerden farklt olarak Tanrinin\ngeligi kiyametin habercisi değildir. Onlara gcre Tanr\nVisnu; kotildklerin arttiat aint egerierin 2ayiflad igi\ndönemlerde bedenlesere’ Yeryuzlne iner. Hinduizmi yok\nolmaktan kurtarir, kétule: cezalandinir, evrendeki diizeni\nyeniden tesis eder ve makamina gen doner.\nBu parçada bahsedilon inang agagtdaki\nkavramlardan hangisiyle ifade edil mektedir?",
+      "options": {
+        "A": "Aecya",
+        "B": "bMobsa",
+        "C": "Sar sas",
+        "D": "Ava",
+        "E": "} tivcno ;"
+      },
+      "correct": "D",
+      "analysis": ""
+    },
+    {
+      "id": "dt-063",
+      "number": 63,
+      "topic": "Hint Dinleri",
+      "year": "",
+      "stem": "MO 1500'lé yillara dayandirilan Hindu kutsal metinleri,\nkendi içinde ast! ve tamamlayici metinler olmak tizere\niki kisimda ele alinir. Bunlardan, tabiatisti: gigier\ntarafindan Hindu azizlerine vahyedildiçine inanilan asil\nmetinlerde, genel olarak ilahiler, dualar, yagayis kurallan\nve buyu gibi konular yer alir.\nBu metinler aşağıdakilerden hangisiyle\nisimlendirilmektedir?",
+      "options": {
+        "A": "Brahmanalar",
+        "B": "Upanisadlar",
+        "C": "Vedalar",
+        "D": "Puranalar",
+        "E": "Aranyakalar"
+      },
+      "correct": "C",
+      "analysis": "HİNDU KUTSAL METİNLER\nVEDALAR, ŞURİTİ-SMRİTİ\n-ARYAN dini inanç + yerli Hint halkı inancı =HİNDUİZM\n- Brahma: Hindu dininde yaratılışın tanrısıdır. Vişnu ve Şiva ile\nTrimurti denilen tanrı üçlemesini teşkil eder.\nUpanişadlar: kelime anlamı olarak «Dizinin dibinde, bir öğreticinin\ndizinin dibinde» anlamına gelen bir öğretidir. Buradan da\nUpanişadların (gerçeğe, ustaya) “yakın oturanlar, yani yalnız\neğitilmişler için gizli bir öğreti olduğu anlaşılır.\nPuranalar: Antik Hint döneminden kalma, evrenin yaratılması,\ntanrılar ve kralların hikâyelerini, Hint coğrafyası ve inanışları ile\nilgili konuları içeren masalları veya efsaneleri anlatan metinlerdir."
+    },
+    {
+      "id": "dt-064",
+      "number": 64,
+      "topic": "Hint Dinleri",
+      "year": "2020 MBSTS-D",
+      "stem": "Yuce Varlik dunyay! korumak için bireylere cesith\ngörevier verdi. Buna gore brahminlere kutsal metinieri\nogrenme-agretmey! ve kurban torentenni icra etmey!:\nkgatriyalara yonetimleri altindaki insaniari dusmanlara\nve tehlikelere kargi korurvryt, vaisyaya kurban torenleri\niçin gerekli hayvanlart yo »urmeyl, ticaret yapmayl ve\ntoprag! ekip bicmey1, sudraya tse diger gruplara hizmet\netmey: emrett\nManu Kanunnamesi‘nde yer alan bu bilgiler\naşağıdaki inanglardan hangisine isaret etmektedir?",
+      "options": {
+        "A": "Avatar",
+        "B": "Nirvana",
+        "C": "Karma",
+        "D": "Kast",
+        "E": "Yoga"
+      },
+      "correct": "D",
+      "analysis": ""
+    },
+    {
+      "id": "dt-065",
+      "number": 65,
+      "topic": "Hint Dinleri",
+      "year": "2017 KPSS",
+      "stem": "fit alt kitasinda ortaya cikan inang sistemleri\narasinda;\ne ddért temel hakikat ve sekiz dilimli yo! 6gretisini\nsavunan,\ne karma ve samsara carkindan kurtulusu\nhedefleyen,\n¢ Hinayana ve Mahayana seklinde iki temel mezhebi\nbulunan\ndini gelenek aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Budizm",
+        "B": "Caynizm",
+        "C": "Sihizm",
+        "D": "Brahmanizm",
+        "E": "Hinduizm"
+      },
+      "correct": "A",
+      "analysis": ""
+    },
+    {
+      "id": "dt-066",
+      "number": 66,
+      "topic": "Hint Dinleri",
+      "year": "2015 KPSS",
+      "stem": "fEsyanin gercek mahiyetiyle kavrandigy,\ndogum-éliim-yeniden dogum déngistintn sona erdigi\nmutlak huzur ve aydinlanma halidir. Bazen “karst sahil\",\n“sakin ada’, “serin magara” ve “kutsal sehir\" gibi\nsembollerle ifade edilirken bazen de “olumsuzltik ve\ndegigmezlik hali” olarak tanimianir.\nBu parcgada hangi Budist dgretisinden séz\nedilmektedir?",
+      "options": {
+        "A": "Moksa",
+        "B": "Karma",
+        "C": "Nirvana",
+        "D": "Yoga",
+        "E": "Meditasyon"
+      },
+      "correct": "C",
+      "analysis": ""
+    },
+    {
+      "id": "dt-067",
+      "number": 67,
+      "topic": "Hint Dinleri",
+      "year": "",
+      "stem": "eee Sa\nSORU7 4922 Kpss İHL\nBuda‘nin vaazlarinda dile getirdigi dort temel hakikat\nvardir. Onun kurtulus ogretisinin 6zu, bu dort hakikatten\nmeydana gel. Bunlar maddi ve manevi bakimdan\nstkint ceken insana, benzer durumlan: onceden\nyasayan ve sonunda cary bulan bin tarafindan\nonenlen hayata dair temel gerceklerdir.\nAşağıdakiterden hangisi bu hakikatlerden biri\ndeqildir?",
+      "options": {
+        "A": "Aciwe ized rap dunyew yasanmno temel ozelliquiur",
+        "B": "Act ve izd atin kaynagi bir onceb: yasamda yapilaciargir",
+        "C": "Active ozdraglan sona erdirmek igen arzu ve istek'erden vazgegume dit",
+        "D": "Arzu ve istenerin ustes nden gelmek sebiz dill yolu ilemek @ mumkundur",
+        "E": "Act ve wtraglarin neden: dunya hayatiyta ilgil: arzulardir"
+      },
+      "correct": "B",
+      "analysis": "YÜCE HAKİKAT: Hayat acı ve ıstıraptır, acı ve ıstırap kaynağı\nistek ve arzular, istek ve arzulardan vazgeçilirse acı son bulur, bunun\niçin 8 dilimli yolu takip et"
+    },
+    {
+      "id": "dt-068",
+      "number": 68,
+      "topic": "Hint Dinleri",
+      "year": "2016 KPSS",
+      "stem": "Hinduizm igerisinde;\ne¢ MO. VI. ydzyilda bir yenilik hareketi olarak onlaya\ngikan,\ne Vedalarin dinsel otoritesine ve oniardan\nkaynaklanan kast ve kurban uygulamalarina karsi\ncikan,\n« Ahimsa (6!durmeme/incitmeme) prensibine ve kati\nzuht hayatina bagliligiyia taninan\nHint dini aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Budizm",
+        "B": "Sihizm",
+        "C": "Brahmanizm",
+        "D": "Caynizm",
+        "E": "Vignuizm"
+      },
+      "correct": "D",
+      "analysis": "CAYNİZM\nKURUCU → VARDMARA MAHAVİRA\nTANRI → Evreni yaratan tanrı yok\nEn yüce tanrı bütün yanlışların üstesinden gelen CİNA\nKİTAP → PURVALAR-ANGALAR-ANGABAHYA\nANAHTAR KAVRAMLAR\n-ASKETİK YAŞAM: Dünya ve aileden feragat çıplaklık ve çöpten\nbeslenme 10 yıl sonra nirvanaya ulaşıp cina olmuştur\n-TRİRATNA: (3 MÜCEVHER) DOĞRU iman, bilgi, davranış\n-AHİMSA: Söz ve eylem ile canlı ve cansız hiçbir şeye zarar\nvermemek\n-SATYA: Doğru söz\n-SALLEKHANA: Ölüm orucu\n-KARMA, TENASÜH\n-BAYRAMLAR\nKATURMAS:4 aylık yağmurlu dönem DİWALİ: Işık festivali\nMAHAVİRA JAYANTİ: Mhavira doğum günü\nSEMBOLLER: SVASTİKA (refah çarkı) dünyevi varlığın aşamaları,\nAÇIK AVUÇ: Ahimsayı sembolize eder\nMEZHEPLER: DGAMBARA (çıplaklar), SVETAMBARA (beyaz\ngiyinenler)"
+    },
+    {
+      "id": "dt-069",
+      "number": 69,
+      "topic": "Hint Dinleri",
+      "year": "2013 KPSS",
+      "stem": "{ e Hindistan’da karsilasilan bir inang sistemidir.\ne Kurucusu Guru Nanak’tr.\n¢ Kutsal kitaplan Adi-Granth'tir.\n« Kendilerine 6zgU giyim tarzlariyla dikkat Gekerier.\nOzellikleri verilen inang¢ sistemi aşağıdakilerden\nhangisidir?",
+      "options": {
+        "A": "Hinduizm",
+        "B": "Budizm",
+        "C": "Caynizm",
+        "D": "Sihizm",
+        "E": "} Taoizm"
+      },
+      "correct": "D",
+      "analysis": "SİHİZM\nKURUCU → GURU NANAK\nTANRI → MONOTEİST\nTANRI NAM (isim)\nKİTAP → ADİ-GURU GRANHT\nANAHTAR KAVRAMLAR\n-Senkretik din anlayışı İSLAM+HİNDUİZM\n-GURU öğretmen\n-Kast sistemine karşı\n-TENASÜH, KARMA, KURTULUŞ\n-5 HIRSIZ kibir, öfke, hırs, tutku, şehvet\n-5 SİLAH kanaat, alçakgönüllülük, hayırseverlik, şefkat, iyi davranış\nRİTÜELLER\nİSİM VERME: Kitaptan rasgele verilir\nAMRİT SANSKAR: KHALSA teşkilatına giriş\nEVLİLİK: Tek evlilik esas\nTARİK: Akhand yolu kitabın baştan sona okuma\nCENAZE: Ölüler yakılır, ağıt hoş karşılanmaz KHALSA: Rahipler\nteşkilatı\nKAKKAS (5K): KEŞ (saç kesmemek), KANGA (temizlik ve\ndüzen), KARA (çelik bilezik), KİRPAN (hançer), KAÇHA (şort)\nVAİSAKİ: Yeni yıl\nDİVALİ: Işık festivali\nGURPURB: Doğum ve ölüm günleri\nGURDVARA: Mabetleri"
+    },
+    {
+      "id": "dt-070",
+      "number": 70,
+      "topic": "Hint Dinleri",
+      "year": "2021 KPSS",
+      "stem": "Yasayan diinya dinleri arasinda,\ne MO VI. asirda Nahawra tarafindan sis‘emlestinlen,\ne =Vedalarin otoritesine ve bunlardan kaynaklanan\nuygsigmalara karst orkan,\n* kasl sistermini gecersiz ve anlamsiz bulan,\n« dlemin yaratilmass ve varhgini surdurmesinde\nTansrnain rolunun olmadiçini savunan\ndin asaqidakilerden hangisidir?",
+      "options": {
+        "A": "Sintozm",
+        "B": "Caynem",
+        "C": "Sik em",
+        "D": "Taounr",
+        "E": "Konugyas um"
+      },
+      "correct": "B",
+      "analysis": "SİHİZM\nKURUCU → GURU NANAK\nTANRI → MONOTEİST\nTANRI NAM (isim)\nKİTAP → ADİ-GURU GRANHT\nANAHTAR KAVRAMLAR\n-Senkretik din anlayışı İSLAM+HİNDUİZM\n-GURU öğretmen\n-Kast sistemine karşı\n-TENASÜH, KARMA, KURTULUŞ\n-5 HIRSIZ kibir, öfke, hırs, tutku, şehvet\n-5 SİLAH kanaat, alçakgönüllülük, hayırseverlik, şefkat, iyi davranış\nRİTÜELLER\nİSİM VERME: Kitaptan rasgele verilir\nAMRİT SANSKAR: KHALSA teşkilatına giriş\nEVLİLİK: Tek evlilik esas\nTARİK: Akhand yolu kitabın baştan sona okuma\nCENAZE: Ölüler yakılır, ağıt hoş karşılanmaz KHALSA: Rahipler\nteşkilatı\nKAKKAS (5K): KEŞ (saç kesmemek), KANGA (temizlik ve\ndüzen), KARA (çelik bilezik), KİRPAN (hançer), KAÇHA (şort)\nVAİSAKİ: Yeni yıl\nDİVALİ: Işık festivali\nGURPURB: Doğum ve ölüm günleri\nGURDVARA: Mabetleri"
+    },
+    {
+      "id": "dt-071",
+      "number": 71,
+      "topic": "Hint Dinleri",
+      "year": "",
+      "stem": "———————_——_\nSORU 11: 2021 MBSTS\nUzak Dogu kékenli dinler arasinda;\ne MO. 6. asirda Kuzey Hindistan’da ortaya cikmis\nolan,\ne kastsistemine karsi cikan,\ne &lemin Yerenimaryesvnies! gUglerin roland\nkabul etmeyen,\n« Vedalarin 6gretisine ve din adamlarinin otoritesine\nitiraz eden\ninang gruplari aşağıdakilerin hangisinde dogru\nolarak verilmistir?",
+      "options": {
+        "A": "Budizm ve Hinduizm",
+        "B": "Hinduizm ve Caynizm",
+        "C": "Şintoizm ve Hinduizm",
+        "D": "Budizm ve Caynizm",
+        "E": "Şintoizm ve Budizm"
+      },
+      "correct": "D",
+      "analysis": "CAYNİZM VE BUDİZM BENZERLİK\n-KUZEY HİNDİSTAN\n-MÖ 6. ASIR\n-VEDALARIN DİL, OTORİTESİ VE UYGULAMASINA KARŞI\n-ALEMİN YARATILMASINDA TANRI VEYA TANRISAL GÜCÜ\nKABUL ETMEZ\n-KAST Sistemi kabul etmez\n-NİHAİ AYDINLANMA SAMSARA ÇARKINDAN EBEDİ\nKURTULUŞ"
+    },
+    {
+      "id": "dt-072",
+      "number": 72,
+      "topic": "Hint Dinleri",
+      "year": "2021 KPSS",
+      "stem": "Aşağıdakilerin hangisi oedcldnen Caynizm ve\nBudizm'in benzerliklerinden biri değildir?",
+      "options": {
+        "A": "Alemin yaratilmasinda tanni veya tanrisal gO¢lerin roldndn olmadiçinin savunulmasi",
+        "B": "Canli-cansiz bOtdn varliklarin ruha sahip oldugunun kabul edilmesi",
+        "C": "Vedalarin otoritesine ve kanli kurban tdrenlerine karst gikilmast",
+        "D": "Hint toplumundaki geleneksel tabakalasmanin gecersiz ve anlamsiz bulunmas:",
+        "E": "Aydinlanmaya kavugan kimsenin dogum-dl0m-yeniden dogum déngdsOnden kurtulacagina inanilmasi"
+      },
+      "correct": "B",
+      "analysis": "CAYNİZM VE BUDİZM BENZERLİK\n-KUZEY HİNDİSTAN\n-MÖ 6. ASIR\n-VEDALARIN DİL, OTORİTESİ VE UYGULAMASINA KARŞI\n-ALEMİN YARATILMASINDA TANRI VEYA TANRISAL GÜCÜ\nKABUL ETMEZ\n-KAST Sistemi kabul etmez\n-NİHAİ AYDINLANMA SAMSARA ÇARKINDAN EBEDİ\nKURTULUŞ"
+    },
+    {
+      "id": "dt-073",
+      "number": 73,
+      "topic": "Hint Dinleri",
+      "year": "2020-KPSSJHL.———SSOSC~SCS",
+      "stem": "Senkretik din tabiri farklt dint geleneklerin inang ve\nuygulamalarinin bir araya gelmesiyle olusan inanclar\niçin kullaniImaktadir. Bu tarz bir inang, lslam‘in tek tanri\nanlayist ile Hinduizm‘in ba3 SgorBldrinin bir karigim!\nolarak XV. ylizyilda Pencap’ bölgesinde ortaya cikmistir.\nBu parçada bahsedilen inang sistemi\naşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Konfagyanzm",
+        "B": "Caynizm",
+        "C": "Sintoizm",
+        "D": "Budizm",
+        "E": "Sihizm"
+      },
+      "correct": "E",
+      "analysis": "SİHİZM\nKURUCU → GURU NANAK\nTANRI → MONOTEİST\nTANRI NAM (isim)\nKİTAP → ADİ-GURU GRANHT\nANAHTAR KAVRAMLAR\n-Senkretik din anlayışı İSLAM+HİNDUİZM\n-GURU öğretmen\n-Kast sistemine karşı\n-TENASÜH, KARMA, KURTULUŞ\n-5 HIRSIZ kibir, öfke, hırs, tutku, şehvet\n-5 SİLAH kanaat, alçakgönüllülük, hayırseverlik, şefkat, iyi davranış\nRİTÜELLER\nİSİM VERME: Kitaptan rasgele verilir\nAMRİT SANSKAR: KHALSA teşkilatına giriş\nEVLİLİK: Tek evlilik esas\nTARİK: Akhand yolu kitabın baştan sona okuma\nCENAZE: Ölüler yakılır, ağıt hoş karşılanmaz KHALSA: Rahipler\nteşkilatı\nKAKKAS (5K): KEŞ (saç kesmemek), KANGA (temizlik ve\ndüzen), KARA (çelik bilezik), KİRPAN (hançer), KAÇHA (şort)\nVAİSAKİ: Yeni yıl\nDİVALİ: Işık festivali\nGURPURB: Doğum ve ölüm günleri\nGURDVARA: Mabetleri"
+    },
+    {
+      "id": "dt-074",
+      "number": 74,
+      "topic": "Hint Dinleri",
+      "year": "2023 KPSS İHL",
+      "stem": "Siddharta Gautama (Buda), MO VI. asirda\nHindistan’daki bir krallikta prens olarak dogar. O,\nsarayda yasarken gérdiigii bir kesisten etkilenerek\ngercek hayatin saraydakinden farklt oldugunu anlar.\nSaray! terk ederek alti yil boyunca gileli bir hayat yasar.\nArdindan hem asin zevk diiskiinligiiniin hem de\ndiinyadan uzak bir hayat yasamanin insani gercege\nulastiramayacagini ago BU iki hayat tarzinin\nortasinda farkli bir segenegin olabilecegi ve insanlarin\nancak bu şekilde nihai mutluluga ulasacagini diisiinerek\nbir 6Greti gelistirir. Ona gre kisi ancak bu 6Gretiyi takip\nederek samsara ¢arkindan kurtulur ve nirvanaya ulasir.\nBu Budist 6gretisi aşağıdaki kavramlardan\nhangisiyle ifade edilmektedir?",
+      "options": {
+        "A": "Avatar",
+        "B": "Sekiz dilimli yol",
+        "C": "Yin-yang",
+        "D": "Ug cevher",
+        "E": "Karma"
+      },
+      "correct": "B",
+      "analysis": "Avatar inanışı: MÖ 1500-1000 yılları arasında yazıya dökülen\nVedalara dayanmaktadır. Avatar herhangi bir canlı olabileceği gibi\ncansız nesneler olabilir. Taş, bitki veya ağaçlar da avatarlaşabilir.\nHindu inanışına göre pek çok sayıda avatar bulunmaktadır.\nSekiz Dilimli Yol: Budizm'de acıları sona erdiren yol olarak kabul\nedilir. Gautama Buddha'ya atfedilen Dört Asil Hakikat öğretisinin\ndördüncüsüdür. Budist inancına göre acıdan ve ızdıraptan\nkurtulmak için 8 aşamalı yol izlenmelidir.\nYin ve Yang: Kuramı ve İlkeleri bütün evrenin işleyişini, hareketini\naçıklar. Çin'de ortaya çıkmış olan kuramın tarihi tarım öncesi Avcı\nToplayıcı döneme kadar uzanmaktadır.\nÜç Hazine-cevher: değişik kaynaklarda Üç değerli taş ya da Üç\nsığınak olarak da adlandırılır. Budistlerin bir tören ile rehberliğine\nsığındığı üç şeyi ifade eder. Bunlar: Buda, kişinin kendi yorumuna\ngöre, Şakyamuni Buda, Buda doğası ya da tüm varlıklarda bulunan\nideal olarak düşünülebilir; Dharma, Buda'nın öğretileridir\nKarma: hem fiziksel hem de zihinsel her türlü eylemin\nsonuçlarının kaçınılmaz olduğunu ifade eder; düşündüğümüz her\nşey ya da yaptığımız her eylemin sonuçlarının, bizi bu yaşamımızda\nya da sonraki yaşamımızda etkileyeceğini söyleyen bir kuraldır."
+    },
+    {
+      "id": "dt-075",
+      "number": 75,
+      "topic": "Uzak Doğu Dinleri",
+      "year": "2016 DHBT-2/Ö.Lisans C",
+      "stem": ". Konfiigyanizm'de varliçin baslangicinda umumi bir\nkaos oldugu diisiiniilmis, evrenin yaratilisi ise bu kaos\nigerisindeki iki asi! dogurucu ilkeye dayandirilmistir.\n“Yin' ve ‘Yang’ adi verilen bu iki ilkenin birbirlerine\nkargilikli tosir ederek Snce elementleri, sonra da evreni\nmeydana getirdigi varsayilmistir.\nBuna benzer bir diisiince aşağıdaki dinlerin\nhangisinde yer almaktadir?",
+      "options": {
+        "A": "Budizm",
+        "B": "Caynizm",
+        "C": "Taoizm",
+        "D": "Brahmanizm",
+        "E": "Sintoizm"
+      },
+      "correct": "C",
+      "analysis": "TAOİZM\n-TANRI TAO (tüm varlıkların kaynağı)-TE (besleyen, büyüten)\n-TAİJİ VEYA YİN-YANG (iki zıt iyi-kötü, doğru-yanlış, güzel-çirkin)\n-DAO=YOL DAO-CİA=YOLUN NESLİ\n-AHİRET ANLAYIŞI YOK\n-WU-WEİ: hiçbir şey yapmama\n-Kİ (Çİ): evrensel enerji\n-SU SEMBOLÜ- SUYUN YOLU\n-KUTSAL MEKAN 5 DAĞ\nKONFÜÇYANİZM\n-5 TEMEL İLİŞKİ (idareci-halk, ebeveyn-çocuk, koca-eş, b. Kardeş-k.\nKardeş, b. Arkadaş-k. Arkadaş)"
+    },
+    {
+      "id": "dt-076",
+      "number": 76,
+      "topic": "Uzak Doğu Dinleri",
+      "year": "2014KPSS A",
+      "stem": "Konfigyus, toplumda yasanan sosyal dUzensizligi ve\nkargasay! dUzellmek için besli bir insani iligkiler\nsistemine vurcu yapmistir.\nAşağıdakilerden hangisi bu iliskiler sisteminde\nyer almaz?",
+      "options": {
+        "A": "Tana dy insan arasuidaki iligki",
+        "B": "Anne-baba ile gocuklan arasindaki iligki",
+        "C": "Amir ile memur arasindsk! nigki",
+        "D": "Kardesler arasindaki iliski",
+        "E": "Arkadaslar ve costilar arasindaki iligki"
+      },
+      "correct": "A",
+      "analysis": "TAOİZM\n-TANRI TAO (tüm varlıkların kaynağı)-TE (besleyen, büyüten)\n-TAİJİ VEYA YİN-YANG (iki zıt iyi-kötü, doğru-yanlış, güzel-çirkin)\n-DAO=YOL DAO-CİA=YOLUN NESLİ\n-AHİRET ANLAYIŞI YOK\n-WU-WEİ: hiçbir şey yapmama\n-Kİ (Çİ): evrensel enerji\n-SU SEMBOLÜ- SUYUN YOLU\n-KUTSAL MEKAN 5 DAĞ\nKONFÜÇYANİZM\n-5 TEMEL İLİŞKİ (idareci-halk, ebeveyn-çocuk, koca-eş, b. Kardeş-k.\nKardeş, b. Arkadaş-k. Arkadaş)"
+    },
+    {
+      "id": "dt-077",
+      "number": 77,
+      "topic": "Yeni Dini Hareketler",
+      "year": "2016 DHBT-2 Ö.Lisans B",
+      "stem": "Amerika'dan yeni dénmis bir kimse;\n* Joseph Smith tarafindan kurulmus olan,\n¢ Ulah eyaletini, vaad edilmis topraklar olarak gOren\nve orada Tanri'nin kralliçini tesis etmeye ¢galisan,\n¢ alkol, sigara hatta kefeinli igeceklerden uzak\ndummelan ile taninan\nbir Hristiyan toplulugun varliçindan séz ettiçinde,\naşağıdakilerden hangisini tannmlamaktadir?",
+      "options": {
+        "A": "Moonculuk",
+        "B": "Mormoniar",
+        "C": "Yehova Sahitleri",
+        "D": "Evanjelistier",
+        "E": "Metodistler"
+      },
+      "correct": "B",
+      "analysis": "YDH KURUCU ANAHTAR KAVRAM\nMOON Sung Myung Birleşik kilise, Hristiyanlık etrafında\nmoon birleşme\nDivine principle → ilahi ilke\nKore seçkin ülke, Irklar arası toplu\nevlilik töreni, Kutsama tanrı adına moon\nyapar\nHristiyan+Uzak doğu dinleri Senkretik\nMORMON Joseph Smith Ahir zaman azizleri klişesi\nVadedilmiş topraklar UTAH\nMormon kitabı\nÇay, kahve, kola, alkol, sigara yasak\nİlk dönemler ırkçı ve cinsiyetçi\nYEHOVA Ş. Charles Taze Mukaddes kitap tanrının sözü\nRussel Teslisi red tanrı tek adı Yehova\nCehennem yok\nKan nakli haram\nThe watch tower gözcü kulesi\n7. gün William Advent İsa Mesih krallığı\nAdventisleri Miller 7 sebt(cumartesi) yahudi+hristiyan\nAlkol yasak, vejetaryen beslenme\n28 temel inanç\nSAYENTOLOJİ Lafoyette Ron Dianatics kutsal kitap\nhubard Hristiyan+Budizm senkretik hareket\nTenasüh çemberinden kurtuluş için\npsikanaliz\nKurucusu Budistler tarafından beklenen\nkurtarıcı"
+    },
+    {
+      "id": "dt-078",
+      "number": 78,
+      "topic": "Yeni Dini Hareketler",
+      "year": "2019 KPSS-DKAB A",
+      "stem": "Yeni Gag dini hareketleri arasinda;\ne — bireylere tenasUh cemberinden kurtulup ebedi\nsaadete kavusmalart icin psikanaliz yontemleri\néneren,\ne Budistler tarafin Chi YAaAda gelmesi\nbeklenen kurtar: feyetta Ron Hubbard\nsahsinda ortaya ¢ Int kabul eden,\ne = ézellikle Hristiyanlik ve Budimz’e 6zgU dGretileri\nbarindirdiçindan senkretik bir nitelik tasiyan\nakim aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Sayentolo)",
+        "B": "Moonculuk",
+        "C": "Satanizm",
+        "D": "Yenova Sahitien",
+        "E": "Mormoniar"
+      },
+      "correct": "A",
+      "analysis": "YDH KURUCU ANAHTAR KAVRAM\nMOON Sung Myung Birleşik kilise, Hristiyanlık etrafında\nmoon birleşme\nDivine principle → ilahi ilke\nKore seçkin ülke, Irklar arası toplu\nevlilik töreni, Kutsama tanrı adına moon\nyapar\nHristiyan+Uzak doğu dinleri Senkretik\nMORMON Joseph Smith Ahir zaman azizleri klişesi\nVadedilmiş topraklar UTAH\nMormon kitabı\nÇay, kahve, kola, alkol, sigara yasak\nİlk dönemler ırkçı ve cinsiyetçi\nYEHOVA Ş. Charles Taze Mukaddes kitap tanrının sözü\nRussel Teslisi red tanrı tek adı Yehova\nCehennem yok\nKan nakli haram\nThe watch tower gözcü kulesi\n7. gün William Advent İsa Mesih krallığı\nAdventisleri Miller 7 sebt(cumartesi) yahudi+hristiyan\nAlkol yasak, vejetaryen beslenme\n28 temel inanç\nSAYENTOLOJİ Lafoyette Ron Dianatics kutsal kitap\nhubard Hristiyan+Budizm senkretik hareket\nTenasüh çemberinden kurtuluş için\npsikanaliz\nKurucusu Budistler tarafından beklenen\nkurtarıcı"
+    },
+    {
+      "id": "dt-079",
+      "number": 79,
+      "topic": "Yeni Dini Hareketler",
+      "year": "",
+      "stem": "|SORU3 Kpss B\n? Veni dint hareketlerden:\n¢ Tannin birliçini savunarak teslisi reddeden,\n« ibadet esnasinda resi, heykel ve hag gibi\nnesnelenn kutlaniliy ena. karst eikan,\n¢ dinlerarasi diyelcc vc kaynasma faaliyetierine\nkarsi ¢gikan,\n¢ Hristiyanlig: Yahudiiçin devami olarak goren\ngrup aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "turonar",
+        "B": "retinea Salt",
+        "C": "ituoni",
+        "D": "Sayurtoiy",
+        "E": "Sater at"
+      },
+      "correct": "B",
+      "analysis": "YEHOVA Ş. Charles Taze Mukaddes kitap tanrının sözü\nRussel Teslisi red tanrı tek adı Yehova\nCehennem yok\nKan nakli haram\nThe watch tower gözcü kulesi\nİbadetlerde resim, heykel yasak"
+    },
+    {
+      "id": "dt-080",
+      "number": 80,
+      "topic": "Yeni Dini Hareketler",
+      "year": "",
+      "stem": "“KPSS E\nSavaslar, istilalar, sirgiinler, gé¢ler ve benzeri\nnedenlerle insanlar kiltirel acidan etkilesim icerisinde\nolmuslardir. Bu etkilesim, zamania yeni dini yorumlann\nve hareketlerin ortaya cikmasina zemin hazinlamistir. Bu\nşekilde geliserek farkli inang sistemlerinden alinmis\nbirtakim dini 6Gretileri ve ritdelleri biinyesinde toplayan\ngeleneklere “senkretik din”, denilmistir.\nas ,\nBuna gore;\n|. Caynizm,\n'. Moonculuk,\nIl. Sihizm\ninang bigimlerinden hangileri senkretik bir mahiyet\narz eder?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalniz ll",
+        "C": "Yalniz iit",
+        "D": "Ivell",
+        "E": "Ive ill"
+      },
+      "correct": "E",
+      "analysis": "MOONCULUK=HRİSTİYAN+YİNG YANG ÖĞRETİSİ\nSİHİZM=İSLAM+HİNDUİZM"
+    },
+    {
+      "id": "dt-081",
+      "number": 81,
+      "topic": "Yeni Dini Hareketler",
+      "year": "2023 MBSTS",
+      "stem": "Modern dönemde, bireyteri kurtulusa uwlastirma\nhususunda dinlerin herhangi bir fayda vermediçini\nsavunan yeni bir akim ortaya gikmistir. Bu akim,\nHristiyanlik basla olmak Uzere bitin dinlere ve dini\ndegeriere karsidir. Ister dini, isterse dunyevi olsun\nherhangi bir otoriteyi ve Kin alt kabul etmez. Bu akimin\ntemel ilke ve dgretilen, “Kara Papa” olarak da taninan\nA. LaVeyin diistincelerine dayanmaktadir.\nBu parçada s6zu edilen akim aşağıdakilerden\nhangisidir?",
+      "options": {
+        "A": "Adventisizm",
+        "B": "Nibihzm",
+        "C": "Satanzm",
+        "D": "Agnostisizm",
+        "E": "Mormoniar"
+      },
+      "correct": "C",
+      "analysis": "SATANİZM A. LAWEY Hıristiyanlık başta olmak üzere\nbütün din ve değerlere\nkarşıdırlar\nDini ve dünyevi otorite kesinlikle\nkabul edilmez\nTemel dini ve öğretileri KARA\nPAPA A. LAWEY"
+    }
+  ]
+}
