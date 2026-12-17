@@ -1,5 +1,5 @@
 {
-  "version": "1.10.0",
+  "version": "1.11.0",
   "updatedAt": "2026-12-17",
   "questionsPerTest": 20,
   "courses": [
@@ -112,6 +112,16 @@
       "questionCount": 59,
       "accent": "#0F5132",
       "shortTag": "Kültür & Sanat"
+    },
+    {
+      "id": "islam-tarihi",
+      "title": "İslam Tarihi",
+      "category": "alan",
+      "categoryLabel": "Alan Dersleri",
+      "file": "/data/islam-tarihi.json",
+      "questionCount": 82,
+      "accent": "#0F5132",
+      "shortTag": "İslam Tarihi"
     }
   ]
 }
