@@ -1,5 +1,5 @@
 {
-  "version": "1.16.0",
+  "version": "1.17.0",
   "updatedAt": "2026-12-17",
   "questionsPerTest": 20,
   "courses": [
@@ -172,6 +172,18 @@
       "questionCount": 171,
       "accent": "#0F5132",
       "shortTag": "Kelam"
+    },
+    {
+      "id": "cografya",
+      "title": "Coğrafya",
+      "shortTag": "Coğrafya",
+      "category": "genel",
+      "categoryLabel": "AGS Genel",
+      "accent": "#1E40AF",
+      "description": "KPSS, AGS, EKYS, EKPSS, TYT, AYT ve MSÜ çıkmış Coğrafya soruları (11 ünite, 42 alt konu, harita ve grafik görselleriyle).",
+      "questionCount": 955,
+      "testSize": 20,
+      "dataUrl": "/data/cografya.json"
     }
   ]
 }
