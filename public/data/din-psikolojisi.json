@@ -1,0 +1,706 @@
+{
+  "id": "din-psikolojisi",
+  "title": "Din Psikolojisi",
+  "category": "alan",
+  "categoryLabel": "Alan Dersleri (DKAB / İHL)",
+  "description": "KPSS, DKAB ve İHL çıkmış Din Psikolojisi soruları ve konu analizleri.",
+  "questionCount": 41,
+  "questions": [
+    {
+      "topic": "Din Psikolojisi Bilimi",
+      "topic_q_num": 1,
+      "year": "2013 KPSS- DKAB",
+      "stem": "Aşağıdakilerden hangisi, din psikolojisi araştırmalarında bilgiyi düzenleme ve yorumlama yaklaşımlarından değildir?",
+      "options": {
+        "A": "Psikoanalitik",
+        "B": "Biyolojik ve pragmatik",
+        "C": "Fenomenolojik",
+        "D": "Genetik",
+        "E": "Teolojik"
+      },
+      "correct": "E",
+      "analysis": "Bilgi Toplama Yaklaşımları Gözlem\n* Kişisel Dokümanların İncelenmesi * İstatiksel Yöntem\n* Semantik Analiz * Dini Metinlerin İncelenmesi\nBilgiyi Düzenleme ve Yorumlama Metotları\n* Genetik * Fenomenolojik\n* Biyolojik ve Ptogmatik * Psikoanalitik",
+      "id": "dp-001",
+      "number": 1
+    },
+    {
+      "topic": "Din Psikolojisi Bilimi",
+      "topic_q_num": 2,
+      "year": "2013 KPSS- DKAB",
+      "stem": "Çocuklar, küçük yaşlardan itibaren dine karşı ilgi ve istek duyarlar. İlk dönemlerde dinî kavramların içeriğini anlayamasalar da dualara ve ibadetlere karşı oldukça ilgilidirler. Evde büyüklerinin namaz kıldığını gören çocuklar, onlar gibi eğilip doğrulur ve dudaklarını dua okuyor gibi kıpırdatırlar. Yine aile büyüklerinden gördükleri şekilde sofraya besmele ile oturup şükrederek kalkarlar. Bu hareketleriyle aslında yetişkinleri taklit etmektedirler. Taklitleri sonucunda aile büyüklerinin mutlu olduğunu ve kendilerini takdir ettiğini göre çocuklar, bunları daha sık tekrar etmeye başlarlar.\nBu parçada çocukların dinî ritüelleri öğrenmesi, hangi psikolojik yaklaşımla açıklanmıştır?",
+      "options": {
+        "A": "Davranışsal",
+        "B": "Bilişsel",
+        "C": "Hümanistik",
+        "D": "Psikoanalitik",
+        "E": "Biyolojik"
+      },
+      "correct": "A",
+      "analysis": "İŞLEVSELCİLİK WİLLİAM JAMES-JOHN DEWEY\nÇIKIŞ NOKTALARI: Yapısalcıların psikolojinin konusunu çok dar tuttukları\ndüşüncesi\nYAKLAŞIM YÖNTEMİ: Bilinci incelemenin yanında insanın tüm\ndavranışlarını da incelenmesi. Çünkü davranış çevreye aktif bir şekilde uyum\nsürecidir\nAMAÇLARI: Algılama, düşünme, duygulanma ve irade gibi çeşitli içsel\neylemlerin, hayatta karşılanan problemlerin çözülmesine nasıl yardım ettiğini\naçıklamak\nDAVRANIŞCILIK JOHN WATSON\nÇIKIŞ NOKTALARI: Psikolojinin bilim haline gelebilmesi için herkes\ntarafından gözlenebilir ve ölçülebilir fenomenlerin ancak diğer pozitif\nbilimlerde kullanılan objektif ve bilimsel metotlarda kullanılmasının\ngerekliliği düşüncesi.\nYAKLAŞIM YÖNTEMİ: sosyal yaşantıları şartlı refleksle açıklamak ve bu\nanlamda insan ve hayvanların organizma çevre ilişkilerinde aynı olduklarını\nsavunmak\nAMAÇLARI: deney ve gözlem yoluyla gözlenebilir üzülebilir insan\ndavranışlarını inceleyerek insanı bilimsel olarak ele almak\nPSİKİANALİZ U-T (uyarıcı-tepki) SİGMUND FREUD\nÇIKIŞ NOKTASI: bilinç alanına çıkmadığı halde insan davranışları üzerine\netkili olan yaşantılar davranışların en temel belirleyici olduğu düşüncesi\nYAKLAŞIM YÖNTEMİ: ruhsal rahatsızlık ve bilinçaltı klinik yöntemler ve\ngözlemle incelemek suratıyla çocukluktan itibaren bilinçaltına atılmış oğlan\ntatmin edilmemiş ihtiyaç ve arzulardan kaynaklandığına inandıkları nevroz ve\npsikozları tedavi etmeye çalışmak\nAMAÇLARI: bilinçaltını açığa çıkarmak suretiyle insanı anlamaya çalışmak\nve sorumluluğuyla yüzleştirebilmek\nGESTALCI MAX WERTHEİMER\nÇIKIŞ NOKTASI: diğer psikoloji ekollerinin de insan parça parça ele alınmış\nbir yönünü öne çıkarılmıştır. Oysa insan davranışlarını bütünüyle ve yaşanan\nfiziksel ve sosyal şartlar dikkate alınarak incelenmesi düşüncesi\nYAKLAŞIM YÖNTEMİ: bilginin doğrudan yaşantılar sonucu elde edilmesi\nAMAÇLARI: davranışı bütünlüğünü dikkate alarak insanı incelemek.\nHÜMANİSTİK VAROLUŞCU ROLLO MAY- ABRAHAM MASLOW-\nCARL ROGERS- VİCTOR FRANKL- ERİCH FROMM\nÇIKIŞ NOKTALARI: diğer psikoloji ekolleri insanın tepkide bulunan bir\nvarlık olarak görmektedirler o insanı yüzeysel bir varlık yapmaktadır oysa\ninsan sadece çevreyle tepki veren veya içgüdülerini frenleyen bir varlık\nolmayıp hızını kendinden alan oluşum halinde bir varlıktır\nAMAÇ: nihai amaç insanın anlamaktır bilimde sonuçta bir amaç değil araçtır\ninsan davranışlarını kontrol etmek amaç olmamalı\nYAPISALCILIK STRUCTURALİSM WİLHELM WUNDT\nBAŞLANGIÇ: 1879 İlk psikoloji laboratuvarının kurulması\nYAKLAŞIM YÖNTEMİ: Bilinç olaylarının yapısal açıdan inceleme\nAMAÇLARI: Basit bilinçli yaşantıların doğasını anlamaya çalışmak",
+      "id": "dp-002",
+      "number": 2
+    },
+    {
+      "topic": "Din Psikolojisi Bilimi",
+      "topic_q_num": 3,
+      "year": "2022 DİKAB",
+      "stem": "Yapısalcılığın psikoloji konularını daraltmasına tepki olarak doğmuş bir ekoldür. John Dewey ve William James önemli temsilcilerindendir. Onlara göre zihnin ne olduğundan çok ne yaptığı ve faaliyetleri üzerinde durmak gerekir. Onlar bu görüşlerini din psikolojisi alanına taşıyarak din ve tanrı inancının gerçekliğinden ziyade insan hayatındaki etkisi ve faydası üzerinde surmuşlardır.\nBu parçada bahsedilen yaklaşım aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Davranışçı",
+        "B": "İşlevselci",
+        "C": "Gestaltcı",
+        "D": "Psikanalitik",
+        "E": "Hümanist"
+      },
+      "correct": "B",
+      "analysis": "",
+      "id": "dp-003",
+      "number": 3
+    },
+    {
+      "topic": "Din Psikolojisi Bilimi",
+      "topic_q_num": 4,
+      "year": "2020 KPSS",
+      "stem": "Aşağıdakilerden hangisi din psikolojisinin amaçları arasında yer almaz?",
+      "options": {
+        "A": "Dindarlık ve ruh sağlığı ilişkisini incelemek",
+        "B": "Dindar bireylerin iç dünyasını betimlemek",
+        "C": "Modern dünyada dinin doğru yorumunu ortaya koymak",
+        "D": "Dinin insan davranışındaki tezahürlerini araştırmak",
+        "E": "Din eğitimin ve din sosyolojisi gibi alanlara veri sağlamak"
+      },
+      "correct": "C",
+      "analysis": "DİN PSİKOLOJİ AMAÇLARI\n-dindarlık ve ruh sağlığı ilişkisini incelemek\n-dindar bireylerin iç dünyasını betimlemek\n-dinin insan davranışlarındaki tezahürünü araştırmak\n-eğitimi ve din sosyoloji gibi alanlara veri sağlamak",
+      "id": "dp-004",
+      "number": 4
+    },
+    {
+      "topic": "Din Psikolojisi Bilimi",
+      "topic_q_num": 5,
+      "year": "2022 DİKAB",
+      "stem": "Din psikolojisi alanında gençlerin dindarlık düzeylerinin satın alma davranışlarına etkisi üzerine tez hazırlayan bir öğrenci, araştırma konusuyla ilgili olarak belli sayıda katılımcının görüşlerine ulaşmak durumundadır. Öğrenci hedeflediği tüm kitleye ulaşmadaki güçlük nedeniyle örneklem adı verilen ve ana kitleyi temsil eden daha küçük bir grup üzerine anket, mülakat vb. teknikler kullanarak araştırmasını yürütmüştür.\nBuna göre öğrencinin başvurduğu bilimsel araştırma yöntemi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Tarama",
+        "B": "Vaka analizi",
+        "C": "Dokümantasyon",
+        "D": "Gözlem",
+        "E": "Deneysel"
+      },
+      "correct": "A",
+      "analysis": "BİLGİ TOPLAMA TEKNİKLERİ:\nGözlem, Kişisel Dokümanların incelenmesi, İstatiksel yöntem\n(Anketler, Mülakatlar, Test, Korelasyon), Semantik Analiz, Dini\nMetinlerin incelenmesi, Deney\nDeneysel Yöntem: Bireylerin içinde yaşadığı koşulların davranışları\nüzerindeki etkilerini incelemek için kullanılır.\nKorelasyon Yöntem: Değişkenler arası ilişkiler incelenir.\nTarama Yöntemi: İncelenecek olay doğrudan gözlenemiyorsa bu\nyöntem kullanılır. Mülakat veya anket yoluyla.\nOlay İncelemesi: Bireyin geçmişi veya çevreyle ilişki ve sorunlarına\ndair bilgi bu yöntemle elde edilir.\nDoğal Gözlem: Öznel yorumlara açık bir yöntemdir. Olayı\netkilemeksizin kendiliğinde olan bir değişkenle bu değişkenin sonucu\nelde edilir.\nİç Gözlem: Öznel nitelikli yaşantılar o olayı yaşayan kişiler tarafından\nincelenir.\nKişisel dokümanların sistemli incelenmesi: Başkaları tarafından\nyazılan biyografi, otobiyografi, seyahatnameler vb. şeylerin\nincelenmesidir. Bire bir görüşme yoluyla elde edilir.\nTutum Ölçekleri: Dini inanç ve davranışların yönünü olumlu-\nolumsuz, güçlü-zayıf bakımından incelenmesidir.\nSemantik analiz Ölçekleri: Dini kavramların bireyler tarafından nasıl\nanlaşıldığı ve tasavvur edildiği ölçülerek anlam haritaları\noluşturulmaya çalışılır.\nKlinik metotta kullanılan derinlikli analiz: Birebir görüşme yoluyla\nbireylerin geçmiş dini yaşantılar, bilinç dışı saplantıları ve kaygıları\nanlaşılmaya çalışılır.\nSpect beyin haritaları: A. Newberg (Newberg yeni beyin)",
+      "id": "dp-005",
+      "number": 5
+    },
+    {
+      "topic": "Din Psikolojisi Bilimi",
+      "topic_q_num": 6,
+      "year": "2022 İHL",
+      "stem": "Psikolojideki temel yaklaşımların insanın olumsuz yönlerine yoğunlaşmasına eleştiri olarak Martin Seligman tarafından yeni bir yaklaşım ortaya atılmıştır.\nBu yaklaşımın temel hedefi, insanın olumlu yönlerinin ve potansiyellerinin keşfi ve geliştirilmesidir. Mutluluk, iyi oluş, akış, memnuniyet gibi olumlu duygular bu yaklaşımın temel konularındandır. Söz konusu yaklaşıma göre erdemler ve değerler olmaksızın bu olumlu duyguların kazanılması zordur.\nBu parçada bahsedilen psikoloji yaklaşımı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Hümanist",
+        "B": "Pozitif",
+        "C": "Pastoral",
+        "D": "Transpersonel",
+        "E": "Parapsikolojisi"
+      },
+      "correct": "B",
+      "analysis": "Pozitif Psikoloji\nPozitif Psikoloji, Martin Seligman ’ın savunduğu mutluluk\nçalışmalarının bir koludur. Psikoloji alanına yeni bir bakış açısı ile\nbaşlayan ve yeni bir akım olan pozitif psikoloji, II. Dünya Savaşı’ndan\nberi devam eden psikolojinin sadece zihinsel hastalıklar ve patolojilere\nodaklanan yönüne değil, aynı zamanda psikolojinin unutulmuş iki altın\nmisyonuna vurgu yapmakta ve “insanların doğru olan yönleriyle\nilgilenmeye” ve “onları geliştirmeye” odaklanmaktadır.",
+      "id": "dp-006",
+      "number": 6
+    },
+    {
+      "topic": "Din Psikolojisi Bilimi",
+      "topic_q_num": 7,
+      "year": "2023 KPSS-DKAB",
+      "stem": "Aşağıdakilerden hangisi din psikolojisinin çalışma konularından biri değildir?",
+      "options": {
+        "A": "Dinî inançların doğruluk değerine dair yargıda bulunmak",
+        "B": "Bireyin ruhsal yaşayış ve davranışlarında ortaya çıkan dinî etkileri değerlendirmek",
+        "C": "Bireyin dinî ve manevi alana yönelik tutum ve davranışlarını incelemek",
+        "D": "Bireyin kişilik yapısının dinî inanç ve yaşayış üzerindeki etkilerini araştırmak",
+        "E": "Dindarlığın birey yaşantısındaki gelişim ve dönüşümlerini tespit etmek"
+      },
+      "correct": "A",
+      "analysis": "DİN PSİKOLOJİ AMAÇLARI\n-dindarlık ve ruh sağlığı ilişkisini incelemek\n-dindar bireylerin iç dünyasını betimlemek\n-dinin insan davranışlarındaki tezahürünü araştırmak\n-eğitimi ve din sosyoloji gibi alanlara veri sağlamak",
+      "id": "dp-007",
+      "number": 7
+    },
+    {
+      "topic": "Din Psikologları",
+      "topic_q_num": 1,
+      "year": "2019 KPSS- DKAB",
+      "stem": "Din psikolojisi alanında;\n• İşlevselcilik ilkesine yaptığı katkılardan dolayı ABD’de psikolojinin kurucularından kabul edilen\n• Alanında bir klasik olma özelliği taşıyan Dinî Tecrübenin Çeşitliliği adlı kitabı yazan,\n• “Tanrı var mıdır?” sorusundan çok, “Tanrı hayatımıza ne kazandırır?” sorusuna odaklanan,\n• Din psikolojisine dair görüşlerinin merkezine dinî tecrübeyi yerleştiren\nDüşünür aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Eich Fromm",
+        "B": "William James",
+        "C": "James Fowler",
+        "D": "Cari Guslav Jung",
+        "E": "Gordon Allport"
+      },
+      "correct": "B",
+      "analysis": "ERİCH FROMM\n• Dini olguları sosyal psikolojik bir yaklaşımla ele alır.\n• Psikanaliz ve Din adlı eserinde dini, yerine getirdiği işlevler ve etkiler\naçısından değerlendirir.\n• Dinler, merkezinde tanrının olup insanın önemsizleştiği otoriter dinler ve\ninsancıl özelliklerin gelişmesini destekleyen hümanistler dinler olarak ikiye\nayrılır.\nWİLLİAM JAMES\n• Din Psikolojisinin asıl kurucusu ve atası olarak kabul edilir.\n• “Dini Tecrübenin Çeşitliliği” adlı eseri din psikolojisi alanında klasiklerdendir.\n• İşlevselcilik ilkesine yaptığı katkılardan dolayı ABD’de psikolojinin\nkurucularından kabul edilir\n• Alanında bir klasik olma özelliği taşıyan Dinî Tecrübenin Çeşitliliği adlı kitabı\nyazmıştır\n• Dini bireysel ve kurumsal olarak 2 kısma ayırır\n• “Tanrı var mıdır?” sorusundan çok, “Tanrı hayatımıza ne kazandırır?” sorusuna\nodaklanmıştır\n• Din psikolojisine dair görüşlerinin merkezine dinî tecrübeyi yerleştirmiştir\n• Dinin kaynağından ziyade işlevine odaklanmak gerekir.\n• Din, insanın ruh sağlığına olumlu katkı yapmaktadır.\n• Farklı dinler farklı toplumlar için olabilir.\n• Önemli olan tanrının varlığı değil bireyin inandığı tanrı fikridir.\n• Önemli olan inancın işlevidir. Herhangi bir inanç kişiye fayda sağlıyorsa bu inanç\nkıymeti ve önemlidir.\nC.GUSTAV JUNG\n• Freud’un öğrencisidir ve ona en çok eleştiriyi yöneltmiştir.\n• Din Psikolojisi terimini Batı’da ilk kullanan kişidir. Arketipler\n•ANALİTİK PSİKOLOJİ EKOLÜ\n• Modern insan Ruhunu Arıyor, Psikoloji ve Din, Eyübe cevap gibi eserleri vardır.\nBu eserlerinde insanın dindar bir fıtrata sahip olduğunu, dinin insana özgü ve içten\ngelen bir olgu olduğunu ortaya koymuştur.\n•Bilinçaltını KİŞİSEL ve KOLLEKTİF olarak iki kısma ayırır\n• Din, insanı nevrotik hastalıklardan koruyan, zor zamanlarda sığınak olan ve\nproblemlerinden kurtulmasına yardım eden bir psikoterapi sistemidir.\n•Din kalıtsal bir eğilim olarak görülmektedir\nGORDON ALLPORT\n• İnsanların kendini dine veriş gerekçesi, dini hayatı yaşamadaki dikkat, ilgi ve\nsamimiyet yoğunluğu farklıdır.\n• Ayrıca dinin gereklerine uymadaki asıl niyet ve ulaşılmak istenen amaç da\nkişiden kişiye değişmektedir.\nDİNDARLIK YÖNELİMLERİ (G. ALLPORT) (Allport havaalanı iç ve dış hatlar)\n“Birey ve Dini” adlı eserinde din ile kişilik arasındaki ilişkiye dikkat çeker.\nİç güdümlü/Dış Güdümlü dindarlık anlayışını ortaya koymuştur.\n1. İç Güdümlü Dindarlık: Tam bir teslimiyetle dine bağlanma ve din işlerini diğer\ntüm işlerin üzerinde tutma söz konusudur. Allah rızası için kendi istek ve\narzularından vazgeçerler; kendilerini dine adarlar.\n2. Dış Güdümlü Dindarlık: Tehlike karşısında kişisel güvenliği sağlamak da dahil,\ndini olmayan amaçlara ulaşmada dini kullanma yönelimi ve çıkarcılık söz\nkonusudur. Din bir araç durumundadır. Dini amaçlara ulaşmada bir vasıtadır.",
+      "id": "dp-008",
+      "number": 8
+    },
+    {
+      "topic": "Din Psikologları",
+      "topic_q_num": 2,
+      "year": "2020 KPSS",
+      "stem": "Din psikolojisinin kurucularından biri olan William James’e göre inançlar doğru oldukları için işe yaramazlar, aksine işe yaradıkları için doğrudurlar. Örneğin bir insanın hayatında Tanrı inancı işe yarıyorsa yani bireysel mutluluğa ulaşmada ve psikolojik sağlığa kavuşmada pratik faydaya yol açıyorsa bu durumda inanan için Tanrı’nın varlığı pragmatik bir gerçekliktir.\nBu parçadan hareketle William James’in aşağıdakilerden hangisi savunması beklenmez?",
+      "options": {
+        "A": "Dinin kaynağından ziyade işlevine odaklanmak gerekir.",
+        "B": "Modern çağda psikoloji bilimi dinin yerini alacaktır.",
+        "C": "Din, insanın ruh sağlığına olumlu katkı yapmaktadır.",
+        "D": "Farklı dinler farklı toplumlar için olabilir.",
+        "E": "Önemli olan tanrının varlığı değil bireyin inandığı tanrı fikridir."
+      },
+      "correct": "B",
+      "analysis": "WİLLİAM JAMES\n• Din Psikolojisinin asıl kurucusu ve atası olarak kabul edilir.\n• “Dini Tecrübenin Çeşitliliği” adlı eseri din psikolojisi alanında\nklasiklerdendir.\n• İşlevselcilik ilkesine yaptığı katkılardan dolayı ABD’de psikolojinin\nkurucularından kabul edilir\n• Alanında bir klasik olma özelliği taşıyan Dinî Tecrübenin Çeşitliliği adlı\nkitabı yazmıştır\n• Dini bireysel ve kurumsal olarak 2 kısma ayırır\n• “Tanrı var mıdır?” sorusundan çok, “Tanrı hayatımıza ne kazandırır?”\nsorusuna odaklanmıştır\n• Din psikolojisine dair görüşlerinin merkezine dinî tecrübeyi yerleştirmiştir\n• Dinin kaynağından ziyade işlevine odaklanmak gerekir.\n• Din, insanın ruh sağlığına olumlu katkı yapmaktadır.\n• Farklı dinler farklı toplumlar için olabilir.\n• Önemli olan tanrının varlığı değil bireyin inandığı tanrı fikridir.\n• Önemli olan inancın işlevidir. Herhangi bir inanç kişiye fayda sağlıyorsa\nbu inanç kıymeti ve önemlidir.",
+      "id": "dp-009",
+      "number": 9
+    },
+    {
+      "topic": "Din Psikologları",
+      "topic_q_num": 3,
+      "year": "2019 KPSS- İHL",
+      "stem": "Dinî davranışlar ihmal edildiğinde kişide vicdan azabı ve sıkıntı oluşturur. Bu durum kişide suçluluk duygusuna yol açar ve bu duydu dinî davranışlarda olduğu gibi saplantı davranışlarda da etkili olur. Dinî davranışlar ile saplantılı davranışlarda görülen söz konusu benzerlik, her iki olgunun aynı doğaya sahip olduğunu gösterir. Bundan dolayı saplantılı davranışlar gibi din de bir tür nevroz olup ondan kurtulmak gerekir.\nBu görüşler aşağıdaki düşünürlerden hangisine aittir?",
+      "options": {
+        "A": "Carl Gustav Jung",
+        "B": "Sigmund Freud",
+        "C": "Abraham Maslow",
+        "D": "William James",
+        "E": "Alfred Adler"
+      },
+      "correct": "B",
+      "analysis": "SİGMUND FREUD\n• Psikanaliz ekolünün kurucusudur. Totem ve Tabu, Bir Yanılsamanın\nGeleceği, Musa ve Tektanrıcılık, Uygarlık ve Hoşnutsuzlukları gibi\nkitaplarında din ile ilgili görüşler mevcuttur. Ona göre yaşanan çaresizlik\ndini inancın temelini oluşturmaktadır. Freud’a göre dini ibadetler bilinçsiz\nve kontrolsüz bir şekilde zorlamalı saplantı (obsesyon) nevrozu ile\nbenzerlik gösterir.\nFreud bilinçdışının kaşifi olarak bilinir. Bütün insan davranışlarının bir\nsebebi olduğunu, bu davranışların sebeplerinin bilinçte değil bilinçaltında\nolduğunu savunur.\n• Dinî davranışlar ihmal edildiğinde kişide vicdan azabı ve sıkıntı oluşturur.\nBu durum kişide suçluluk duygusuna yol açar ve bu duydu dinî\ndavranışlarda olduğu gibi saplantı davranışlarda da etkili olur.\nDinî davranışlar ile saplantılı davranışlarda görülen söz konusu benzerlik,\nher iki olgunun aynı doğaya sahip olduğunu gösterir.\nBundan dolayı saplantılı davranışlar gibi din de bir tür nevroz olup ondan\nkurtulmak gerekir.\n• Tanrı yüceltilmiş babadan başka bir şey değildir ve tanrı olarak etkilenmiş\nolan insani özelliklerin evrensel bir yansımasıdır. Tanrı imajı, çocukluktaki\nana baba algıları deneyimin yorumlanması suretiyle yenide inşa edildiği\n“baba” imajının yüceltilmesinin ürünüdür. Bunu ortaya çıkaran dinamik ise\nhayatın belirsizlik ve güçlükleri karşısında varoluşsal çaresizlik duygularını\nteksin ve telafi etme arzusu ve ihtiyacıdır.\nALFRED ADLER\n•Başlangıçta FREUD’UN görüşlerini savunmuş ancak daha sonra\nBİREYSEL PSİKOLOJİ adlı kitap yazarak adlı kendi sistemini kurmuştur\n•Birey geçmişte yaşadıklarından çok gelecekte ne olmak istediğine dair\nbeklentilerden etkilenir\n•Çocukluk dönenin önemli olduğunu ifade eder. Davranış biyolojik\ngüçlerden çok sosyal güçler tarafından belirlenir\n•AŞAĞILIK DUYGUSU ve DÜRÜSLÜK ÇABASI davranışlarda\nbelirleyici güdüdür mükemmel tanrı ile bir olunursa aşağılık duygusundan\nkurtulur\n•Din konusunda olumlu düşünür önemli olan dinin iyiliği barındırması",
+      "id": "dp-010",
+      "number": 10
+    },
+    {
+      "topic": "Din Psikologları",
+      "topic_q_num": 4,
+      "year": "2021 KPSS",
+      "stem": "Tanrı yüceltilmiş babadan başka bir şey değildir ve tanrı olarak etkilenmiş olan insani özelliklerin evrensel bir yansımasıdır. Tanrı imajı, çocukluktaki ana baba algıları deneyimin yorumlanması suretiyle yenide inşa edildiği “baba” imajının yüceltilmesinin ürünüdür. Bunu ortaya çıkaran dinamik ise hayatın belirsizlik ve güçlükleri karşısında varoluşsal çaresizlik duygularını teksin ve telafi etme arzusu ve ihtiyacıdır.\nBu görüş aşağıdaki düşünürlerden hangisine aittir?",
+      "options": {
+        "A": "Max Weber",
+        "B": "Carl G. Jung",
+        "C": "William James",
+        "D": "Sigmund Freud",
+        "E": "Erich Fromm"
+      },
+      "correct": "D",
+      "analysis": "",
+      "id": "dp-011",
+      "number": 11
+    },
+    {
+      "topic": "Din Psikologları",
+      "topic_q_num": 5,
+      "year": "2020 KPSS",
+      "stem": "İnsanların kendini dine veriş gerekçesi, dini hayatı yaşamadaki dikkat, ilgi ve samimiyet yoğunluğu farklıdır. Ayrıca dinin gereklerine uymadaki asıl niyet ve ulaşılmak istenen amaç da kişiden kişiye değişmektedir. Bu kapsamda insanlar iç güdümlü ve dış güdümlü olmak üzere iki temel dindarlık tipine ayrılır. Dış güdümlü dindarlar için dinî değerler, daha kişisel ya da grupsal istek ve amaçlara ulaşmada elverişli ve yararlı bir araç durumundadır. Dinî değerleri özümsemiş, güçlü kişilik sahibi kimseler için din; bütün benliği kuşatıcı, her konuda tek referans kaynağıdır.\nBu parçada bahsedilen düşünceyi ilk ortaya atan ve geliştiren din psikoloğu aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Gordon Allport",
+        "B": "Victor Frankl",
+        "C": "Carl Gustav Jung",
+        "D": "Abraham Maslow"
+      },
+      "correct": "A",
+      "analysis": "VİKTOR FRANKL\n• Psikoloji ve din ilişkisini Bilinçdışı Tanrı isimli kitabında ele almıştır.\nDindarlığın bilinçdışı bir kökeni vardır.\n• Modern insanın en büyük sorununu, anlam ihtiyacı ve arzusunun\nengellenmesi olarak görür.\n• Logoterapi adını verdiği bir yaklaşım çerçevesinde görüşlerini dile getirir.\nOna göre logoterapinin amacı, insanın anlam arzusunu tatmin emek ve\ninsanı çağın hastalığı olarak gördüğü anlamsızlıktan kurtarmakta. Bu\ngörüşlerini insanına Anlam Arayışı ve Duyulmayan Anlam Çığlığı isimli\neserlerinde ele alır.\n• Dinler hayata anlam veren ve bu konuda insanı destekleyen kurumlardır.\nLogoterapi yöntemi bireye hayatında anlamlı olan bulmasına katkı sağlar.\n• V. FRANKL- LOGOTERAPİ: Çalışmalarında modern insanın sorunları\nüzerinde duran Viktor Frankl, psikoloji ekollerinin insanı açıklama yolunda\ngösterdikleri çabaları yetersiz bulmuş, anlamı merkeze alan yeni bir model\ngeliştirmiştir. Bu modelde Frankl, dinsel inanç ve değerlerin yaralarını\nortaya koymuş, din ile psikolojinin ilişkisine vurgu yapmıştır. Onun din ve\nanlam merkezli yaklaşımı, bazı düşünürler tarafından modern psikoloji ve\npsikiyatrinin yaşadığı epistemolojik bunalıma karşı bir çıkış yolu olarak\ndeğerlendirilmiştir. Nitekim Frankl, bu anlamda dindar insanların\nhayatlarını daha iyi anlamlandırabildiklerini ifade etmiştir.\nGORDON ALLPORT\n• İnsanların kendini dine veriş gerekçesi, dini hayatı yaşamadaki dikkat,\nilgi ve samimiyet yoğunluğu farklıdır.\n• Ayrıca dinin gereklerine uymadaki asıl niyet ve ulaşılmak istenen amaç da\nkişiden kişiye değişmektedir.\nDİNDARLIK YÖNELİMLERİ (G. ALLPORT) (Allport havaalanı iç ve dış\nhatlar)\nABRAHAM MASLOW\n• Çalışmalarıyla dini tecrübede kişisel boyutun önemini savunan geleneğe\nönemli katkılarda bulunmuştur.\n• Dinler değerler ve Doruk deneyimler isimli kitabıyla bireysel tecrübelerin\nönemini dile getirmiştir.\n• Hümanist psikolojinin temellerini atmış kuralcı ve içsel din olarak ikiye\nayırmıştır. Asıl olan içsel dindarlıktır\n• Psikolojide ilk defa İHTİYAÇLAR HİYERAŞİNİ savunan kişidir",
+      "id": "dp-012",
+      "number": 12
+    },
+    {
+      "topic": "Din Psikologları",
+      "topic_q_num": 6,
+      "year": "2014 KPSS- DKAB",
+      "stem": "Bazı insanlar için din, bütün benliği kuşatan ve her konuda tek referans kaynağı olan belirleyici bir olgudur. Din kişiliğin merkezinde yer alır ve bütün davranışlara yön veren bir denetim odağı işlevi görür. Bu tür insanlar benliklerini dinin isteklerine göre şekillendirme, Allah rızası için her türlü şahsi istek ve arzulardan vazgeçme eğilimindedirler.\nBu parçada ne tür bir dindarlık yöneliminden söz edilmektedir?",
+      "options": {
+        "A": "Dış güdümlü",
+        "B": "Sorgulayıcı",
+        "C": "Araştırmacı",
+        "D": "İç güdümlü",
+        "E": "Kurumsallaşmış"
+      },
+      "correct": "D",
+      "analysis": "DİNDARLIK YÖNELİMLERİ (G. ALLPORT) (Allport havaalanı iç\nve dış hatlar)\n“Birey ve Dini” adlı eserinde din ile kişilik arasındaki ilişkiye dikkat çeker.\nİç güdümlü/Dış Güdümlü dindarlık anlayışını ortaya koymuştur.\n1. İç Güdümlü Dindarlık: Tam bir teslimiyetle dine bağlanma ve din işlerini\ndiğer tüm işlerin üzerinde tutma söz konusudur. Allah rızası için kendi istek\nve arzularından vazgeçerler; kendilerini dine adarlar.\n2. Dış Güdümlü Dindarlık: Tehlike karşısında kişisel güvenliği sağlamak da\ndahil, dini olmayan amaçlara ulaşmada dini kullanma yönelimi ve çıkarcılık\nsöz konusudur. Din bir araç durumundadır. Dini amaçlara ulaşmada bir\nvasıtadır.",
+      "id": "dp-013",
+      "number": 13
+    },
+    {
+      "topic": "Din Psikologları",
+      "topic_q_num": 7,
+      "year": "2017 KPSS- DKAB",
+      "stem": "Kohlberg’in ahlaki gelişim kuramına göre kişilerin iyi-kötü, doğru-yanlış gibi kültürel kural ve değerlere sıkı sıkıya bağlı oldukları bir dönem vardır. Bu dönemde kurallar, ödül-ceza gibi fiziksel sonuçlarına göre ya da bu kuralları ortaya koyan kişilerin fiziksel gücüne göre değerlendirilir. Bu dönemdeki kişilerin kurallara uyması, itaat ve ceza eğilimi ile saf çıkarıcı yönelimden kaynaklanmaktadır.\nBu dönemdeki kişilerin ahlaki gelişim düzeyi Kohlberg’e göre aşağıdakilerin hangisiyle nitelenir?",
+      "options": {
+        "A": "Geleneksel",
+        "B": "Gelenek dışı",
+        "C": "Gelenek üstü",
+        "D": "Gelenek öncesi",
+        "E": "Gelenek sonrası"
+      },
+      "correct": "D",
+      "analysis": "GELENEK ÖNCESİ DÖNEM\nBu düzey, Piaget’in “dışsal kurallara bağlılık” döneminin özelliklerini içine alır. Bu\ndüzeydeki çocuk, kültür içinde kabul edilen iyi ve kötü ölçütlere göre davranır.\n1. Aşama, Ceza ve İtaat Eğilimi\nBu dönemde kurallar, başkaları tarafından konur. Çocuklar, sadece otoriteye uyar\nve cezalandırılmaktan kaçınır.\n2. Aşama, Saf Çıkarcı Eğilim\nBu aşamada çocukların sadece kendi istekleri ve gereksinimlerinin karşılanması\nönemlidir. Diğer bireylerle olan ilişkilerinde onların gereksinimlerinin de\nfarkındadırlar; fakat yine de kendi çıkarları ön plandadır.\nGELENEKSEL DÖNEM\nBu dönemdeki çocuklar, diğer insanların beklentilerine; özellikle de özdeşleştikleri\nözel insanları ve genel toplumsal düzenin beklentilerine uymak isterler. İçinde\nbulundukları grubun gereksinimlerini bazen kendi gereksinimlerinden üstün tutarlar\nve grubun isteklerine uygun davranmaya özen gösterirler. Sosyal düzeni destekleme\nve sadakat önemlidir.\n1. Aşama, Kişiler Arası Uyum\nKendi akran grubuyla iş birliği içindedir. Ait olduğu grubun kurallarına uygun\ndavranırlar. İyi çocuk olarak başkaları tarafından onaylanmak isterler.\n2. Aşama, Kanun ve Düzen Eğilimi\nBu dönemde doğru davranış, sosyal düzene ve otoriteye uygun olarak kişinin\ngörevini yerine getirmesidir. Artık akran gruplarının kurallarının yerini, toplumsal\nkurallar ve kanunlar almıştır.\nGELENEK SONRASI DÖNEM\nBirey, izlemek istediği ahlak ilkelerini başkalarında ve otoriteden bağımsız olarak\nseçer. Ahlak gelişiminin son iki aşaması bu düzeyin kapsamındadır.\n1. Aşama, Sosyal Sözleşme Eğilimi\nGenellikle temel hak ve özgürlükler göz önüne alınarak konmuş olan yasa ve\nkanunlara uymak çok önemlidir. Toplumsal kuralların ve değerlerinin göreceli\nolduğunu düşünerek bunları eleştirici bir şekilde incelerler. Kanunların demokratik\nolarak değiştirilebileceği ilkesine sahiptirler.\n2. Aşama, Evrensel Ahlak İlkeleri Eğilimi\nAhlaki gelişim açısından ulaşılabilecek son noktadır. Birey, ahlak ilkelerini kendisi\nseçip oluşturur ve bunlara uygun davranır. Burada bireyin benimsediği ahlak\nilkeleri; insan hakları, bütün insanların eşitliği, adalet gibi soyut ve evrensel\ndüzeyde ahlak ilkeleridir. Bu ilkeler, genellikle demokratik toplumlarda uygulanan\nkanun ve yasalarla uyumludur.",
+      "id": "dp-014",
+      "number": 14
+    },
+    {
+      "topic": "Din Psikologları",
+      "topic_q_num": 8,
+      "year": "2018 KPSS- DKAB",
+      "stem": "Çalışmalarında modern insanın sorunları üzerinde duran Viktor Frankl, psikoloji ekollerinin insanı açıklama yolunda gösterdikleri çabaları yetersiz bulmuş, anlamı merkeze alan yeni bir model geliştirmiştir. Bu modelde Frankl, dinsel inanç ve değerlerin yaralarını ortaya koymuş, din ile psikolojinin ilişkisine vurgu yapmıştır. Onun din ve anlam merkezli yaklaşımı, bazı düşünürler tarafından modern psikoloji ve psikiyatrinin yaşadığı epistemolojik bunalıma karşı bir çıkış yolu olarak değerlendirilmiştir. Nitekim Frankl, bu anlamda dindar insanların hayatlarını daha iyi anlamlandırabildiklerini ifade etmiştir. Frankl’in bu modeli aşağıdakilerden hangisiyle isimlendirilmektedir?",
+      "options": {
+        "A": "Epigenetik",
+        "B": "Logoterapi",
+        "C": "Ahlaki gelişim",
+        "D": "Bilişsel gelişim",
+        "E": "İnanç gelişimi"
+      },
+      "correct": "B",
+      "analysis": "VİKTOR FRANKL\n• Psikoloji ve din ilişkisini Bilinçdışı Tanrı isimli kitabında ele almıştır.\nDindarlığın bilinçdışı bir kökeni vardır.\n• Modern insanın en büyük sorununu, anlam ihtiyacı ve arzusunun\nengellenmesi olarak görür.\n• Logoterapi adını verdiği bir yaklaşım çerçevesinde görüşlerini dile getirir.\nOna göre logoterapinin amacı, insanın anlam arzusunu tatmin emek ve\ninsanı çağın hastalığı olarak gördüğü anlamsızlıktan kurtarmakta. Bu\ngörüşlerini insanına Anlam Arayışı ve Duyulmayan Anlam Çığlığı isimli\neserlerinde ele alır.\n• Dinler hayata anlam veren ve bu konuda insanı destekleyen kurumlardır.\nLogoterapi yöntemi bireye hayatında anlamlı olan bulmasına katkı sağlar.\n• V. FRANKL- LOGOTERAPİ: Çalışmalarında modern insanın sorunları\nüzerinde duran Viktor Frankl, psikoloji ekollerinin insanı açıklama yolunda\ngösterdikleri çabaları yetersiz bulmuş, anlamı merkeze alan yeni bir model\ngeliştirmiştir. Bu modelde Frankl, dinsel inanç ve değerlerin yaralarını\nortaya koymuş, din ile psikolojinin ilişkisine vurgu yapmıştır. Onun din ve\nanlam merkezli yaklaşımı, bazı düşünürler tarafından modern psikoloji ve\npsikiyatrinin yaşadığı epistemolojik bunalıma karşı bir çıkış yolu olarak\ndeğerlendirilmiştir. Nitekim Frankl, bu anlamda dindar insanların\nhayatlarını daha iyi anlamlandırabildiklerini ifade etmiştir.",
+      "id": "dp-015",
+      "number": 15
+    },
+    {
+      "topic": "Din Psikologları",
+      "topic_q_num": 9,
+      "year": "2022 DİKAB",
+      "stem": "Modern insanın en büyük sorununu, anlam ihtiyacı ve arzusunun engellenmesi olarak görür. Logoterapi adını verdiği bir yaklaşım çerçevesinde görüşlerini dile getirir. Ona göre logoterapinin amacı, insanın anlam arzusunu tatmin emek ve insanı çağın hastalığı olarak gördüğü anlamsızlıktan kurtarmakta. Bu görüşlerini insanına Anlam Arayışı ve Duyulmayan Anlam Çığlığı isimli eserlerinde ele alır.\nBu parçada bahsedilen düşünür aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Viktor Frankl",
+        "B": "Gordon Allport",
+        "C": "Abraham Maslow",
+        "D": "Lawrence Kohlberg",
+        "E": "Jean Piaget"
+      },
+      "correct": "A",
+      "analysis": "",
+      "id": "dp-016",
+      "number": 16
+    },
+    {
+      "topic": "Din Psikologları",
+      "topic_q_num": 10,
+      "year": "2019 KPSS- İHL",
+      "stem": "Din psikolojisi dersinin hocası, öğrencilerin derse aktif katılımını sağlayabilmek amacıyla alanında kalıcı izler bırakan önemli psikologları öğrencilere ödev olarak vermiş ve bunların ilgili derste 10 dakikalık bir sunuma dönüştürülmesini istemiştir. Sunum sırası kendisine gelen Zeynep, arkadaşlarıyla şu bilgileri paylaşmıştır:\n“Hakkında bilgi topladığım psikolog, Young Man Luther ve Gandhi’s Truth adlı iki eser kaleme almış ve bu eserlerde iki dinî şahsiyet üzerinden din hakkındaki görüşlerini dile getirmiştir. Ona göre dinî kimliğin oluşmasında, gelişimsel dönemler ardışık olarak birbirini etkiler. Örneğin, çocukluk döneminde yaşanan aile içi dinî iletişim, ergenlik dönemi dinî kimliğinin şekillenmesinde önemli bir yere sahiptir. Öyle ki çocuklar dinî inanç ve ibadet şekillerini, ahlak kurallarını ilk olarak ailelerinden ve yakın çevrelerinden taklit yoluyla öğrenir, dinî duygu ve düşüncelerini bu şekilde oluştururlar.” Zeynep’in sunumunda tanıttığı bu psikolog aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Viktor Frankl",
+        "B": "Gordon Allport",
+        "C": "Erik Erikson",
+        "D": "Erich Fromm",
+        "E": "James Fowler"
+      },
+      "correct": "E",
+      "analysis": "ERİK ERİKSON\n• Young Man Luther ve Gandhi’s Truth bu eserlerde iki dinî şahsiyet üzerinden din\nhakkındaki görüşlerini dile getirmiştir.\n• Ona göre dinî kimliğin oluşmasında, gelişimsel dönemler ardışık olarak birbirini\netkiler. Örneğin, çocukluk döneminde yaşanan aile içi dinî iletişim, ergenlik\ndönemi dinî kimliğinin şekillenmesinde önemli bir yere sahiptir. Öyle ki çocuklar\ndinî inanç ve ibadet şekillerini, ahlak kurallarını ilk olarak ailelerinden ve yakın\nçevrelerinden taklit yoluyla öğrenir, dinî duygu ve düşüncelerini bu şekilde\noluştururlar.” EPİGENETİK (aşamalı oluşum)\n• Psikososyal Gelişim Kuramındaki çatışmalar\n-Girişkenliğe karşı suçluluk -Çalışkanlığa karşı aşağılık duygusu\n-Kimlik kazanmaya karşı rol karmaşası -Üretkenliğe karşı durgunluk\n-Benlik bütünlüğe karşı umutsuzluk\n• Moratoryum: Dinî gelişim açısından önemli bir evre olan ergenlik, psikososyal\naçıdan pek çok riskler taşıyan bir dönemdir. Bu dönemde yaşanan kimlik krizinin\nunsurlarından biri de dinî kimlik kazanımıdır. E. Erikson’ göre kimlik kazanma\nsürecinde bazı ergenlerin din konusunda kararlarını geciktirmeleri ve ilerleyen\nyaşlara bırakmaları söz konusudur.\nERİCH FROMM\n• Dini olguları sosyal psikolojik bir yaklaşımla ele alır.\n• Psikanaliz ve Din adlı eserinde dini, yerine getirdiği işlevler ve etkiler açısından\ndeğerlendirir.\n• Dinler, merkezinde tanrının olup insanın önemsizleştiği otoriter dinler ve insancıl\nözelliklerin gelişmesini destekleyen hümanistler dinler olarak ikiye ayrılır.",
+      "id": "dp-017",
+      "number": 17
+    },
+    {
+      "topic": "Din Psikologları",
+      "topic_q_num": 11,
+      "year": "2020 KPSS",
+      "stem": "Üniversite sınavına hazırlanan Mehmet, son dönemlerde dinî inancı ile ilgili bazı sorgulamalarda bulunmaktadır. Zaman zaman “Melekler gerçekten var mı?” diye düşünmekte, bu şüphe duygusundan dolayı kendini suçlamakta ve günahkâr hissetmektedir. Mehmet’in dinî alanda yaşadığı bu ikilemler, Erikson’un Psikososyal Gelişim Kuramındaki hangi çatışmaya karşılık gelmektedir?",
+      "options": {
+        "A": "Girişkenliğe karşı suçluluk",
+        "B": "Çalışkanlığa karşı aşağılık duygusu",
+        "C": "Kimlik kazanmaya karşı rol karmaşası",
+        "D": "Üretkenliğe karşı durgunluk",
+        "E": "Benlik bütünlüğe karşı umutsuzluk"
+      },
+      "correct": "C",
+      "analysis": "",
+      "id": "dp-018",
+      "number": 18
+    },
+    {
+      "topic": "Din Psikologları",
+      "topic_q_num": 12,
+      "year": "2022 İHL",
+      "stem": "Dinî gelişim açısından önemli bir evre olan ergenlik, psikososyal açıdan pek çok riskler taşıyan bir dönemdir. Bu dönemde yaşanan kimlik krizinin unsurlarından biri de dinî kimlik kazanımıdır. E. Erikson’ göre kimlik kazanma sürecinde bazı ergenlerin din konusunda kararlarını geciktirmeleri ve ilerleyen yaşlara bırakmaları söz konusudur.\nBu parçada bahsedilen erteleme davranışı aşağıdaki kavramlardan hangisiyle ifade edilir?",
+      "options": {
+        "A": "Moratoryum",
+        "B": "Egosantrizm",
+        "C": "Antropomorfizm",
+        "D": "Agnostisizm",
+        "E": "Uyumsama"
+      },
+      "correct": "A",
+      "analysis": "Moratoryum: Dinî gelişim açısından önemli bir evre ergenliktir,\npsikososyal açıdan pek çok riskler taşıyan bir dönemdir. Bu dönemde\nyaşanan kimlik krizinin unsurlarından biri de dinî kimlik kazanımıdır. E.\nErikson’ göre kimlik kazanma sürecinde bazı ergenlerin din konusunda\nkararlarını geciktirmeleri ve ilerleyen yaşlara bırakabilirler.\nEgosantrizm (benmerkezcilik): her şeyi kendine dayandırmak, kendine\nbağlamak, kendine indirgemek, her şeyde kendi görüş açısından hükümde\nbulunmak, her şeyde kendini esas almak ve kendi fikrini, mantığını ve\nduygusunu hareket noktası, örnek, ölçü ve merkez almak eğilimi olarak\ntanımlanır.\nAntropomorfizm: İnsani niteliklerin başka bir varlığa atfedilmesidir.\nAgnostisizm: tanrı veya tanrısal varlıkların bilinemez veya varlığı ile\nyokluğunun da kanıtlanamaz olduğunu savunan bir felsefi görüştür.",
+      "id": "dp-019",
+      "number": 19
+    },
+    {
+      "topic": "Din Psikologları",
+      "topic_q_num": 13,
+      "year": "2019 KPSS- DKAB",
+      "stem": "İslam düşünürleri arasında;\n• El- Münkız mine’d- Dalal adlı eserinde, gerçeğe ulaşmada tasavvufun ve kendi şahsi iç tecrübe ve şuur hâllerinin öneminden bahseden,\n• İnsanın varlık yapısının iyili arzusu (rabbaniyyet), fizyolojik güdüler (benimiyyet), saldırganlık (sebuiyyet) ve kötülük (şeytaniyet) olmak üzere dört unsurdan oluştuğunu savunan, Âlim aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Mevlana",
+        "B": "İbn Arabi",
+        "C": "Gazali",
+        "D": "Muhasibi",
+        "E": "İbn Sina"
+      },
+      "correct": "C",
+      "analysis": "GAZÂLÎ\n• El- Münkız mine’d- Dalal adlı eserinde, gerçeğe ulaşmada tasavvufun ve\nkendi şahsi iç tecrübe ve şuur hâllerinin öneminden bahseder\n• İnsanın varlık yapısının iyili arzusu (rabbaniyyet), fizyolojik güdüler\n(benimiyyet), saldırganlık (sebuiyyet) ve kötülük (şeytaniyet) olmak üzere\ndört unsurdan oluştuğunu savunmuştur\n• Din Psikolojisinin esaslarını gerçek anlamda koyan kişidir.\n• Sistemli iç gözlem ve davranış tahliline dayanan yaklaşımlarıyla pek çok\nyeni görüşler dile getirmiştir\nHÂRİS EL-MUHÂSİBÎ\n• İnsanın iç hayatını inceleyen ilk bilgindir.\n• Er-Rîaye-i Hukukıllah adlı eseri vardır.\nİBN SÎNA\n• İlmü’n-Nefs konusunda en çok eser yazan İbn Sina’dır.\n• Duyuları iç ve dış duyu olarak ikiye ayırmış, bilinen beş duyunun yanında\nbeş de iç duyu olduğunu dile getirmiştir.\n• Ruhsal hallerin sağlık üzerine etkisini dile getirmiştir.\n• “El-Hğzn ve Def’ul-ğamm ve’l-hemm”\n• “Es-Slatü ve mahiyetüha”",
+      "id": "dp-020",
+      "number": 20
+    },
+    {
+      "topic": "Din Psikologları",
+      "topic_q_num": 14,
+      "year": "2020 KPSS",
+      "stem": "Din psikolojisinin öncü isimleri ve temel görüşleriyle ilgili aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+      "options": {
+        "A": "William James – Önemli olan inancın işlevidir. Herhangi bir inanç kişiye fayda sağlıyorsa bu inanç kıymeti ve önemlidir.",
+        "B": "Erich Fromm – Dinler, merkezinde tanrının olup insanın önemsizleştiği otoriter dinler ve insancıl özelliklerin gelişmesini destekleyen hümanistler dinler olarak ikiye ayrılır.",
+        "C": "Viktor Frankl – Dinler hayata anlam veren ve bu konuda insanı destekleyen kurumlardır. Logoterapi yöntemi bireye hayatında anlamlı olan bulmasına katkı sağlar.",
+        "D": "Carl G. Jung – Din, insanı nevrotik hastalıklardan koruyan, zor zamanlarda sığınak olan ve problemlerinden kurtulmasına yardım eden bir psikoterapi sistemidir.",
+        "E": "Alfred Adler- İnanç yedi ayrı evreden oluşan bir gelişim sürecidir, evrensel bir olgudur ve geçmişte dinî mahiyetli iken günümüzde seküler inanç da söz konusudur."
+      },
+      "correct": "E",
+      "analysis": "ALFRED ADLER\n•Başlangıçta FREUD’UN görüşlerini savunmuş ancak daha sonra\nBİREYSEL PSİKOLOJİ adlı kitap yazarak adlı kendi sistemini kurmuştur\n•Birey geçmişte yaşadıklarından çok gelecekte ne olmak istediğine dair\nbeklentilerden etkilenir\n•Çocukluk dönenin önemli olduğunu ifade eder. Davranış biyolojik\ngüçlerden çok sosyal güçler tarafından belirlenir\n•AŞAĞILIK DUYGUSU ve DÜRÜSLÜK ÇABASI davranışlarda\nbelirleyici güdüdür mükemmel tanrı ile bir olunursa aşağılık duygusundan\nkurtulur\n•Din konusunda olumlu düşünür önemli olan dinin iyiliği barındırması",
+      "id": "dp-021",
+      "number": 21
+    },
+    {
+      "topic": "Din Psikologları",
+      "topic_q_num": 15,
+      "year": "2016 KPSS- DKAB",
+      "stem": "Din psikolojisi alanındaki ilk düşünürler, dinin kaynağından ziyade işlevi üzerinde durmuşlardır.\nBu düşünürlerin çoğuna göre din, birey ve toplum için faydalı bir olgudur. Zira onlar, yaptıkları pek çok araştırma neticesinde, inanan insanların psikolojik olarak daha sağlıklı ve olgun bir kişiliğe sahip olduklarını ve hayata anlam verme konusunda daha başarılı bir görüntü sergilediklerini tespit etmişlerdir. Aynı şekilde inanmayanların ise saplantılı davranışlara, nevrozlara ve diğer psikolojik rahatsızlıklara daha yatkın olduklarını saptamışlardır.\nAşağıdakilerden hangisi bu düşünürler arasında yer almaz?",
+      "options": {
+        "A": "Carl Gustave Jung",
+        "B": "Gordon Allport",
+        "C": "Viktor Frankl",
+        "D": "Erich Fromm",
+        "E": "Sigmund Freud"
+      },
+      "correct": "E",
+      "analysis": "SİGMUND FREUD\n• Psikanaliz ekolünün kurucusudur. Totem ve Tabu, Bir Yanılsamanın\nGeleceği, Musa ve Tektanrıcılık, Uygarlık ve Hoşnutsuzlukları gibi\nkitaplarında din ile ilgili görüşler mevcuttur. Ona göre yaşanan çaresizlik\ndini inancın temelini oluşturmaktadır. Freud’a göre dini ibadetler bilinçsiz\nve kontrolsüz bir şekilde zorlamalı saplantı (obsesyon) nevrozu ile\nbenzerlik gösterir.\n• Dinî davranışlar ihmal edildiğinde kişide vicdan azabı ve sıkıntı oluşturur.\nBu durum kişide suçluluk duygusuna yol açar ve bu duydu dinî\ndavranışlarda olduğu gibi saplantı davranışlarda da etkili olur.\nDinî davranışlar ile saplantılı davranışlarda görülen söz konusu benzerlik,\nher iki olgunun aynı doğaya sahip olduğunu gösterir.\nBundan dolayı saplantılı davranışlar gibi din de bir tür nevroz olup ondan\nkurtulmak gerekir.",
+      "id": "dp-022",
+      "number": 22
+    },
+    {
+      "topic": "Din Psikologları",
+      "topic_q_num": 16,
+      "year": "2015 KPSS- DKAB",
+      "stem": "Sigmund Freud, psikoloji ve din psikolojisi tarihinin en önemli kişilerinden biridir. Psikanalizin kurucusu ve bilinçdışının kâşifi olarak bilinen Freud, insanın bütün davranışlarının bir sebebi olduğunu ve bu davranışların sebeplerinin bilinçte değil bilinçaltında araması gerektiğini savunmuştur. O, din konusunu da bilinçaltıyla ilişkilendirerek açıklamış, dinin bastırılmış bazı korku ve endişelerden kaynaklandığını ileri sürmüştür. Onun psikanaliz olarak nitelendirilen bu yaklaşımı, kendisinden sonraki pek çok düşünürü etkilemiştir.\nAşağıdakilerden hangisi bu düşünürler arasında yer almaz?",
+      "options": {
+        "A": "Carl Gustave Jung",
+        "B": "Alfred Adler",
+        "C": "Erik Erikson",
+        "D": "Abraham Maslow",
+        "E": "Erich Fromm"
+      },
+      "correct": "D",
+      "analysis": "",
+      "id": "dp-023",
+      "number": 23
+    },
+    {
+      "topic": "Din Psikologları",
+      "topic_q_num": 17,
+      "year": "2023 KPSS-DKAB",
+      "stem": "İnsanın gerçek hayatta elde etmeyi arzulayıp da ulaşamadığı pek çok şey vardır. Bu durumun oluşturacağı tatminsizlik, mahrumiyet ve gerginlik insanı telafi edici davranışa zorlar. Bu durum da insanı dine yönlendirir. Nitekim din konusunda ileri sürülen psikolojik ve sosyolojik pek çok teori de dinî davranışı mahrumiyete bağlar. Dolayısıyla insanlar tarafından üretilen din bunalmış insanın iç çekişi, acımasız dünyanın kalbi ve ruhsuz durumların ruhudur.\n\nBu parçada ileri sürülen görüş, aşağıdaki düşünürlerden hangisine aittir?",
+      "options": {
+        "A": "Carl G. Jung",
+        "B": "Karl Marx",
+        "C": "Alfred Adler",
+        "D": "Erich Fromm",
+        "E": "Erik Erikson"
+      },
+      "correct": "B",
+      "analysis": "KARL MARX: *DİYELİKTİK DİN SOSYOLOJİSİ\nKURUCUSU *KAPİTALİZM\n*Din halkın afyonudur *İnsan gücü yetmediği, anlam\nveremediği ve açıklayamadığı şeylere din diye sarılır\n*Din bunalmış insanın iç çekişi, acımasız dünyanın\nkalbi ve ruhsuz durumlarım ruhudur *Mahrumiyet dini\ndavranışı etkiler\nERİK ERİKSON: • Young Man Luther ve Gandhi’s\nTruth bu eserlerde iki dinî şahsiyet üzerinden din\nhakkındaki görüşlerini dile getirmiştir.\n• Ona göre dinî kimliğin oluşmasında, gelişimsel\ndönemler ardışık olarak birbirini etkiler. Örneğin,\nçocukluk döneminde yaşanan aile içi dinî iletişim,\nergenlik dönemi dinî kimliğinin şekillenmesinde\nönemli bir yere sahiptir. Öyle ki çocuklar dinî inanç ve\nibadet şekillerini, ahlak kurallarını ilk olarak\nailelerinden ve yakın çevrelerinden taklit yoluyla\nöğrenir, dinî duygu ve düşüncelerini bu şekilde\noluştururlar.” EPİGENETİK (aşamalı oluşum)\n• Psikososyal Gelişim Kuramındaki çatışmalar\n-Girişkenliğe karşı suçluluk -Çalışkanlığa karşı aşağılık\nduygusu\n-Kimlik kazanmaya karşı rol karmaşası -Üretkenliğe\nkarşı durgunluk\n-Benlik bütünlüğe karşı umutsuzluk\n• Moratoryum: Dinî gelişim açısından önemli bir evre\nolan ergenlik, psikososyal açıdan pek çok riskler\ntaşıyan bir dönemdir. Bu dönemde yaşanan kimlik\nkrizinin unsurlarından biri de dinî kimlik kazanımıdır.\nE. Erikson’ göre kimlik kazanma sürecinde bazı\nergenlerin din konusunda kararlarını geciktirmeleri ve\nilerleyen yaşlara bırakmaları söz konusudur.\n\nC.GUSTAV JUNG: • Freud’un öğrencisidir ve ona en çok eleştiriyi yöneltmiştir.\n• Din Psikolojisi terimini Batı’da ilk kullanan kişidir. Arketipler\n•ANALİTİK PSİKOLOJİ EKOLÜ\n• Modern insan Ruhunu Arıyor, Psikoloji ve Din, Eyübe cevap gibi eserleri vardır.\nBu eserlerinde insanın dindar bir fıtrata sahip olduğunu, dinin insana özgü ve içten\ngelen bir olgu olduğunu ortaya koymuştur.\n•Bilinçaltını KİŞİSEL ve KOLLEKTİF olarak iki kısma ayırır\n• Din, insanı nevrotik hastalıklardan koruyan, zor zamanlarda sığınak olan ve\nproblemlerinden kurtulmasına yardım eden bir psikoterapi sistemidir.\n•Din kalıtsal bir eğilim olarak görülmektedir\nERİCH FROMM: Dini olguları sosyal psikolojik bir yaklaşımla ele alır.\n• Psikanaliz ve Din adlı eserinde dini, yerine getirdiği işlevler ve etkiler açısından\ndeğerlendirir.\n• Dinler, merkezinde tanrının olup insanın önemsizleştiği otoriter dinler ve insancıl\nözelliklerin gelişmesini destekleyen hümanistler dinler olarak ikiye ayrılır.\nALFRED ADLER: •Başlangıçta FREUD’UN görüşlerini savunmuş ancak daha sonra\nBİREYSEL PSİKOLOJİ adlı kitap yazarak adlı kendi sistemini kurmuştur\n•Birey geçmişte yaşadıklarından çok gelecekte ne olmak istediğine dair\nbeklentilerden etkilenir\n•Çocukluk dönenin önemli olduğunu ifade eder. Davranış biyolojik güçlerden çok\nsosyal güçler tarafından belirlenir\n•AŞAĞILIK DUYGUSU ve DÜRÜSLÜK ÇABASI davranışlarda belirleyici\ngüdüdür mükemmel tanrı ile bir olunursa aşağılık duygusundan kurtulur\n•Din konusunda olumlu düşünür önemli olan dinin iyiliği barındırması",
+      "id": "dp-024",
+      "number": 24
+    },
+    {
+      "topic": "Dindarlığın Boyutları",
+      "topic_q_num": 1,
+      "year": "2015 KPSS- DKAB",
+      "stem": "Her dinin kendine özgü inanç esasları vardır ve bunlar “amentü” olarak nitelendirilir. İslam dininin amentüsünü ise Allah’a peygamberlerine, meleklerine, kitaplarına, kadere ve ahiret gününe iman oluşturur. Amentüde belirtilen hususlara iman, dinî tecrübenin aşağıdaki boyutlarından hangisiyle ilişkilidir?",
+      "options": {
+        "A": "Teorik",
+        "B": "Sosyolojik",
+        "C": "Bilgi",
+        "D": "Pratik",
+        "E": "Zihniyet"
+      },
+      "correct": "A",
+      "analysis": "",
+      "id": "dp-025",
+      "number": 25
+    },
+    {
+      "topic": "Dindarlığın Boyutları",
+      "topic_q_num": 2,
+      "year": "2014 KPSS- DKAB",
+      "stem": "Son dönemin meşhur din bilimcilerinden biri olan Joseph Cantwell Smith’e “Sen iyi bir Hristiyan mısın?” diye sorulduğunda “Bunu komşuma sorman gerekir.” Cevabını vermiştir.\nBu parçada dinî tecrübenin hangi boyutu vurgulanmaktadır?",
+      "options": {
+        "A": "Bilgi",
+        "B": "Duygu",
+        "C": "İnanç",
+        "D": "Etki",
+        "E": "İbadet"
+      },
+      "correct": "D",
+      "analysis": "",
+      "id": "dp-026",
+      "number": 26
+    },
+    {
+      "topic": "Dindarlığın Boyutları",
+      "topic_q_num": 3,
+      "year": "2016 KPSS- DKAB",
+      "stem": "“Dinlerde inanç ve uygulamalar kadar bunları uygulayan insanlar da önemlidir. Çünkü din ve insan arasında karşılıklı bir ilişki vardır. Din, insanın hayat düzeninde, geleceğe dönük beklentilerinde ve başkalarıyla ilişkilerinde belirleyicidir.”\nDiyen bir din sosyoloğunun dinin hangi boyutuna dikkat çektiği söylenebilir?",
+      "options": {
+        "A": "Pratik",
+        "B": "Duygu",
+        "C": "Etki",
+        "D": "Teorik",
+        "E": "Bilgi"
+      },
+      "correct": "C",
+      "analysis": "",
+      "id": "dp-027",
+      "number": 27
+    },
+    {
+      "topic": "Dindarlığın Boyutları",
+      "topic_q_num": 4,
+      "year": "2019 KPSS- DKAB",
+      "stem": "Glock ve Stark’ın beş boyutlu dindarlık modeline göre aşağıdakilerden hangisi dindarlığın etki boyutuna örnek verilebilir?",
+      "options": {
+        "A": "Ahrete iman etmek",
+        "B": "Ramazan ayınca oruç tutmak",
+        "C": "İslam’ın ticari emir ve yasaklarını bilmek",
+        "D": "İnancı gereği insanlara dürüst davranmak",
+        "E": "Zikir çekerken vecd yaşamak"
+      },
+      "correct": "D",
+      "analysis": "",
+      "id": "dp-028",
+      "number": 28
+    },
+    {
+      "topic": "Dindarlığın Boyutları",
+      "topic_q_num": 5,
+      "year": "2021 KPSS",
+      "stem": "“İnandığım dinî ilkeler sözde kalmamalı, hayatımda karılık bulmalıdır. Bu ilkeler dürüstlüğü gerektiriyorsa dürüst olmalıyım ve dürüstlüğü bir hayat tarzına dönüştürmeliyim.”\nDiyen bir kişinin, bu sözüyle dindarlığın hangi boyutuna vurgu yaptığı söylenebilir?",
+      "options": {
+        "A": "Bilgi",
+        "B": "Etki",
+        "C": "İbadet",
+        "D": "İnanç",
+        "E": "Duygu"
+      },
+      "correct": "B",
+      "analysis": "",
+      "id": "dp-029",
+      "number": 29
+    },
+    {
+      "topic": "Dindarlığın Boyutları",
+      "topic_q_num": 6,
+      "year": "2021 KPSS",
+      "stem": "Chales Glock’un beş boyutlu dindarlık tasnifinde yer alan etki boyutunun İslam’ın aşağıdaki alanlarından hangisiyle benzerlik taşıdığı söylenebilir?",
+      "options": {
+        "A": "İnanç",
+        "B": "Maneviyat",
+        "C": "Ahlak",
+        "D": "Siyer",
+        "E": "İbadet"
+      },
+      "correct": "C",
+      "analysis": "",
+      "id": "dp-030",
+      "number": 30
+    },
+    {
+      "topic": "Dindarlığın Boyutları",
+      "topic_q_num": 7,
+      "year": "2015 KPSS- DKAB",
+      "stem": "“Din kendi dışımızda gözlemlenen bir olgu, imansa dinin içimizde tecrübe edilmesidir.” Diyen Tolstoy’un imanın\nI. Duygusal\nII. Kültürel\nIII. Bilişsel\nIV. Ruhsal\nBoyutlarından hangilerine dikkat çektiği söylenebilir?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "I ve V",
+        "C": "II ve IV",
+        "D": "I, III ve V",
+        "E": "II, III ve IV"
+      },
+      "correct": "D",
+      "analysis": "",
+      "id": "dp-031",
+      "number": 31
+    },
+    {
+      "topic": "Dindarlığın Boyutları",
+      "topic_q_num": 8,
+      "year": "2023 KPSS",
+      "stem": "Erich Fromm'a göre psikoloji bilimi açısından din; insanlar için öngördüğü davranış şekilleri, insanın kendini geliştirmesi ve ona yaptığı katkı bağlamında ele alınabilir. Ona göre din varoluşsal bir ihtiyaçtır ve bu ihtiyacın gideriliş biçimi önemlidir. Dinler, insanların karakterlerinde olumlu yönde değişiklikler yapmalı ve onları doğru yönde davranmaya itmelidir. Ayrıca dinlerin ortaya koyduğu öğretiler, bireyin potansiyelini geliştirmesi sürecinde destekleyici nitelikte olmalıdır. Fromm, dinlerin bir kısmının bu özelliklere sahip olduğunu savunmuştur.\n\nBu parçada bahsedilen dinler, Fromm tarafından aşağıdaki kavramlardan hangisiyle ifade edilir?",
+      "options": {
+        "A": "Hümaniter din",
+        "B": "İç güdümlü din",
+        "C": "Sivil din",
+        "D": "Otoriter din",
+        "E": "Dış güdümlü din"
+      },
+      "correct": "A",
+      "analysis": "HÜMANİTER DİN: \"İnsancıl din\" kavramı, Erich Fromm'un\ndin ve hümanizm üzerine çalışması bağlamında \"hümanist din\"\nveya \"hümanist etik\" kavramına bazı göndermeler vardır.\nFromm'un hümanist dini, geleneksel dini inançlar ve\ndogmaların aksine sevgi, şefkat ve sorumluluk gibi insani\ndeğerlerin önemini vurgular.\nFromm, hümanist dinin, insanların ilahi müdahaleye güvenmek\nyerine kendi çabalarıyla daha iyi bir dünya yaratabilecekleri\nfikrine dayandığını savunuyor.\nDolayısıyla \"insani din\"in geleneksel dinî inanç ve\nuygulamalardan ziyade insani değerleri ve ahlakı ön plana\nçıkaran bir inanç sistemini ifade ettiği çıkarımı yapılabilir.\nDİNDARLIK YÖNELİMLERİ (G. ALLPORT) (Allport\nhavaalanı iç ve dış hatlar): “Birey ve Dini” adlı eserinde din ile\nkişilik arasındaki ilişkiye dikkat çeker.\nİç güdümlü/Dış Güdümlü dindarlık anlayışını ortaya koymuştur.\n1. İç Güdümlü Dindarlık: Tam bir teslimiyetle dine bağlanma ve\ndin işlerini diğer tüm işlerin üzerinde tutma söz konusudur. Allah\nrızası için kendi istek ve arzularından vazgeçerler; kendilerini dine\nadarlar.\n2. Dış Güdümlü Dindarlık: Tehlike karşısında kişisel güvenliği\nsağlamak da dahil, dini olmayan amaçlara ulaşmada dini kullanma\nyönelimi ve çıkarcılık söz konusudur. Din bir araç durumundadır.\nDini amaçlara ulaşmada bir vasıtadır.\nSİVİL DİN: ROBERT BELLAH, Amerika’da din bayrak\nvatan ülke sevgisidir",
+      "id": "dp-032",
+      "number": 32
+    },
+    {
+      "topic": "Dindarlığın Gelişimi",
+      "topic_q_num": 1,
+      "year": "2015 KPSS- DKAB",
+      "stem": "Bireyin bu döneminde din, hayatın sınırlılığı ve sıkıntılarıyla başa çıkma açısından önemli bir dayanak oluşturur. Dinî ibadetler ve törenlere katılım, toplumsal ilişkileri sürdürmeye yardımcı olur. Din, sonsuzluk duygusunu canlı tutarken manevi bir huzur kaynağı işlevi görür.\nBu parçada, aşağıdaki dinî gelişim dönemlerinden hangisi anlatılmaktadır?",
+      "options": {
+        "A": "Çocukluk",
+        "B": "Gençlik",
+        "C": "Yetişkinlik",
+        "D": "Orta yaş",
+        "E": "Yaşlılık"
+      },
+      "correct": "E",
+      "analysis": "",
+      "id": "dp-033",
+      "number": 33
+    },
+    {
+      "topic": "Dindarlığın Gelişimi",
+      "topic_q_num": 2,
+      "year": "2017 KPSS- DKAB",
+      "stem": "Yapılan bilimsel araştırmalara göre dinî gelişim açısından;\n• Dinî değerlere daha fazla bağlanıldığı,\n• İbadetlerde azalmaların görülebilmesine rağmen inançta tevekkül ve teslimiyetin ağır bastığı,\n• Dinî duyguların daha derinden yaşadığı Dönem aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Çocukluk",
+        "B": "Ergenlik",
+        "C": "İlk yetişkinlik",
+        "D": "Orta yaş",
+        "E": "Yaşlılık"
+      },
+      "correct": "E",
+      "analysis": "",
+      "id": "dp-034",
+      "number": 34
+    },
+    {
+      "topic": "Dindarlığın Gelişimi",
+      "topic_q_num": 3,
+      "year": "2014 KPSS- DKAB",
+      "stem": "Orta yaş döneminde dinî hayatı olağan seyreden bir kişinin yaşlılık dönemi dinî yaşayışında genellikle bir yükseliş, ileri yaşlılık döneminde ise bazı dinî pratiklerinde bir düşüş gözlemlenir.\nBuna göre, aşağıdaki yargılardan hangisine varılmaz?",
+      "options": {
+        "A": "Yaşlılık dönemi dinî hayatı, orta yaş döneminde şekillenir.",
+        "B": "Yaşlılık döneminde dinî hayat daha canlıdır.",
+        "C": "Fizyolojik problemler dinî hayatı olumsuz etkiler.",
+        "D": "Yaşlıların dinî hayatı orta yaş insanına göre daha yoğundur.",
+        "E": "Yaşlılıkta dinin yükselişe geçmesi ölüm kaygısıyla ilişkilendirilebilir."
+      },
+      "correct": "A",
+      "analysis": "",
+      "id": "dp-035",
+      "number": 35
+    },
+    {
+      "topic": "Dindarlığın Gelişimi",
+      "topic_q_num": 4,
+      "year": "2021 KPSS",
+      "stem": "Dinî öğretiler hayatta çekilen sıkıntıları dinî arınma ve olgunlaşma için önemli bir fırsat olarak açıklar. Din insanlara anlamsız, haksız ve adaletsiz gibi görünen durumlarla karşılaştığında, anlamı korumaya ve dönüştürmeye yönelik yeni bir bilişsel yorumlama sistemi sunar. Ağır bir hastalık, başarısızlık ya da yakın kaybı gibi durumlar dinî açıdan yepyeni bir anlam kazanabilir. Yaşanan bu tür sarsıcı olaylarda kişinin anlamı koruması ve yeniden inşa etmesi için dinî ve manevi değerlerin önemli bir rolü vardır.\nBu parçada anlatılan husus, din psikolojisinde aşağıdaki kavramlardan hangisiyle açıklanmaktadır?",
+      "options": {
+        "A": "Mistik deneyim",
+        "B": "Dinî başa çıkma",
+        "C": "Dinî güdüleme",
+        "D": "Dinî gelişim",
+        "E": "İç güdümlü dindarlık"
+      },
+      "correct": "B",
+      "analysis": "DİN DEĞİŞTİRME MOTİFLERİ\nJames Fowler (Fowler, evreler, devreler) din değişme motifleri\nİnanç gelişim modeli oluşturmuştur “İnanç Evreleri” İnsan gelişimi ve Anlam\nArayışının Psikolojisi eseri\nLofland ve Skonovd Din Değiştirmedeki 6 Tip: (D-DUZEM)\n1. ENTELEKTÜEL TİP: kendi dinini ve diğer dinleri araştırarak ilahi kitabı\nMedine ilgili diğer kitaplar okuyarak din değiştirir\n2.MİSTİK TİP: kendini derinden etkileyen mistik bir tecrübe sonucunda din\ndeğiştirir\n3. DENEYSEL: BİR görelim bakalım nasıl olacak yaklaşımıyla yeni dini\ndenemeyi tercih eder ibadetlere katılır din değiştirme kararından daha sonra\nverir\n4. DUYGUSAL: tercih edeceği dinin mensuplarına karşı duyulan özel sevgi\nve hoşnutluk söz konusudur\n5. YENİDEN UYANIŞ: daha çok din değiştirmeden önce herhangi bir etki ile\ndini duyguları harekete geçerek dindarlaşmaya karar verir\n6. ZORLAMA (CEBRİ): doğrudan doğruya beyin yıkama yöntemiyle çok\nender olan görülebileceği gibi dolaylı olarak sosyal baskı ve zorlamalarla\nolabilir\nDini başa çıkma: olaylar karşısında kişinin anlamı koruması ve yeniden inşa\netmesi",
+      "id": "dp-036",
+      "number": 36
+    },
+    {
+      "topic": "Dindarlığın Gelişimi",
+      "topic_q_num": 5,
+      "year": "2023 KPSS-İHL",
+      "stem": "Sabah saat altıda bir ezan sesiyle uyandım. Evimizin yakınlarında cami yoktu. Zaten bulunduğumuz şehirde camilerde ezan okunması da yasaktı. Nereden geliyordu bu ezan sesi. Kendi kendime \"Bu bana bir işaret!\" dedim. Hemen kocamı uyandırdım ve Müslüman olmak istediğimi söyledim. Hayatımın en mutlu anı idi. Çünkü artık içinde çatışma olmayan bir \"bütün kimse\" idim. Çünkü Allah'ı bulamamışsanız içinizde her zaman bir çatışma vardır.\n\nBu parçada anlatılan İslam'a giriş hikâyesi aşağıdaki din değiştirme motiflerinden hangisinin kapsamına girmektedir?",
+      "options": {
+        "A": "Entelektüel",
+        "B": "Duygusal",
+        "C": "Mistik",
+        "D": "Deneysel",
+        "E": "Zorlayıcı"
+      },
+      "correct": "C",
+      "analysis": "DİN DEĞİŞTİRME MOTİFLERİ\nJames Fowler (Fowler, evreler, devreler) din değişme motifleri\nİnanç gelişim modeli oluşturmuştur “İnanç Evreleri” İnsan gelişimi ve Anlam\nArayışının Psikolojisi eseri\nLofland ve Skonovd Din Değiştirmedeki 6 Tip: (D-DUZEM)\n1. ENTELEKTÜEL TİP: kendi dinini ve diğer dinleri araştırarak ilahi kitabı Medine\nilgili diğer kitaplar okuyarak din değiştirir\n2.MİSTİK TİP: kendini derinden etkileyen mistik bir tecrübe sonucunda din değiştirir\n3. DENEYSEL: BİR görelim bakalım nasıl olacak yaklaşımıyla yeni dini denemeyi\ntercih eder ibadetlere katılır din değiştirme kararından daha sonra verir\n4. DUYGUSAL: tercih edeceği dinin mensuplarına karşı duyulan özel sevgi ve\nhoşnutluk söz konusudur\n5. YENİDEN UYANIŞ: daha çok din değiştirmeden önce herhangi bir etki ile dini\nduyguları harekete geçerek dindarlaşmaya karar verir\n6. ZORLAMA (CEBRİ): doğrudan doğruya beyin yıkama yöntemiyle çok ender olan\ngörülebileceği gibi dolaylı olarak sosyal baskı ve zorlamalarla olabilir",
+      "id": "dp-037",
+      "number": 37
+    },
+    {
+      "topic": "Dindarlığın Gelişimi",
+      "topic_q_num": 6,
+      "year": "2021 KPSS",
+      "stem": "“Herkesin ölümü kendi rengindedir. Dosta karşı dost, düşmana karşı düşmandır ölüm.” Sözüyle Mevlana’nın ölümüne ilişkin aşağıdaki tutumlardan hangisine sahip olduğu söylenebilir?",
+      "options": {
+        "A": "Yadsıma",
+        "B": "Meydan okuma",
+        "C": "Yansıtma",
+        "D": "Kabullenme",
+        "E": "İnkâr"
+      },
+      "correct": "D",
+      "analysis": "YADSIMA• İNKAR\nYANSITMA: Kişilerin istemedikleri, kendilerine yakıştıramadığı duygu ve\ndüşünceleri bir başkasında varmış gibi göstermesi, çevresindeki insanlara\nyansıtma olarak tanımlanmaktadır.",
+      "id": "dp-038",
+      "number": 38
+    },
+    {
+      "topic": "Dindarlığın Gelişimi",
+      "topic_q_num": 7,
+      "year": "2016 KPSS- DKAB",
+      "stem": "Dinî bilgiler çocuklara rastgele verilmemeli; özellikle cennet, cehennem ve ölüm sonrası hayat gibi konular, içinde bulundukları gelişim dönemi dikkate alınarak öğretilmelidir.\nPiaget’nin bilişsel gelişim kuramında, bu bilgilerin öğretilmesi için en uygun dönem aşağıdakilerden hangisiyle adlandırılmaktadır?",
+      "options": {
+        "A": "Duyu-hareket",
+        "B": "Sembolik",
+        "C": "Sezgisel",
+        "D": "Somut İşlemler",
+        "E": "Soyut İşlemler"
+      },
+      "correct": "E",
+      "analysis": "Jean Piaget Bilişsel Gelişim\n1) Duyusal Motor Evre (Doğum- 2yıl)\n2) İşlem öncesi Evre (2-7 yaş)\n3) Somut İşlemsel Evre (7-12 yaş)\n4) Soyut İşlemsel Evre (12 yaş ve yukarısı): Tanrı düşüncesi bu evrede değişir",
+      "id": "dp-039",
+      "number": 39
+    },
+    {
+      "topic": "Dindarlığın Gelişimi",
+      "topic_q_num": 8,
+      "year": "2016 KPSS- DKAB",
+      "stem": "İnandığı din tarafından alkol kullanması yasaklanan bir kişi, alkol aldığında inancıyla davranışı arasında bir uyuşmazlık yaşamaktadır.\nBu durum aşağıdakilerden hangisinde örnek oluşturur?",
+      "options": {
+        "A": "Bilişsel çelişki",
+        "B": "Savunma mekanizması",
+        "C": "Denetim odağı problemi",
+        "D": "Denetim-kompulsif bozukluk",
+        "E": "Agorafobi"
+      },
+      "correct": "A",
+      "analysis": "Bilişsel çelişki ya da bilişsel uyumsuzluk, Leon Festinger tarafından ortaya\natılmış bir psikoloji bilimi kuramıdır. Psikoloji alanında bilişsel uyumsuzluk,\nbir kişi çelişkili inançlara, fikirlere veya değerlere sahip olduğunda ortaya çıkar\nve bunlardan birine veya daha fazlasına karşı çıkan bir eyleme katıldıklarında\ntipik olarak psikolojik stres olarak deneyimlenir\nAgorafobi, belirli durumlardan aşırı korkmaya neden olan bir kaygı\nbozukluğudur.",
+      "id": "dp-040",
+      "number": 40
+    },
+    {
+      "topic": "Dindarlığın Gelişimi",
+      "topic_q_num": 9,
+      "year": "2023 KPSS-DKAB",
+      "stem": "Lee Kirkpatrick'e göre Tanrı ister lafzi ister ruhsal manada olsun, insanı her zaman tehlikelerden koruyan ve ona güvenlik hissi veren bir baba gibidir. Hemen hemen bütün dinî geleneklerde Tanrı'nın güvenilir bir sığınak olduğuna işaret eden Kirkpatrick, dinin özellikle stres ve diğer güçlüklerle başa çıkmaya yardımcı bir faktör olduğuna ve bireye bir tür güvenlik hissi sağladığına dikkat çekmiştir. Ayrıca ilk dönem gelişim süreçleri ile din arasındaki ilişkinin ergenlik ve yetişkinlik dönemi dindarlığına etkisi olduğunu da savunarak tanrı fikrinin gelişimine dair bir teori geliştirmiştir.\n\nKirkpatrick'in geliştirdiği bu teori aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Dinî yargı gelişimi",
+        "B": "Bağlanma",
+        "C": "İnanç gelişimi",
+        "D": "Sosyal öğrenme",
+        "E": "Dinî düşünce gelişimi"
+      },
+      "correct": "B",
+      "analysis": "Bağlanma kuramı: psikolojide bireyler başka bir yerde bulunan yakınlık\nbeklemede bulunma ve bu kişinin yanında güvende hissetme kendini ifade eder\nBu kuram, insanların sosyal varlıklarını biriktirir, diğer insanlardan yalnızca\ntemel isteklerini karşılayacakları araçlar olarak algılamalarını kabul eder.\nBağlanma kuramı, din psikolojisi alanında da çalışılmaktadır. Bu alanda\nyapılan operasyon, ebeveynlerine yüksek güvenli yuva ile Tanrı'ya yüksek\ngüvenli yuvalar arasında bir ilişki barındırıyordu\nAyrıca, bir çalışma, 1 yaşında güvenli bir yerde bulunma geliştirdiği saptanan\nerkek çocukların büyümelerinde kaygılı ve kaçıngan çıkışlara göre daha az\nsıklıkta psikolojik sorunları yaşadıklarını ortaya çıkarmak",
+      "id": "dp-041",
+      "number": 41
+    }
+  ]
+}
