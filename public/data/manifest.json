@@ -1,5 +1,5 @@
 {
-  "version": "1.7.0",
+  "version": "1.8.0",
   "updatedAt": "2026-12-17",
   "questionsPerTest": 20,
   "courses": [
@@ -82,6 +82,16 @@
       "questionCount": 60,
       "accent": "#0F5132",
       "shortTag": "Tecvid"
+    },
+    {
+      "id": "hadis",
+      "title": "Hadis",
+      "category": "alan",
+      "categoryLabel": "Alan Dersleri",
+      "file": "/data/hadis.json",
+      "questionCount": 169,
+      "accent": "#0F5132",
+      "shortTag": "Hadis"
     }
   ]
 }
