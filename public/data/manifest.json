@@ -1,5 +1,5 @@
 {
-  "version": "1.15.0",
+  "version": "1.16.0",
   "updatedAt": "2026-12-17",
   "questionsPerTest": 20,
   "courses": [
@@ -162,6 +162,16 @@
       "questionCount": 154,
       "accent": "#0F5132",
       "shortTag": "İslam Hukuku"
+    },
+    {
+      "id": "kelam",
+      "title": "Kelam",
+      "category": "alan",
+      "categoryLabel": "Alan Dersleri",
+      "file": "/data/kelam.json",
+      "questionCount": 171,
+      "accent": "#0F5132",
+      "shortTag": "Kelam"
     }
   ]
 }
