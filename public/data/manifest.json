@@ -183,7 +183,7 @@
       "description": "KPSS, AGS, EKYS, EKPSS, TYT, AYT ve MSÜ çıkmış Coğrafya soruları (11 ünite, 42 alt konu, harita ve grafik görselleriyle).",
       "questionCount": 955,
       "testSize": 20,
-      "dataUrl": "/data/cografya.json"
+      "file": "/data/cografya.json"
     }
   ]
 }
