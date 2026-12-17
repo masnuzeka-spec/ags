@@ -1,5 +1,5 @@
 {
-  "version": "1.13.0",
+  "version": "1.14.0",
   "updatedAt": "2026-12-17",
   "questionsPerTest": 20,
   "courses": [
@@ -142,6 +142,16 @@
       "questionCount": 125,
       "accent": "#0F5132",
       "shortTag": "Mezhepler"
+    },
+    {
+      "id": "egitim-bilimleri",
+      "title": "Eğitim Bilimleri",
+      "category": "genel",
+      "categoryLabel": "AGS Genel",
+      "file": "/data/egitim-bilimleri.json",
+      "questionCount": 1007,
+      "accent": "#1E40AF",
+      "shortTag": "Eğitim Bilimleri"
     }
   ]
 }
