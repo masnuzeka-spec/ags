@@ -1,5 +1,5 @@
 {
-  "version": "1.3.0",
+  "version": "1.4.0",
   "updatedAt": "2026-12-17",
   "questionsPerTest": 20,
   "courses": [
@@ -42,6 +42,16 @@
       "questionCount": 41,
       "accent": "#0F5132",
       "shortTag": "Psikoloji"
+    },
+    {
+      "id": "din-felsefesi",
+      "title": "Din Felsefesi",
+      "category": "alan",
+      "categoryLabel": "Alan Dersleri",
+      "file": "/data/din-felsefesi.json",
+      "questionCount": 40,
+      "accent": "#0F5132",
+      "shortTag": "Din Felsefesi"
     }
   ]
 }

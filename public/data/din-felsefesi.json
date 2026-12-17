@@ -1,0 +1,690 @@
+{
+  "id": "din-felsefesi",
+  "title": "Din Felsefesi",
+  "category": "alan",
+  "categoryLabel": "Alan Dersleri (DKAB / İHL)",
+  "description": "KPSS, DKAB ve İHL çıkmış Din Felsefesi soruları ve detaylı konu analizleri.",
+  "questionCount": 40,
+  "questions": [
+    {
+      "topic": "Din Felsefesi Giriş ve Din Dili",
+      "topic_q_num": 1,
+      "year": "2019 KPSS",
+      "correct": "C",
+      "stem": "Tarih felsefesi, bilim felsefesi, hukuk felsefesi gibi terkiplerde ilk kelime alanı verirken ikinci kelime bakış açısını vermektedir. Tarihe, bilime ve hukuka felsefi bir bakış açısıyla yönelmek bu terkipleri meydana getirir. Aynı şekilde din felsefesi terkibi de dine felsefi bir bakış açısıyla yönelmektir. Diğer terkiplerde felsefi bakış açısı nasıl uygulanıyorsa din felsefesinde de aynı felsefi bakış açısı kullanılmaktadır. Din felsefesinin bakış açısına dair en temel özelliklerinden biri \"aklın imkânlarını kullanmak suretiyle, dinin ana iddialarının temellendirilebilmesi için mümkün olan en ileri noktaya kadar gitmeye çalışmaktır.\"\n\nBu parçada din felsefesinin hangi özelliğinden bahsedilmektedir?",
+      "options": {
+        "A": "Objektiflik",
+        "B": "Tutarlılık",
+        "C": "Rasyonellik",
+        "D": "Şümullülük",
+        "E": "Açıklık"
+      },
+      "id": "df-001",
+      "number": 1,
+      "analysis": "Din felsefesi yapmak, dinin temel iddiaları\nHakkında rasyonel, objektif, şümullü ve tutarlı bir tarzda düşünmek ve\nkonuşmaktır.\nRasyonel Olmak: Dine rasyonel açıdan Bakmak akıl gücümüzün\nimkânlarını kullanmak suretiyle dinin ana iddialarının temellendirilmesi\nçabasında gidebileceğimiz yere kadar gitmek anlamına gelir.\nŞümullü (Kapsamlı): Felsefi bakış tarzı, mümkün olduğu ölçüde,\n“şümullü” olmak zorundadır.\nSöz gelimi, bir filozof Tanrı’nın varlığı konusunu ele almışsa, konuyla ilgili\ntarihî, ilmî ve mantıki bütün verileri dikkate alması, hatta Tanrı’nın\nolmadığına ilişkin görüş ve düşünceleri hesaba katması gerekir.\nTutarlı Olmak: Felsefî bakış tarzı “tutarlı” olmak zorundadır.\nSöz gelimi, insanın fiillerinin Allah tarafından yaratıldığını öne süren görüş\nile, insanda irâde hürriyetinin varlığını öne süren görüşü bir ve aynı anda\nsavunamayız.\nObjektif Olmak: Bütün bu söylediklerimiz yerine getirilmeye çalışılırken\n“objektif” olmak, yani dinin lehinde veya aleyhinde bir tutum içerisinde\nolmaya peşinen karar vermeden araştırma ve incelemeye koyulmak\nvazgeçilmez bir şarttır.\nObjektif olmak, felsefî bir araştırma esnasında dinî inançları bir tarafa\nbırakmak anlamına gelmez. Önemli olan, inceleme konusu ile ilgili birtakım\ninançlara sahip olmak değil, verileri, düşünme ve tartışmayı söz konusu\ninançları haklı çıkaracak biçimde zorlamamaktır."
+    },
+    {
+      "topic": "Din Felsefesi Giriş ve Din Dili",
+      "topic_q_num": 2,
+      "year": "2023 KPSS-DKAB",
+      "correct": "C",
+      "stem": "Din felsefesi yapmak, dinin temel iddiaları hakkında bazı ilkeler bağlamında düşünmek ve konuşmaktır. Bunlardan herhangi birinin ihlal edilmesi dine felsefi bir bakış açısı anlamına gelen din felsefesi disiplininin dışına çıkmak anlamına gelecektir. Örneğin Tanrı'nın varlığına dair kozmolojik ve ontolojik delili kendisine problem olarak belirleyen bir din felsefecisi bu delilleri ortaya koyarken sadece Anselm, İbn Rüşd gibi düşünürlere temas edip bu delilleri eleştiren Kant'ı görmezden gelmesi durumunda din felsefesinin ilkelerinden birini ihlal etmiş olacaktır.\n\nBu parçada din felsefesinin aşağıdaki ilkelerinden hangisinin ihlaline dikkat çekilmektedir?",
+      "options": {
+        "A": "Rasyonellik",
+        "B": "Şüphecilik",
+        "C": "Şümullülük",
+        "D": "Tutarlılık",
+        "E": "Eleştirellik"
+      },
+      "id": "df-002",
+      "number": 2,
+      "analysis": "DİN FELSEFESİ ÖZELLİKLER\nDin felsefesi yapmak, dinin temel iddiaları\nHakkında rasyonel, objektif, şümullü ve tutarlı bir tarzda düşünmek ve\nkonuşmaktır.\nRasyonel Olmak: Dine rasyonel açıdan Bakmak akıl gücümüzün\nimkânlarını kullanmak suretiyle dinin ana iddialarının temellendirilmesi\nçabasında gidebileceğimiz yere kadar gitmek anlamına gelir.\nŞümullü (Kapsamlı): Felsefi bakış tarzı, mümkün olduğu ölçüde,\n“şümullü” olmak zorundadır.\nSöz gelimi, bir filozof Tanrı’nın varlığı konusunu ele almışsa, konuyla ilgili\ntarihî, ilmî ve mantıki bütün verileri dikkate alması, hatta Tanrı’nın\nolmadığına ilişkin görüş ve düşünceleri hesaba katması gerekir.\nTutarlı Olmak: Felsefî bakış tarzı “tutarlı” olmak zorundadır.\nSöz gelimi, insanın fiillerinin Allah tarafından yaratıldığını öne süren görüş\nile, insanda irâde hürriyetinin varlığını öne süren görüşü bir ve aynı anda\nsavunamayız.\nObjektif Olmak: Bütün bu söylediklerimiz yerine getirilmeye çalışılırken\n“objektif” olmak, yani dinin lehinde veya aleyhinde bir tutum içerisinde\nolmaya peşinen karar vermeden araştırma ve incelemeye koyulmak\nvazgeçilmez bir şarttır.\nObjektif olmak, felsefî bir araştırma esnasında dinî inançları bir tarafa\nbırakmak anlamına gelmez. Önemli olan, inceleme konusu ile ilgili birtakım\ninançlara sahip olmak değil, verileri, düşünme ve tartışmayı söz konusu\ninançları haklı çıkaracak biçimde zorlamamaktır."
+    },
+    {
+      "topic": "Din Felsefesi Giriş ve Din Dili",
+      "topic_q_num": 3,
+      "year": "2022 KPSS",
+      "correct": "D",
+      "stem": "Din felsefesi bir zamanlar dinî inanç ve kanaatleri felsefi açıdan savunmak için vahiyden bağımsız Tanrı'nın varlığı ile vahyin diğer iddialarının doğruluğunu kanıtlamak için kullanılmıştır. Bugün bu etkinlik \"doğal teoloji\" olarak adlandırıldığı için din felsefesi \"din hakkında felsefi düşünme\" olarak tanımlanabilir.\n\nBuna göre din felsefesiyle ilgili,\nI. Vahiyden hareketle dinî inançları temellendirir.\nII. Metafizik önermeleri mantık ve dil açısından tahlil eder.\nIII. İnanç esaslarını savunmayı amaçlar.\nIV. Dinî inançları nesnel ve eleştirel bakış açısıyla tartışır.\nifadelerinden hangileri doğrudur?",
+      "options": {
+        "A": "I ve II",
+        "B": "I ve III",
+        "C": "II ve III",
+        "D": "II ve IV",
+        "E": "III ve IV"
+      },
+      "id": "df-003",
+      "number": 3,
+      "analysis": "Dine Felsefi Açıdan Yaklaşım:\nDine felsefi yaklaşım her şeyden önce din gerçeğini kabul eden ve\nanlamlandırmaya çalışan bir yaklaşımdır. Dini dinin temel\nkavramlarını ve inançlarını değerlendirmek, din gerçeğine eleştirel bir\ngözle yaklaşmakla olur. Metafizik önermeleri mantık ve dil açısından\ntahlil eder. Bunu da felsefe yapabilir.\nDin felsefesi, dini tanımlamaya, açıklamaya ve anlamlandırmaya,\ndinsel kavramları ve davranış biçimlerini felsefi temeli üzerinde\nnesnel savunmaya ya da eleştirmeye, dinlerin kullandığı dili\nçözümlemeye yönelik felsefe araştırmalarından meydana gelir."
+    },
+    {
+      "topic": "Din Felsefesi Giriş ve Din Dili",
+      "topic_q_num": 4,
+      "year": "2021 KPSS",
+      "correct": "A",
+      "stem": "Pierre Bayle, iman-akıl ilişkisine dair \"Tanrı düşüncesini akılla bağdaştırmaya çalışmak boşunadır. Bunlar hiçbir zaman bağdaşamazlar. Öyleyse her birini kendi alanı içinde değerlendirmek gerekir. Gerçek erdem, aklın aldığına değil, aklın almadığına inanmaktır.\" der.\n\nBuna göre Bayle aşağıdaki iman-akıl ilişkisine dair hangi anlayışı benimsemektedir?",
+      "options": {
+        "A": "Fideizm",
+        "B": "Bağdaştırmacılık",
+        "C": "Mantıkçı pozitivizm",
+        "D": "Katı akılcılık",
+        "E": "Ilımlı akılcılık"
+      },
+      "id": "df-004",
+      "number": 4,
+      "analysis": "İmancılık (fideizm): İmanın akla dayanmadığını, imanla aklın bir\nalakasının olmadığını ve akla dayanmayı öngören bir imanın\nmümkün olmadığını savunan görüştür. İmanı rasyonel birtakım\nkanıtlarla desteklemeyi reddederler.\nBağdaştırmacılık-Senkretizm: sıklıkla çeşitli düşünce okullarının\nuygulamalarını ve yollarını karıştırarak ayrı veya çelişkili inançları\nbirleştirmek veya birleştirmeyi denemektir.\nMantıksal pozitivizm: sentetik önermeleri ve mantıksal önermeleri\nkabul eder, ancak felsefenin görevini metafizik önermeleri\nçözümlemek olarak belirtir. Felsefeden metafizik arındırmalı ve\ndünyanın bilimsel kavranışı ortaya konulmalıdır.\nKatı Akılcılık: herhangi bir inanç sisteminin rasyonel şekilde kabul\nedilebilmesi için akıl tarafından yeterli delillendirme ile\ntemellendirilmesinin yapılmasını zorunlu gören görüştür"
+    },
+    {
+      "topic": "Din Felsefesi Giriş ve Din Dili",
+      "topic_q_num": 5,
+      "year": "2015 KPSS",
+      "correct": "E",
+      "stem": "Wittgenstein'ın dil oyunları teorisine göre her alan kendine ait bir anlam üretir. Dolayısıyla her bir kelimenin anlamı belli bir kullanımda, belli bir oyunda belirginleşir. Din dili, tıpkı futbol dili, ekonomi dili, siyaset dili gibi bu oyunlardan bir tanesidir.\n\nBu parçada anlatılmak istenen aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "İnsanlar oyun oynamaktan kaçınamazlar.",
+        "B": "Gerçeklik ile oyun arasında bir ilişki vardır.",
+        "C": "Dinde kullandığımız dil gerçekliği resmetmektedir.",
+        "D": "Dil oyunları realist bir bakış sunmaktadır.",
+        "E": "Anlam, bağlam ve kullanıma göre değişir."
+      },
+      "id": "df-005",
+      "number": 5,
+      "analysis": "Dil oyunu (Sprachspiel) Ludwig Wittgenstein tarafından geliştirilen\nbir felsefe kavramıdır. Dil oyunu kelime ve onunla işaret edilen bir\neylemeyi içeren sosyal bir etkinliktir. Wittgenstein dili konuşmanın\nyaşamda yer alan bir etkinliğe katılmak, hayatın akışı içindeki bir\noyuna dahil olmak anlamına geldiğini düşünür.\n• Her kelimenin anlamı belli bir oyunda belirginleşir anlam ve\nbağlam kullanıma göre değişir din dili, siyaset dili vb."
+    },
+    {
+      "topic": "Din Felsefesi Giriş ve Din Dili",
+      "topic_q_num": 6,
+      "year": "2019 KPSS",
+      "correct": "C",
+      "stem": "Wittgenstein'a göre dil; çeşitli caddeleri, sokakları, eski ve yeni binaları ihtiva eden bir şehre benzer. Böylesi bir şehir tek bir kalıba sığdırılamaz; aksine nereden bakıldığına göre şehrin hikâyesi değişkenlik gösterir. Dil de böyledir. Dil eğer bir oyunsa -ki öyledir- bu durumda bir değil, birçok dil oyunu söz konusudur. Genel kurallarına dikkat etmek koşuluyla, dil çeşitli şekillerde kullanılabilir. Bu durumda anlamın elde edilebilmesi için, dilin doğrudan kendisinin değil, kullanımının esas alınması gerekir.\n\nBuna göre din dili konusunda Wittgenstein'ın aşağıdakilerden hangisini savunması beklenmez?",
+      "options": {
+        "A": "İndirgemeci yaklaşımlardan uzak durulmalıdır.",
+        "B": "Genel dil yapısı göz önünde bulundurulmalıdır.",
+        "C": "Literal bir yaklaşım esas alınmalıdır.",
+        "D": "Her bir kelimeye bulunduğu yere göre anlam verilmelidir.",
+        "E": "Bağlamsal çerçeve dikkate alınmalıdır."
+      },
+      "id": "df-006",
+      "number": 6,
+      "analysis": "Dil oyunu (Sprachspiel) Ludwig Wittgenstein tarafından geliştirilen bir\nfelsefe kavramıdır. Dil oyunu kelime ve onunla işaret edilen bir eylemeyi\niçeren sosyal bir etkinliktir. Wittgenstein dili konuşmanın yaşamda yer alan\nbir etkinliğe katılmak, hayatın akışı içindeki bir oyuna dahil olmak anlamına\ngeldiğini düşünür.\n• Wittgenstein’a göre dil; çeşitli caddeleri, sokakları, eski ve yeni\nbinaları ihtiva eden bir şehre benzer (D). Böylesi bir şehir tek bir kalıba\nsığdırılamaz; (A) aksine nereden bakıldığına göre şehrin hikâyesi\ndeğişkenlik gösterir. Dil de böyledir (B). Dil eğer bir oyunsa -ki öyledir-\nbu durumda bir değil, birçok dil oyunu söz konusudur. Genel\nkurallarına dikkat etmek koşuluyla, dil çeşitli şekillerde kullanılabilir\n(E). Bu durumda anlamın elde edilebilmesi için, dilin doğrudan\nkendisinin değil, kullanımının esas alınması gerekir (E)."
+    },
+    {
+      "topic": "Din Felsefesi Giriş ve Din Dili",
+      "topic_q_num": 7,
+      "year": "2021 KPSS-DKAB",
+      "correct": "C",
+      "stem": "Anthony Flew'e göre \"Tanrı beni seviyor.\" diyen bir mümini hiçbir şey inancından döndüremez; o, nimet içinde yüzse de çeşitli belalara uğrasa da her durumda hikmet görebilir. Çünkü teizmin önermeleri her türlü gözlemi kendi lehine yorumlamakta ve onları kendilerini haklı gösteren veriler olarak görmektedir. Flew'e göre bir hüküm, teizmde olduğu gibi hiçbir şeyi dışarıda bırakmıyorsa aynı zamanda hiçbir şeyi de ispatlamıyor demektir. Dolayısıyla dinî hükümler bilgilerimize yeni bir şey katmayan, bilişsel içerikten yoksun hükümlerdir.\n\nDinî önermelerle ilgili olarak Flew'in bu parçada verilen çözümleme yöntemi aşağıdakilerden hangisiyle isimlendirilmektedir?",
+      "options": {
+        "A": "Linguistik yaklaşım",
+        "B": "İndirgemeci yaklaşım",
+        "C": "Yanlışlama ilkesi",
+        "D": "Eskatolojik doğrulama ilkesi",
+        "E": "Doğrulama ilkesi"
+      },
+      "id": "df-007",
+      "number": 7,
+      "analysis": "Yanlışlanabilirlik ilkesi, Bir önerme, hipotez, ya da teori; özünde\nyanlış olduğunun kanıtlanabilme ihtimali varsa, yanlışlanabilirdir. Bir\nyargıyı geçersiz kılacak herhangi bir gözlem yapmak, ya da argüman\nsunmak mümkünse bu yargı yanlışlanabilirdir. Bu anlamda,\nyanlışlamak ile geçersiz kılmak eş anlamlıdır.\nİndirgemeci yaklaşım: Sosyal olaylar ekonomik, siyasi, ahlaki, dini\nveya hukuki olaylardan yalnızca birine bağlı şekillenir.\nBütüncü yaklaşım: Toplum, birçok parçanın karşılıklı etkileşim\niçinde olduğu bir sistemdir.\nLİNGUİSTİK: Dili bir sistem olarak gören ve niteliğini, yapısını,\nbirimlerini ve dönüşümlerini inceleyen bilim dalı. Dilbilim terimi, ilk\nkez 19. yüzyılda dil incelemelerindeki yeni bir yaklaşımı geleneksel\nfilolojiden ayırmak için kullanılmıştır.\nDoğrulama ilkesi, herhangi bir ifade veya önermenin, duyu verileri\nve gözlem yoluyla doğrulanabilmesi veya totolojik olması durumunda\nanlamlı olabileceğini savunan felsefi bir ilkedir."
+    },
+    {
+      "topic": "Allah'ın Varlığının Delilleri",
+      "topic_q_num": 1,
+      "year": "2013 KPSS",
+      "correct": "D",
+      "stem": "Bazı düşünürler Tanrı'nın varlığını \"Tanrı\" kavramının tahlilinden hareketle temellendirmeye çalışmışlardır. Buna göre, Tanrı kendisinden daha mükemmeli düşünülemeyen varlıktır. Aziz Anselmus bunu şu şekilde dile getirmiştir: \"Tanrı ile en yüksek derecede kemale sahip bir varlığı kastetmekteyiz. Varlık bir kemaldir, öyleyse Tanrı vardır.\"\n\nBu parçada Tanrının varlığı, aşağıdaki delillerden hangisiyle temellendirilmiştir?",
+      "options": {
+        "A": "Kozmolojik delil",
+        "B": "Ahlak delili",
+        "C": "Teleolojik delil",
+        "D": "Ontolojik delil",
+        "E": "Dinî tecrübe delili"
+      },
+      "id": "df-008",
+      "number": 8,
+      "analysis": "* Ontoloji Kanıt: Kanıtın ontolojik olması Tanrının varlığından\nhareket edilmesinden kaynaklanmaktadır. İlk kez öne süren St.\nAnselmus’tur. Tanrı tasarlanabilen en yetkin (mükemmel) varlık\nolarak tanımlanır. Tanrı kendisinden daha büyük ve yetkin olan bir\nvarlığın tasarlanamayacağı varlıktır. Yetkin bir varlık, var olmadığı\ntakdirde yetkin olamaz. İşte bu anlayışta, Tanrının var oluşu Tanrı\ntanımından zorunlu olarak çıkacaktır. Descartes de bu kanıtı\nkullanmıştır.\n* Kozmolojik Kanıt: İlk neden kanıtı olarak da bilinen bu kanıt,\naynı zamanda nedensellik ilkesine dayanır. Hiçbir şey nedensiz\nolamaz, var olan her şeye mutlak olarak, kendisinden önce gelen bir\nşey neden olmuştur. Kozmos (evren) de bu şekilde dir. Evrenin var\nolduğunu bildiğimize gir onu bu günkü durumuna bir dizi neden ve\nsonucun getirmiştir. Neden sonuç ilişkisindeki sonuç ilk nedenin\nTanrı olduğudur.\n* Düzen ve Amaç Kanıtı: Bu kanıt çevremizde doğal dünyaya\nbaktığımızda, her şeyin kendi işlevini yerine getirecek şekilde, en\nince ayrıntısına kadar düzenlenmiş ve ayarlanmış olduğunu\ngöreceğimizi belirtir. İşte bu durum bir yaratıcının var oluşunu\nkanıtlar. Gözün yapısındaki düzen ve amaç bu kanıtı örneklendirir.\nDüzen ve amaç kendi kendine ortaya çıkmaz, belli amaca hizmet\neder, irade sahibi Tanrı tarafından gerçekleştirilir.\n* Ahlak Kanıtı: Tanrı olmasaydı her şey mübah (sevap ya da günah\nolmayan) olurdu. İyi ve kötünün bir anlam ifade edebilmesi için\nkarşılıklarının görülebilmesine bağlıdır. İyi ve kötünün karşılığının\nteminatı ise Tanrı’dır.\n* Dini Tecrübe Kanıtı: Birçok insan Tanrının varlığının kanıtı\nolarak iç duygularını ve sezgilerine başvurmaktadır. Tasavvufta da\nMevlana, Yunus Emre gibi düşünürler bu gruba girerler. Tanrıyı\nispat etmeye gerek yoktur. O zaten sezgiyle kavranabilir.\n* Teleolojik delil: evrende var olan düzen, güzellik ve onun bir\namaca hizmet ediyor oluşu fikrine dayanır ve bizim yakın çevremizi\nele alır."
+    },
+    {
+      "topic": "Allah'ın Varlığının Delilleri",
+      "topic_q_num": 2,
+      "year": "2016 KPSS",
+      "correct": "A",
+      "stem": "Descartes \"Ressamın yaptığı resme, heykeltıraşın yaptığı heykele imzasını atması gibi Tanrı benim zihnime mükemmel varlık kavramını koymuştur.\" derken Tanrı'nın bilinmesini doğrudan bilinç ile ilişkilendirmiştir.\n\nBu yaklaşım tanrının varlığıyla ilgili aşağıdaki kanıtlardan hangisiyle ilişkilendirilebilir?",
+      "options": {
+        "A": "Ontolojik",
+        "B": "Dinî tecrübe",
+        "C": "Teleolojik",
+        "D": "Kozmolojik",
+        "E": "İmkân"
+      },
+      "id": "df-009",
+      "number": 9,
+      "analysis": ""
+    },
+    {
+      "topic": "Allah'ın Varlığının Delilleri",
+      "topic_q_num": 3,
+      "year": "2022 KPSS",
+      "correct": "E",
+      "stem": "Kant'a göre \"Tanrı vardır.\" önermesi, bir konu ve bir yüklemden oluşmaktadır. Her önermede konu ile yüklem arasında iki türlü bağ vardır: Ya yüklem konuya dâhildir yahut yüklem konunun dışındadır. Yüklemin konuya dâhil olduğu birinci tür önermelere Kant analitik önerme; yüklemin konuya zorunlu olarak dâhil olmadığı, ilave bir özellik kattığı ikinci tür önermelere ise sentetik önerme der. Ona göre Descartes, \"Tanrı vardır.\" önermesini birinci tür önerme olarak ele almıştır. Oysa varlık, bir fikrin veya tasavvurun bariz vasfı değildir. Bundan dolayı \"Tanrı fikri ile varlık arasında zaruri bir ilişki yoktur.\" diyerek Descartes'ın ontolojik delilini eleştirmektedir.\n\nKant'ın bu düşüncelerinden aşağıdakilerin hangisine ulaşılamaz?",
+      "options": {
+        "A": "\"Tanrı vardır.\" ile \"Taş vardır.\" önermeleri tür açısından aynı grupta yer alır.",
+        "B": "\"Vardır.\" yüklemi hiçbir konu için zorunlu değildir.",
+        "C": "\"Cisim hareketlidir.\" önermesi sentetik bir önermedir.",
+        "D": "Varlığı düşünülebilen bir şeyin yokluğu da düşünülebilir.",
+        "E": "\"Tanrı vardır.\" birinci tür bir önermedir."
+      },
+      "id": "df-010",
+      "number": 10,
+      "analysis": "• Sentetik önermeler bize yeni bir bilgi verirler ve bu bilginin\ndoğruluk değeri, deney ve gözleme dayanır.\n• Tanrı vardır (olumlu tikel), taş vardır (olumlu tikel)\n• Vardır yüklemi hiçbir konu için zorunlu değil\n• Varlığı düşünülen şeyin yokluğu da düşünülebilinir"
+    },
+    {
+      "topic": "Allah'ın Varlığının Delilleri",
+      "topic_q_num": 4,
+      "year": "2017 KPSS",
+      "correct": "A",
+      "stem": "İnsan, hissi ve maddi her şeye bakınca görür ki, o şey belli bir şekilde ve belli bir miktarda ortaya konulmuştur. Bütün bu hususlar o şeyden beklenen menfaate ve gayeye uygundur. Belli bir menfaatin mevcut olması için bütün bu şeylerin yekdiğerine uygunluğunun tesadüf olması mümkün değildir. İşte bundan kesin bir şekilde anlaşılıyor ki o şeyi yapan bir Yaratıcı, bir sanatkâr vardır. O da Allah'tır.\n\nBu ifadelerle, İbn Rüşd'ün Tanrı'nın varlığıyla ilgili aşağıdaki delillerden hangisini savunduğu söylenebilir?",
+      "options": {
+        "A": "İnayet",
+        "B": "Ontolojik",
+        "C": "Dinî tecrübe",
+        "D": "Ahlak",
+        "E": "Fıtrat"
+      },
+      "id": "df-011",
+      "number": 11,
+      "analysis": "İnayet delili: Genellikle sudûr doktrinini savunan İslâm\nfilozoflarına göre inâyet, Allah'ın küllî bilgisi ve takdirinin kâinatın\nvarlığı ve iyiliği yönünde tecelli etmesidir. Allah mutlak iyi olduğu\niçin bilgi ve takdiri de en iyi ve mükemmel bir nizam olarak dışa\nvurmakta ve bu suretle varlık gerçekleşmektedir.\nFITRAT DELİLİ: İnsanın doğuştan sahip olduğu bütün\nözelliklerini ifade eder"
+    },
+    {
+      "topic": "Allah'ın Varlığının Delilleri",
+      "topic_q_num": 5,
+      "year": "2019 KPSS-İHL",
+      "correct": "B",
+      "stem": "Kur'an-ı Kerim'de Hz. İbrahim'in Allah'ı aramasını konu edinen ayetler yer almaktadır. Bu ayetlerde onun yıldızlara, aya ve güneşe baktıktan sonra bunların her birinin \"kaybolup giden, geçici\" varlıklar olduğunu fark ettiği ve bunun üzerine \"Ben batanları sevmem.\" (En'am, 6:76) diyerek bu tür varlıkların Tanrı olamayacağı çıkarımında bulunduğu anlatılmaktadır.\n\nAşağıdakilerden hangisi bu parçada bahsedilen türden varlıkları niteleyen bir kavramdır?",
+      "options": {
+        "A": "Muhdis",
+        "B": "Hâdis",
+        "C": "Vacip",
+        "D": "Muhal",
+        "E": "Mümteni"
+      },
+      "id": "df-012",
+      "number": 12,
+      "analysis": "Allah’ın varlığını kanıtlamak üzere başvurulan kozmolojik\ndelillerden biri için kullanılan terim olarak bir varlığın, olayın, hatta\nbütünüyle evrenin mevcudiyetine yokluğun tekaddüm etmesi,\nbunların bir zamanlar yokken sonradan var olması olgusunu ifade\neder. Bu şekilde sonradan meydana gelen, dolayısıyla yaratılmış\nolan şeye hâdis, onun yaratıcısına da muhdis denir. “Yokken\nmeydana gelme durumu” anlamında isim, “sonradan meydana\ngelen, yeni olan” anlamında sıfat olarak hades kelimesine de\nkaynaklarda sıkça rastlanır\nVACİBU'L-VÜCUD: Zorunlu varlık ya da varlığı zorunlu olan,\nAllah. Kelam ilminde Allah'ın varlığının zorunluluğunu,\ngerekliliğini belirtir.\nMUHAL-MÜMTENİ: “Yokluğu zâtının gereği olan” veya\n“konunun özü itibariyle yokluğunu gerektiren” anlamında kelâm ve\nmantık terimi."
+    },
+    {
+      "topic": "Allah'ın Varlığının Delilleri",
+      "topic_q_num": 6,
+      "year": "2020 KPSS-DKAB",
+      "correct": "C",
+      "stem": "Düşünürler ve Tanrı'nın varlığına dair meşhur oldukları delillerle ilgili;\nI. İbn Rüşd - İnayet ve ihtira,\nII. İbn Sina - Dinî tecrübe,\nIII. Kant - Ahlak,\nIV. David Hume - Teleolojik\neşleştirmelerinden hangileri doğrudur?",
+      "options": {
+        "A": "Yalnız III",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve IV",
+        "E": "II, III ve IV"
+      },
+      "id": "df-013",
+      "number": 13,
+      "analysis": "• İbn Rüşd'ün Allah'ın varlığına dair ortaya koyduğu iki delilden\nbiri inâyet, diğeri ihtirâ'dır.\n• İbn Sînâ Sıddıkîn ve imkan Delili\n• KANT AHLAK DELİLİ\n• DAVİD HUME TELOJEJİK DELİLİ ELEŞTİRDİ"
+    },
+    {
+      "topic": "Allah'ın Varlığının Delilleri",
+      "topic_q_num": 7,
+      "year": "2018 KPSS-DKAB",
+      "correct": "D",
+      "stem": "Tanrı'nın varlığını delillendirmeye olan ihtiyacın bizzat dinî metinlerin kendisinden, inancı taklid seviyesinden tahkik seviyesine çıkarmaktan, şüpheden kurtulmaktan, bilimsel verilerle inancın uyumunu sağlamaktan kaynaklandığı söylenir. Bununla birlikte bazı filozofların felsefi sistemlerini tamamen Tanrı fikrine dayandırmaları da bu gerekçeler arasında sayılır.\n\nAşağıdakilerden hangisi bu filozoflardan biri değildir?",
+      "options": {
+        "A": "Thomas Aquinas",
+        "B": "Kindi",
+        "C": "Whitehead",
+        "D": "Sartre",
+        "E": "Farabi"
+      },
+      "id": "df-014",
+      "number": 14,
+      "analysis": "• KINDİ+GAZZALİ HUDUS DELİLİ\n• FARABİ+İBN SİNA İMKAN DELİLİ\n• THOMAS AQUINIAS 5 YOL DELİLİ, İMKAN DELİLİ,\nAHLAK DELİLİ\n• WHİTEHEAD SÜREÇ TEİZMİ, panenteizm kurucusu ve\ntemsilcisi\nİBN RÜŞD İNAYET İHTİRA\nW. JAMES+J.HİCK+A.PLANTİNGA DİNİ TECRÜBE\nSARTE ATEİZM\nHEİDEGGER+Nietzsche AGNOSTİK"
+    },
+    {
+      "topic": "Allah'ın Varlığının Delilleri",
+      "topic_q_num": 8,
+      "year": "2018 KPSS",
+      "correct": "B",
+      "stem": "Gazali, insanın kendi öz varlığına ve dış dünyada görülen hayret uyandırıcı güzelliklere nazar etmesini ve Allah'ı bilmesini, onu hayvandan ayıran en önemli özellik olarak görür. Ona göre aklı başında bir insanın bu güzelliklere bakıp bunların bir yaratıcıdan müstağni olduğunu düşünmesi mümkün değildir. Gazali, güzelce örülmüş bir ipek kumaşı buna örnek gösterir ve bu kumaşın, her türlü kudretten yoksun bir terzi tarafından meydana getirildiğini söyleyen kişinin, bu sözü ile yalnızca cehaletini açığa vurmuş olacağını dile getirir.\n\nGazali'nin bu sözleri, Tanrı'nın varlığıyla ilgili delillerden hangileriyle ilişkilidir?",
+      "options": {
+        "A": "Ontolojik - Dinî Tecrübe",
+        "B": "Nizam - Estetik",
+        "C": "Kozmolojik - Ahlak",
+        "D": "Ontolojik - Estetik",
+        "E": "Nizam - Ahlak"
+      },
+      "id": "df-015",
+      "number": 15,
+      "analysis": "Gaye ve nizam delili: Evrende her şeyin bir gayesi ve sebebi\nbulunmaktadır. Anlamsız bir şekilde ve boşu boşuna yaratılmış\nhiçbir şey bulunmaz. Yaratılan her şey ne olursa olsun kainatta bir\ndüzen içinde bulunur. Her şeyin böyle nizami ve bir gaye uğruna\nyapılmış olması onları yaratan birine ihtiyacı olduğu anlamına gelir.\nKozmolojik kanıt, âlem hakkında bir açıklama arayışından yola\nçıkarak Tanrı’nın varlığını delillendirmektedir. Kozmolojik kanıtın\nbir türü olan imkân kanıtı, âlemin imkânından hareketle zorunlu bir\nvarlığın olması gerektiğini ve bu zorunlu varlığın Tanrı olduğunu\nöne sürmektedir.\nESTETİK: Dar anlamda güzeli konu edinen estetik bilimi varlık\nalanında her şeyi konu edinmekte ve araştırmaktadır\nTELEOLEJİK DELİL=gaye+nizam+estetik+hikmet"
+    },
+    {
+      "topic": "Allah'ın Varlığının Delilleri",
+      "topic_q_num": 9,
+      "year": "2020 KPSS-İHL",
+      "correct": "B",
+      "stem": "Düşünce tarihinde Tanrı'nın varlığını kanıtlamaya yönelik birbirinden farklı deliller geliştirilmiştir. Bunlardan biri de kişisel tecrübelerden hareketle Tanrı'nın varlığını kanıtlamaya çalışan dinî tecrübe delilidir. Ancak bu delile; yapısı, gerçekleşme süreci ve hareket noktası itibarıyla delilin geçerli olmayacağına dair birçok eleştiri yöneltilmiştir.\n\nAşağıdakilerden hangisi bu eleştirilerden biri değildir?",
+      "options": {
+        "A": "Kültürden kültüre farklılık göstermesi",
+        "B": "Tanrı'nın aşkınlığından ziyade içkinliğine vurgu yapması",
+        "C": "Birey üstünde olumlu etkisinin olması ile geçerliliğinin ilişkilendirilmesi",
+        "D": "Kişinin yaşamış olduğu haz ile doğruluğu arasında ilişki kurulması",
+        "E": "Tamamen kişisel ve şahsa özel bir yapıda olması"
+      },
+      "id": "df-016",
+      "number": 16,
+      "analysis": "Dinî tecrübe delili genel olarak, insanın yaratıcı veya kutsal kabul\nettiği Varlık karşısında yaşadığı manevî tecrübeler, Tanrıyla\nkarşılaşma, birleşme, benliğini O'nda yok etme gibi farklı hislerden\nhareket ederek, Tanrı'nın varlığını ispat etme gayreti.\nELEŞTİRİLER\n• Kültürel farklar\n• Subjektif olması\n• Kişinin yaşadığı haz ile doğruluğu arasındaki ilişki\n• Bireyin üzerindeki olumlu etkinin geçerliliği"
+    },
+    {
+      "topic": "Allah'ın Varlığının Delilleri",
+      "topic_q_num": 10,
+      "year": "2021 KPSS",
+      "correct": "B",
+      "stem": "Dinî tecrübe delili doğruluğunu kendi içinde taşıyan bir delillendirme biçimidir. Yani onun, doğruluğunu delillendirebilmek için bir dış desteğe ihtiyacı yoktur. Ancak bu delilin geçerliliğini ortaya koymak için de bazı yöntemlerin bulunduğu söylenebilir. Örneğin bunlardan biri yaşanan tecrübenin yaşayan kişi üzerindeki etkisidir. Buna göre tecrübeyi yaşayan kişinin tecrübe sonrası karakterinde meydana gelen olumlu etki, yaşanan tecrübenin geçerli bir dinî tecrübe olduğunun işaretlerindendir.\n\nBu parçadan hareketle dinî tecrübe deliliyle ilgili aşağıdakilerin hangisine ulaşılamaz?",
+      "options": {
+        "A": "Kişinin imanının kuvvetlenmesine yardımcı olur.",
+        "B": "Sonuçları itibarıyla nesnel ve genel geçerdir.",
+        "C": "Geçerliliği ortaya çıkardığı sonuçlarla değerlendirilir.",
+        "D": "Doğrudan doğruya yaşanan bireysel bir tecrübedir.",
+        "E": "Yapısı itibarıyla sübjektiftir."
+      },
+      "id": "df-017",
+      "number": 17,
+      "analysis": "• İmanı kuvvetlendirir\n• Sonuçları ve yapısı itibarıyla subjektiftir\n• Kişinin bireysel tecrübesine dayanır\n• Geçerliliği meydana getirdiği sonuçlar ile değerlendirilir"
+    },
+    {
+      "topic": "Allah'ın Varlığının Delilleri",
+      "topic_q_num": 11,
+      "year": "2023 KPSS-DKAB",
+      "correct": "B",
+      "stem": "İlahiyat fakültesi öğrencileri Mehmet ile Hasan dünyadaki açlık ve savaşlar üzerine sohbet eder. Sohbet sırasında Mehmet, çok sayıda Afrikalı çocuğun açlık ve savaşlar sebebiyle ölümle karşı karşıya olduğundan bahsederek Allah'ın müdahale etmeyişini sorgular. Bundan hareketle o, âlemdeki bu işleyişin Allah'ın adil ve rahman oluşuyla nasıl bağdaştırılabileceğini Hasan'a sorar. Hasan da çeşitli din âlimlerinin görüşlerinden hareketle Mehmet'e konuyla ilgili açıklamalarda bulunur.\n\nBu parçada bahsedilen husus aşağıdaki din felsefesi konularından hangisiyle ilgilidir?",
+      "options": {
+        "A": "İhtira",
+        "B": "Teodise",
+        "C": "Etik",
+        "D": "İnayet",
+        "E": "Teleoloji"
+      },
+      "id": "df-018",
+      "number": 18,
+      "analysis": "İHTİRÂ: Örneği bulunmayan bir nesneyi yaratmak anlamına gelen,\nayrıca Tanrı’nın varlığını kanıtlamak için geliştirilen delillerden\nbirinin adı olan kelâm terimi.\nTEODİSE: din felsefesinde kötülük ile mutlak iyi olan Tanrı\nkavramının nasıl bağdaştığını açıklama çabasına verilen bir isimdir.\nBaşka bir ifade ile kötülük olgusu karşısında Tanrı'nın adaleti ve\nhaklılığını savunmak \"kötülük problemi karşısında Tanrı'yı\nsavunma\" anlamı taşır.\nETİK-AHLAK FELSEFESİ: doğru davranışlarda bulunmak,\ndoğru bir insan olmak ve insani değerler hakkında düşünme\npratiğidir. Etik sözcüğü Yunanca \"kişilik, karakter\" anlamına gelen\n\"ethos\" sözcüğünden türemiştir. Her ne kadar birbirlerinin yerine\nkullanılsalar da ahlak ve etik farklı kavramlar olarak\ndeğerlendirilebilir. Etik daha çok felsefenin bir alanı olarak doğru\nbir biçimde yaşamaya dair yapılan tartışmaları ve bu alanda\ngeliştirilmiş iddiaları kapsarken, ahlak toplumsal kabuller,\ngelenekler, varsayımlar, kurallar ve yasalar üzerine kuruludur.\nElbette bu kavramlara dair tartışmalar birbirlerine dair iddialarda\nbulunmaktadır.\nİNÂYET: Allah’ın kâinat hakkındaki küllî bilgisi ve takdiri\nanlamında felsefe terimi.\nTELEOLOJİ-EREKBİLİM: yaşamı ve evreni ereklerle\ntemellendiren ve açıklayan düşünce biçimidir. Nedensellikten farklı\nve ona karşıt olarak teleoloji, her şeyin temelinde bir\nereksellik/amaçlılık bulunduğunu, bir erekle belirlenmiş ya da bir\nereğe yönelmiş olduğu fikrinden hareket eder."
+    },
+    {
+      "topic": "Allah'ın Varlığının Delilleri",
+      "topic_q_num": 12,
+      "year": "2023 KPSS-İHL",
+      "correct": "A",
+      "stem": "Teist düşünürler, tanrının varlığını kanıtlamak amacıyla çeşitli deliller geliştirmişlerdir. Bunlardan biri, tanrının varlığını dış dünyanın tecrübesine dayandırmadan doğrudan tanrı kavramının salt çözümlemesinden hareketle geliştirilmiştir.\n\nBu parçada bahsedilen delil aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Ontolojik",
+        "B": "Teleolojik",
+        "C": "İnayet",
+        "D": "Hudus",
+        "E": "İmkân"
+      },
+      "id": "df-019",
+      "number": 19,
+      "analysis": "ONTOLOJİK DELİL- SAİNT ANSELMUS, DESCARTES\n*Tanrının varlığının yine TANRI kavramının tahlilinden hareketle\nkanıtlanması\n*Anselm: kendisinden MÜKEMMELİ tasavvur edilemeyen varlık\n*Tanrı en yüksek derecede kemale sahip varlık\n*Descartes: Ressamın yaptığı resme, heykeltıraşın heykele imzasını atması\ngibi tanrı benim ZİHNİMDE MÜKEMMEL VARLIK kavramını\nkoymuştur\nTELEOLOJİK DELİL:2 YE ayrılır\nGAYE VE NİZAM DELİLİ- WİLLİAM PALEY, GAZZALİ\n*Alemde bulunan gaye ve nizamdan hareketle tanrının kanıtlanması\n*TASARIMCI tanrı, evrenin TASARIMCISI vardır\n*Gazzâlî NİZAM VE ESTETİK şeklinde ifade eder\nİNAYET VE İHTİRA DELİLİ- İBN RÜŞD\n*İbn Rüşd KURAN DELİLİ olarak ifade eder\n*inayet insana gösterilen imtinam, özen yanında bütün nimetlerin onu için\nyaratılmış olması *İhtira yaratma demektir *Her şey insan için\nyaratılmıştır\n*İbn Rüşd inayet ve ihtira ayrılmaz parçadır der"
+    },
+    {
+      "topic": "Tanrı Tasavvurları",
+      "topic_q_num": 1,
+      "year": "2020 KPSS-DKAB",
+      "correct": "A",
+      "stem": "Tarihte pek çok kişi çeşitli gerekçelerle ateistlikle suçlanmıştır. Örneğin tanrı kavramı Yehova'dan daha geniş olduğu için Spinoza, Yunan popüler tanrılarını reddettiği ve bir tür monoteizme yöneldiği için Sokrates ve Romalıların tanrı kavramlarını kabul etmedikleri için ilk Hristiyanlar ateistlikle suçlanmışlardır.\n\nBu parçada aşağıdakilerden hangisi vurgulanmaktadır?",
+      "options": {
+        "A": "Bir kişinin ateist olarak nitelenmesi çoğu kez yaşadığı çevrenin dinî kabulleriyle ilgilidir.",
+        "B": "Ateist olmak, dinî bir tutumdan ziyade felsefi bir yaklaşım tarzıdır.",
+        "C": "Ateistler, Tanrı'nın varlığına değil genellikle ilahî dine karşı çıkmışlardır.",
+        "D": "Bir kişinin ateist olarak nitelenmesi için kendi beyanı esas alınmalıdır.",
+        "E": "Bir kişinin ateist olarak değerlendirilmesinde neye inanmadığı değil neye inandığı önemlidir."
+      },
+      "id": "df-020",
+      "number": 20,
+      "analysis": "• A şıkkındaki ATEİZM kavramı çevrenin dini kabulleri ile\nilgilidir kavramı ile Sokrates tek tanrı kavramını kabul ettiği\niçin, İlk Hristiyanlar roma inancına ters düştüğü için, Spinoza\ntanrı kavramının Yehova’dan geniş olduğu için ateist olarak\nsuçlanmıştır ile örtüşüyor\n• Tarihsel olarak ateizm toplumun tersi olduğu görünmüştür\nsoruda"
+    },
+    {
+      "topic": "Tanrı Tasavvurları",
+      "topic_q_num": 2,
+      "year": "2013 KPSS",
+      "correct": "E",
+      "stem": "• Tanrı, âlemi var etmiştir ancak ona müdahale etmemektedir.\n• Evrende mutlak bir determinizm vardır.\n• İnsan için akıl yeterli olup vahye ihtiyaç yoktur.\n\nBu görüşler, aşağıdaki Tanrı tasavvurlarından hangisine aittir?",
+      "options": {
+        "A": "Panenteizm",
+        "B": "Politeizm",
+        "C": "Teizm",
+        "D": "Panteizm",
+        "E": "Deizm"
+      },
+      "id": "df-021",
+      "number": 21,
+      "analysis": "• PANTEİZM ya da tüm tanrıcılık, her şeyi kapsayan içkin\nbir Tanrı'nın, Evren'in ya da doğanın Tanrı ile aynı olduğu\ngörüşüdür. Panteistler kişileştirilmiş ya da antropometrik bir\nTanrıya inanmazlar. Panteizm, genellikle monizm ile ilişkili\nbir kavramdır\n• POLİTEİZM: çok tanrıcılık\n• TEİZM bilinçli şekilde Tanrı'nın varlığına inanmanın\nyanında O'nun aşkınlığını, yaratıcılığını, zâtiyet ve şahsiyetini\nyani gerçek, şuurlu ve iradeli bir varlık olduğunu kabul\netmektir.\nPANENTEİZM, diyalektik teizm veya kamusal tanrıcılık,\npanteizmde olduğu gibi Evren'in kendisinin Tanrı olduğunu,\npanteizmden farklı olarak da ilk devindirici olan Tanrının\nEvren ve tüm varlıkları özünden yarattığını ve Evren'e aşkın,\nEvren'in bilincinde mutlak ve değişmez bir varlık olarak\negemen olduğu inancıdır\nDEİZM, Tanrı'nın varoluşunu her şeyin sebebi olarak ortaya\nkoyan ve onun kusursuzluğunu (ve genellikle doğal hukuk ile\ntakdir-i ilahinin varlığını da) kabul eden, ancak Tanrı'nın\nevrende mucizeler aracılığıyla ilahi vahyi veya doğrudan\nmüdahalesini reddeden görüş"
+    },
+    {
+      "topic": "Tanrı Tasavvurları",
+      "topic_q_num": 3,
+      "year": "2019 KPSS",
+      "correct": "E",
+      "stem": "Din felsefesi dersinde bir öğrenci hocasına şu soruyu yöneltir: Kutsal kitaplara ve peygamberlere inanmayıp Tanrı'nın varlığına inanmak mümkün müdür?\nHoca şöyle cevap verir: Yarattıktan sonra âlemin işleyişine müdahale etmeyen bir tanrı anlayışına sahipseniz neden olmasın. Tarihte Batı'da yaşamış birçok düşünür, özellikle Kilise'nin bilime müdahalesine tepki olarak günlük hayata karışmayan, insanı ve evreni yaratıp yasalarını koyduktan sonra kendi hâline bırakan bir tanrı anlayışını benimsemiştir.\n\nBu parçada bahsedilen tanrı anlayışı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Panteizm",
+        "B": "Ateizm",
+        "C": "Agnostisizm",
+        "D": "Henoteizm",
+        "E": "Deizm"
+      },
+      "id": "df-022",
+      "number": 22,
+      "analysis": "ATEİZM ya da tanrıtanımazlık, tanrının ya da tanrıların\nvarlığına olan inancın yokluğudur. Bu fikirde olanlara ateist\nya da tanrıtanımaz denir. Ateizm inanç koşullanmalarını,\nhayalî yaratıkları ve olayları reddeder. Ateist bakış açısıyla\ntanrının yanı sıra tüm metafizik inançlar ve tüm ruhanî\nvarlıklar da reddedilir.\nHENOTEİZM, din ve felsefede, Max Müller tarafından\nçıkarılmış, bir tanrıya bağlanırken diğer tanrıların varlığını da\nkabullenmeyi tanımlar.\nAGNOSTİSİZM ya da bilinemezcilik, en yaygın ve bilinen\ntanımıyla, tanrı veya tanrısal varlıkların bilinemez veya\nvarlığı ile yokluğunun da kanıtlanamaz olduğunu savunan bir\nfelsefi görüştür. Agnostik düşünce, agnostik teizm ve agnostik\nateizm örneklerinde olduğu gibi farklı felsefi düşüncelerle iç\niçe geçebilir"
+    },
+    {
+      "topic": "Tanrı Tasavvurları",
+      "topic_q_num": 4,
+      "year": "2022 KPSS",
+      "correct": "E",
+      "stem": "Deistlerden bazılarına göre âlemin var olan düzeninde bulunan akıl, bir yerde Tanrı'nın iradesiyle özdeştir ve Tanrı'nın başlangıçta tabiatta tesis ettiği değişmez yasaların dışına çıkması mümkün değildir. Zira bu keyfilik ve eksiklik anlamına gelir. O hâlde Tanrı, varlıktaki değişmez yasalara uymak durumunda olduğundan O'nun belli bir topluma vahiy yoluyla müdahalesi söz konusu olamaz.\n\nParçada bahsedilen bu düşünce Tanrı'nın sıfatlarından hangisiyle doğrudan çelişmektedir?",
+      "options": {
+        "A": "Vahdaniyet",
+        "B": "Zorunluluk",
+        "C": "Ezellilik",
+        "D": "Aşkınlık",
+        "E": "Kudret"
+      },
+      "id": "df-023",
+      "number": 23,
+      "analysis": "KUDRET: Allahü teâlâ, her şeye gücü yeticidir. Hiçbir şey\nOna güç gelmez.\nHAYAT: Allahü teâlâ diridir. Hayatı, mahlûkların hayatına\nbenzemeyip, zatına layık ve mahsus olan hayat, ezeli ve\nebedidir.\nVAHDANİYET: Allah'ın bir olması anlamına gelir.\nAŞKINLIK din ve felsefe alanında genellikle hiçbir şekilde\nduyularla algılanamayan gerçeklikler anlamındadır.\nZORUNLU VARLIK (VÂCİBU'L-VÜCÛD): Varlığı\nkendinden olan ve Varlığına bir başlangıç gösterileme- yen\nVarlık'ın, yok olması da düşünülemez. Bu sebeple de O, Ezelî\nve Ebedî'dir. Mümkün varlık, varlığı ve yokluğu kendinden\nolmayan; var olmak için kendi dışında bir varlığa bağlı ve\nbağımlı olan varlıktır."
+    },
+    {
+      "topic": "Tanrı Tasavvurları",
+      "topic_q_num": 5,
+      "year": "2017 KPSS",
+      "correct": "C",
+      "stem": "Tanrı anlayışları arasında;\n• Tanrı-âlem ikiliğini ortadan kaldıran,\n• Tanrı'nın her şeyi ihtiva ettiğini ve O'nun her şey olduğunu savunan,\n• var olan her şeyin aslında Tanrı'nın farklı tezahürleri olduğunu ileri süren\ntasavvur aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Teizm",
+        "B": "Ateizm",
+        "C": "Panteizm",
+        "D": "Deizm",
+        "E": "Panenteizm"
+      },
+      "id": "df-024",
+      "number": 24,
+      "analysis": "• PANTEİZM ya da tüm tanrıcılık, her şeyi kapsayan içkin bir\nTanrı'nın, Evren'in ya da doğanın Tanrı ile aynı olduğu görüşüdür.\nPanteistler kişileştirilmiş ya da antropometrik bir Tanrıya\ninanmazlar. Panteizm, genellikle monizm ile ilişkili bir kavramdır\nATEİZM ya da tanrıtanımazlık, tanrının ya da tanrıların varlığına\nolan inancın yokluğudur. Bu fikirde olanlara ateist ya da\ntanrıtanımaz denir. Ateizm inanç koşullanmalarını, hayalî yaratıkları\nve olayları reddeder. Ateist bakış açısıyla tanrının yanı sıra tüm\nmetafizik inançlar ve tüm ruhanî varlıklar da reddedilir.\n• TEİZM bilinçli şekilde Tanrı'nın varlığına inanmanın yanında\nO'nun aşkınlığını, yaratıcılığını, zâtiyet ve şahsiyetini yani gerçek,\nşuurlu ve iradeli bir varlık olduğunu kabul etmektir.\nPANENTEİZM, diyalektik teizm veya kamusal tanrıcılık,\npanteizmde olduğu gibi Evren'in kendisinin Tanrı olduğunu,\npanteizmden farklı olarak da ilk devindirici olan Tanrının Evren ve\ntüm varlıkları özünden yarattığını ve Evren'e aşkın, Evren'in\nbilincinde mutlak ve değişmez bir varlık olarak egemen olduğu\ninancıdır\nDEİZM, Tanrı'nın varoluşunu her şeyin sebebi olarak ortaya koyan\nve onun kusursuzluğunu (ve genellikle doğal hukuk ile takdir-i\nilahinin varlığını da) kabul eden, ancak Tanrı'nın evrende mucizeler\naracılığıyla ilahi vahyi veya doğrudan müdahalesini reddeden görüş"
+    },
+    {
+      "topic": "Tanrı Tasavvurları",
+      "topic_q_num": 6,
+      "year": "2022 KPSS",
+      "correct": "A",
+      "stem": "Spinoza'nın Tanrı ile âlemi özdeşleştirmesinin temelinde âlemin, Tanrı'nın doğasından ortaya çıktığı kabulü bulunmaktadır. Âlem, Tanrı'nın doğasından çıktığı için hem ezeli hem de sonsuz olmalıdır. Çünkü Tanrı'nın doğası ezeli ve sonsuzdur.\n\nBu parçada bahsedilen Tanrı tasavvuru aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Panteizm",
+        "B": "Deizm",
+        "C": "Agnostisizm",
+        "D": "Panenteizm",
+        "E": "Teizm"
+      },
+      "id": "df-025",
+      "number": 25,
+      "analysis": "• PANTEİZM ya da tüm tanrıcılık, her şeyi kapsayan içkin bir\nTanrı'nın, Evren'in ya da doğanın Tanrı ile aynı olduğu görüşüdür.\nPanteistler kişileştirilmiş ya da antropometrik bir Tanrıya\ninanmazlar. Panteizm, genellikle monizm ile ilişkili bir kavramdır\n• TEİZM bilinçli şekilde Tanrı'nın varlığına inanmanın yanında\nO'nun aşkınlığını, yaratıcılığını, zâtiyet ve şahsiyetini yani gerçek,\nşuurlu ve iradeli bir varlık olduğunu kabul etmektir.\nPANENTEİZM, diyalektik teizm veya kamusal tanrıcılık,\npanteizmde olduğu gibi Evren'in kendisinin Tanrı olduğunu,\npanteizmden farklı olarak da ilk devindirici olan Tanrının Evren ve\ntüm varlıkları özünden yarattığını ve Evren'e aşkın, Evren'in\nbilincinde mutlak ve değişmez bir varlık olarak egemen olduğu\ninancıdır\nDEİZM, Tanrı'nın varoluşunu her şeyin sebebi olarak ortaya koyan\nve onun kusursuzluğunu (ve genellikle doğal hukuk ile takdir-i\nilahinin varlığını da) kabul eden, ancak Tanrı'nın evrende mucizeler\naracılığıyla ilahi vahyi veya doğrudan müdahalesini reddeden görüş\nAGNOSTİSİZM ya da bilinemezcilik, en yaygın ve bilinen\ntanımıyla, tanrı veya tanrısal varlıkların bilinemez veya varlığı ile\nyokluğunun da kanıtlanamaz olduğunu savunan bir felsefi görüştür.\nAgnostik düşünce, agnostik teizm ve agnostik ateizm örneklerinde\nolduğu gibi farklı felsefi düşüncelerle iç içe geçebilir"
+    },
+    {
+      "topic": "Tanrı Tasavvurları",
+      "topic_q_num": 7,
+      "year": "2014 KPSS",
+      "correct": "D",
+      "stem": "Tanrı'nın en temel vasfı; maddi olmayan, biricik, eşsiz bir varlık olmasıdır. O, dış dünyadaki herhangi bir varlık gibi maddi olarak düşünülemez ve biçimlendirilemez. Tanrı zamanın ve mekânın dışında olan aşkın bir faildir. O, etkin bir neden olarak fiillerinin sonuçları ile her yerde ve her şeyde hazırdır.\n\nBu parçada anlatılan Tanrı tasavvuru aşağıdakilerden hangisiyle nitelenebilir?",
+      "options": {
+        "A": "Politeist",
+        "B": "Panteist",
+        "C": "Panenteist",
+        "D": "Teist",
+        "E": "Deist"
+      },
+      "id": "df-026",
+      "number": 26,
+      "analysis": "PANTEİZM ya da tüm tanrıcılık, her şeyi kapsayan içkin bir\nTanrı'nın, Evren'in ya da doğanın Tanrı ile aynı olduğu görüşüdür.\nPanteistler kişileştirilmiş ya da antropometrik bir Tanrıya\ninanmazlar. Panteizm, genellikle monizm ile ilişkili bir kavramdır\nTEİZM bilinçli şekilde Tanrı'nın varlığına inanmanın yanında\nO'nun aşkınlığını, yaratıcılığını, zâtiyet ve şahsiyetini yani gerçek,\nşuurlu ve iradeli bir varlık olduğunu kabul etmektir.\nPANENTEİZM, diyalektik teizm veya kamusal tanrıcılık,\npanteizmde olduğu gibi Evren'in kendisinin Tanrı olduğunu,\npanteizmden farklı olarak da ilk devindirici olan Tanrının Evren ve\ntüm varlıkları özünden yarattığını ve Evren'e aşkın, Evren'in\nbilincinde mutlak ve değişmez bir varlık olarak egemen olduğu\ninancıdır\nDEİZM, Tanrı'nın varoluşunu her şeyin sebebi olarak ortaya koyan\nve onun kusursuzluğunu (ve genellikle doğal hukuk ile takdir-i\nilahinin varlığını da) kabul eden, ancak Tanrı'nın evrende mucizeler\naracılığıyla ilahi vahyi veya doğrudan müdahalesini reddeden görüş\nPOLİTEİZM: çok tanrıcılık"
+    },
+    {
+      "topic": "Tanrı Tasavvurları",
+      "topic_q_num": 8,
+      "year": "2019 KPSS-İHL",
+      "correct": "A",
+      "stem": "Panenteizme göre Tanrı hem değişmeyen hem de değişendir; hem mutlak hem izafidir; hem aşkın hem de içkindir; hem sınırlı hem de sınırsızdır. Diğer bir ifadeyle Tanrı âlemi yaratan ve koruyandır. Tanrı âlemle olan ilişkisinde her ne kadar zaman ve uzayın ötesinde olsa da evrenle olan ilişkisi zamanı ve uzayı kendinde içermektedir. Özetle panenteizmde, Tanrı değişen dünyada ve bağımlı varlıklarda hem içkindir hem de onları içermektedir.\n\nBu anlayışın ortaya çıkmasında etkili olan tanrı tasavvurları hangi seçenekte birlikte verilmiştir?",
+      "options": {
+        "A": "Deizm - panteizm",
+        "B": "Henoteizm - politeizm",
+        "C": "Deizm - politeizm",
+        "D": "Teizm - deizm",
+        "E": "Henoteizm - panteizm"
+      },
+      "id": "df-027",
+      "number": 27,
+      "analysis": "PANTEİZM ya da tüm tanrıcılık, her şeyi kapsayan içkin bir\nTanrı'nın, Evren'in ya da doğanın Tanrı ile aynı olduğu görüşüdür.\nPanteistler kişileştirilmiş ya da antropometrik bir Tanrıya\ninanmazlar. Panteizm, genellikle monizm ile ilişkili bir kavramdır\nTEİZM bilinçli şekilde Tanrı'nın varlığına inanmanın yanında\nO'nun aşkınlığını, yaratıcılığını, zâtiyet ve şahsiyetini yani gerçek,\nşuurlu ve iradeli bir varlık olduğunu kabul etmektir.\nPANENTEİZM, diyalektik teizm veya kamusal tanrıcılık,\npanteizmde olduğu gibi Evren'in kendisinin Tanrı olduğunu,\npanteizmden farklı olarak da ilk devindirici olan Tanrının Evren ve\ntüm varlıkları özünden yarattığını ve Evren'e aşkın, Evren'in\nbilincinde mutlak ve değişmez bir varlık olarak egemen olduğu\ninancıdır deizm+panteizm\nDEİZM, Tanrı'nın varoluşunu her şeyin sebebi olarak ortaya koyan\nve onun kusursuzluğunu (ve genellikle doğal hukuk ile takdir-i\nilahinin varlığını da) kabul eden, ancak Tanrı'nın evrende mucizeler\naracılığıyla ilahi vahyi veya doğrudan müdahalesini reddeden görüş\nPOLİTEİZM: çok tanrıcılık\nHENOTEİZM, din ve felsefede, Max Müller tarafından çıkarılmış,\nbir tanrıya bağlanırken diğer tanrıların varlığını da kabullenmeyi\ntanımlar. Birden fazla tanrı var 1 tane üstün tanrı"
+    },
+    {
+      "topic": "Tanrı Tasavvurları",
+      "topic_q_num": 9,
+      "year": "2014 KPSS",
+      "correct": "D",
+      "stem": "Spinoza, aralarında hiçbir ortaklık olmayan iki şey arasında nedensellik ilişkisinden söz edilemeyeceğini ileri sürmüştür. Ona göre Tanrı, özünden kaynaklanan bir zorunlulukla eylemde bulunmaktadır; bu durumda her şeyin Tanrı'dan zorunlu olarak çıktığı, Tanrı ile evrenin özdeş olduğu ortaya çıkmaktadır.\n\nAşağıdakilerden hangisi bu yaklaşıma yöneltilen eleştirilerden değildir?",
+      "options": {
+        "A": "Uhrevi ceza ve ödül anlamsız hâle gelir.",
+        "B": "İnsanın hürriyeti ortadan kalkar.",
+        "C": "Yaratıcı-yaratılmış ayrımı yapılamaz.",
+        "D": "Tanrı'nın kudreti sınırlandırılmış olur.",
+        "E": "Tanrı'nın aşkınlığını yok sayar."
+      },
+      "id": "df-028",
+      "number": 28,
+      "analysis": "PANTEİZM ya da tüm tanrıcılık, her şeyi kapsayan içkin bir\nTanrı'nın, Evren'in ya da doğanın Tanrı ile aynı olduğu görüşüdür.\nPanteistler kişileştirilmiş ya da antropometrik bir Tanrıya\ninanmazlar. Panteizm, genellikle monizm ile ilişkili bir kavramdır\nELEŞTİRİLER\n• Uhrevi ceza ve ödül anlamsız olur\n• Evreni kapsadığı için yaratan ve yaratılan ayrımı olmaz\n• Evrenle bir olduğu için tanrının aşkınlığını yok sayar\n• İnsan hürriyeti diye bir şey olmaz"
+    },
+    {
+      "topic": "Tanrı Tasavvurları",
+      "topic_q_num": 10,
+      "year": "KPSS",
+      "correct": "D",
+      "stem": "İbn Sina'ya göre \"varlığın sadece duyusal varlıklardan ibaret olduğu ve duyu tecrübesine konu olmayan bir mekânda ya da konumda bulunmayan şeylerin var olmadığı\" görüşü birçok açıdan problemlidir. Ona göre sadece duyu kapsamına giren şeyler var kabul edilirse, doğrudan duyumsamanın konusu olmayan şeylerin varlığı tartışma konusu olur. Örneğin sevgi, aşk ve korku gibi durumlar duyu tecrübesi ile bilinemez fakat bu durum onların var olmadığı anlamına gelmez.\n\nParçaya göre bu yaklaşım hangi anlayışa eleştiri olarak öne sürülebilir?",
+      "options": {
+        "A": "Spiritualizm",
+        "B": "Agnostisizm",
+        "C": "Darvinizm",
+        "D": "Pozitivizm",
+        "E": "Deizm"
+      },
+      "id": "df-029",
+      "number": 29,
+      "analysis": "POZİTİVİZM veya olguculuk; Auguste Comte'un başını çektiği,\ndoğru bilginin yalnızca bilimsel bilgi olduğu, doğru bilgiye ise\nyalnızca ampirizm (deneycilik) ile ulaşılabileceğini ve bu bilginin\nkendisinin deneysel olmadığını savunan düşünce akımıdır.\nSPİRİTÜALİZM, öte âlemcilik ya da tinselcilik terimi Latince\n“ruh” anlamına gelen “spiritus” sözcüğünün sıfatı “spiritualis”\nsözcüğünden türetilmiş olup ruhçuluk anlamında kullanılmaktadır.\nDARWİNİZM veya Darwincilik, İngiliz doğa tarihçisi Charles\nDarwin'in canlıların doğal seçilim yoluyla geliştiğini savunan evrim\nkuramı.\nDEİZM, Tanrı'nın varoluşunu her şeyin sebebi olarak ortaya koyan\nve onun kusursuzluğunu (ve genellikle doğal hukuk ile takdir-i\nilahinin varlığını da) kabul eden, ancak Tanrı'nın evrende mucizeler\naracılığıyla ilahi vahyi veya doğrudan müdahalesini reddeden görüş\nAGNOSTİSİZM ya da bilinemezcilik, en yaygın ve bilinen\ntanımıyla, tanrı veya tanrısal varlıkların bilinemez veya varlığı ile\nyokluğunun da kanıtlanamaz olduğunu savunan bir felsefi görüştür."
+    },
+    {
+      "topic": "Tanrı Tasavvurları",
+      "topic_q_num": 11,
+      "year": "2021 KPSS",
+      "correct": "C",
+      "stem": "Din felsefesi alanında lisansüstü eğitim yapmak üzere İngiltere'ye giden Ahmet, oradaki sınıf arkadaşı Alex'e Allah'ın varlığını anlatmak ister. Ancak daha konuşmanın başında Alex, Ahmet'e Tanrı'nın varlığı ya da yokluğu hakkında rasyonel olarak hiçbir şey bilinemeyeceğini ve hiçbir şey söylenemeyeceğini dolayısıyla bu konuda konuşmanın anlamsız olduğunu söyler.\n\nBuna göre Alex'in aşağıdaki düşüncelerden hangisini benimsediği söylenebilir?",
+      "options": {
+        "A": "Düalizm",
+        "B": "Deizm",
+        "C": "Agnostisizm",
+        "D": "Mistisizm",
+        "E": "Ateizm"
+      },
+      "id": "df-030",
+      "number": 30,
+      "analysis": "DEİZM, Tanrı'nın varoluşunu her şeyin sebebi olarak ortaya koyan\nve onun kusursuzluğunu (ve genellikle doğal hukuk ile takdir-i\nilahinin varlığını da) kabul eden, ancak Tanrı'nın evrende mucizeler\naracılığıyla ilahi vahyi veya doğrudan müdahalesini reddeden görüş\nAGNOSTİSİZM ya da bilinemezcilik, en yaygın ve bilinen\ntanımıyla, tanrı veya tanrısal varlıkların bilinemez veya varlığı ile\nyokluğunun da kanıtlanamaz olduğunu savunan bir felsefi görüştür.\nATEİZM ya da tanrıtanımazlık, tanrının ya da tanrıların varlığına\nolan inancın yokluğudur. Bu fikirde olanlara ateist ya da\ntanrıtanımaz denir. Ateizm inanç koşullanmalarını, hayalî yaratıkları\nve olayları reddeder.\nDÜALİZM, genellikle birbirine karşı çıkan iki temel kavramın var\nolduğuna dair ahlaki veya ruhsal inançtır. Hem geleneksel dinler\nhem de kutsal kitap dinleri dahil olmak üzere çeşitli dinlerden çeşitli\ngörüşleri kapsayan şemsiye bir terimdir.\nMİSTİSİZM: İnsanın görünen nesnelerin ardındaki gerçeklik,\nsonsuzluk ve birliğe ulaşma yönündeki ruhî tecrübesi ve bu\ntecrübeyi ifade eden öğreti."
+    },
+    {
+      "topic": "Tanrı Tasavvurları",
+      "topic_q_num": 12,
+      "year": "2023 KPSS-DKAB",
+      "correct": "E",
+      "stem": "I. Aristo - deizm,\nII. Spinoza - teizm,\nIII. Whitehead - panenteizm\n\nDüşünürlerin ve savundukları görüşlerin ilişkilendirildikleri tanrı tasavvurlarıyla ilgili verilen eşleştirmelerden hangileri doğrudur?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "Yalnız III",
+        "D": "I ve II",
+        "E": "I ve III"
+      },
+      "id": "df-031",
+      "number": 31,
+      "analysis": "DEİZM• ARİSTO\nTEİZM• Anaxsimandros, Heraklit, Empedokles,\nAnaxagoras, Aziz Anselmus ve Eflatun\nPANENTEİZM• KARL KRAUSE, WHİTEHEAD\nPANTEİZM• SPİNOZA"
+    },
+    {
+      "topic": "Tanrı Tasavvurları",
+      "topic_q_num": 13,
+      "year": "2023 KPSS-İHL",
+      "correct": "C",
+      "stem": "Tanrı'nın varlığı ve yokluğu konusunda ileri sürülen deliller eşit ölçüde güçlü görünüyor. Tanrı'nın varlığına inanıp inanmamakta kararsızım. Aslında bu konuyu o kadar da umursadığımı söyleyemem.\n\nBu ifadeleri kullanan bir kişinin tanrı tasavvuru aşağıdakilerden hangisiyle tanımlanır?",
+      "options": {
+        "A": "Düalist",
+        "B": "Ateist",
+        "C": "Agnostik",
+        "D": "Panteist",
+        "E": "Deist"
+      },
+      "id": "df-032",
+      "number": 32,
+      "analysis": "ATEİZM: Tanrı, ruhsal varlıkları, din ve metafizik inançları\nreddeder\nNegatif-pratik ateizm: Tanrı reddedilir kanıtlamaya çalışılmaz\nPozitif-Teorik ateizm: Tanrı reddedilir kanıtlamaya çalışılır\nAGNOSTİZM: LA EDRİYYE LA İRFANİYYE THOMAS\nHENRY HUXLEY, Tanrı varlık ve yokluğu bilinemez\nHakkında konuşulmak anlamsızdır\nDÜELİZM: SENEVİYYE Çift tanrı (İyi-kötü/ Karanlık-\nışık)\nDEİZM: Ezeli ve ebedi olan Tanrı alemi yaratmıştır\n฀Tanrı aleme müdahale etmez müdahale etmesi halinde\neksik yarattığı anlamı çıkmaktadır\n฀ Din, kutsal kitap, peygamber, vahiy yollamaz\n฀Tarı bir aşkın bir varlıktır fiillerinde özgür zati varlıktır\n฀Ahiret inancını kabul eder\n฀Alemdeki her şey determinizm doğrultusunda aklıyla bilinir\n฀Temsilcisi ARİSTO\nPANTEİZM: Tanrı alem ikiliği ortadan kalkmıştır var olan\nher şeyin aslında tanrı farklı şekilde tezahürüdür\n฀Tanrı her şeydir içkin bir varlıktır\n฀Zati bir kişiliği yoktur insanların dualarına cevap vermez\ngüler\n฀Her şey tanrı'dır\n฀Temsilcisi SPİNOZA"
+    },
+    {
+      "topic": "Kötülük Problemi",
+      "topic_q_num": 1,
+      "year": "2020 KPSS-DKAB",
+      "correct": "D",
+      "stem": "Kötülük problemi, antik felsefeden günümüze kadar felsefecilerin ve kelamcıların gündemini meşgul etmiştir. Bu kapsamda \"Tanrı kötülüğü önlemek istiyor da önleyemiyor mu? O hâlde güçsüzdür. Önleyebiliyor da önlemek mi istemiyor? O hâlde iyi niyetli değildir. Hem önlemek istiyor hem de önleyebiliyorsa bu kadar kötülük nasıl var olabiliyor?\" gibi sorulara birçok felsefeci veya kelamcı tarafından cevap aranmıştır.\n\nBu parçada bahsedilen soruların temel hareket noktası aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Âlemin kadim olup olmadığı",
+        "B": "Tekvinin, mükevvenden ayrı olup olmadığı",
+        "C": "İlim ve irade arasında ayrım bulunup bulunmadığı",
+        "D": "Tanrı'nın mutlak iyi olup olmadığı",
+        "E": "Bilginin objektif olup olmadığı"
+      },
+      "id": "df-033",
+      "number": 33,
+      "analysis": "Kötülük problemi, din felsefesi çerçevesinde ele alınabilecek olan ve\n“Tanrı varsa kötülük neden vardır?” sorusuna binaen kurulan bir eleştiri\nsistemidir. Kötülük problemi şu soruya cevap aramaktadır: Eğer Tanrı\ntamamen iyi ve çok güçlüyse o zaman dünyada neden kötülükler\nvardır? İşte bu soru, kötülük problemi konusunu doğurmuştur.\nBu çerçevede kötülük problemi için ana sorun “Eğer Tanrı varsa,\nmutlak güç sahibiyse ve insanın iyiliğini istiyorsa neden dünyadaki\nkötülükleri önlemiyor veya ortadan kaldırmıyor?” gibi sorular\nekseninde şekillenir. Kötülük problemi özellikle başlangıcı itibarıyla\nHristiyan felsefesinde pek çok problemle ilişkilidir. Zira bu problem\nTanrı’nın ilim, kudret, irade ve iyilik sıfatlarının aynı kuvvetle\nsavunulamayacağını, bunu savunan her teist sistemin büyük bir çelişki\niçinde olduğu düşüncesini içermektedir."
+    },
+    {
+      "topic": "Kötülük Problemi",
+      "topic_q_num": 2,
+      "year": "2021 KPSS",
+      "correct": "C",
+      "stem": "Murat, çok sevdiği ve kendisinden çok fazla bilgi edindiği hocasının sarhoş bir sürücünün çarpması sonucu ölmesiyle oldukça sarsılır. Bu olay üzerine Allah ve kötülük konusunda düşünmeye başlar. Ancak bir taraftan da bu düşüncelerinden rahatsız olur. İlahiyat fakültesinde doktora yapan arkadaşı Ahmet'e giderek \"Allah güçlü ve iyi ise neden bu tür olaylar yaşanıyor? Neden âlemde bu kadar kötülük var?\" diye sorar. Arkadaşı ona \"Senin kötülük olarak adlandırdığın husus soğuk gibi, karanlık gibi. Yani nasıl ki ışık olmadığı durumu karanlık, sıcaklığın olmadığı durumu soğuk olarak niteliyorsak kötülüğü de böyle anlamalıyız. Dolayısıyla somut bir varlığı olmayan kötülük tamamen bizim bakış açımızdan kaynaklanmaktadır.\" şeklinde cevap verir.\n\nAhmet'in bu cevabı kötülük probleminin çözümüyle ilgili aşağıdaki yaklaşımlardan hangisini yansıtmaktadır?",
+      "options": {
+        "A": "Kötülüğün insan eseri olduğu",
+        "B": "Kötülüğün dünya hayatının gereği olduğu",
+        "C": "Kötülüğün varlığının izafi olduğu",
+        "D": "Kötülüğün ve iyiliğin dengeli olduğu",
+        "E": "Kötülüğün imtihan için yaratıldığı"
+      },
+      "id": "df-034",
+      "number": 34,
+      "analysis": "• **İBN SİNA ADEMİ KEMAL: Kötülük iyiliğin yokluğudur Bakış\naçımızdan kaynaklanıyor sözü ile kötülüğün göreceli (izafi) olduğu\nçıkıyor\n• GAZZÂLÎ MÜMKÜN ALEMLERİN EN İYİSİ: Gece olmasaydı\ngündüzün değeri bilinmeyeceği gibi kötülük olmazsa iyiliğin değeri\nbilinmez\n• ALVİN PLANTİNGA ÖZGÜR İRADE SAVUNMASI: her şeyi\nbilen her şeye gücü yeten ve tamamıyla iyi olan tanrı vardır kötülük\ninsanın özgür iradesindedir\n• JOHN HİCK VE RİCHARD SWİNBURNE RUH YAPMA\nTEODİSESİ: İnsanın kusurlarından arınması mükemmelleşmesi ve bu\nyolla tanrı ile olumlu ve anlamlı bir ilişki kurabilmesi için kötülük\ngereklidir\nAhlâkî kötülük=insan kötülüğü\nMetafizik kötülük=kıyamet\nFiziki\\doğal kötülük=doğal afetler"
+    },
+    {
+      "topic": "Kötülük Problemi",
+      "topic_q_num": 3,
+      "year": "2023 KPSS-DKAB",
+      "correct": "D",
+      "stem": "Özgür varlıkların mümkün dünyaların en iyisinde günah işleyeceklerini önceden bilmesi, Tanrı'nın günahları önceden belirlediği dolayısıyla özgürlüklerin altını oyduğu anlamına gelmez. Bunun yerine Tanrı mümkün en iyi dünyayı seçmekle özgürce seçilmiş günah dâhil, bu dünyada tüm olanlara rıza göstermiş olur. Dünya günah ve kötülük içermesine rağmen mümkün dünyaların en mükemmelidir.\n\nLeibniz'in bu görüşleri aşağıdaki İslam düşünürlerinden hangisinin kötülük problemiyle ilgili görüşlerini yansıtmaktadır?",
+      "options": {
+        "A": "Farabi",
+        "B": "Sühreverdi",
+        "C": "İbn Tüfeyl",
+        "D": "Gazali",
+        "E": "İbn Bacce"
+      },
+      "id": "df-035",
+      "number": 35,
+      "analysis": "KÖTÜLÜK PROBLEMİ\nKötülük problemi, din felsefesi çerçevesinde ele alınabilecek olan ve “Tanrı varsa\nkötülük neden vardır?” sorusuna binaen kurulan bir eleştiri sistemidir. Kötülük\nproblemi şu soruya cevap aramaktadır: Eğer Tanrı tamamen iyi ve çok güçlüyse\no zaman dünyada neden kötülükler vardır? İşte bu soru, kötülük problemi\nkonusunu doğurmuştur.\nBu çerçevede kötülük problemi için ana sorun “Eğer Tanrı varsa, mutlak güç\nsahibiyse ve insanın iyiliğini istiyorsa neden dünyadaki kötülükleri önlemiyor\nveya ortadan kaldırmıyor?” gibi sorular ekseninde şekillenir. Kötülük problemi\nözellikle başlangıcı itibarıyla Hristiyan felsefesinde pek çok problemle ilişkilidir.\nZira bu problem Tanrı’nın ilim, kudret, irade ve iyilik sıfatlarının aynı kuvvetle\nsavunulamayacağını, bunu savunan her teist sistemin büyük bir çelişki içinde\nolduğu düşüncesini içermektedir.\n• **İBN SİNA ADEMİ KEMAL: Kötülük iyiliğin yokluğudur Bakış açımızdan\nkaynaklanıyor sözü ile kötülüğün göreceli (izafi) olduğu çıkıyor\n• GAZZÂLÎ MÜMKÜN ALEMLERİN EN İYİSİ: Gece olmasaydı gündüzün\ndeğeri bilinmeyeceği gibi kötülük olmazsa iyiliğin değeri bilinmez\n• ALVİN PLANTİNGA ÖZGÜR İRADE SAVUNMASI: her şeyi bilen her\nşeye gücü yeten ve tamamıyla iyi olan tanrı vardır kötülük insanın özgür\niradesindedir\n• JOHN HİCK VE RİCHARD SWİNBURNE RUH YAPMA TEODİSESİ:\nİnsanın kusurlarından arınması mükemmelleşmesi ve bu yolla tanrı ile olumlu ve\nanlamlı bir ilişki kurabilmesi için kötülük gereklidir\nAhlâkî kötülük=insan kötülüğü Metafizik kötülük=kıyamet Fiziki\\doğal\nkötülük=doğal afetler"
+    },
+    {
+      "topic": "Dinî Çeşitlilik ve Bilim-Din İlişkisi",
+      "topic_q_num": 1,
+      "year": "2015 KPSS (A.EĞT)",
+      "correct": "E",
+      "stem": "Bir yandan belli bir dinin öğretilerinin nihai olarak muteber ve asli olduğunu ve nihai kurtuluşun da o dinin öğretileri çerçevesinde gerçekleştiğini kabul ederler. Diğer yandan da Tanrı'nın lütfunun her şeyi kuşatmış olduğunu ve kullarını kurtuluşa erdirmeyi irade ettiğini, Tanrı'nın kendisini çeşitli yollarla farklı dinlerde de vahyedebileceğini ve diğer dinler aracılığı ile Tanrı'nın kurtuluş bahşedebileceğini kabul ederler.\n\nBu parçada anlatılan düşünceyi savunan anlayış aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Dinî Çoğulculuk",
+        "B": "Dinî Tekelcilik",
+        "C": "Dinî Dışlayıcılık",
+        "D": "Dinî Çeşitlilik",
+        "E": "Dinî Kapsayıcılık"
+      },
+      "id": "df-036",
+      "number": 36,
+      "analysis": "Dinî çoğulculuk, bütün dinlerin ya da büyük dinlerin\ninançlarının aynı gerçekliğe delalet ettiğini veya\nedebileceğini ve böylece her birinin insanları eşit ölçüde\nkurtuluşa götürebileceğini ileri sürerek, dini inançlar\narasındaki farklılıkların aşılabileceğini iddia eden\nyaklaşımdır. (Kökte HER ibaresi)\nDinî Dışlayıcılık Sadece belli bir dinin inanç ilkelerinin\ndoğruluğuna inanarak, bu ilkelerle bağdaşmayan diğer bütün\ndini inançların yanlış olduğunu ve insanı nihaî kurtuluşa\ngötürmek için yeterli olmadıklarını savunan yaklaşımdır.\n(Kök de SADECE ibaresi olur)\nDini çeşitlilik odak noktası, bir dini o din yapan ve onu\ndiğer dinlerden ayıran hususlardır.\nDinî kapsayıcılık, gerçekte sadece bir dini inancın doğru\nolduğundan hareket etmekle beraber, diğer dini inanç\nsahiplerinin dolaylı da olsa söz konusu dini inancın\nkapsamına dahil edilebileceğini öngören bir\nyaklaşımdır.(kökte -ecek , -acak)\nDini tekelcilik paradigması Batı düşüncesinde ortaya\nçıkmıştır. Modelin dayandığı din de doğal olarak\nHıristiyanlıktır. Bu paradigma, 'Kilise Dışında Kurtuluş\nYoktur' ilkesine dayanmaktadır."
+    },
+    {
+      "topic": "Dinî Çeşitlilik ve Bilim-Din İlişkisi",
+      "topic_q_num": 2,
+      "year": "2016 KPSS (ALAN EĞT)",
+      "correct": "E",
+      "stem": "Dinler bir ağacın dalları gibidir. Kuzeyde ve güneyde olmalarına, güneş görme durumlarına göre meyvelerin bazısı erken, bazısı geç olgunlaşır. Ama her dalın bir meyvesi vardır.\n\nBu ifadeler, dinler arası ilişkiler açısından düşünüldüğünde aşağıdaki kavramlardan hangisiyle ilişkilidir?",
+      "options": {
+        "A": "Kapsayıcılık",
+        "B": "Seçicilik",
+        "C": "Uzlaşıcılık",
+        "D": "Dışlayıcılık",
+        "E": "Çoğulculuk"
+      },
+      "id": "df-037",
+      "number": 37,
+      "analysis": ""
+    },
+    {
+      "topic": "Dinî Çeşitlilik ve Bilim-Din İlişkisi",
+      "topic_q_num": 3,
+      "year": "2021 KPSS",
+      "correct": "A",
+      "stem": "Şayet Tanrı bütün insanlığın tanrısı ise ve insanlığın kurtuluşu için evrensel bir plana sahipse o hâlde neden tek bir doğru din, Tanrı'ya yaklaşmanın tek bir yolu olsun? Neden ilk dönemlerden şu ana kadar yaşayan milyarlarca insanın oluşturduğu kalabalık dışarıda bırakılsın da sadece belli bir dine inananlar kurtuluşa erecek olsun? Eğer Tanrı bütün insanların yaratıcısı ve babası ise gerçek ve doğru dini sadece seçilmiş bir azınlığa vermiş olabilir mi?\n\nBu ifadelerden hareketle John Hick'in aşağıdakilerden hangisini savunduğu söylenebilir?",
+      "options": {
+        "A": "Dinî çoğulculuğu",
+        "B": "Dinî tekelciliği",
+        "C": "Dinî dışlayıcılığı",
+        "D": "Dinî kapsayıcılığı",
+        "E": "Dinî derecelendirmeyi"
+      },
+      "id": "df-038",
+      "number": 38,
+      "analysis": "Dinî çoğulculuk, bütün dinlerin ya da büyük dinlerin inançlarının\naynı gerçekliğe delalet ettiğini veya edebileceğini ve böylece her\nbirinin insanları eşit ölçüde kurtuluşa götürebileceğini ileri\nsürerek, dini inançlar arasındaki farklılıkların aşılabileceğini iddia\neden yaklaşımdır. WİLFRED CANTWELL SMİTH VE JOHN\nHİCK\nDinî Dışlayıcılık Sadece belli bir dinin inanç ilkelerinin\ndoğruluğuna inanarak, bu ilkelerle bağdaşmayan diğer bütün dini\ninançların yanlış olduğunu ve insanı nihaî kurtuluşa götürmek için\nyeterli olmadıklarını savunan yaklaşımdır. KARL BARTH, EMİL\nBRUNNER, ALİSTER E. MCGRATH VE HENDRİRİK\nKRAEMER\nDinî kapsayıcılık, gerçekte sadece bir dini inancın doğru\nolduğundan hareket etmekle beraber, diğer dini inanç sahiplerinin\ndolaylı da olsa söz konusu dini inancın kapsamına dahil\nedilebileceğini öngören bir yaklaşımdır. Alman Katolik teolog\nKARL RAHNER\nDini tekelcilik paradigması Batı düşüncesinde ortaya çıkmıştır.\nModelin dayandığı din de doğal olarak Hıristiyanlıktır. Bu\nparadigma, 'Kilise Dışında Kurtuluş Yoktur' ilkesine\ndayanmaktadır."
+    },
+    {
+      "topic": "Dinî Çeşitlilik ve Bilim-Din İlişkisi",
+      "topic_q_num": 4,
+      "year": "2022 KPSS",
+      "correct": "A",
+      "stem": "Bir ilahiyat fakültesi öğrencisi, din eğitimi dersinde hocanın kendisine verdiği ödev doğrultusunda din öğretimi yaklaşımlarıyla ilgili bir sunum yapar. Sunumunda şunları dile getirir: Dinlerin hakikati noktasında farklı yaklaşımlar karşımıza çıkmaktadır. Örneğin (I) Hristiyanlık için papalığın VIII. Kutsal Deklarasyonu'nda \"Biz imanımızın gereği olarak inanırız ki İsa'nın mesajını sadece kutsal Katolik kilisesi temsil eder. Yine biz sağlamca inanır ve şehadet ederiz ki bu kilisenin dışında ne kurtuluş ne de günahların bağışlanması mümkündür...\" denilmiştir. (II) Öte yandan Hristiyanlıkla ilgili olarak II. Vatikan Konsili'nin deklarasyonunda Katolik kilisesinin diğer dinlerdeki kutsal ve gerçek olan \"hiçbir\" şeyi reddetmediği belirtilmektedir. Bu deklarasyona göre başka dinlerdeki hayat tarzları, öğretiler ve kurallar her ne kadar hakikatin kendisi olmasa da insanlığı aydınlatan hakikatten bir ışık taşır.\n\nBu parçada numaralandırılmış ifadelerin karşılık geldiği yaklaşımlar aşağıdakilerden hangisinde doğru sıralanmıştır?",
+      "options": {
+        "A": "I: Dışlayıcı — II: Kapsayıcı",
+        "B": "I: Kapsayıcı — II: Dışlayıcı",
+        "C": "I: Dışlayıcı — II: Çoğulcu",
+        "D": "I: Çoğulcu — II: Kapsayıcı",
+        "E": "I: Çoğulcu — II: Dışlayıcı"
+      },
+      "id": "df-039",
+      "number": 39,
+      "analysis": "Dinî çoğulculuk, bütün dinlerin ya da büyük dinlerin inançlarının\naynı gerçekliğe delalet ettiğini veya edebileceğini ve böylece her\nbirinin insanları eşit ölçüde kurtuluşa götürebileceğini ileri\nsürerek, dini inançlar arasındaki farklılıkların aşılabileceğini iddia\neden yaklaşımdır. WİLFRED CANTWELL SMİTH VE JOHN\nHİCK\nDinî Dışlayıcılık Sadece belli bir dinin inanç ilkelerinin\ndoğruluğuna inanarak, bu ilkelerle bağdaşmayan diğer bütün dini\ninançların yanlış olduğunu ve insanı nihaî kurtuluşa götürmek için\nyeterli olmadıklarını savunan yaklaşımdır. KARL BARTH, EMİL\nBRUNNER, ALİSTER E. MCGRATH VE HENDRİRİK\nKRAEMER\nDinî kapsayıcılık, gerçekte sadece bir dini inancın doğru\nolduğundan hareket etmekle beraber, diğer dini inanç sahiplerinin\ndolaylı da olsa söz konusu dini inancın kapsamına dahil\nedilebileceğini öngören bir yaklaşımdır. Alman Katolik teolog\nKARL RAHNER\nDini tekelcilik paradigması Batı düşüncesinde ortaya çıkmıştır.\nModelin dayandığı din de doğal olarak Hıristiyanlıktır. Bu\nparadigma, 'Kilise Dışında Kurtuluş Yoktur' ilkesine\ndayanmaktadır."
+    },
+    {
+      "topic": "Dinî Çeşitlilik ve Bilim-Din İlişkisi",
+      "topic_q_num": 5,
+      "year": "2022 KPSS-DKAB",
+      "correct": "C",
+      "stem": "Barbour, dinî inançlarla bilimsel bilgi arasında nasıl bir ilişkinin var olduğuna dair düşünce tarihi boyunca savunulan farklı yaklaşımları genel anlamda tasnif etmiştir. Bu yaklaşımlardan birine göre din ile bilim arasında var olduğu iddia edilen çelişki bulunmamakta, dinî hakikatler ile bilimsel doğrular birbirini dışlamamaktadır. Aksine din ile bilim arasında gerçekliğe dair birbirini tamamlayan bütüncül ve kapsamlı bir ilişki bulunmaktadır.\n\nBu parçadaki yaklaşım aşağıdaki kavramlardan hangisiyle ifade edilir?",
+      "options": {
+        "A": "Çatışmacı",
+        "B": "Bağımsız",
+        "C": "Entegrasyon",
+        "D": "Diyalog",
+        "E": "Eleştirel"
+      },
+      "id": "df-040",
+      "number": 40,
+      "analysis": "Bilim-Din İlişkisi Problemine Ian G. Barbour ’un Dörtlü\nTipolojisi\nÇatışma. Bütün entelektüel disiplinler, belirli genel özelliklerine\ngöre konuları, amaçları ve metotları açısından ortaya çıkan\nfarklılıkları sayesinde varlıklarını sürdürmektedirler. Bilimle din\narasındaki çatışma veya uyuşmazlık, genelde bu özellikler karşı\nkarşıya geldiği zaman ortaya çıkmaktadır\nBağımsızlık. Bilimle din arasındaki temel felsefî yaklaşımlardan\nbir diğerine göre, bu alanlar arasında tam bir ayrılık ve farklılık\nmevcuttur; bilimle din, sınırları, metotları ve amaçları açısından\nbirbirinden tamamen bağımsızdır.\nDiyalog. Barbour, bilim-din ayrışmasının bir taraftan yararlı, diğer\ntaraftan ise zararlı olduğu kanaatindedir; ayrışma, bilimle din\narasındaki çatışmadan kaçınmak için yararlı olabilir; fakat diğer\nyandan da bilimle din arasındaki muhtemel bütünleşmeyi veya\nherhangi olumlu bir yaklaşımı engellemektedir\nEntegrasyon. Bilimle din arasındaki temel felsefî yaklaşımlardan\nsonuncusuna göre, bu alanlar arasında açık bir uyum söz\nkonusudur ve bu uyum, bilimsel verilerle dînî veriler arasındadır.\nBarbour, bilimle din arasındaki entegrasyon girişimlerini doğal\nteoloji, doğa teolojisi ve sistematik sentez gibi üç başlık altında\nmütâlaâ etmektedir"
+    }
+  ]
+}
