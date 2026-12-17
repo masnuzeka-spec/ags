@@ -1,0 +1,2248 @@
+{
+  "id": "ilmihal",
+  "title": "İlmihal",
+  "category": "alan",
+  "categoryLabel": "Alan Dersleri (DKAB / İHL)",
+  "description": "KPSS, DKAB, İHL, DHBT ve MBSTS çıkmış İlmihal (Taharet, Namaz, Oruç, Zekât, Hac, Kurban, Yemin ve Kefaret) soruları ve konu analizleri.",
+  "questionCount": 140,
+  "questions": [
+    {
+      "id": "il-001",
+      "number": 1,
+      "topic": "Taharet ve Abdest · Abdest (Mezheplere Göre Farzlar)",
+      "year": "2017 MBSTS",
+      "stem": "Maide Suresi’nin 6. Ayeti, abdest ayeti\nolarak İsimlendirilmiş ve bu ayette dile getirilen hususlar,\nMezheplerin çoğunluğu tarafından abdestin farzları Olarak\nkabul edilmiştir. Ancak mezhepler arasında ihtilaf Yaşanan\nve farziyeti tartışmalı olan bazı hususlar da söz Konusudur.\nAşağıdakilerden hangisi bunlardan biri değildir?",
+      "options": {
+        "A": "Uzuvları ayetteki sırayla yıkamak",
+        "B": "Abdeste besmeleyle başlamak",
+        "C": "Boynu mesh etmek",
+        "D": "Niyet etmek",
+        "E": "Ara vermeden abdesti tamamlamak"
+      },
+      "correct": "C",
+      "analysis": "Uzuvları ayetteki sırayla yıkamak= Şafii ve Hanbeli\nAbdeste besmeleyle başlamak= Hanbeli\nNiyet etmek = Şafii, maliki, Hanbeli\nAra vermeden abdesti tamamlamak = maliki ve Hanbeli\n\nMEZHEPLERE GÖRE ABDESTİN FARZLARI (Özet Tablo):\n• Hanefî (4): Yüzü yıkamak, iki kolu yıkamak, başın en az dörtte birini mesh etmek, iki ayağı yıkamak.\n• Şafiî (6): Niyet, yüzü yıkamak, iki kolu yıkamak, başın az bir kısmını mesh etmek, iki ayağı yıkamak, tertip (sırayla yıkamak).\n• Malikî (7): Niyet, yüzü yıkamak, iki kolu yıkamak, başın tamamını mesh etmek, iki ayağı yıkamak, muvalat (ara vermemek), delk (yıkanan yeri ovmak).\n• Hanbelî (10): Niyet, besmele çekmek, yüzü yıkamak, ağzı yıkamak, burnu yıkamak, iki kolu yıkamak, başın tamamını mesh etmek (kulaklar dahil), iki ayağı yıkamak, tertip, muvalat."
+    },
+    {
+      "id": "il-002",
+      "number": 2,
+      "topic": "Taharet ve Abdest · Abdest (Mezheplere Göre Farzlar)",
+      "year": "2022 MBSTS",
+      "stem": "Tablo (Mezheplere göre abdestin farzları):\n• Malikilik: Niyet (X), Muvalat (X), Tertib (X)\n• Şafiilik: Niyet (X), Muvalat (—), Tertib (X)\n• Hanbelilik: Niyet (—), Muvalat (X), Tertib (X)\n\nBir öğretmen abdestin farzlarını dört mezhebe göre anlattıktan sonra konunun anlaşılıp anlaşılmadığını değerlendirmek amacıyla yukarıdaki tabloyu çizmiş ve öğrencilerinden yanlış işaretlenen bölümü bulmalarını istemiştir.\nBuna göre yanlış işaretlenmiş bölüm aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Şafiiliğin niyet şartı",
+        "B": "Malikiliğin tertib şartı",
+        "C": "Hanbeliliğin tertib şartı",
+        "D": "Hanbeliliğin Muvalat şartı",
+        "E": "Malikiliğin niyet şartı"
+      },
+      "correct": "B",
+      "analysis": ""
+    },
+    {
+      "id": "il-003",
+      "number": 3,
+      "topic": "Taharet ve Abdest · Abdest (Mezheplere Göre Farzlar)",
+      "year": "2022 DHBT 2 LİSANS",
+      "stem": "Hacca giden bir kişi, Mekke'de\nbulunduğu süre içinde insanların abdest alırken farklı\nuygulamalarda bulunduklarını görmüştür. Buna göre;\nI. bir grubun abdest alırken ayette zikredilen sıraya riayet\netmeksizin ayaklarını yıkadığını, başının da yalnızca dörtte\nbirini mesh ettiğini,\nII. bir başka grubun, mutlaka besmele ile başladığını, abdest\nuzuvlarını sırasıyla ve ara vermeden yıkama konusunda\ntitizlik gösterdiğini,\nIII. diğer bir grubun da çıplak ayak üzerine mesh ettiğini\ngözlemlemiştir.\nBu grupların mensup oldukları mezhepler aşağıdakilerin\nhangisinde doğru verilmiştir?\nI II III",
+      "options": {
+        "A": "Hanefi Hanbeli Caferi",
+        "B": "Hanefi Şafii Hanbeli",
+        "C": "Hanbeli Şafii Caferi",
+        "D": "Şafii Hanefi Hanbeli",
+        "E": "Şafii Hanbeli Hanefi"
+      },
+      "correct": "A",
+      "analysis": ""
+    },
+    {
+      "id": "il-004",
+      "number": 4,
+      "topic": "Taharet ve Abdest · Abdest (Mezheplere Göre Farzlar)",
+      "year": "2019 KPSS",
+      "stem": "Tablo (Mezhepler ve abdestte farz kabul ettikleri hususlar):\n• I: Besmele (—), Sıraya uymak / Tertib (X), Ara vermemek / Muvalat (—)\n• II: Besmele (—), Sıraya uymak / Tertib (—), Ara vermemek / Muvalat (X)\n• III: Besmele (X), Sıraya uymak / Tertib (X), Ara vermemek / Muvalat (X)\n\nTabloda mezhepler ve bunların abdestte farz olarak kabul ettikleri hususlar (X) koyularak gösterilmiştir.\nBuna göre tabloda verilen mezhepler aşağıdakilerin hangisinde (I — II — III) doğru sıralanmıştır?",
+      "options": {
+        "A": "Hanbeli Şafii Maliki",
+        "B": "Maliki Şafii Hanbeli",
+        "C": "Şafii Hanbeli Maliki",
+        "D": "Maliki Hanbeli Şafii",
+        "E": "Şafii Maliki Hanbeli"
+      },
+      "correct": "E",
+      "analysis": ""
+    },
+    {
+      "id": "il-005",
+      "number": 5,
+      "topic": "Taharet ve Abdest · Abdest (Mezheplere Göre Farzlar)",
+      "year": "2017 KPSS DİKAB",
+      "stem": "Şafiilere göre abdestle ilgili\nolarak;\nI.Niyet etmek, II. Sıraya uymak,\nIII.Başlarken besmele çekmek, IV. Uzuvları ara vermeden\nyıkamak\nŞeklindeki uygulamalardan hangileri farzdır?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "III ve IV",
+        "D": "I, II ve III",
+        "E": "II, III ve IV"
+      },
+      "correct": "B",
+      "analysis": ""
+    },
+    {
+      "id": "il-006",
+      "number": 6,
+      "topic": "Taharet ve Abdest · Özürlülük Hâli",
+      "year": "2014 DHBT",
+      "stem": "Dinen veya hukuken meşru sayılan mazeret\nanlamına Gelen özür teriminin fıkıhta en yaygın kullanıldığı\nKonuların başında abdest gelir. Fıkıhta zorluğun Giderilmesi\nilkesinden hareketle özür sahibi kişilerin İbadetlerini yerine\ngetirebilmelerini kolaylaştırmak için Özel hükümler konulmuş,\nnormalde abdesti bozulmuş Sayılması gereken bir kişinin\nabdestli olduğu kabul Edilmiştir. Bu nedenle farz bir namaz\nvakti süresince Devam eden, bundan sonra da her namaz\nvaktinde en Az bir defa meydana gelen ve abdesti bozan\nbedeni Rahatsızlıklar özür kapsamında değerlendirilmiştir.\nAşağıdakilerden hangisi bu türden bir özür durumu\nDeğildir?",
+      "options": {
+        "A": "İdrar tutamama",
+        "B": "Lohusalık hâli",
+        "C": "Burundan sürekli kan akması",
+        "D": "İstihaze kanı",
+        "E": "Sürekli ağız dolusu kusmak"
+      },
+      "correct": "B",
+      "analysis": "Sürekli devam eden abdest bozucu hâllere özür denir. Meselâ,\nidrarını tutamama, devamlı gaz çıkarma, sık sık burnu\nkanama, yarasından devamlı su akma gibi hâller, İstihaze\nkanı birer özür hâlidir. Kendisinde bu gibi abdest bozucu bir\nözür bulunan kimseye ise, sâhib-i özür (özür sâhibi) veya\nma'zur (özürlü) denir."
+    },
+    {
+      "id": "il-007",
+      "number": 7,
+      "topic": "Taharet ve Abdest · Mesh",
+      "year": "2019 MBSTS",
+      "stem": "Ahmet Amca öğle namazını kılmak üzere\nabdest alırken Ayağını normal bir şekilde yıkamış ve namazını\neda Etmiştir. Namazdan sonra ise ayağına mest giymiş ve\nAlışveriş yapmak üzere çarşıya gitmiştir. Çarşıda Abdesti\nbozulan Ahmet Amca ikindi namazı için abdest Alırken mestin\nüzerine mesh yapmıştır.\nBuna göre, Ahmet Amca’nın mesh süresi ne zaman\nBaşlamıştır?",
+      "options": {
+        "A": "Öğle namazı için abdest aldığında",
+        "B": "Abdestli olarak ayağına mesti giydiğinde",
+        "C": "Ayağında mest varken abdesti bozulduğunda",
+        "D": "Mestin üzerine mesh yaparak abdest aldığında",
+        "E": "Mest üzerine mesh yaparak aldığı abdest Bozulduğunda"
+      },
+      "correct": "C",
+      "analysis": "Meshin cevazındaki şartlar:\n• Mestler, ayağa abdest için ayaklar yıkandıktan sonra\ngiyilmiş olmalıdır.\n• Mestler, ayakları topuklarıyla birlikte her taraftan\nörtmüş bir halde bulunmalıdır.\n• Ayağa giyilmiş mestler ile, en az üç mil kadar (5 km.\nkadar) bir yol yürümek mümkün olmalıdır.\n• Mestin çıkarılmaması lazımdır\n• Mest üzerine mesh yapabilme süresi yolcu olmayanlar\niçin bir gün bir gece (yirmi dört saat), yolcular için üç\ngün üç gecedir (yetmiş iki saat).\n• Mestin abdestli olarak giyilmesinden sonra abdesti\nbozan ilk durumdan itibaren başlar."
+    },
+    {
+      "id": "il-008",
+      "number": 8,
+      "topic": "Taharet ve Abdest · Mesh",
+      "year": "2019 KPSS",
+      "stem": "Hanefi olan Zülküf Bey otobüsle Erzurum’dan\nİzmir’e Gitmek üzere saat 12.00’de yola çıkacaktır. Saat\n10.00’da evinde ayağını yıkayarak abdest aldıktan sonra\nMestini giyer ve otobüse biner. Saat 14.00’te verilen Molada\ntuvalete giderek abdestini bozar ve yolculuğuna Devam eder.\nOtobüsün saat 16.00’da tekrar mola verdiği Sırada mestin\nüzerine mesh yaparak abdestini alır ve Namazını kılar.\nBuna göre Zülküf Bey’in meshinin başladığı zaman ve\nsüresiyle ilgili aşağıdakilerden hangisi doğrudur?\nBaşladığı zaman Toplam süresi",
+      "options": {
+        "A": "Saat 10.00’da 24 saat",
+        "B": "Saat 14.00’te 24 saat",
+        "C": "Saat 14.00’te 72 saat",
+        "D": "Saat 16.00’da 72 saat",
+        "E": "Saat 16.00’da 24 saat"
+      },
+      "correct": "C",
+      "analysis": ""
+    },
+    {
+      "id": "il-009",
+      "number": 9,
+      "topic": "Taharet ve Abdest · Mesh",
+      "year": "2020 DHBT",
+      "stem": "İslam, ibadetler alanında çeşitli ruhsatlar\nortaya koyarak Bazı durumlarda mükellefin üzerindeki\nzorlukları kaldırır. Bunlardan biri de abdest için ayakları\nyıkamak yerine Ayağa giyilmiş olan mest üzerine mesh\nedebilme Ruhsatıdır. Ancak âlimler bu ruhsatın\nkullanılabilmesinin Birtakım hususlara bağlı olduğunu ifade\netmişlerdir.\nHanefilere göre aşağıdakilerden hangisi bu hususlar\nArasında yer almaz?",
+      "options": {
+        "A": "Mukim için 24 saatlik mesh etme süresine riayet etmek Gerekir.",
+        "B": "Mestin üzerine mesh ettikten sonra çıkarılmaması Gerekir.",
+        "C": "Mest, içine su geçirmeyecek şekilde dayanıklı bir Malzemeden yapılmalıdır.",
+        "D": "Giyilen mest, ayağı topuklarla birlikte örtmelidir.",
+        "E": "Mesh ruhsatına suyun az bulunduğu zamanlarda Başvurulması gerekir"
+      },
+      "correct": "E",
+      "analysis": "Meshin cevazındaki şartlar:\n• Mestler, ayağa abdest için ayaklar yıkandıktan sonra\ngiyilmiş olmalıdır.\n• Mestler, ayakları topuklarıyla birlikte her taraftan\nörtmüş bir halde bulunmalıdır.\n• Ayağa giyilmiş mestler ile, en az üç mil kadar (5 km.\nkadar) bir yol yürümek mümkün olmalıdır.\n• Mestin çıkarılmaması lazımdır\n• Mest üzerine mesh yapabilme süresi yolcu olmayanlar\niçin bir gün bir gece (yirmi dört saat), yolcular için üç\ngün üç gecedir (yetmiş iki saat).\n• Mestin abdestli olarak giyilmesinden sonra abdesti\nbozan ilk durumdan itibaren başlar."
+    },
+    {
+      "id": "il-010",
+      "number": 10,
+      "topic": "Taharet ve Abdest · Mesh",
+      "year": "2023 KPSS İHL",
+      "stem": "İsmail, sabah namazı için abdest alırken burnunun kanadığını fark eder. Bir müddet beklemesine rağmen kan durmaz ve gün boyu akmaya devam eder. Ancak İsmail gün içerisinde hem vakit hem de kaza namazlarını kılmak istemektedir.\n\nHanefi mezhebine göre İsmail'in yapması gereken aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Aynı vakitte kılsa da her namaz için ayrı abdest alması gerekir.",
+        "B": "Her vakit namazı için ayrı abdest alması gerekir.",
+        "C": "Namazlarını kılmayıp özrü geçince kaza kılması gerekir.",
+        "D": "Namazlarını teyemmümle kılması gerekir.",
+        "E": "Abdestini bozan başka bir durum olmadığı sürece abdesti gün boyunca geçerlidir."
+      },
+      "correct": "B",
+      "analysis": "Bir kimsenin ibadet konusunda özür sahibi\nsayılabilmesi için özrünün, bir namaz vakti içinde\nabdest alıp namaz kılacak kadar bile kesilmemesi ve\nher namaz vaktinde en az bir defa tekrarlaması\ngerekir. Özür hâli, sebebin tam bir namaz vakti\nsüresince kesilmesiyle ortadan kalkar.\nÖzür sahibi kimse Hanefî mezhebine göre her namaz\nvakti için abdest alır. Zira Hz. Peygamber (s.a.s.) özür\nsahibi bir kadına böyle yapmasını bildirmiştir.\nÖzür sahibi, özrü dışında abdesti bozan farklı bir\ndurum meydana gelmedikçe, vakit içinde aldığı\nabdestle dilediği kadar farz, vacip, sünnet, kaza\nnamazı, cuma ve bayram namazı kılabilir, Kâbe’yi\ntavaf edebilir ve Mushaf’a dokunabilir. Ancak özür\nsahibinin abdesti namaz vaktinin çıkmasıyla bozulur.\nDolayısıyla yeni namaz vaktinde tekrar abdest alması\ngerekir."
+    },
+    {
+      "id": "il-011",
+      "number": 11,
+      "topic": "Taharet ve Abdest · Gusül Abdesti",
+      "year": "2022 KPSS İHL",
+      "stem": "Gusül abdesti Kur'an-ı Kerim'de ana hatlarıyla emredilmiştir. Hz. Muhammed, ana hatlarıyla bildirilen\nbu ibadeti uygulamaları ile açıklığa kavuşturmuştur. Örneğin Hz. Muhammed'in gusül abdestine niyet ederek başladığı,\nağzına ve burnuna su verdiği, vücudunu ovalayarak ve ara vermeden yıkadığı, sonunda namaz abdesti aldığı rivayet\nedilmektedir. Âlimler, Hz. Muhammed'in yaptığı bu uygulamaların hükmü konusunda farklı görüşler öne sürmüştür.\nHz. Muhammed'in gusül sırasında yaptığı bu uygulamalardan hangisinin farz olmadığı hususunda âlimler ittifak\netmiştir?",
+      "options": {
+        "A": "Niyet etmek",
+        "B": "Ağza ve burna su vermek",
+        "C": "Ara vermeden tamamlamak",
+        "D": "Namaz abdesti almak",
+        "E": "Vücudu ovalayarak yıkamak"
+      },
+      "correct": "D",
+      "analysis": "Guslün farzları\nHanefî Şafii Maliki Hanbeli\n1- Niyet 1- Niyet 1- Niyet\n2- Besmele çekmek,\n1- Ağzın içini yıkamak, 4- Ağzın içini yıkamak\n2- Burnun içini 5- Burnun içini\nyıkamak, yıkamak\n3- Bedenin her yerini 2- Bedenin her 2- Bedenin her yerini 3- Bedenin her yerini\nyıkamak. yerini yıkamak yıkamak, yıkamak\n3- Delk\n4- Muvalat\n5- Saçları hilâllemek."
+    },
+    {
+      "id": "il-012",
+      "number": 12,
+      "topic": "Namaz · Tekbir",
+      "year": "2014 DHBT",
+      "stem": "“Allah’ın zâtı, sıfatları ve fiilleri itibarıyla her\nşeyden yüce ve üstün olduğu” manasına gelen “Allahu ekber”\nİfadesini söylemeye fıkıh dilinde “tekbir” adı verilir. Tekbir,\nibadetin çeşidine ve yerine göre farklı isimlerle Adlandırılır.\nAşağıdakilerden hangisi bu adlandırmalardan biri Değildir?",
+      "options": {
+        "A": "Teşrik",
+        "B": "Zevaid",
+        "C": "Tahrime",
+        "D": "İntikal",
+        "E": "İrsal"
+      },
+      "correct": "E",
+      "analysis": "• Her gün beş vakit namazdan önce okunan ezan\nve farz namazlara durulurken okunan kamet tekbir\nlafızlarını içerir. Ayrıca namaza başlama ve bir\nrükünden diğerine geçiş tekbirle olur. İlkine\n“iftitah tekbiri”, diğerlerine “intikal tekbirleri”\ndenir. Başlangıç tekbiri iftitah (açılış) kelimesiyle\nnitelendiği gibi, kendisiyle namaz dışında yapılması\nhelâl olan eylemler haram hale geldiği ve dış âlemle\nbağlantıyı kestiği için “tahrîme (ihram) tekbiri”\ndiye de anılır.\nZevaid tekbiri: İkişer rekât olan Ramazan ve\nKurban Bayramı namazlarının her rek'atinde alınan\nüçer tekbir.\nTeşrik tekbiri: Kurban Bayramının son üç gününü\nkapsayan zaman dilimine ve zilhicce ayının belli\ngünlerinde farz namazların ardından söylenen\ntekbire verilen ad."
+    },
+    {
+      "id": "il-013",
+      "number": 13,
+      "topic": "Namaz · Tekbir",
+      "year": "2018 DHBT 1",
+      "stem": "Hanefi mezhebine göre, teşrik tekbirlerinin\nBaşlangıç ve bitiş zamanlarıyla ilgili olarak Aşağıdakilerden\nhangisi doğrudur?",
+      "options": {
+        "A": "Başlangıç: Arife günü sabah namazı Bitiş: Bayramın 3. Günü ikindi namazı",
+        "B": "Başlangıç: Arife günü sabah namazı Bitiş: Bayramın 4. Günü ikindi namazı",
+        "C": "Başlangıç: Bayramın 1. Günü bayram namazı Bitiş: Bayramın 4. Günü yatsı namazı",
+        "D": "Başlangıç: Bayramın 1. Günü sabah namaz Bitiş: Bayramın 4. Günü yatsı namazı",
+        "E": "Başlangıç: Bayramın 1. Günü sabah namaz Bitiş: Bayramın 3. Günü akşam namazı"
+      },
+      "correct": "B",
+      "analysis": "• Kurban Bayramının son üç gününü kapsayan\nzaman dilimine ve zilhicce ayının belli günlerinde\nfarz namazların ardından söylenen tekbire verilen\nad.\n• Mâlikîler'e göre teşrik tekbirleri, bayramın birinci\ngünü öğle namazından dördüncü günü sabah\nnamazına kadar on beş vakit farz namazın\narkasından alınır. Hanbelîler ve Şafiiler, teşrik\ntekbirlerinin vaktini kişinin hac görevini ifa edip\netmemesine göre belirlemişlerdir.\n• Hanefîlerde tercih edilen görüşe göre Arefe günü\nsabah namazından bayramın dördüncü günü\nikindi namazına kadar 23 vakit, her farzın\nardından teşrik tekbiri getirmek, kadın erkek her\nMüslümana vaciptir."
+    },
+    {
+      "id": "il-014",
+      "number": 14,
+      "topic": "Namaz · Binek Üzerinde Namaz",
+      "year": "2016 DHBT",
+      "stem": "Mazereti olmadığı halde “Namazımı binek\nüstünde Kıldım.” Diyen bir kimse aşağıdaki namazlardan\nHangisini eda etmiş olamaz?",
+      "options": {
+        "A": "Nezir",
+        "B": "Tesbih",
+        "C": "Kuşluk",
+        "D": "Evvabin",
+        "E": "Istihare"
+      },
+      "correct": "A",
+      "analysis": "• Normal durumlarda binek üzerinde nafile namaz\nkılmak câiz ise de, farz namaz kılınmaz. Ancak zaruret\ndurumlarında binek üzerinde namaz kılmak câiz\ngörülmüştür. Hayvan üzerinde, otomobil veya otobüste\nnamaz kılındığı takdirde namazın rükünlerinden olan\nkıyam ve çoğu kere istikbâl-i kıble yerine getirilemez.\nFakat yerin çamur olması, namaz kılacak uygun bir yer\nbulunmaması gibi durumlarda, hayvanı veya otomobili\ndurdurup, hayvanın veya taşıtın üzerinde kıbleye yüz\ntutarak namaz kılınabilir.\n• NEZİR NAMAZI: Adak namazı Dinen mükellef\ntutulmadığı halde kişinin kendi vaadiyle üzerine vacip\nkıldığı ibadet."
+    },
+    {
+      "id": "il-015",
+      "number": 15,
+      "topic": "Namaz · Namazda Hata",
+      "year": "2017 MBSTS",
+      "stem": "Namazlardaki Okuyuş hatalarını ve dil\nsürçmelerini İfade etmek üzere kullanılan kavram\naşağıdakilerden Hangisidir?",
+      "options": {
+        "A": "Zelletü’l-kari",
+        "B": "Fertü’l-gafle",
+        "C": "ifsadü’s-salat",
+        "D": "Vehmü’l-ibadet",
+        "E": "Terkü’l-Kur’an"
+      },
+      "correct": "A",
+      "analysis": "• Zelletü’l-kari: Namazda okunan âyetlerde dil\nsürçmesi ve okuma hatası anlamında fıkıh terimi.\nFertü’l-gafle: Hadis ravisinin zabt sıfatını yok eden\nkusurlardan biri.\nİfsadü’s-salat: İFSAT: düzeni bozma, karışıklık çıkarma,\nkarıştırma.\nVehmü’l-ibadet: VEHM: Sözlükte “insanın hatırına\ndüşen, aklına gelen şey; doğru zannederek bir şeyi yanlış\nyapmak, yanılmak”"
+    },
+    {
+      "id": "il-016",
+      "number": 16,
+      "topic": "Namaz · Namazda Hata",
+      "year": "2022 KPSS İHL",
+      "stem": "Selahattin memleketi Çorum'a gitmek üzere\nAnkara'dan otobüse biner. Henüz 50 km gitmeden otobüs yerleşim\nmerkezi dışında bir alanda arıza yapar. Arızanın giderilmesi uzun\nsürünce vaktin çıkmasından korkan Selahattin, etrafta suyu\nkullanma ve suya ulaşma imkânı olmadığı için teyemmümle\nabdest alır. Kıble yönünü araştırmadan ve kimseye sormadan\nbulunduğu yerdeki herhangi bir tarafa yönelip seferi olarak\nnamazını kılar.\nNamazını bitirdikten sonra otobüs tamir edilir ve vakit çıkmadan\nbir yerleşim merkezine varır. Selahattin burada görüştüğü bir din\ngörevlisine kıldığı namazın hükmünü sorar. Din görevlisi Hanefi\nmezhebine göre namazını iade etmesi gerektiğini söyler.\nDin görevlisinin Selahattin'e verdiği bu cevabın gerekçesi\naşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Namazı teyemmümle kılmasına rağmen vakit çıkmadan suya ulaşması",
+        "B": "Yaptığı yolculuk kendi memleketine olmasına rağmen seferi olarak namaz kılması",
+        "C": "Namaz vaktinin çıkmasına geniş bir vakit olmasına rağmen teyemmümle kılması",
+        "D": "90 km yol gitmeden seferî hükmüne tâbi olarak namaz kılması",
+        "E": "Kıble yönünü sormadan yanlış bir yöne yönelerek namazını kılması"
+      },
+      "correct": "E",
+      "analysis": "• KIBLE YÖNÜNÜ ARAŞTIRIP YİNEDE\nDOĞRU YÖNÜ BULAMAZSA NAMAZ\nKABUL OLURDU AMA SORUDA KIBLE\nYÖNÜNÜ ARAŞTIRMADIĞI İÇİN NAMAZ\nKABUL DEĞİL."
+    },
+    {
+      "id": "il-017",
+      "number": 17,
+      "topic": "Namaz · Cem",
+      "year": "2023 MBSTS",
+      "stem": "Cemü's-salat, birbirini takip eden iki namazın (öğle ile ikindinin veya akşam ile yatsının), bu ikisinden birinin vaktinde olmak üzere birlikte ve peş peşe kılınmasıdır. Bu işlemin hangi durumlarda ve nerelerde yapılabileceği konusunda farklı görüşler bulunmakla birlikte âlimler, Hz. Muhammed'in hac sırasında iki yerde yaptığı cemin bütün Müslümanlar için geçerli olduğu hususunda ittifak etmişlerdir.\n\nParçada bahsedilen bu yerler aşağıdakilerin hangisinde sırasıyla (Öğle ve ikindi — Akşam ve yatsı) verilmiştir?",
+      "options": {
+        "A": "Mescid-i Haram — Müzdelife",
+        "B": "Müzdelife — Mina",
+        "C": "Arafat — Müzdelife",
+        "D": "Mescid-i Haram — Arafat",
+        "E": "Arafat — Mina"
+      },
+      "correct": "C",
+      "analysis": "“İki namazı birleştirmek” anlamına gelen “cem” öğle ile ikindi\nnamazlarının öğle veya ikindi vaktinde; akşam ile yatsı\nnamazlarının da akşam veya yatsı vaktinde birlikte\nkılınmalarını ifade eder. Hanefî mezhebine göre cem sadece\nhacılar için söz konusudur.\nArefe (arife) günü Arafat’ta ikindi öne alınarak öğle\nvaktiyle birlikte (cem-i takdim sureti ile) kılınır. Aynı gün\nakşam namazı geciktirilerek, Müzdelife’de yatsı vaktinde\nbirlikte (cem-i te’hir) kılınır. Bunun dışında namazları cem\nederek kılmak caiz değildir. Diğer mezheplerde (aralarında bazı\nkonularda ihtilaf olmakla birlikte) sefer, yağmur, fırtına gibi\nmazeretlerle öğle ile ikindiyi veya akşam ile yatsıyı cem-i\ntakdim ya da cem-i tehir yoluyla kılmak caizdir"
+    },
+    {
+      "id": "il-018",
+      "number": 18,
+      "topic": "Namaz · Cem",
+      "year": "2014 KPSS DIKAB",
+      "stem": "Beş vakit farz namaz, günün\nbelirli zaman dilimlerinde ifa Edilmesi gereken bir\nibadettir. Bu sebeple de söz konusu Namazlar için vakit\nşarttır. Ancak Hz. Peygamber’in Çeşitli mazeretler\nsebebiyle bazen bu namazları Birleştirdiği olmuştur.\nFakihler, birbirini takip eden iki Namazın (öğle ile\nikindinin veya akşam ile yatsının) İkisinden birinin\nvaktinde, birlikte ve peşi peşine Kılınmasına “namazın\ncem’i” adını vermişler ve bunun Yapılabilmesi için\nbirtakım şartlar aramışlardır.\nBuna göre, aşağıdakilerden hangisi namazların\nBirleştirilmesi konusunda fakihlerin, üzerinde ittifak\nEttiği şartlardandır?",
+      "options": {
+        "A": "Yolculuk",
+        "B": "Arafat ve Müzdelife’de vakfe",
+        "C": "Şiddetli tabiat olayları",
+        "D": "Hastalık",
+        "E": "İhtiyaç ve meşguliyet"
+      },
+      "correct": "B",
+      "analysis": "• Beş vakit namazdan her birinin kendine ayrılan vakit içinde\nkılınması farz olmakla beraber bazı özel durumlarda öğle ile\nikindi ve akşam ile yatsı namazlarının birleştirilerek (cem ‘)\nkılınması câiz görülmüştür. Birleştirilen iki namazın, öncekinin\nvaktinde kılınmasına cem ‘-i takdîm, sonrakinin vaktinde\nkılınmasına da cem ‘-i te’hîr adı verilir. Önceki namazın\nkendisine ayrılan vaktin son kısmında, sonraki namazın vaktinin\nilk kısmında kılınması halinde ise cem ‘-i sûrî denilen sadece dış\ngörünüşte bir cem‘ meydana gelmiş olur.\n• Hac ibadeti sırasında Arefe günü Arafat’ta öğle ile ikindi\nnamazı öğle vaktinde, akşam ile yatsı namazı ise Müzdelife’de\nyatsı vakti içinde cem‘ ile kılınır."
+    },
+    {
+      "id": "il-019",
+      "number": 19,
+      "topic": "Namaz · Ta'dil-i Erkân",
+      "year": "2014 DHBT",
+      "stem": "Hz. Peygamber, namazın şekil şartlarına riayet\nEdilmesine özel bir önem vermiş ve bu çerçevede “Rükû ve\nsecdelerinizi güzel yapınız.” Buyurmuştur. Fıkıhçılar, Namazın\nrükünlerinin yerli yerinde yapılmasına ta’dil-i Erkân adını\nvermişlerdir.\nHanefilerde tercih edilen görüşe göre, bu Uygulamanın\nhükmü aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Farz",
+        "B": "Sünnet",
+        "C": "Mendup",
+        "D": "Vacip",
+        "E": "Mübah"
+      },
+      "correct": "D",
+      "analysis": "• Ta’dil-i erkân özellikle rükûda, kavmede\n(rükûdan kalktıktan sonraki duruşta), secdede ve\ncelsede (iki secde arasındaki oturuşta) söz konusu\nolur. Hanefî mezhebindeki kuvvetli görüşe göre,\nsayılan dört yerde ta’dil-i erkân vaciptir."
+    },
+    {
+      "id": "il-020",
+      "number": 20,
+      "topic": "Namaz · Namazın Farzları",
+      "year": "2020 MBSTS",
+      "stem": "Namaza başlamadan önce yerine\ngetirilmesi gereken Farzlara namazın şartları adı verilir.\nHanefilere göre Bunlardan herhangi birinin yerine\ngetirilmemesi Durumunda namaz geçersiz olur ve iadesi\ngerekir. Ancak genel kurala aykırı olarak bu şartlardan biri\nkasıtlı Olmadan veya bilmeden yerine getirilmezse namaza\nEngel olmaz ve namazın iadesi gerekmez.\nBu parçada bahsedilen şart aşağıdakilerden\nHangisidir?",
+      "options": {
+        "A": "İstikbal-i kıble",
+        "B": "Hadesten taharet",
+        "C": "Setr-i avret",
+        "D": "Necasetten taharet",
+        "E": "Niyet"
+      },
+      "correct": "A",
+      "analysis": "• Bilerek kıble yönünden başka yöne doğru kılınan namaz\ngeçersiz olur. Kıble yönünü bilmeyen kimse ise araştırma\nyapar; edindiği bilgi veya kanaate göre namazını kılar. Eğer\nnamazı tamamladıktan sonra hata ettiğini anlarsa, namazı\nsahih olur. Yeniden kılması gerekmez\n• NAMAZ FARZLAR\nA- Namazın dışındaki farzlar:\n1- Hadesten taharet: Abdestsiz olanın abdest alması, cünüp\nveya hayzlı ve nifaslı olanın gusletmesidir.\n2- Necasetten taharet: Namaz kılanın, vücudunu, elbisesini\nve namaz kılacağı yeri, necasetten yani dinimizde pis\nsayılan şeylerden temizlemesidir.\n3- Setr-i avret: Avret yerini örtmek demektir. Namaz\nkılarken açması veya her zaman başkasına göstermesi ve\nbaşkasının da bakması haram olan yerlerine (Avret mahalli)\ndenir. Erkeğin avret yeri, göbeğinden dizi altına kadardır.\nKadınların ise, yüz ve ellerinden başka her yeri avrettir.\n4- İstikbal-i kıble: Namaz kılarken kıbleye dönmektir.\n5- Vakit: Namazı, vaktinde kılmaktır.\n6- Niyet: Namaza dururken kalb ile niyet etmektir. Yalnız\nağız ile söylemeye niyet denmez. Namaza niyet etmek\ndemek, ismini, vaktini, kıbleyi, cemaatle kılınıyorsa imama\nuymayı, kalbden geçirmek demektir. Niyet, başlama tekbiri\nsöylenirken yapılır.\nB- Namazın içindeki farzlar:\n1- İftitah tekbiri: Namaza başlarken “Allahü ekber”\ndemektir. Başka kelime söylemekle, tekbir alınmış olmaz.\n2- Kıyam: Namazda ayakta durmaktır. Ayakta duramayan\nhasta, oturur. Oturarak kılamayan yatarak ima ile kılar.\n3- Kıraat: Namazda, Kur'an-ı kerimden sure veya ayet\nokumaktır.\n4- Rüku: Ayakta okuma bittikten sonra, eğilip elleri dize\nkoymaktır.\n5- Secde: Rükudan sonra yere kapanmaktır.\n6- Kâde-i âhıre [son oturuş]: Son rekatta Ettehıyyatüyü\nokuyacak kadar oturmaktır."
+    },
+    {
+      "id": "il-021",
+      "number": 21,
+      "topic": "Namaz · Namazın Farzları",
+      "year": "2022 KPSS DIKAB",
+      "stem": "Namaz, Kur'an-ı Kerim'de ana\nhatlarıyla emredilmiştir. Kur'an'da ana hatlarıyla bildirilen\nbu ibadeti Hz. Muhammed, uygulamaları ile açıklığa\nkavuşturmuştur. Örneğin Hz. Muhammed'in namaz\nkılarken Fatiha okuduğu, Fatiha'dan önce besmele çektiği,\nsonrasında zamm-ı sure okuduğu, rükûda \"sübhane\nrabbiyel-azim\" dediği, rükünleri sıraya uyarak ve tadil-i\nerkana riayet ederek yerine getirdiği bilinmektedir.\nMezhepler, Hz. Muhammed'in yaptığı bu uygulamaların\nhükmü konusunda farklı görüşler öne sürmüştür.\nHz. Muhammed'in namaz sırasında yaptığı bu\nuygulamalardan hangisinin farz olmadığı hususunda\nmezhepler ittifak etmiştir?",
+      "options": {
+        "A": "Rükûda sübhane rabbiyel-azim demek",
+        "B": "Fatiha’dan önce besmele çekmek",
+        "C": "Fatiha’yı okumak",
+        "D": "Farzlar arasında sıraya uymak",
+        "E": "Tadili erkâna riayet etmek"
+      },
+      "correct": "A",
+      "analysis": ""
+    },
+    {
+      "id": "il-022",
+      "number": 22,
+      "topic": "Namaz · Sehiv Secdesi",
+      "year": "2013 KPSS DİKAB",
+      "stem": "Namaz esnasında bazı eksiklik veya\nyanlışlıkları telafi Etmek amacıyla namaz sonunda yapılan\nsecdeye sehiv Secdesi denir.\nAşağıdakilerden hangisi, sehiv secdesi gerektiren Durumlar\narasında yer almaz?",
+      "options": {
+        "A": "Birinci ve ikinci oturuşlarda Tahiyyat duasını Okumamak",
+        "B": "Birden fazla rükû veya ikiden fazla secde yapmak",
+        "C": "Birinci oturuşu gerçekleştirmeden ayağa kalkmak",
+        "D": "Fatiha veya Fatiha’dan sonra zamm-i sure Okumamak",
+        "E": "Rükûnun terk edildiğini ikinci secdeden sonra Hatırlamak"
+      },
+      "correct": "E",
+      "analysis": "ANALİZ ÖSYM ŞIKLARDA SEHİV\nSECDESİ\n*Birinci ve ikinci oturuşlarda Tahiyyat duasını\nOkumamak\n*Birden fazla rükû veya ikiden fazla secde\nyapmak, Üç kez secde etmek\n*Birinci oturuşu gerçekleştirmeden ayağa kalkmak\n*Fatiha veya Fatiha’dan sonra zamm-i sure\nOkumamak, Fatiha’dan sonra Kuran’dan bir\nmiktar okuma Vecibesini yerine getirmemek\n*Selam vermesi gerekirken ayağa kalkmak\n*secdede sadece alnı yere koymak,"
+    },
+    {
+      "id": "il-023",
+      "number": 23,
+      "topic": "Namaz · Sehiv Secdesi",
+      "year": "2015 KPSS DIKAB",
+      "stem": "Cemaate yatsı namazını kıldıran bir\nimam, birinci Rekâtın secdesini yanlışlıkla üç defa yapmıştır.\nİkinci Rekâtta ise zamm-i sureyi okumadan rükuya eğilmiş,\nOkumadığını hatırlayınca da rükûdan doğrulup zamm-i Sureyi\ntekrar okumuş, daha sonra da rükuya eğilmiştir. Ayrıca\ndördüncü rekâtta selam vermesi gerekirken Ayağa kalkmış,\nselam vermesi gerektiğini hatırlayınca da rükuya eğilmeden\nhemen oturmuştur.\nHanefi mezhebine göre bu namazla ilgili Aşağıdakilerden\nhangisi söylenebilir?",
+      "options": {
+        "A": "Vacibin terki dolayısıyla sehiv secdesi gerekir.",
+        "B": "Tekrar eda edilmesi gerekir.",
+        "C": "Farzın terki dolayısıyla geçersizdir.",
+        "D": "İlave bir şeye ihtiyaç duymaksızın geçerlidir.",
+        "E": "Altı rekâta tamamlanması gerekir."
+      },
+      "correct": "A",
+      "analysis": "*ilk oturuşta tahiyyatın yanında salavat dualarını\nokumak,\n*İmamın Bayram namazının tekbirlerinden bir\nveya ikisini Terk etmesi\n*İmamın teravih namazında kıraatı sessiz olarak\nicra Etmesi\n• SEHİV SECDESİ\n1- Fâtiha`dan sonra zamm-ı sûre okumadan\nrükû`a gitmek. Rükû ‘da iken hatırlarsa, doğrulup\nsûreyi okur, sonra tekrar rükû`a gider. Namazın\nsonunda da sehiv secdesi yapar.\n2-Unutarak Fâtiha`yı iki kere okumak.\n3-Rükünlerden birini tekrar etmek; birden\nfazla rükû, ikiden fazla secde yapmak\n4- Vitir namazlarının tekbir ve kunut duasını\nunutmak. Rükû ‘da iken hatırlasa, doğrulup kunut\nokumaz. Sonunda sehiv secdesini yapmakla\nyetinir.\n5- Dört rekâtlı namazlarda, iki rekât kıldıktan\nsonra oturmayı unutarak üçüncü rekâta\nkalkmak, yani, ilk oturuşu terk etmek. Bu\ndurumda bakılır: Eğer namazı kılan kişi tamamen\nkalkmış veya kalkmaya daha yakın bir durumda\nise, oturmaz; namazı bitirip sonunda sehiv secdesi\nyapar. Eğer oturmaya daha yakın bir halde ise,\noturur; sonunda da sehiv secdesi yapmaz. Tam\nkalktıktan sonra oturmak ise, namazı bozar.\n6-Vâcibi terk etmek. Meselâ Fâtiha veya\nFâtiha’dan sonra Kur’an’dan bir miktar\nokuma (zamm-ı sûre) vecîbesini yerine\ngetirmemek, birinci ve ikinci oturuşlarda\nTahiyyat duasını okumamak, rükû ve secdeyi\nta ‘dil-i erkâna riayet etmeden yapmak sehiv\nsecdesini gerektirir\n7- Birinci oturuşta Tehıyyât`ı okuduktan sonra\nhemen kalkmayıp salâvatları ve duaları\nokumak yahut da bir rükün edâ edecek kadar\ngecikmek. Bu durumda eğer salâvattan okunan\nkısım bir cümle teşkil eder ise (Allahümme salli\nalâ Muhammed’in demek gibi) namazın sonunda\nsehiv secdesi yapılır. Fakat okunan kısım bir\ncümle teşkil etmemişse, sehiv secdesine gerek\nyoktur.\n8- Dört rek`atlı farz namazlarda, son rek`atta\noturmaksızın beşinci rek`ata kalkılacak olsa,\nbeşinci rek`atın kıyam, kıraat ve rükû`u\ntamamlanıp secdeye gidilmedikçe, dönüp tekrar\noturulur. Tehıyyâtdan sonra selâm verilip sehiv"
+    },
+    {
+      "id": "il-024",
+      "number": 24,
+      "topic": "Namaz · Sehiv Secdesi",
+      "year": "2020 KPSS İHL",
+      "stem": "I. Üç kez secde etmek\nII. Selam vermesi gerekirken ayağa kalkmak\nIII. Fatiha’dan sonra Kuran’dan bir miktar okuma Vecibesini\nyerine getirmemek\nYukarıdakilerden hangileri Hanefilere göre sehiv Secdesi\ngerektiren durumlar arasında yer alır?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve Il",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "correct": "E",
+      "analysis": ""
+    },
+    {
+      "id": "il-025",
+      "number": 25,
+      "topic": "Namaz · Sehiv Secdesi",
+      "year": "2019 MBSTS",
+      "stem": "Hanefi mezhebine göre;\nI. Sübhaneke Duası’nın terk edilmesi,\nII. Rükûdan sonra secdenin bir kere yapılıp kıyama\nKalkılması,\nIII. Üç ve dört rekâtlı namazlarda ikinci rekâtta\nOturulmaması,\nIV. Son oturuşta tahiyyattan sonra salavatların\nOkunmaması\nDurumlarının hangilerinde sehiv secdesi Yapılmalıdır?",
+      "options": {
+        "A": "Yalnız II",
+        "B": "I ve IV",
+        "C": "II ve III",
+        "D": "II ve IV",
+        "E": "I, III ve IV"
+      },
+      "correct": "C",
+      "analysis": ""
+    },
+    {
+      "id": "il-026",
+      "number": 26,
+      "topic": "Namaz · Sehiv Secdesi",
+      "year": "2017 MBSTS",
+      "stem": "Hanefilere göre cemaatle namaz esnasında bir\nİmamın;\nI.Bayram namazının tekbirlerinden bir veya ikisini Terk etmesi,\nII. teravih namazında kıraatı sessiz olarak icra Etmesi,\nIII. Fatiha’dan sonra sesli bir şekilde “amin” demesi\nDurumlarından hangileri için sehiv secdesi yapması\nGerekir?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve ll",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "correct": "C",
+      "analysis": ""
+    },
+    {
+      "id": "il-027",
+      "number": 27,
+      "topic": "Namaz · Sehiv Secdesi",
+      "year": "2022 MBSTS",
+      "stem": "Ali, Barış ve Cemil öğle namazının ilk\nsünnetini kılarken Ali birinci rekâtta iki kez rükû yapmış,\nBarış ikinci rekâtta Fatiha Suresi’ni okumayı unutmuş,\nCemil ise ikinci Rekâtta secde ettikten hemen sonra üçüncü\nrekâta Kalkmıştır.\nHanefi Mezhebi ‘ne göre bu kişilerden hangilerinin Sehiv\nsecdesi yapması gerekir?",
+      "options": {
+        "A": "Yalnız Ali",
+        "B": "Yalnız Cemil",
+        "C": "Ali ve Barış",
+        "D": "Barış ve Cemil",
+        "E": "Ali, Barış ve Cemil"
+      },
+      "correct": "E",
+      "analysis": "secdesi yapılır. Çünkü bu durumda farz olan son\noturuş te`hire uğramıştır. Fakat beşinci rek`at için\nsecde yapılmış olursa, bu namaz nâfileye döner.\nArtık buna bir rek`at daha ilâve ederek, 6 rek`atlık\nbir nâfile namazı kılınmış olur. Dolayısıyla sehiv\nsecdesi de gerekmez.\n9- Dört rek`atlı bir farz namazın son\nka`desinde teşehhüd miktarı oturduktan sonra\nkalkan kimse, hemen oturup selâm verir.\nTekrar Tahiyyat okumasına gerek yoktur. Hâtta\noturmadan ayakta bile selâm verebilir. Zira farz\nolan oturuşu yapmıştır. Yalnız ayakta selâm\nvermekle sünneti terk etmiş olur. Sonunda ayrıca\nsehiv secdesi de lâzımdır. Çünkü selâm te`hire\nuğramıştır. Eğer oturup selam verecekse sehiv\nsecdesi yapıp sonra selam verir.\n10- İmama sonradan yetişen kimse, kendi kıldığı\nrek`atlar içinde hata yaparsa, o hatası için sehiv\nsecdesi yapar.\n11- İmamın, açıktan okuması vâcib olan yerlerde\ngizli; gizli okuması vâcib olan yerlerde de açık\nokuması... Meselâ öğle namazında Fâtiha ve\nzamm-ı sûreyi sesli okuması, akşam namazında da\niçinden okuması gibi. Namazdaki tesbih ve\ntekbirlerin cehren okunması, sehiv secdesini icab\nettirmez\n12- Namazda sehiv secdesini icab eden birkaç\nhatadan dolayı tek sehiv secdesi yeterlidir."
+    },
+    {
+      "id": "il-028",
+      "number": 28,
+      "topic": "Namaz · Sehiv Secdesi",
+      "year": "2022 DHBT",
+      "stem": "Hanefi mezhebine göre öğle namazının farzı\nsırasında yapılan;\nI. ilk rekâtta zamm-ı sure okumadan rükuya varmak,\nII. secdede sadece alnı yere koymak,\nIII. ilk oturuşta tahiyyatın yanında salavat dualarını okumak,\nIV. son oturuşta Rabbena dualarını okumadan selam vermek\nKusurlarından hangileri için sehiv secdesi gerekir?",
+      "options": {
+        "A": "I ve IV",
+        "B": "II ve III",
+        "C": "I, II ve III",
+        "D": "I, III ve IV",
+        "E": "II, III ve IV"
+      },
+      "correct": "C",
+      "analysis": ""
+    },
+    {
+      "id": "il-029",
+      "number": 29,
+      "topic": "Namaz · Nafile Namaz, Mekruh ve Kerahat Vakti",
+      "year": "2017 KPSS DİKAB",
+      "stem": "Namaz, vakte bağlı bir\nibadettir ve her namaz için geniş Bir zaman\ndilimi söz konusudur. Ancak gün içerisinde\nNamaz kılmanın uygun görülmediği vakitler\nde vardır. Bu Vakitlerde hiçbir nafile namaz\nkılınmamakta farz Namazlarının da sadece\nbiri, mekruh olarak nitelenen bu Vakitlerde\nkılınabilmektedir.\nBu namaz aşağıdakilerden Hangisidir?",
+      "options": {
+        "A": "Sabah",
+        "B": "Öğle",
+        "C": "İkindi",
+        "D": "Akşam",
+        "E": "Yatsı"
+      },
+      "correct": "C",
+      "analysis": "KERAHAT VAKTİ TABLO\nİMSAK Sabah namazı sünneti hariç başka nafile\nnamaz kılınmaz\nGÜNEŞ\nGÜNEŞTEN SONRA 40- HİÇBİR NAMAZ KILINMAZ\n45 DK\nARA VAKİT\nÖĞLEDEN ÖNCE 40-45 HİÇBİR NAMAZ KILINMAZ\nDK\nÖĞLE\nARA VAKİT\nİKİNDİ İKİNDİ namazından sonra hiçbir nafile\nnamaz kılınmaz KAZA kılınır\nAKŞAMDAN ÖNCE 40 Günün İKİNDİ namazı FARZI hariç BAŞKA\n45 DK namaz kılınmaz\nAKŞAM\nYATSI\nARA VAKİT\n• Vakitlerde de sadece nafile namaz kılmak mekruh:\na) Sabah namazının sünneti hariç olmak üzere imsak vakti girdikten\nsonra, güneş doğuncaya kadar olan sürede,\nb) İkindi namazını kıldıktan sonra güneş batıncaya kadar olan sürede,\nGüneşin batmasından önceki kerahet vaktinde, sadece o günün ikindi\nnamazının farzı kılınabilir. Fakat mazeretsiz olarak ikindi namazını bu\nvakte kadar geciktirmek mekruhtur.\nc) Akşam namazı vakti girdiğinde farz kılınmadan önce,\nd) cuma günü hatibin minbere çıkmasından sonra"
+    },
+    {
+      "id": "il-030",
+      "number": 30,
+      "topic": "Namaz · Nafile Namaz, Mekruh ve Kerahat Vakti",
+      "year": "2021 MBSTS",
+      "stem": "Farz namazları güneşin\ndoğma ve batma anları ile tam Tepede\nolduğu zamanlar dışında her zaman\nkılınabilir. Ancak nafile namazları kılmanın\nmekruh olduğu bazı Vakitler vardır.\nHanefilere göre bu vakitlerde namaz\nKılınması uygun değildir.\nAşağıdakilerden hangisi bu vakitler\narasında yer Almaz?",
+      "options": {
+        "A": "İkindi namazını kıldıktan sonra güneş batıncaya kadar",
+        "B": "Bayram namazından sonra camiden ayrılıncaya kadar",
+        "C": "Akşam namazının vakti girince farzı kılıncaya kadar",
+        "D": "Vitir namazını kıldıktan sonra sabah namazı vakti Girinceye kadar",
+        "E": "Sabah namazını kıldıktan sonra güneş doğuncaya kadar"
+      },
+      "correct": "D",
+      "analysis": ""
+    },
+    {
+      "id": "il-031",
+      "number": 31,
+      "topic": "Namaz · Cemaatle Namaz",
+      "year": "2016 DHBT",
+      "stem": "Cemaatle kılınan namazlara önderlik eden ve cemaate\nNamaz kıldıran kişiye imam denir. Fakihler bir kimsenin İmamlığının\nsahih olabilmesi için onda birtakım şartların Bulunması gerektiğini\nsöylemişlerdir.\nHanefilerin çoğunluğuna göre, aşağıdakilerden Hangisi bu\nşartlardan biri değildir?",
+      "options": {
+        "A": "Akıl sahibi olmak",
+        "B": "Müslüman olmak",
+        "C": "Kur’an’ı ezberden okuyabilmek",
+        "D": "Mukim olmak",
+        "E": "Baliğ olmak"
+      },
+      "correct": "D",
+      "analysis": "• 1- Namaz kıldıracak kimse en başta Müslüman\nolmalıdır.\n• 2- İmamın âkıl-bâliğ olması da şarttır. Delinin,\nsarhoşun, buluğa ermemiş çocuğun imam olması\nsahih değildir.\n• 3- İmam erkek olmalıdır. Kadın erkeğe imam\nolmaz.\n• 4- İmamın, namaz sahih olacak kadar Kur`an`dan\nezberi olması lâzımdır.\n• 5- İmamın özürlü olmaması da lâzımdır."
+    },
+    {
+      "id": "il-032",
+      "number": 32,
+      "topic": "Namaz · Cemaatle Namaz",
+      "year": "2018 MBSTS",
+      "stem": "Erkeklerin günlük namazları cemaatle kılması\nKonusunda mezhepler;\nI.Farz-ı ayn, II. farz-ı kifaye, III. sünnet-i müekkede\nŞeklinde üç farklı hüküm ortaya koymuşlardır. Bu hükümlerin ait\noldukları mezhepler\nAşağıdakilerden hangisinde doğru sıralanmıştır?\nI II III",
+      "options": {
+        "A": "Hanbelilik Hanefilik Şafiilik",
+        "B": "Hanbelilik Şafiilik Hanefilik",
+        "C": "Malikilik Şafiilik Hanefilik",
+        "D": "Şafiilik Hanefilik Malikilik",
+        "E": "Malikilik Şafiilik Hanbelilik"
+      },
+      "correct": "B",
+      "analysis": "• HANEFİ: sünnet-i müekkede\nŞAFİİ: farz-ı kifaye\nHANBELİ: Farz-ı ayn MALİKİ: sünnet-i müekkede"
+    },
+    {
+      "id": "il-033",
+      "number": 33,
+      "topic": "Namaz · Cemaatle Namaz",
+      "year": "2016 KPSS DİKAB",
+      "stem": "Hasan, Hüseyin, Emre, Ali ve Ahmet öğle\nnamazını Kılmak için camiye giderler. Hasan ve Hüseyin abdestli\nOlduklarından öğle namazının farzını kılmak üzere İmama uyarlar.\nEmre, Ali ve Ahmet ise abdestleri Olmadığı için önce abdest alırlar.\nAbdestlerini aldıktan Sonra Emre birinci rekâtta ayakta, Ali rükûda\nimama Yetişir. Ahmet ise ancak ikinci rekâtta imama yetişmiştir.\nİmam üçüncü rekâtın secdesine vardığında Hüseyin’in, Dördüncü\nrekât için ayağa kalktığında ise Emre’nin Abdesti bozulur ve\nnamazdan çıkmak zorunda kalırlar.\nBuna göre aşağıdaki yargılardan hangisi yanlıştır?",
+      "options": {
+        "A": "Ahmet mesbuktur.",
+        "B": "Hasan müdriktir.",
+        "C": "Emre lâhiktir.",
+        "D": "Hüseyin lâhiktir.",
+        "E": "Ali mesbuktur."
+      },
+      "correct": "E",
+      "analysis": "* Cemaatle namaza sonradan yetişmede, herhangi\nbir rekat için rükû yapılıp yapılmaması esas alınır\n>Emre birinci rekâtta ayakta, Ali rükûda imama\nYetişir üstteki maddeye dayanarak MÜDRİK\n> Ahmet ise ancak ikinci rekâtta imama yetişmiştir. İlk\nrekatı kaçırdığı için MESBUK\n> İmam üçüncü rekâtın secdesine vardığında\nHüseyin’in, Dördüncü rekât için ayağa kalktığında ise\nEmre’nin Abdesti bozulur ve namazdan çıkmak\nzorunda kalırlar. LAHİK\n• REKAT: namazın kıyam, kıraat, rükû ve iki\nsecdeden ibaret her bir bölümünü ifade eder.\nCemaatle namaza sonradan yetişmede, herhangi bir\nrekat için rükû yapılıp yapılmaması esas alınır\n• LÂHİḲ: Namaza imamla birlikte başladığı halde\nbelirli mazeretler sebebiyle ara vermek zorunda\nkalarak namazın bir kısmını imamla birlikte kılamayan\nkimse.\n• MESBÛK: Cemaatle kılınan namazın birinci rekâtını\nkaçıran kimse anlamında fıkıh terimi.\n• MÜDRİK: Birinci rekata yetişip namazın tamamını\nimamla birlikte kılan kimse anlamında fıkıh terim"
+    },
+    {
+      "id": "il-034",
+      "number": 34,
+      "topic": "Namaz · Cemaatle Namaz",
+      "year": "2020 MBSTS",
+      "stem": "Aşağıdaki tabloda dört kişinin iki rekâtlık bir farz namazı imamla birlikte eda ettikleri rükünler X işaretiyle gösterilmiştir:\n• 1. Rekât Tekbir: Ahmet (—), Bilal (X), Cemil (X), Ömer (—)\n• 1. Rekât Kıyam: Ahmet (—), Bilal (X), Cemil (X), Ömer (—)\n• 1. Rekât Kıraat: Ahmet (—), Bilal (X), Cemil (X), Ömer (—)\n• 1. Rekât Rükû: Ahmet (X), Bilal (X), Cemil (X), Ömer (—)\n• 1. Rekât Sücud: Ahmet (X), Bilal (X), Cemil (X), Ömer (X)\n• 2. Rekât Kıyam: Ahmet (X), Bilal (X), Cemil (X), Ömer (X)\n• 2. Rekât Kıraat: Ahmet (X), Bilal (X), Cemil (X), Ömer (X)\n• 2. Rekât Rükû: Ahmet (X), Bilal (X), Cemil (X), Ömer (X)\n• 2. Rekât Sücud: Ahmet (X), Bilal (—), Cemil (X), Ömer (X)\n• 2. Rekât Kade-i Ahire: Ahmet (X), Bilal (—), Cemil (X), Ömer (X)\n\nHanefilere göre bu kişilerden hangilerinin müdrik olduğu söylenebilir?",
+      "options": {
+        "A": "Ahmet ve Bilal",
+        "B": "Ahmet ve Cemil",
+        "C": "Ahmet ve Ömer",
+        "D": "Bilal ve Ömer",
+        "E": "Cemil ve Ömer"
+      },
+      "correct": "B",
+      "analysis": "*Ahmet rükû esnasında yetiştiği için o rekat kılmış\nsayılır, cemil tüm namaza yetişmiş\nMÜDRİK LAHİK MÜDRİK MESBUK\nTekbir X X\nKıyam X X\nKıraat X X\nRükû X X X\nSücud X X X X\nKıyam X X X X\nKıraat X X X X\nRükû X X X X\nSücud X X X\nKade-i X X X\nAhire\n***** İLK REKATTA RÜKÜYA YETİŞEN NAMAZA TAM\nYETİŞİMİŞ OLUR AMA RÜKU GEÇMİŞSE O REKAT\nKILINMAMIŞ SAYILIR"
+    },
+    {
+      "id": "il-035",
+      "number": 35,
+      "topic": "Namaz · Cemaatle Namaz",
+      "year": "2018 MBSTS",
+      "stem": "İslam fıkhında, cemaatle kılınan namaz esnasında\nİmamla birlikte namaza başlayamayan ve namazın ilk Rekâtına\nyetişemeyen kişi mesbuk olarak İsimlendirilmiştir. Fıkıh kitaplarında\nbu kişinin, namazını Nasıl tamamlayacağıyla ilgili hükümlere yer\nverilmiştir.\nHanefiler’e göre aşağıdakilerden hangisi bu Hükümler arasında yer\nalmaz?",
+      "options": {
+        "A": "Her durumda son oturuşta tahiyyat okunmalıdır.",
+        "B": "Rūkusuna yetişilen rekât kılınmış sayılır.",
+        "C": "İmamla birlikte yapılan son oturuşta, salli-barik Dualarının okunmasına gerek yoktur.",
+        "D": "Imama yetişilemeyen rekâtların kıraatının imamla Kılınıyormuş gibi eda edilmesi gerekir.",
+        "E": "Sehiv secdesi yapması durumunda imama uyulması Gerekir."
+      },
+      "correct": "D",
+      "analysis": "• Mesbuk, imama sesli okunan bir rekatta\nyetişmişse \"Sübhaneke\"yi okumaz, tekbir alıp,\nsusar. İmam ile son oturuşta yalnız \"et-Tehıyyât’ı\nokur, imam selâm verince kalkar, eûzû-\nbesmeleden sonra, Fatiha ile bir miktar Kur`an\nokur ve geri kalan rek’atları tamamlar. İmama\nrükûda veya secdelerde yetişirse; duruma\nbakar. Eğer \"Sübhaneke\"yi okuyunca, rükû veya\nsecdeden bir bölümüne yetişebileceğine kanaat\ngetirirse, bunu ayakta okur. Aksi halde imama\nuyar ve Sübhaneke`yi okumaz. İmama oturuşta\nyetişirse Sübhaneke`yi okumaz, başlangıç tekbiri\nalıp, oturur, Sehiv secdesi yapması durumunda\nimama uyulması gerekir"
+    },
+    {
+      "id": "il-036",
+      "number": 36,
+      "topic": "Namaz · Cemaatle Namaz",
+      "year": "2019 MBSTS",
+      "stem": "Mustafa Bey, öğle namazının farzını kılmak üzere tek\nBaşına namaza başlar. Onun namaza başladığını fark Eden eşi Fatma\nHanım da arkasında ona uyar. Bu Sırada eve gelen Mustafa Bey’in\nkardeşi Recep Bey de Fatma Hanım’ın yanına gelerek cemaate dâhil\nolur.\nBu parçaya göre,\nI.Mustafa Bey kadına imamlık yaptığı için namazı Geçersizdir.\nII. Fatma Hanım, bir erkekle yan yana durduğu için Namazı\ngeçersizdir.\nIII. Recep Bey, bir bayanla yan yana namaz kıldığı için namazı\ngeçersizdir.\nYargılarından hangileri Hanefiler için doğrudur?",
+      "options": {
+        "A": "Yalnız II",
+        "B": "Yalnız III",
+        "C": "I ve Il",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "correct": "B",
+      "analysis": "• 1. seçenek imam kadın veya erkeğe imamlık\nyapabilir o yüzden namazı geçersiz ifadesi yanlıştır\n2. ve 3. seçenek erkek kadın ile yan yana olduğu için\nnamazı geçersiz olur\n• Hanefi mezhebine göre cemaatle kılınan\nnamazda, bir kadın veya ergenlik çağına gelen ya\nda yaklaşan bir kız, bir erkeğin önünde veya\nyanında kılacak olursa, aralarında bir örtü ve\nbenzeri bir engel veya bir adam boyu kadar\nyükseklik farkı bulunmazsa arkasındaki ve\nyanlarındaki erkeğin namazı bozulur"
+    },
+    {
+      "id": "il-037",
+      "number": 37,
+      "topic": "Namaz · Cemaatle Namaz",
+      "year": "2023 MBSTS",
+      "stem": "Tablo (Sabah namazının farzını cemaatle kılan üç kişinin namazda bulundukları rükünler):\n• 1. Rekât Tekbir: Ayşe (X), Burcu (—), Cemre (—)\n• 1. Rekât Kıyam: Ayşe (X), Burcu (X), Cemre (—)\n• 1. Rekât Rükû: Ayşe (X), Burcu (X), Cemre (—)\n• 1. Rekât Secde: Ayşe (X), Burcu (X), Cemre (X)\n• 2. Rekât Kıyam: Ayşe (—), Burcu (X), Cemre (X)\n• 2. Rekât Rükû: Ayşe (—), Burcu (X), Cemre (X)\n• 2. Rekât Secde: Ayşe (—), Burcu (X), Cemre (X)\n\nYukarıdaki tabloda sabah namazının farzını cemaatle kılan üç kişinin namazda bulundukları rükünler gösterilmiştir.\nBuna göre üç kişiden hangileri mesbuk olarak değerlendirilir?",
+      "options": {
+        "A": "Yalnız Burcu",
+        "B": "Yalnız Cemre",
+        "C": "Ayşe ve Burcu",
+        "D": "Burcu ve Cemre",
+        "E": "Ayşe, Burcu ve Cemre"
+      },
+      "correct": "B",
+      "analysis": "• AYŞE LAHİK\n• BURCU MÜDRİK\n• CEMRE MESBUK\nMÜDRİK: Namazın başından sonuna kadar,\naralıksız olarak imama uyan, bütün rek'atleri\nimam ile beraber kılan kimseye \"müdrik\", (İlk\nrekatın rükü öncesi yetişen)\nMESBUK: Imama birinci rek'atın rükûundan\nsonra, imam selâm verinceye kadar, arada uyan\nkimseye de \"mesbûk\" adı verilir.\nLÂHİK: imamla birlikte kılamadığı kısım için,\nimama uyan kimse gibidir."
+    },
+    {
+      "id": "il-038",
+      "number": 38,
+      "topic": "Namaz · Cemaatle Namaz",
+      "year": "2023 KPSS İHL",
+      "stem": "Hanefilere göre aşağıdaki durumların hangisinde kişinin imamlık yapması uygundur?",
+      "options": {
+        "A": "İma ile namaz kılan kişinin namazı rükû ve secde yaparak kılana imamlık yapması",
+        "B": "Özürlü olarak abdest alan kişinin özürsüz abdest alana imamlık yapması",
+        "C": "Nafile namaz kılan kişinin farz namaz kılana imamlık yapması",
+        "D": "Kadının arada perde varken erkeklere imamlık yapması",
+        "E": "Mesh yapan kişinin ayağını yıkayarak abdest alana imamlık yapması"
+      },
+      "correct": "E",
+      "analysis": "İmam Olmanın Şartları\n*Namaz kıldıracak kimse en başta Müslüman olmalıdır.\n*İmamın âkıl-bâliğ olması da şarttır.\n*İmam erkek olmalıdır.\n*İmamın, namaz sahih olacak kadar Kur`an`dan ezberi\nolması lâzımdır.\n*İmamın özürlü olmaması da lâzımdır.\n*İmam hangi namaza niyet etmişse cemaatin niyeti de\nöyle olmalı"
+    },
+    {
+      "id": "il-039",
+      "number": 39,
+      "topic": "Namaz · Seferîlik",
+      "year": "2019 MBSTS",
+      "stem": "Sakarya’da ikamet eden Süleyman, ramazan ayının\nBaşında acemi birliğine katılmak üzere on sekiz Günlüğüne Isparta’ya\ngider. Buradaki eğitimi Tamamladıktan sonra usta birliği Diyarbakır’a\nçıkar. Oraya gitmeden önce verilen hafta sonu iznini ailesinin Yanında\ngeçirir ve askerliğinin geri kalan on bir aylık Kısmını tamamlamak\nüzere Diyarbakır’daki birliğine Katılır.\nHanefi Mezhebi ’ne göre Süleyman;\nI.Sakarya,\nII.Isparta,\nIII.Diyarbakır\nŞehirlerinin hangilerinde seferilik hükümlerinden Yararlanamaz?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "correct": "E",
+      "analysis": "• ISPARTA: 18 gün olduğu için seferi sayılmaz (15\ngünden az olması lazım)\nDİYARBAKIR: 10 ay olduğu için seferi sayılmaz\nSAKARYA: ikamet ettiği şehir seferi sayılmaz\n• Kişinin fiili olarak yolculuğa başlaması\ngerekmektedir. Gidilen yerde on beş günden az\nkalınmaya niyet edilmesi de seferi olmanın\nşartlarındandır. Kişinin çıktığı yolda 90km\nmesafeye ulaşmadan geri dönmeye niyet etmesi\nhalinde namazlarını tam olarak kılması\ngerekmektedir."
+    },
+    {
+      "id": "il-040",
+      "number": 40,
+      "topic": "Namaz · Seferîlik",
+      "year": "2020 DHBT 1",
+      "stem": "Hanefilere göre aşağıdakilerden Hangisi yolculuk\nHâline özel hükümlerden biridir?",
+      "options": {
+        "A": "Parasız kaldığında kendisine zekât verilebilmesi",
+        "B": "Akşam ve yatsı namazlarının cemedilerek kılınması",
+        "C": "Su bulunsa da teyemmüm yapılmasının caiz olması",
+        "D": "Zekât yükümlülüğünün düşmesi",
+        "E": "Ayağını yıkamaksızın mesh ederek abdest Alınabilmesi"
+      },
+      "correct": "A",
+      "analysis": "• Su varsa teyemmüm yapamaz, zekat\nyükümlülüğü sabit kalır, seferide namaz akşam\nnamazı farzı hariç ikişer rekat kılar, mesh sadece\nmest ile olur, yolda kalmışa zekat verilir"
+    },
+    {
+      "id": "il-041",
+      "number": 41,
+      "topic": "Namaz · Seferîlik",
+      "year": "2022 MBSTS",
+      "stem": "Hanefilere göre aşağıdakilerden Hangisi yolculuk\niçin tanınan kolaylıklar arasında yer almaz?",
+      "options": {
+        "A": "Dört rekâtlık farz namazların iki rekât olarak kılınması",
+        "B": "Orucun yolculuktan sonraki bir tarihe ertelenmesi",
+        "C": "Cuma ve bayram namazı yükümlülüğünün düşmesi",
+        "D": "Mestler üzerine mesh süresinin uzaması",
+        "E": "Öğle ve ikindi namazlarının cemedilerek kılınabilmesi"
+      },
+      "correct": "E",
+      "analysis": "• Kişinin fiili olarak yolculuğa başlaması\ngerekmektedir. Gidilen yerde on beş günden az\nkalınmaya niyet edilmesi de seferi olmanın\nşartlarındandır. Kişinin çıktığı yolda 90km mesafeye\nulaşmadan geri dönmeye niyet etmesi halinde\nnamazlarını tam olarak kılması gerekmektedir. Dört\nrekâtlık farz namazların iki rekât olarak kılınması,\nOrucun yolculuktan sonraki bir tarihe ertelenmesi,\nMestler üzerine mesh süresinin uzaması, Yolculuk\nhalinde bulunanlara cuma namazı farz değildir,\nkıldıkları takdirde namazları geçerli olup ayrıca öğle\nnamazı kılmazlar."
+    },
+    {
+      "id": "il-042",
+      "number": 42,
+      "topic": "Namaz · Cuma Namazı",
+      "year": "2020 DHBT 1",
+      "stem": "Hanefilere göre, Cuma namazının farz\nolabilmesi için Gereken şartlar arasında;\nI.Vaktin girmiş olması\nII. en az kırk kişinin hazır bulunması,\nIII.Mukim olunması\nHususlarından hangileri yer almaktadır?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "correct": "D",
+      "analysis": "• Bir Müslümanın cuma namazı ile yükümlü\nolabilmesi için erkek, hür, mukim (dinen yolcu\nsayılmayan) ve mazeretsiz olması şarttır. Cuma\nnamazı kadına farz olmamakla beraber camiye gidip\nnamaza iştirak ettiği takdirde ayrıca öğle namazını\nkılması gerekmez. İmam Ebû Hanife ve İmam\nMuhammed'e göre, imamın dışında en az üç, Ebû\nYusuf'a göre ise, iki kişinin bulunması gerekir, Şafii ve\nHanbelî mezheplerine göre, en az kırk kişi\nbulunmalıdır"
+    },
+    {
+      "id": "il-043",
+      "number": 43,
+      "topic": "Namaz · Nafile Namazlar",
+      "year": "2017 MBSTS",
+      "stem": "“Kimin, Allah’tan veya insanlardan bir dileği\nvarsa Usulüne uygun abdest alıp iki rekât namaz kılsın,\nArkasından Allah’a hamd edip peygamberine salavat Getirsin ve\nşöyle desin: Halim ve kerim olan Allah’tan Başka ilah yoktur.\nAlemlerin Rabbi olan Allah’ı yüceltir, O’na hamd ederim. Ey\nmerhametlilerin en merhametlisi Olan Allah! Sen’den rahmetine\nve affına ulaştıracak Davranışlarda bulunmayı, her türlü iyiliği\nelde etmeyi, Her türlü günahtan salim olmayı diliyorum. Bende\nBağışlamadığın günah, gidermediğin keder ve Karşılamadığın\nrızâna uygun bir ihtiyaç bırakma.”\nBu hadiste aşağıdaki nafile namazların hangisinden\nBahsedilmektedir?",
+      "options": {
+        "A": "Istihare",
+        "B": "Evvabin",
+        "C": "Tesbih",
+        "D": "Küsuf",
+        "E": "Hacet"
+      },
+      "correct": "E",
+      "analysis": "• NAFİLE NAMAZLAR\nİstihare: bir kimsenin yapmak istediği bir şeyin kendisi için\nhayırlı olup-olmayacağı konusunda bir işarete kavuşmak\nmaksadıyla yatmadan önce iki rekât namaz kılarak Allah’a\ndua etmesidir\nEvvabin: akşam namazından sonra veya kuşluk vaktinde\nkılınan nâfile namazdır. Evvabin kelimesi 'dönen, Allah'a\nyönelen, tövbe eden' anlamındaki evvabın çoğuludur.\nTesbih: Müslümanların hayatı boyunca bir kez de olsun\nkılması gereken namazlardan birisidir. Diğer namazlara\ngöre uzun bir namaz olması yönüyle diğerlerinden ayrılır\nKüsuf ve husuf: Küsuf namazı, Güneş tutulmasında\nkılınmaktadır. Husuf namazı ise Ay tutulması olduğu\nzaman kılınması gereken bir namaz türüdür\nHacet: Yaşamında veya ahiret hayatında bir isteği, dileği\nbulunan Müslümanların bu dilek ve isteklerin\ngerçekleşmesi amacıyla duaları içeren namaza hacet\nnamazı denmektedir. Bu nedenden dolayı hacet namazına\ndilek namazı da denmektedir.\nTeravih: ramazan ayına mahsus olmak üzere yatsı\nnamazından sonra kılınan namazı ifade eder. Resûl-i\nEkrem’in ümmetine farz kılınmasından çekinerek teravih\nnamazını bazı geceler eda ettiği, sahabenin ise devamlı\nkıldığı gerekçesiyle bunun sahabenin sünneti olduğunu\nsöylemişse de tercih edilen görüş Resulullah’ın sünneti\nolduğu yönündedir. Hz. Ömer devrine kadar isteyen\nkişinin tek başına kıldığı bu namaz, onun emriyle\ncemaatle kılınmaya başlanmıştır.\nTeheccud: Yatsı namazının ardından fecre kadar geçen\nsüre içinde uykudan kalkıp namaz kılma ve bu süre\nzarfında kılınan nâfile namaz, gece namazı.\nKuşluk: Arapça karşılığı salâtü’d-duhâ olup duhâ, “güneşin\ndoğuşundan yaklaşık 45-50 dakika sonra güneşin yükselip\nışığının iyice parladığı, etrafa yayıldığı ve sıcaklığının arttığı\nzaman” anlamına gelir. Buna göre kuşluk namazının vakti\ngüneşin doğup “bir mızrak boyu” yükselmesinden, yani\n45-50 dakika geçmesinden sonra başlayıp zeval vaktine\nkadar devam etmekle birlikte ulemâ tarafından genellikle\ntercih edilen vakit gündüzün ilk dörtte birinin geçtiği,\ngüneşin sıcaklığının yakmaya başladığı zamandır"
+    },
+    {
+      "id": "il-044",
+      "number": 44,
+      "topic": "Namaz · Nafile Namazlar",
+      "year": "2020 KPSS",
+      "stem": "Hz. Muhammed farklı vesilelerle nafile namazlar\nkılmış ve kıldırmıştır. Bu şekilde birkaç gün üst üste kıldığı Nafile\nbir namazı sahabelerin de kıldıklarını fark etmiş ve Bunun\nüzerine evine giderek yalnız başına kılmaya Başlamıştır. Onların\nkılma isteğini görünce de: “Sizin bu Namazı kılmak hususundaki\narzunuzun farkındayım, Bunu size kıldırmam için bir engel de\nyoktur. Fakat bu Namazın size farz kılınmasından endişe ettiğim\niçin çıkıp Kıldırmadım... Farz namazlar dışında, kişinin kıldığı en\nFaziletli namaz, evinde kıldığı namazdır.” Buyurmuştur. Hz. Ömer\ndevrine kadar isteyen kişinin tek başına kıldığı bu namaz, onun\nemriyle cemaatle kılınmaya Başlanmıştır.\nBu parçada bahsedilen namaz aşağıdakilerden Hangisidir?",
+      "options": {
+        "A": "Teravih",
+        "B": "Teheccud",
+        "C": "Kuşluk",
+        "D": "Evvabin",
+        "E": "Küsuf"
+      },
+      "correct": "A",
+      "analysis": ""
+    },
+    {
+      "id": "il-045",
+      "number": 45,
+      "topic": "Namaz · Nafile Namazlar",
+      "year": "2021 KPSS",
+      "stem": "Cahiliye Arapları güneş tutulduğu zaman önemli\nbirinin Öldüğüne inanırlardı. 632 yılında Hz. Muhammed’in oğlu\nİbrahim vefat ettiği gün güneş tutulunca da bazı Kimseler bu iki\nolay arasında irtibat kurmuşlardır. Bunun Üzerine Hz.\nMuhammed güneşin ilahi bir alamet Olduğunu, herhangi bir\nkişinin ölümü üzerine Tutulmayacağını belirtmiş ve bu esnada\nnamaz kılmıştır.\nBu parçada bahsedilen namaz aşağıdakilerden Hangisidir?",
+      "options": {
+        "A": "Küsuf",
+        "B": "Evvabin",
+        "C": "Kuşluk",
+        "D": "Hacet",
+        "E": "Istihare"
+      },
+      "correct": "A",
+      "analysis": ""
+    },
+    {
+      "id": "il-046",
+      "number": 46,
+      "topic": "Namaz · Cenaze Namazı",
+      "year": "2021 MBSTS",
+      "stem": "Cenaze namazının özellikleriyle ilgili olarak;\nI.Sadece ayakta kılınması,\nII. Müslümanların bir kısmının kılmasıyla Diğerlerinden\nyükümlülüğün kalkması,\nIII.kadınların da cemaate katılabilmesi,\nIV. Caminin dışında da cemaatle kılınması\nCaminin dışında d+--a cemaatle kılınabilmesi Hususlarından\nhangilerinin bu namaza özgü olduğu Söylenebilir?",
+      "options": {
+        "A": "I ve II",
+        "B": "I ve III",
+        "C": "I ve IV",
+        "D": "II ve III",
+        "E": "III ve IV"
+      },
+      "correct": "A",
+      "analysis": "• Cenaze namazı rükû ve secdesi olmayan bir namazdır;\nrükünleri kıyam ve tekbirlerdir. Cenaze namazında iftitah\n(başlangıç) tekbiriyle birlikte dört tekbir bulunmaktadır.\nSelam vermek vaciptir. Sünnetleri ise, Allah’a hamd ve\nsenâ etmek, Resulullah’a (s.a.s.) salât ve selam getirmek\nhem ölü hem de Müslümanlar için dua etmekten ibarettir.\nCenaze namazı kılmak için, cenazeye karşı ve kıbleye\nyönelik olarak saf bağlanır ve niyet edilir. İmam ve cemaat\ntekbir alarak ellerini bağlarlar “ve celle senâük”\ncümlesiyle birlikte “Sübhaneke”yi okurlar. Ardından, eller\nkaldırılmadan tekbir alınır ve “Salli-Bârik” duaları okunur.\nTekrar eller kaldırılmaksızın tekbir alınır. Bilenler cenaze\nduasını, bilmeyenler ise dua niyetiyle “Fâtiha” suresini\nveya başka bir duayı okurlar. Dördüncü tekbirden sonra\nsağa ve sola selam verilir. Böylece namaz tamamlanmış\nolur. Cenaze namazında taharet, kıbleye yönelmek, setr-i\navret (vücudun örtülmesi gereken yerlerini örtmek) ve\nniyet gibi şartlara riayet edilir. Namazı kılınacak cenazenin\nMüslüman olması, yıkanıp kefenlenmiş olması, cemaatin\nönünde olması gerekir. Ayrıca Hanefi ve Malikilere göre\nbedeninin tamamı veya yarıdan fazlası yahut başı ile en az\nyarısı bulunmalıdır. Şafiilere göre ise kişi ölüp de bir tek\nuzvu bulunsa bile cenaze namazı kılınır. Nitekim ashab,\nölen ve sadece eli bulunan bir sahabenin namazını\nkılmıştır. Canlı olarak doğup ölen çocuk yıkanır ve cenaze\nnamazı kılınır. Cenaze namazı, farz-ı kifâyedir."
+    },
+    {
+      "id": "il-047",
+      "number": 47,
+      "topic": "Namaz · Cenaze Namazı",
+      "year": "2024 MBSTS",
+      "stem": "I. Boyun kısmından ayaklara kadar uzanan baştan geçirilen tek parça kumaştır.\nII. Baştan ayaklara kadar uzanan, mevtaya sarılan tek parça kumaştır.\nIII. Baştan ayaklara kadar uzanarak baş ve ayak taraflarında düğümlenen tek parça kumaştır.\n\nKefenle ilgili verilen tanımların karşılık geldiği kavramlar aşağıdakilerin hangisinde doğru sıralanmıştır?",
+      "options": {
+        "A": "Kamis – lifafe – izar",
+        "B": "Lifafe – izar – kamis",
+        "C": "İzar – kamis – lifafe",
+        "D": "Kamis – izar – lifafe",
+        "E": "Lifafe – kamis – izar"
+      },
+      "correct": "D",
+      "analysis": "KAMİS: Boyun kısmından ayaklara kadar uzanan baştan\ngeçirilen tek parça kumaş.\nİZAR: Baştan ayaklara kadar uzanan, mevtaya sarılan tek\nparça kumaş.\nLİFAFE: Baştan ayaklara kadar uzanarak baş ve ayak\ntaraflarında düğümlenen tek parça kumaş"
+    },
+    {
+      "id": "il-048",
+      "number": 48,
+      "topic": "Namaz · Karma Sorular",
+      "year": "2017 MBSTS",
+      "stem": "İslam'ın temel emirleri arasında yer alan;\nI. namaz, II. oruç, III. hac, IV. zekât\nİbadetlerinden hangilerinin uygulama şeklinde kadınlar ve\nerkekler arasında farklılıklar söz konusudur?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "II ve IV",
+        "D": "I ve III",
+        "E": "II, III ve IV"
+      },
+      "correct": "D",
+      "analysis": "• Namaz, hicretten bir buçuk yıl kadar önce Mi'rac (İsrâ)\ngecesinde beş vakit olarak farz kılınmıştır. Namazın\nmiracdan önce peygamberlikle birlikte iki vakit olarak farz\nkılındığı da belirtilmiştir. Daha sonra miracla beş vakite\nçıkarılmıştır.\nRamazan orucu, Kıble'nin Kâbe tarafına çevrilişinden bir\nay sonra, Peygamberimiz (asm)'in Medine'ye hicretinin\n18. ayının başlarında, Şaban ayında farz kılındı.\nZekât, Hicretin ikinci yılında Ramazan orucunun farz\nkılınmasından ve fıtır sadakasının vâcip kılınışından sonra\nfarz kılındı.\nİslâm'ın beş şartından biri olan hac, Hicretin dokuzuncu\nsenesinde farz kılındı.\nBuna göre sıralama; namaz, oruç, zekat ve hac şeklinde\nolur.\n• Namaz, hicretten bir buçuk yıl kadar önce Mi'rac (İsrâ)\ngecesinde beş vakit olarak farz kılınmıştır. Namazın\nmiracdan önce peygamberlikle birlikte iki vakit olarak farz\nkılındığı da belirtilmiştir. Daha sonra miracla beş vakite\nçıkarılmıştır.\nRamazan orucu, Kıble'nin Kâbe tarafına çevrilişinden bir\nay sonra, Peygamberimiz (asm)'in Medine'ye hicretinin\n18. ayının başlarında, Şaban ayında farz kılındı.\nZekât, Hicretin ikinci yılında Ramazan orucunun farz\nkılınmasından ve fıtır sadakasının vâcip kılınışından sonra\nfarz kılındı.\nİslâm'ın beş şartından biri olan hac, Hicretin dokuzuncu\nsenesinde farz kılındı.\nBuna göre sıralama; namaz, oruç, zekat ve hac şeklinde\nolur."
+    },
+    {
+      "id": "il-049",
+      "number": 49,
+      "topic": "Namaz · Karma Sorular",
+      "year": "2021 KPSS",
+      "stem": "Sakarya’da yaşayan Mahmut, ramazan ayında\nevinde İftar vaktinin girmesini beklemektedir. Bu sırada Kulağına\nezan sesi gelir ve abdestli olduğu için önce Namaz kılıp sonra\nyemek yemeye karar verir. Bir hurma Yiyerek orucunu açar ve\nnamazını kılmaya başlar. Ancak onun duyduğu ezan sesi\ntelevizyondan gelmiştir ve Ankara içindir. Mahmut, namazın 3.\nRekâtındayken Sakarya için ezan okunur. Mahmut, namazını\ntamamlar ve caminin imamına kendisinin Hanefi olduğunu\nSöyleyerek orucunun ve namazının geçerliliğini sorar.\nİmamın aşağıdaki cevaplardan hangisini vermesi Beklenir?",
+      "options": {
+        "A": "Her ikisi de geçersizdir; oruç kaza edilmeli, namaz ise Tekrar kılınmalıdır.",
+        "B": "Her ikisi de geçersizdir; kefaret orucu tutulmalı, namaz İse tekrar kılınmalıdır.",
+        "C": "Hata ile yenildiği için oruç geçerlidir; namaz ise geçersizdir",
+        "D": "Oruç geçersizdir; Namaz Bitmeden vakit girdiği için Namaz geçerlidir.",
+        "E": "Hata ile yenildiği için oruç geçerlidir; namaz bitmeden Vakit girdiği için namaz da geçerlidir"
+      },
+      "correct": "A",
+      "analysis": ""
+    },
+    {
+      "id": "il-050",
+      "number": 50,
+      "topic": "Namaz · Karma Sorular",
+      "year": "2017 KPSS DIKAB",
+      "stem": "İslam’ın temel emirleri arasında yer alan;\nI. Namaz,\nII. Zekât,\nIII. Oruç,\nIV. Hac\nİbadetlerinden hangileri Mekke Dönemi’nde farz Kılınmıştır?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve IV",
+        "E": "II, III ve IV"
+      },
+      "correct": "A",
+      "analysis": ""
+    },
+    {
+      "id": "il-051",
+      "number": 51,
+      "topic": "Namaz · Karma Sorular",
+      "year": "2023 MBSTS",
+      "stem": "Hasan ve Hüseyin namaz kılarken Hasan sendeleyip ayağını burkar ve hissettiği acı sebebiyle gözünden yaş gelir. Hüseyin ise Hasan'ın sendelemesini görünce kendisini tutamayıp sesli olarak güler. Ancak ikisi de namazlarına devam ederler. Namazdan sonra her ikisi de birbirinin abdestinin ve namazının bozulmuş olduğunu düşünürler ve bunu bir imama sormaya karar verirler. İmam, Hanefi Mezhebi'ni dikkate alarak soruyu cevaplandırır.\n\nBuna göre imamın verdiği cevabın aşağıdakilerden hangisi olması beklenir?",
+      "options": {
+        "A": "Hasan'ın da Hüseyin'in de hem namazı hem abdesti bozulmuştur.",
+        "B": "Hasan'ın hem abdesti hem namazı; Hüseyin'in namazı bozulmuştur.",
+        "C": "Hasan'ın abdesti ve namazı bozulmamışken Hüseyin'in hem abdesti hem de namazı bozulmuştur.",
+        "D": "Hasan'ın da Hüseyin'in de sadece namazı bozulmuştur.",
+        "E": "Hasan'ın abdesti; Hüseyin'in namazı bozulmuştur."
+      },
+      "correct": "C",
+      "analysis": "Hanefîlere göre kişi namaz kılarken kahkaha ile\ngülerse hem namazı hem de abdesti bozulur.\nAncak kişi teşehhüde oturduktan bir süre sonra\nve selâm vermeden önce bu şekilde gülerse\nnamazı bozulmaz. Zira bu durumda, namazın\nerkânını tamamlamış demektir. Ancak bir\nsonraki namaz için yeniden abdest alması\ngerekir.\n• Hüseyin namazda güldüğü içim hem abdest\nhem namaz bozulmuştur\n• Hasan ise sendeleyip yere düşmesi gayri\nihtiyari olduğu için namaza mani olmaz"
+    },
+    {
+      "id": "il-052",
+      "number": 52,
+      "topic": "Namaz · Karma Sorular",
+      "year": "2023 MBSTS",
+      "stem": "Allah'ın rızasını kazanmak amacıyla yapılan bütün davranışlarda hatta günlük hayatta abdestli olmak tavsiye edilir. Bunun yanı sıra bazı ibadetlerin öncesinde abdest almak gerekir, abdest alınmazsa bu ibadetler geçersiz olur.\n\nAşağıdakilerden hangisi bu ibadetlere örnek verilemez?",
+      "options": {
+        "A": "Ezan okumak",
+        "B": "Tilavet secdesi yapmak",
+        "C": "Cenaze namazı kılmak",
+        "D": "Teravih namazı kılmak",
+        "E": "Kâbe'yi tavaf etmek"
+      },
+      "correct": "A",
+      "analysis": "Abdestsiz kimsenin ezan okuması mekruh\nsayılmamışsa da taharet üzere okuması saygıya\ndaha yakın görülmüştür. Abdestsizin okuduğu\nezan, zahir rivayete göre iade olunmaz. Ancak\nEI-Hasen'in Ebû Hanîfe (R.A)'den yaptığı\nrivayete göre, iade edilir. İmam Ebû Yusuf ise,\nabdestsizin ikamet getirmesini mekruh\nsaymıştır.\n• Diğer şıklar farz olduğu için abdest olmazsa\nolmazdır"
+    },
+    {
+      "id": "il-053",
+      "number": 53,
+      "topic": "Namaz · Kaza Namazı",
+      "year": "2024 MBSTS",
+      "stem": "Hanefilere göre kaza namazı ile ilgili,\nI. Seferî iken kazaya kalmış bir öğle namazı daha sonra iki rekât olarak kaza edilir.\nII. Mürtet, tekrar Müslüman olursa daha önce kılmadığı namazları kaza etmelidir.\nIII. Kaza namazı yerine revatib sünnetler kılınabilir.\nIV. Tertip sahibi, kazaya kalan namazı vaktin namazından önce kılmalıdır.\n\nyargılarından hangileri doğrudur?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve IV",
+        "D": "II ve III",
+        "E": "II ve IV"
+      },
+      "correct": "C",
+      "analysis": "• Seferî olan kimse kazâya kalmış dört rek‘atlı namazı iki\nrek‘at olarak kazâ eder. Fakihlerin çoğunluğuna göre farz\nnamaz kazâ edilmeden önce ezan ve kāmet okunur.\nKatılanların niyetleri aynı namaz olmak şartıyla kazâ namazı\ncemaatle kılınabilir ve kıraatin açıktan yapıldığı namazlarda\nimam açıktan okur. Şâfiîler kıraatin açık veya gizli\nolmasında da kazâ vaktini esas alırlar.\n• Üzerinde altı vakitten daha az kazâ namazı borcu olan\nkimseye “sâhib-i tertîb” veya “ehl-i tertîb” adı verilir. Bu\nadlandırma namazların özürsüz olarak aksatılmadan düzenli\nbiçimde kılınmasına işaret eder. Bu kimsenin hem vakit\nnamazı ile kazâ namazları arasında hem de kazâya kalan\nnamazları arasında tertibe riayet etmesi gerekir. Hz.\nPeygamber’in Hendek Gazvesi’nde kılamadığı dört vakit\nnamazı daha sonra sırasıyla ve vakit namazından önce kılmış\nolması, tertip sahibinin namazları kılarken sırayı gözetmesi\nkonusunda delil olarak gösterilir.\n• Mürted olan (dinden çıkan) kimse, bir süre sonra pişman\nolup yeniden dine dönecek olursa, mürted kaldığı süre içinde\nkılamadığı farz namazları kaza etmesi gerekmez. Çünkü\nnamaz ancak Müslüman akıl baliğ olanlara farzdır."
+    },
+    {
+      "id": "il-054",
+      "number": 54,
+      "topic": "Oruç · Oruç Çeşitleri",
+      "year": "2016 KPSS DIKAB",
+      "stem": "Nafile oruçlar, farz ve vacip oruçların\ndışında kalan, Fazileti ve sevabı hakkında Hz. Peygamber’in\nsözleri Bulunan oruçlardır. Bu sebeple bu tür oruçlar fıkıh\nÂlimlerince mendub olarak kabul edilmiştir.\nAşağıdakilerden hangisi bu kapsamda Değerlendirilemez?",
+      "options": {
+        "A": "Şevval orucu",
+        "B": "Pazartesi ve Perşembe orucu",
+        "C": "Her ayın 13, 14 ve 15. Günlerinde tutulan oruç",
+        "D": "Aşura orucu",
+        "E": "Visal orucu"
+      },
+      "correct": "E",
+      "analysis": "• ŞIKLARDA GEÇEN ORUÇAR\nAşura: Muharrem ayının 10. Gününde tutulan Oruç\nNAFİLE\nŞevval: Ramazan’dan sonraki ayda tutulan 6 Günlük\noruç NAFİLE\nDavud: Bir gün oruç tutup bir gün iftar etmek Suretiyle\ntutulan oruç NAFİLE\nAşura: Muharrem Ayı’nın onuncu gününde tutulan oruç\nNAFİLE\nZilhicce: Kurban Bayramı’ndan önce tutulan dokuz\ngünlük Oruç NAFİLE\nVİSAL: İftar etmeksizin peş peşe birkaç gün tutulan\noruç. MEKRUH\nSafer: bu ayda da diğer aylar içinde olduğu gibi tutulan\ntüm oruçlar tutulabilir NAFİLE\nEyyâm-ı biyd (aydınlık günler): ayın en parlak olduğu\nhicrî ayların 13, 14 ve 15. Geceleridir NAFİLE\nPazartesi-Perşembe Orucu: Bu 2 günde tutulan oruç\nNAFİLE\n• DİĞER ORUÇLAR\nRamazan Orucu: Ramazan ayında tutulması gereken\nfarz oruç FARZ\nKefaret Orucu: ramazan ayında farz olarak emredilen\noruçları tutan kişinin bilerek ve kendi iradesiyle orucu\nbozduğu durumda tutması gereken bir oruçtur. Kefaret\noruçları, ramazan ayı bittikten sonra 2 kameri ay\ntutulmalıdır FARZ\nMuharrem Orucu: Muharrem ayında tutulur NAFİLE\nHac Kurban Yerine Tutulan Oruç: Kurban\nbulamayan kimseye hac günlerinde üç gün, geri\ndöndükten sonra yedi gün oruç tutmak vaciptir. İşte bu,\ntam on gün eder (BAKARA 196). VACİP\nŞaban Ayı Orucu NAFİLE,\nArefe Orucu NAFİLE"
+    },
+    {
+      "id": "il-055",
+      "number": 55,
+      "topic": "Oruç · Oruç Çeşitleri",
+      "year": "MBSTS",
+      "stem": "I. Muharrem Ayı’nın onuncu gününde tutulan oruç\nII. Ramazan Ayı’ndan sonra tutulan altı günlük oruç\nIII. Kurban Bayramı’ndan önce tutulan dokuz günlük Oruç\nÖncüllerde açıklaması verilen nafile oruçlar sırasıyla\nAşağıdakilerden hangisidir?\nI II III",
+      "options": {
+        "A": "Aşura Zilhicce Şaban",
+        "B": "Şaban Şevval Zilhicce",
+        "C": "Zilhicce Aşura Şevval",
+        "D": "Aşura Şevval Zilhicce",
+        "E": "Zilhicce Şaban Şevval"
+      },
+      "correct": "D",
+      "analysis": ""
+    },
+    {
+      "id": "il-056",
+      "number": 56,
+      "topic": "Oruç · Oruç Çeşitleri",
+      "year": "MBSTS",
+      "stem": "Nafile oruçlarla ilgili olarak;\nI.Aşura – Muharrem ayının 10. Gününde tutulan Oruç,\nII.Şevval – Ramazan’dan sonraki ayda tutulan 6 Günlük oruç,\nIII.Safer – Her ayın 13, 14 ve 15. Günlerinde tutulan. Oruç,\nIV.Davud – Bir gün oruç tutup bir gün iftar etmek Suretiyle\ntutulan oruç\nEşleştirmelerinden hangileri doğrudur?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "II ve IV",
+        "C": "I, II ve IV",
+        "D": "II ve III",
+        "E": "I, III ve IV"
+      },
+      "correct": "C",
+      "analysis": ""
+    },
+    {
+      "id": "il-057",
+      "number": 57,
+      "topic": "Oruç · Oruç Çeşitleri",
+      "year": "2021 KPSS DİKAB",
+      "stem": "Bir rivayete göre Hz. Muhammed,\nMedine’ye hicret Ettiğinde Yahudilerin oruç tuttuklarını görmüş\nve bu Orucun anlamını sormuştu. Yahudiler, bugünün önemli\nOlduğunu, Allah’ın Musa’yı ve İsrailoğulları’nı Düşmanlarından\nbugün de kurtardığını, oruç Tutmalarının da bundan\nkaynaklandığını söylemişti. Bunun üzerine o, “Ben Musa’ya\nsizden daha yakınım.” diyerek bugün oruç tutulmasın\nemretmiştir. Cahiliyye Araplarının da tuttuğu rivayet edilen bu\noruç ramazan Orucu farz kılınıncaya kadar düzenli tutulmuş,\nramazan Orucu farz kılınınca bir yükümlülük olmaktan\nçıkarılmış fakat nafile olarak isteyenler tutmaya devam etmiştir.\nBu parçada bahsedilen oruç aşağıdakilerden Hangisidir?",
+      "options": {
+        "A": "Şevval",
+        "B": "Davud",
+        "C": "Aşura",
+        "D": "Zilhicce",
+        "E": "Şaban"
+      },
+      "correct": "C",
+      "analysis": ""
+    },
+    {
+      "id": "il-058",
+      "number": 58,
+      "topic": "Oruç · Oruç Çeşitleri",
+      "year": "2020 KPSS",
+      "stem": "I. Kurban Bayramı’nın 3. Günü\nII. Ramazan Bayramı’nın 2. Günü\nIII. Kadının nifas günü\nHanefi mezhebine göre, oruç tutmanın yasak olduğu Günler,\nyukarıda verilenlerden hangileridir?",
+      "options": {
+        "A": "Yalnız II",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "correct": "D",
+      "analysis": "• Hz. Peygamber (s.a.s.) iki vakitte oruç tutulmayacağını\nbildirmiştir ki, birisi Ramazan Bayramının birinci günü,\ndiğeri Kurban Bayramı günleridir\n• Kadınların hayız ve nifas hali oruç haramdır"
+    },
+    {
+      "id": "il-059",
+      "number": 59,
+      "topic": "Oruç · Oruç Çeşitleri",
+      "year": "2019 KPSS",
+      "stem": "Hanefilere göre tutulması zorunlu olduğu kabul\nEdilen;\nI.Yeminini bozan bir kimsenin kefaret olarak tuttuğu,\nII.Bir kimsenin dinen yükümlü olmadığı hâlde tutmayı\nIII.Ramazan orucunun kazası,\nIV.Nafile orucun kazası\nOruçlarından hangileri farz olarak kabul Edilmektedir?",
+      "options": {
+        "A": "I ve ll",
+        "B": "I ve III",
+        "C": "III ve IV",
+        "D": "I, II ve IV",
+        "E": "II, III ve IV"
+      },
+      "correct": "B",
+      "analysis": "• İmam Azam ve İmam Malik'e göre, nafile oruca başlayan\nbir kimsenin orucu tamamlaması gerekir. Özürsüz yere\norucunu açması caiz değildir. Bunlar \"Amellerinizi\nbozmayınız\" (Muhammed, 47/33) manasındaki ayete\ndayanırlar.\nBu görüş sahiplerine göre, bir kimse özrü olmadığı halde\nbaşladığı nafile orucu bozarsa, günahkar olur ve kendisine\nkaza icab eder. Bir özürden dolayı bozarsa, günahkâr olmasa\nda Ebu Hanifeye göre kaza icâb eder. Malikilere göre kaza da\ngerekmez.\nHanefilerin bu konudaki delilleri biraz sonra nakledeceğimiz\nhadiste geçen \"Onun yerine başka bir gün kaza ediniz.\"\nifadesidir."
+    },
+    {
+      "id": "il-060",
+      "number": 60,
+      "topic": "Oruç · Oruç Çeşitleri",
+      "year": "2020 DHBT 2 Ö.L",
+      "stem": "Fakihler aşağıdaki oruçlardan\nhangisinin Tutulmasının zorunlu olduğu hususunda ihtilaf\nEtmişlerdir?",
+      "options": {
+        "A": "Adak orucu",
+        "B": "Nafile orucun kazası",
+        "C": "Zihar kefareti orucu",
+        "D": "Ramazan orucunun kazası",
+        "E": "Yemin kefareti orucu"
+      },
+      "correct": "B",
+      "analysis": ""
+    },
+    {
+      "id": "il-061",
+      "number": 61,
+      "topic": "Oruç · Oruç Çeşitleri",
+      "year": "2023 MBSTS",
+      "stem": "I. Ramazan orucunun kazası\nII. Eyyam-ı bid\nIII. Zilhicce'nin ilk dokuz günü\nIV. Adak orucu\n\nYukarıda verilenlerden hangileri mendup kabul edilen oruçlar kapsamında değerlendirilir?",
+      "options": {
+        "A": "I ve II",
+        "B": "I ve III",
+        "C": "II ve III",
+        "D": "II ve IV",
+        "E": "III ve IV"
+      },
+      "correct": "C",
+      "analysis": "Aşura: Muharrem ayının 10. Gününde tutulan Oruç\nNAFİLE\nŞevval: Ramazan’dan sonraki ayda tutulan 6 Günlük oruç\nNAFİLE\nDavud: Bir gün oruç tutup bir gün iftar etmek Suretiyle\ntutulan oruç NAFİLE\nAşura: Muharrem Ayı’nın onuncu gününde tutulan oruç\nNAFİLE\nZilhicce: Kurban Bayramı’ndan önce tutulan dokuz günlük\nOruç NAFİLE\nVİSAL: İftar etmeksizin peş peşe birkaç gün tutulan oruç.\nMEKRUH\nSafer: bu ayda da diğer aylar içinde olduğu gibi tutulan tüm\noruçlar tutulabilir NAFİLE\nEyyâm-ı biyd (aydınlık günler): ayın en parlak olduğu hicrî\nayların 13, 14 ve 15. Geceleridir NAFİLE\nPazartesi-Perşembe Orucu: Bu 2 günde tutulan oruç\nNAFİLE\nRamazan Orucu ve kazası: Ramazan ayında tutulması\ngereken farz oruç FARZ\nKefaret Orucu: ramazan ayında farz olarak emredilen\noruçları tutan kişinin bilerek ve kendi iradesiyle orucu\nbozduğu durumda tutması gereken bir oruçtur. Kefaret\nAdak orucu: Adak, kişinin farz veya vacip cinsinden bir\nibadeti yapacağına dair Allah'a söz vererek o ibadeti\nkendisine borç kılması demektir. Bu nedenle şartlarına uygun\nolarak yapılan adağın yerine getirilmesi vaciptir. Buna göre\nmesela, otuz gün oruç tutmayı adayan kişinin bu sayıda oruç\ntutması vaciptir."
+    },
+    {
+      "id": "il-062",
+      "number": 62,
+      "topic": "Oruç · Niyet",
+      "year": "2018 DHBT 1",
+      "stem": "Ramazan ayında imsak vaktinin 04.00 ve güneşin doğuşunun 06.00 olduğu bir yerleşim yerinde oruca niyet eden beş kişinin niyet vakitleri tabloda işaretlenmiştir:\n• K: Bir önceki gün ikindi ezanından önce\n• L: Bir önceki gün akşam ezanından önce\n• M: Bir önceki gün gece yarısından önce\n• N: Sabah 04.00'te\n• O: Sabah 06.30'da\n\nBu tablodan hareketle Hanefi mezhebine göre, niyeti geçerli olacak kişiler aşağıdakilerden hangisinde verilmiştir?",
+      "options": {
+        "A": "K ve L",
+        "B": "L ve M",
+        "C": "M ve N",
+        "D": "K, L ve O",
+        "E": "M, N ve O"
+      },
+      "correct": "E",
+      "analysis": "• Hanefi mezhebine göre ise kazaya kalmış Ramazan,\nnafile ve muayyen nezir oruçları için niyet gece vakti\ngetirilebildiği gibi gündüz öğleden önce de getirilebilir.\nBunun için “Niyet ettim Allah rızası için bugünkü\nRamazan orucunu tutmaya” demek yeterli olacaktır.\n• Şafiler için tutulan her günün orucu için yenilenmesi\nvaciptir. Ayrıca niyetin, akşamleyin de olsa gece içinde,\nama fecirden önce yapılması gerekir. Geceleyin fecrin\ndoğmasından çok önce yapılır da sonra oruca aykırı\ndüşen bir davranışta bulunulursa, niyet yine de\ngeçerliliğini korur. Çünkü oruç gece değil gündüz vuku\nbulmaktadır.\n• Hanefi mezhebi niyet için bir gün önce akşam ezanından\nsonra başlar öğle vaktine kadar\nAkşam ezanı• öğle vakti"
+    },
+    {
+      "id": "il-063",
+      "number": 63,
+      "topic": "Oruç · Orucu Bozan Durumlar",
+      "year": "MBSTS",
+      "stem": "Aşağıdaki tedavi yöntemlerinden hangisinin\norucu Bozacağı hususunda âlimler arasında ittifak\nBulunmaktadır?",
+      "options": {
+        "A": "Kulağa damla damlatmak",
+        "B": "Hap ve pastil kullanmak",
+        "C": "İğne yaptırmak",
+        "D": "Göze damla damlatmak",
+        "E": "Yaraya merhem sürmek"
+      },
+      "correct": "B",
+      "analysis": "• Oruç; yemek, içmek, cinsel ilişki ve bunların\nkapsamına giren şeylerle bozulur. Bu sebeple, besin\ndeğeri taşımayan aşılar orucu bozmaz. Tedavisi devam\neden hastalar, sağlıklarına kavuşup tedavileri sona\nerinceye kadar oruçlarını erteleyebilirler.\n• Sıvı olan her ilaç oruç bozar\n• Kefaret gerektiren bilerek yiyip içmek ve bilerek\ncinsel ilişki\nRamazan orucu kefareti ramazan ayında oruç bozunca\ngerektirir"
+    },
+    {
+      "id": "il-064",
+      "number": 64,
+      "topic": "Oruç · Orucu Bozan Durumlar",
+      "year": "2022 DHBT",
+      "stem": "Sağlıkla ilgili aşağıdaki uygulamalardan\nhangisinin orucu bozduğu konusunda alimler ittifak\netmiştir?",
+      "options": {
+        "A": "Diş dolgusu yaptırma",
+        "B": "Vücuda ilaçlı bant yapıştırma",
+        "C": "Göz için damla kullanma",
+        "D": "Serum tedavisi alma",
+        "E": "Kan bağışında bulunma"
+      },
+      "correct": "D",
+      "analysis": ""
+    },
+    {
+      "id": "il-065",
+      "number": 65,
+      "topic": "Oruç · Orucu Bozan Durumlar",
+      "year": "2022 KPSS DIKAB",
+      "stem": "Hanefilere göre ramazan orucuyla ilgili;\nI. iftar saatinin geldiği zannedilerek erkenden yenilip içilmesi,\nII. cinsel ilişkiye girilmesi\nIII. bilerek yemek yenilmesi,\nIV. mazeretsiz oruç tutulmaması\nDurumlarından hangileri kefareti gerektirir?",
+      "options": {
+        "A": "I ve ll",
+        "B": "I ve III",
+        "C": "II ve III",
+        "D": "II ve IV",
+        "E": "IIl ve IV"
+      },
+      "correct": "C",
+      "analysis": ""
+    },
+    {
+      "id": "il-066",
+      "number": 66,
+      "topic": "Zekât · Zekât Şartları",
+      "year": "2014 DHBT 1",
+      "stem": "İslam’da bir kişinin zekatla mükellef\nolabilmesi için Zekâta tabi olan malların bazı şartları taşıması\ngerekir.\nAşağıdakilerden hangisi bu şartlardan biri değildir?",
+      "options": {
+        "A": "Artıcı nitelikte olması",
+        "B": "Tam mülkiyette olması",
+        "C": "Nisab miktarına ulaşması",
+        "D": "Zekât niyetiyle biriktirilmiş olması",
+        "E": "İhtiyaç fazlası olması"
+      },
+      "correct": "D",
+      "analysis": "• Zekâtın farz olması için şartlar; malların nisaba\nulaşması yanında nâmî (üreyici/artıcı) olması,\nHavelanü’l-havl sahip olunduğu andan itibaren\nüzerinden bir yıl geçmesi, tam mülkiyet olması, bir\nyıllık borcundan ve aslî ihtiyaçlardan fazla olmasıdır.\nAsli ihtiyaç maddeleri insanın hayat ve hürriyetini\nkorumak için muhtaç olduğu şeylerdir\n• Birinci grupta zekâtın farziyeti için \"üzerinden bir\nkamerî senenin geçmesi\" şartı aranan para, ticaret malları\nve hayvanlar, ikinci grupta ise bu şartın aranmadığı toprak\nmahsulleri, maden ve defineler yer alır\n• Zekâtın farz olması için şartlar; malların nisaba\nulaşması yanında nâmî (üreyici/artıcı) olması,\nHavelanü’l-havl sahip olunduğu andan itibaren\nüzerinden bir yıl geçmesi, tam mülkiyet olması, bir\nyıllık borcundan ve aslî ihtiyaçlardan fazla olmasıdır.\nAsli ihtiyaç maddeleri insanın hayat ve hürriyetini\nkorumak için muhtaç olduğu şeylerdir\n• Birinci grupta zekâtın farziyeti için \"üzerinden bir\nkamerî senenin geçmesi\" şartı aranan para, ticaret malları\nve hayvanlar, ikinci grupta ise bu şartın aranmadığı toprak\nmahsulleri, maden ve defineler yer alır"
+    },
+    {
+      "id": "il-067",
+      "number": 67,
+      "topic": "Zekât · Zekât Şartları",
+      "year": "MBSTS",
+      "stem": "Hz. Muhammed, kendi uygulamalarıyla ve zekât\nMemurlarına vermiş olduğu talimatlarla hangi mallardan Nasıl\nve ne şekilde zekât tahsil edileceğini Müslümanlara\nöğretmiştir. Bu uygulamalar ve Talimatlardan hareketle fıkıh\nâlimleri bir malin zekâta tabi Olma şartlarını tespit etmişlerdir.\nAşağıdakilerden hangisi bu şartlardan biri değildir?",
+      "options": {
+        "A": "Nisaba ulaşma",
+        "B": "Yıllanma",
+        "C": "Tam mülkiyet",
+        "D": "İhtiyaç fazlalığı",
+        "E": "Kiyemi olma"
+      },
+      "correct": "E",
+      "analysis": ""
+    },
+    {
+      "id": "il-068",
+      "number": 68,
+      "topic": "Zekât · Zekât Şartları",
+      "year": "2022 MBSTS",
+      "stem": "Bir malin zekâta tabi olabilmesi için kişinin\nfiilen elinde ve tasarrufu altında bulunması, sahibine\nkazanç/fayda Sağlaması, kendisi ve ailesinin temel\nihtiyaçlarının Dışında fazla olması gereklidir. Ayrıca bu malın\nasgari Zenginlik ölçüsü diyebileceğimiz miktarda veya daha\nFazla olması da şarttır.\nBu parçada zekâtla ilgili aşağıdaki kavramlardan Hangisine\ndeğinilmemiştir?",
+      "options": {
+        "A": "Nisab",
+        "B": "Nema",
+        "C": "Havelanü’l-havl",
+        "D": "Havaic-i asliyye",
+        "E": "Tam mülkiyet"
+      },
+      "correct": "C",
+      "analysis": ""
+    },
+    {
+      "id": "il-069",
+      "number": 69,
+      "topic": "Zekât · Zekât Şartları",
+      "year": "2021 KPSS",
+      "stem": "Hz. Ali’den rivayet edilen bir hadiste Hz.\nMuhammed, Amcası Abbas’ın zekâtını vaktinden önce ödeyip\nÖdeyemeyeceğini kendisine sorması üzerine ona\nÖdeyebileceğini söylemiş. Hz. Abbas da elindeki malin İki\nsenelik zekâtını peşin ödemiştir.\nBu hadise göre zekât aşağıdaki şartların hangisi\nGerçekleşmeden de eda edilebilir?",
+      "options": {
+        "A": "Temlik",
+        "B": "Nisab",
+        "C": "Nema",
+        "D": "Havelanü’l-havl",
+        "E": "Havaic-i asliye dışında olma"
+      },
+      "correct": "D",
+      "analysis": ""
+    },
+    {
+      "id": "il-070",
+      "number": 70,
+      "topic": "Zekât · Zekât Şartları",
+      "year": "2020 KPSS İHL",
+      "stem": "Hanefilere göre zekâta tabi mallarda\naranan yıllanma Şartı;\nI.Hasadı yapılmış buğday\nII.Miras yoluyla elde edilen altın,\nIII.Kazı yoluyla elde edilen maden\nGibi mallardan hangileri için gereklidir?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve Il",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "correct": "B",
+      "analysis": ""
+    },
+    {
+      "id": "il-071",
+      "number": 71,
+      "topic": "Zekât · Zekât Şartları",
+      "year": "2020 MBSTS",
+      "stem": "Hanefi Mezhebinde toprak ürünlerinin\nzekâtıyla İlgili,\nI.Zekâta tabi olmaları için bir yılın geçmesi şarttır.\nII. Ebu Hanife’ye göre bütün toprak ürünleri zekâta Tabidir.\nIII.Bir yıl içerisinde kaç defa mahsul alınırsa alınsın Her\ndefasında zekât verilmesi gerekir.\nŞeklindeki yargılardan hangileri doğrudur?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "correct": "E",
+      "analysis": "• Zekâtın farz olması için şartlar; malların nisaba\nulaşması yanında nâmî (üreyici/artıcı) olması,\nHavelanü’l-havl sahip olunduğu andan itibaren\nüzerinden bir yıl geçmesi, tam mülkiyet olması, bir\nyıllık borcundan ve aslî ihtiyaçlardan fazla olmasıdır.\nAsli ihtiyaç maddeleri insanın hayat ve hürriyetini\nkorumak için muhtaç olduğu şeylerdir\n• Birinci grupta zekâtın farziyeti için \"üzerinden bir\nkamerî senenin geçmesi\" şartı aranan para, ticaret malları\nve hayvanlar, ikinci grupta ise bu şartın aranmadığı toprak\nmahsulleri, maden ve defineler yer alır"
+    },
+    {
+      "id": "il-072",
+      "number": 72,
+      "topic": "Zekât · Zekât Şartları",
+      "year": "2019 MBSTS",
+      "stem": "Asgari ücretle çalışan ve kendine ait bir eve\nsahip olan Recep’e babasından 400.000 TL kadar bir meblağ\nmiras Kalır. Recep bu paranın 200.000 lirası ile bir ev alarak\nKiraya verir, 50.000 lirası ile de işe gidip gelirken Kullanmak\nüzere bir araba alır. Kalan 150.000 lirayı da Yatırım amacıyla\nkenara ayırır.\nBuna göre zekât miktarını hesaplarken Recep’in;\nI.İkinci evin değeri,\nII.İkinci evin kira geliri,\nIII.Arabanın değeri,\nIV. Kenara ayırdığı para\nVarlıklarından hangilerini hesaba katması gerekir?",
+      "options": {
+        "A": "Yalnız III",
+        "B": "Yalnız IV",
+        "C": "I ve Ill",
+        "D": "II ve IV",
+        "E": "I, II ve IV"
+      },
+      "correct": "D",
+      "analysis": ""
+    },
+    {
+      "id": "il-073",
+      "number": 73,
+      "topic": "Zekât · Zekât Şartları",
+      "year": "2022 MBSTS",
+      "stem": "Babasının vefat etmesi üzerine 10 yaşındaki\nAvni’ye bir Meyve bahçesi miras olarak kalır. Bahçeyi Avni\nadına İşleten amcası, meyve bahçesinden iyi bir gelir elde Eden\nAvni’nin bu gelirden zekât vermesi gerekip Gerekmediğini\nmerak eder ve müftüye giderek Hanefi Mezhebi ‘ne göre\nkendisine cevap vermesini ister.\nBuna göre müftünün aşağıdaki cevaplardan Hangisini\nvermesi beklenir?",
+      "options": {
+        "A": "Çocuk ibadetle mükellef olmadığından zekât vermesi De gerekmez.",
+        "B": "Zekâtta arazi dikkate alındığından zekât verilmesi Gerekir.",
+        "C": "Amcasının, Avni’nin malından almadan kendi Malından zekât vermesi gerekir.",
+        "D": "Malın kontrolü Avni’de olmadığı için zekât verilmesine Gerek yoktur.",
+        "E": "Çocuk şu anda vermez, baliğ olunca önceki yılların Zekâtını da verir"
+      },
+      "correct": "B",
+      "analysis": ""
+    },
+    {
+      "id": "il-074",
+      "number": 74,
+      "topic": "Zekât · Zekât Şartları",
+      "year": "2023 MBSTS",
+      "stem": "Borcun, zekâtın verilmesine engel oluşturup oluşturmayacağı fakihler tarafından tartışılmıştır. Hanefiler açık mallardan (el-emvâlü'z-zâhire) zekât verilmesinde borcun engel oluşturmadığını kabul etmişlerdir.\n\nBuna göre;\nI. altın takılar,\nII. ticaret eşyaları,\nIII. toprak mahsulleri,\nIV. hayvanlar\nşeklinde verilenlerden hangileri açık mallar arasında yer alır?",
+      "options": {
+        "A": "I ve II",
+        "B": "I ve III",
+        "C": "II ve III",
+        "D": "II ve IV",
+        "E": "III ve IV"
+      },
+      "correct": "E",
+      "analysis": "• Toprak mahsulleri ve hayvanlar borç durumuna\ndahil değildir\nEmvâl-i zâhire, bir zekât* terimi olup; görünen ve\ntesbiti imkân dahilinde olan açık malları ifade eder.\nBunun zıddı emvâli bâtına, yani gizli kalabilen\nmallardır. Bu iki terim, zekâtın devlet eliyle\ntoplanması konusuyla ilgili olarak ortaya çıkmıştı"
+    },
+    {
+      "id": "il-075",
+      "number": 75,
+      "topic": "Zekât · Zekât Şartları",
+      "year": "2023 KPSS DKAB",
+      "stem": "Zekâtın şartları arasında yer alan;\nI. yıllanma,\nII. tam mülkiyet,\nIII. nisap miktarına ulaşma,\nIV. artıcı özellikte olma\nhususlarından hangileri Hanefilere göre fitre için de geçerlidir?",
+      "options": {
+        "A": "I ve II",
+        "B": "I ve III",
+        "C": "II ve III",
+        "D": "II ve IV",
+        "E": "III ve IV"
+      },
+      "correct": "C",
+      "analysis": "• Zekâtın farz olması için şartlar;\n*malların nisaba ulaşması yanında nâmî (üreyici/artıcı)\nolması\n*sahip olunduğu andan itibaren üzerinden bir yıl geçmesi\n*Tam mülkiyet\n*bir yıllık borcundan ve aslî ihtiyaçlardan fazla olmasıdır.\nAsli ihtiyaç maddeleri insanın hayat ve hürriyetini korumak\niçin muhtaç olduğu şeylerdir.\n• Fıtır sadakası\n*Ramazan Bayramı’na kavuşan\n*Tam mülkiyet\n*temel ihtiyaçlarının ve bir yıllık borçlarının dışında nisap\nmiktarı (80,18 gr. altın veya bu değerde) mala sahip olan\nMüslümanlar kendileri ve velâyetleri altındaki kişiler için\nfıtır sadakası vermekle yükümlüdürler"
+    },
+    {
+      "id": "il-076",
+      "number": 76,
+      "topic": "Zekât · Zekât Kimlere Verilir / Verilmez",
+      "year": "2015 KPSS DIKAB",
+      "stem": "Zekât, Müslümanların temel dini\ngörevlerinden biridir ve Zekâtın verileceği alanlar bizzat\nKur’an-ı Kerim’de Belirlenmiştir. (Tevbe, 9:60) Zekât söz\nkonusu alanlara Sarf edilmediği takdirde ondan beklenen\nferdi ve Toplumsal amaçlar gerçekleşmemiş olur. Bu sebeple\nİslam hukukçuları zekâtın sarf yerlerinin kapsamıyla ilgili\nGeniş tartışmalar yapmışlar ve kendilerine zekât\nVerilemeyecek kişilerin listesini tespit etmeye Çalışmışlardır.\nBu parçadan hareketle aşağıdaki kişilerden Hangisine\nzekât verilmez?",
+      "options": {
+        "A": "Kardeş",
+        "B": "Amca",
+        "C": "Teyze",
+        "D": "Hala",
+        "E": "Dede"
+      },
+      "correct": "E",
+      "analysis": "• Zekâtın verileceği kimseler Kur'an-ı Kerim'de\nbelirtilmiştir. Bunlar; fakirler,\nmiskinler, zekât toplamakla görevlendirilen memurlar,\nmüellefe-i kulûb adı verilen kalpleri İslam'a ısındırılmak\nistenen kimseler, esaretten kurtulacaklar, borçlular, Allah\nyolunda cihad edenler ve yolda kalmış olanlardır (Tevbe,\n9/60).\n• Zekât verilecek kişi, bu şartları taşısa bile zekât\nmükellefleri; 1) ana, baba, büyük ana ve büyük babalarına,\n2) oğul, oğlun çocukları, kız, kızın çocukları ve bunlardan\ndoğan çocuklarına, 3) Müslüman olmayanlara, 4) karı-koca\nbirbirlerine zekât veremez."
+    },
+    {
+      "id": "il-077",
+      "number": 77,
+      "topic": "Zekât · Zekât Kimlere Verilir / Verilmez",
+      "year": "2019 MBSTS",
+      "stem": "Zekât vereceği yerleri belirlemeye çalışan\nbir zengin;\nI.Hastanede yatmakta olan dedesi,\nII.Borç içerisinde olan kardeşi\nIII.Eşi vefat etmiş olan kayınvalidesi,\nŞeklindeki fakir akrabalarından hangilerine zekât\nVerebilir?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve Il",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "correct": "D",
+      "analysis": ""
+    },
+    {
+      "id": "il-078",
+      "number": 78,
+      "topic": "Zekât · Zekât Sıhhat Şartları",
+      "year": "2016 DHBT 1",
+      "stem": "Nisab miktarına ulaşmış ve üzerinden bir yıl\ngeçmiş Malından zekât vermek isteyen bir kimse, Afrika’da\nYaşam mücadelesi veren Müslümanların durumuna Üzülmüş ve\nzekâtını Afrika ile ilgili sosyal faaliyetler Yürüten bir hayır\nkurumuna vermek istemiştir. Ancak Namazlara devam ettiği\ncaminin imamı bu şekilde Gerçekleştirilecek bir zekâtın geçerli\nolmayacağını Söylemiştir.\nCami imamının, bu cevabında aşağıdakilerden Hangisini\nesas aldığı söylenebilir?",
+      "options": {
+        "A": "Temliki",
+        "B": "Sıhhati",
+        "C": "Niyeti",
+        "D": "Beyanı",
+        "E": "Amacı"
+      },
+      "correct": "A",
+      "analysis": "• Niyet: ‘'Ameller niyetlere göredir'' hadisinde de\nvurguladığı üzere, tüm ibadetlerde niyet şartı aranır. Bu\nnedenle zekata tabi olan malların Allah yolunca\nharcanması gerekir.\nTemlik: Zekat ehil olanlara verilmeli ve verilen para ya\nda mal o kişinin mülkiyetine geçirilmelidir."
+    },
+    {
+      "id": "il-079",
+      "number": 79,
+      "topic": "Zekât · Zekât Sıhhat Şartları",
+      "year": "2022 DHBT",
+      "stem": "Cami, okul, hastane gibi kurumlara yapılan\nyardımların zekât sayılmaması aşağıdaki şartlardan\nhangisinin eksikliği sebebiyledir?",
+      "options": {
+        "A": "Yıllanma",
+        "B": "Nema",
+        "C": "Temlik",
+        "D": "Niyet",
+        "E": "Nisab"
+      },
+      "correct": "C",
+      "analysis": ""
+    },
+    {
+      "id": "il-080",
+      "number": 80,
+      "topic": "Zekât · Zekât Sıhhat Şartları",
+      "year": "2019 KPSS",
+      "stem": "Zekât niyetiyle yapılan;\nI.Fakire gıda yardımında bulunmak,\nII.Camiye halı bağışlamak\nIII.Türkiye’nin ağaçlandırılması için çalışan bir Derneğe bağış\nyapmak\nŞeklindeki yardımlardan hangilerinin geçerli olduğu\nSöylenebilir?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "correct": "A",
+      "analysis": ""
+    },
+    {
+      "id": "il-081",
+      "number": 81,
+      "topic": "Zekât · Zekât Sıhhat Şartları",
+      "year": "2023 KPSS",
+      "stem": "Ali, zekât vermek için gerekli olan zenginlik ölçüsüne sahiptir. Ancak Ali'nin ödemesi gereken borçları da bulunmaktadır. Ali bu durumda ne yapması gerektiğini sormak için müftüye başvurur. Müftü borç miktarının mal varlığını nisabın altına düşürdüğünü belirterek Ali'ye zekât mükellefi olmadığını söyler.\n\nBu örnekteki zekât vermeme sebebini ifade eden kavram aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Haram",
+        "B": "İllet",
+        "C": "Şart",
+        "D": "Mâni",
+        "E": "Fesad"
+      },
+      "correct": "D",
+      "analysis": "MÂNİ: Şer ‘î bir hükmün veya sebebinin\ngerçekleşmesini engelleyen vasıf ya da durum anlamında\nfıkıh usulü terimi.\nİLLET: Hükmün amacını genellikle gerçekleştirdiği\nkabul edilen açık ve istikrarlı vasıf anlamında fıkıh usulü\nterimi.\nŞART: Usûl-i fıkıhta vaz‘î hükümlerden biri; fürû-i\nfıkıhta hukukî işlemin başlaması veya sona ermesinin\nilerideki bir olaya bağlanması yahut hukukî işlem için\nkayıtlar konması anlamında bir terim.\nFESAD: Bir ibadetin veya hukukî işlemin, vasıf ve\nşartlarındaki eksiklik ve bozukluk sebebiyle hükümsüz\nolması anlamında fıkıh terimi.\nHARAM: Yapılması din tarafından yasaklanan fiil."
+    },
+    {
+      "id": "il-082",
+      "number": 82,
+      "topic": "Zekât · Fıtır Sadakası",
+      "year": "2020 MBSTS",
+      "stem": "I. Nisab miktarı mala sahip olunması\nII. Nisap miktarı malın üzerinden bir yıl geçmiş Olması\nIII.Bayramın birinci günü fecir vaktinin girmiş olması\nVerilenlerden hangileri Hanefi Mezhebi’ ne göre fitir\nSadakasının vacip olma şartlarındandır?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "correct": "D",
+      "analysis": "• Fıtır sadakası (sadaka-i Fıtır); insan olarak yaratılmanın\nve Ramazan orucunu tutup bayrama ulaşmanın bir şükrü\nolarak; dinen zengin olup Ramazan ayının sonuna yetişen\nMüslümanın, belirli kimselere vermesi vacip olan bir\nsadakadır. Vacip oluşu, sünnetle sabittir.\nKişi, kendisinin ve küçük çocuklarının fitrelerini vermekle\nyükümlüdür. Hz. Peygamber, köle-hür, büyük-küçük, kadın-\nerkek her Müslümana fitrenin gerektiğini ifade etmiştir.\nFıtır sadakasının vacip olma zamanı Ramazan\nBayramının birinci günü olmakla birlikte, bayramdan\nönce de verilebilir. Hatta bu daha faziletlidir. Bununla\nbirlikte, bayram günü veya daha sonra da verilebilir. Ancak,\nbayram namazından önce verilmesi müstehap kabul\nedilmiştir."
+    },
+    {
+      "id": "il-083",
+      "number": 83,
+      "topic": "Zekât · Madenler",
+      "year": "2022 KPSS DİKAB",
+      "stem": "Klasik dönem İslam hukukunda\nmadenler zekâta tabi olup olmama bakımından farklı şekillerde\nele alınmıştır. Bu kapsamda mezheplerden biri madenleri altın,\ngümüş, demir, bakır gibi katı olup eritilebilen ve dökümü\nyapılabilen madenler, mermer, kireç taşı, kömür gibi erimeye\nuygun olmayan katı madenler, civa ve petrol gibi sin olup\nkatılaşmayan madenler şeklinde üç kategoride ele almıştır.\nBunlardan da eritilmeye uygun olmayan madenlerle sıvı olup\nkatılaşmayan madenleri zekâta tabi görmemiştir.\nBu görüş aşağıdaki mezheplerden hangisine aittir?",
+      "options": {
+        "A": "Maliki",
+        "B": "Şafii",
+        "C": "Hanbeli",
+        "D": "Hanefi",
+        "E": "Zahiri"
+      },
+      "correct": "D",
+      "analysis": "Maden ve definelerin zekâtı\n• Alimlerin çoğunluğuna göre, sahibi bilinmeyen definelerin 1/5'i\ndevlete, geri kalanı da bulan kimseye aittir. Madenler üç kısımdır:\n1)Katı olup ateşte eritilebilen, dökümü yapılabilen madenler: altın,\ngümüş, demir, bakir, kalay, nikel\n2)Eritilmeye elverişli olmayan kati madenler: Kömür, kireç, yakut,\nalçı taşı ve elmas\n3)Sıvı halde bulunan madenler: Petrol, sudan elde edilen tuz, zift\n*Hanefi mezhebine göre, bu üç grup madenden sadece birinci\ngruptakiler, yani isi ile eritilip şekillendirilebilen madenler zekata\ntabidir. Bu mezhebe göre, madenler ganimet hükmünde\nolduğundan 1/5 nisbetinde zekat vermek gerekir. Eritilmeyen ve\nsıvı olan madenlere ise, zekat vermek gerekmez.\n*Şafiiler ise, \"Ey iman edenler! Kazandıklarınızın iyilerinden ve\nrızık olarak yerden size çıkardıklarımızdan hayra harcayın. \"\n(Bakara Suresi 267.Ayet) mealindeki ayeti bütün madenlere teşmil\netmezler. Bunlara göre, sadece altın ve gümüş zekata tabidir, diğer\nmadenlere zekat düşmez.\n*Ahmed bin Hanbel ise bütün madenlerin ayetin içine girdiğini,\ndolayısıyla zekata tabi olduğunu ifade eder. Ahmed bin Hanbel' e\ngöre madenlerden 1/40 nisbetinde zekat alınır.\n*Imam Malik de, eğer emek ve masraf çok ise 1/40, maden emek\nve masrafa galip ise 1/5'inin zekat olarak verileceği kanaatindedir."
+    },
+    {
+      "id": "il-084",
+      "number": 84,
+      "topic": "Zekât · Zekât Hesaplama",
+      "year": "2018 DHBT 1",
+      "stem": "Hanefilere göre;\nI.Maden ve defineler,\nII. ticari eşyalar,\nIII.Tarım ürünleri,\nIV. Altın ve gümüş\nŞeklindeki malların hangilerinde Zekât, kırkta bir\n(%2,5) oranında verilmelidir?",
+      "options": {
+        "A": "Yalnız",
+        "B": "Yalnız IV",
+        "C": "Il ve IV",
+        "D": "I, II ve III",
+        "E": "II, III ve IV"
+      },
+      "correct": "C",
+      "analysis": "Altın, gümüş, para 1/40 (%2,5)\nKoyun ve keçi 1/40 (%2,5)\nTicaret malları 1/40 (%2,5)\nİnek, manda vb. büyükbaş 1/30 (%3,3)\nhayvanlar\nTarım ürünleri (sulama yok) 1/10 (%10)\nTarım ürünleri (sulama var) 1/20 (%5)\nMaden ve define 1/5 (%20)\nDeniz ürünleri 1/5 (%20)\nAltın, gümüş, para 1/40 (%2,5)\nKoyun ve keçi 1/40 (%2,5)\nTicaret malları 1/40 (%2,5)\nİnek, manda vb. büyükbaş 1/30 (%3,3)\nhayvanlar\nTarım ürünleri (sulama yok) 1/10 (%10)\nTarım ürünleri (sulama var) 1/20 (%5)\nMaden ve define 1/5 (%20)\nDeniz ürünleri 1/5 (%20)"
+    },
+    {
+      "id": "il-085",
+      "number": 85,
+      "topic": "Zekât · Zekât Hesaplama",
+      "year": "2017 MBSTS",
+      "stem": "Avrupa’da çalışıp emekli olduktan sonra\nmemleketine Dönen ve çiftçilik yapmaya karar veren Ahmet\nAmca, Dört yüz bin lira değerindeki birikiminin yarısını bankaya\nYatırır. Kalan paranın yarısıyla Kastamonu’daki köyünde Bir ev\nyaptırır, diğer yarısıyla da bir traktör satın alır. Çiftçilik yaptığı ilk\nyılın sonunda ise elli bin lira değerinde Ürün elde eder.\nAhmet Amca’nın bir yılın sonunda zekât vermesi\nGereken mallar ve bunların oranları, aşağıdakilerin\nHangisinde doğru verilmiştir?",
+      "options": {
+        "A": "Bankadaki paradan ve üründen %2,5",
+        "B": "Bankadaki paradan %2,5, üründen %10",
+        "C": "Tüm mal varlığından %2,5",
+        "D": "Bankadaki paradan %2,5, ev ve traktörden %5, Üründen %10",
+        "E": "Bankadaki para ve traktörden %2,5, üründen %10"
+      },
+      "correct": "B",
+      "analysis": ""
+    },
+    {
+      "id": "il-086",
+      "number": 86,
+      "topic": "Zekât · Zekât Hesaplama",
+      "year": "2020 DHBT Ö.Ö",
+      "stem": "Hanefi Mezhebi’ ne mensup Ali Bey,\nzekât mükellefi olan Biridir. Mal varlığı arasında sadece\nyağmur suyu ile Sulanan tarlasından hasat ettiği 200 ton\nbuğday ile Sulama bedelini karşılayarak elde ettiği 20 ton\nfasulye Bulunmaktadır. Ayrıca üzerinden bir yıl geçmiş\nbulunan 400 gr. Altını da vardır.\nBuna göre Ali Bey’in vermesi gereken zekât miktarı\nAşağıdakilerden hangisidir?",
+      "options": {
+        "A": "20 ton buğday – 2 ton fasulye – 10 gr. Altın",
+        "B": "20 ton buğday – 1 ton fasulye – 10 gr. Altın",
+        "C": "10 ton buğday – 1 ton fasulye – 15 gr. Altın",
+        "D": "20 ton buğday – 1 ton fasulye – 15 gr. Altın",
+        "E": "10 ton buğday – 2 ton fasulye – 10 gr. Altın"
+      },
+      "correct": "B",
+      "analysis": ""
+    },
+    {
+      "id": "il-087",
+      "number": 87,
+      "topic": "Zekât · Zekât Hesaplama",
+      "year": "2022 KPSS DİKAB",
+      "stem": "Memurluk yapan Yunus Bey\nmaaşının bir kısmını biriktirmektedir. 2021 yılı Ramazan\nayında biriktirdiği para 300 bin TL'ye ulaşır. Üç ay sonra\nmiras yoluyla kendisine 200 bin TL nakit para ve 100 bin\nTL değerinde bir arsa kalır. Yunus Bey parasının 150 bin\nTL'siyle bir araba satın alır. 2022 yılı Ramazan ayına\ngelindiğinde Yunus Bey'in 350 bin TL parası, 100 bin TL\ndeğerinde arsası ve 150 bin TL değerinde arabası\nbulunmaktadır.\nHanefi mezhebine göre Yunus Bey'in vermesi gereken\nzekât miktarı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Nakit paranın ve arsanın toplam değeri olan 450 bin TL üzerinden zekât verir.",
+        "B": "Nakit paranın, arsanın ve arabanın toplam değeri olan 600 bin TL üzerinden zekât verir.",
+        "C": "Bir yılın sonunda elinde kalan 350 bin TL üzerinden zekât verir.",
+        "D": "Bir yıl boyunca elinde duran 150 bin TL üzerinden zekât verir.",
+        "E": "Sene başında elinde olan 300 bin TL üzerinden zekât verir."
+      },
+      "correct": "C",
+      "analysis": ""
+    },
+    {
+      "id": "il-088",
+      "number": 88,
+      "topic": "Zekât · Zekât Hesaplama",
+      "year": "2024 MBSTS",
+      "stem": "Toprak mahsullerinin zekâtıyla ilgili,\nI. Ebu Hanife'ye göre zekâta tabi olan toprak ürünlerinde nisap şartı aranır.\nII. Toprak ürünlerinde zekât, duruma göre 1/10 ya da 1/20 oranında verilir.\nIII. Toprak ürünlerinin sahiplerinin vefatıyla zekât yükümlülüğü de düşer.\nIV. Hanefilere göre sene içerisinde her mahsul alındığında zekât verilmesi gerekir.\n\nbilgilerinden hangileri doğrudur?",
+      "options": {
+        "A": "I ve II",
+        "B": "I ve III",
+        "C": "II ve IV",
+        "D": "III ve IV",
+        "E": "II ve III"
+      },
+      "correct": "C",
+      "analysis": "Tarım ürünleri (sulama yok) 1/10 (%10)\nTarım ürünleri (sulama var) 1/20 (%5)\n• İmam Ebû Hanîfe’ye göre, az veya çok bütün toprak ürünleri\nzekâta tâbidir. İmam Mâlik ve İmam Şâfiî’ye göre, bir sene\nsaklanabilen ve gıda amaçlı tüketilen toprak ürünleri zekâta tâbidir\n• Zamanında zekâtını vermeyen bir kişi, daha sonra fakir düşer ve\nzekât borcunu ödemeden ölürse zekât sorumluluğundan\nkurtulamaz. Bu durumdaki kişi mirasçılarına, zekât borcunu\nödemeleri hususunda vasiyette bulunmalıdır. Şâyet vasiyet\netmeden ölürse günahkâr olur. Geride kalan varisleri onun adına\nzekâtı verirlerse bu borçtan kurtulacağı ümit edilir.\n• Hanefî mezhebine göre toprak ürünlerinin zekâta tâbi\nolabilmeleri için üzerlerinden bir yılın geçmesi (havl) şart\ndeğildir. Bir sene içinde kaç defa mahsul alınırsa her defasında\nzekât verilmesi gerekir. Öşür yükümlülüğü için akıl ve bulûğ şartı\naranmaz"
+    },
+    {
+      "id": "il-089",
+      "number": 89,
+      "topic": "Hac · Kavramlar ve Karma",
+      "year": "2014 DHBT 1",
+      "stem": "Hac ibadetiyle yükümlü olmanın şartlarından\nbirisi de Kişinin mali ve bedenî imkânlarının hac yapmaya\nyeterli Olmasıdır. Bu şart; hac yolculuğuna çıkacak kişinin\nHacca gidip gelinceye kadar kendisinin ve bakmakla Yükümlü\nolduğu kimselerin geçimlerini sağlayacak Ölçüde bir zenginlik\nile hac için yeterli zamana ve Sıhhate sahip olması anlamına\ngelmektedir.\nBu şart aşağıdakilerden hangisiyle ifade Edilmektedir?",
+      "options": {
+        "A": "İrade",
+        "B": "Teklif",
+        "C": "İstitâat",
+        "D": "Tehallül",
+        "E": "İhsar"
+      },
+      "correct": "C",
+      "analysis": "Tehallül: İhram yasaklarının kalkması anlamında bir fıkıh\nterimi\nİstitâat: yapabilme güç ve imkânı, hac yolculuğuna çıkacak\nkişinin gidip dönünceye kadar kendisinin ve bakmakla\nyükümlü olduğu kimselerin geçimlerini sosyal seviyelerine\nuygun olarak sağlayacak malî güce ve hac için yeterli zamana\nve malî güce sahip olması anlamına gelmektedir\nİhsar: hac veya umre yapmak üzere ihrama girdikten\nsonra, hac ve umrenin tamamlanmasının engellenmesi;\nherhangi bir sebeple tavaf ve vakfe yapma imkanının\nortadan kalkması\nRemel: Tavafın, ilk üç şavtında kısa adımlarla koşarak ve\nOmuzları hafifçe silkeleyerek yürüme\nHervele: sa’y sırasında kısa adımlarla koşarak canlı ve Çalımlı\nyürüme\nİzdıba: İhram kıyafetinde sağ kolu ve omuzu ridânın\nDışında bırakma\nKudüm: sözlükte bir yere gelmek veya varmak anlamına gelir.\nBir hac terimi olarak, “ifrad haccı” yapanların Mekke’ye\nvardıklarında yaptıkları ilk tavaftır.\nNezir: Dinen mükellef tutulmadığı halde kişinin kendi\nvaadiyle üzerine vâcip kıldığı ibadet.\nBedel: Bazı ibadet ve borçlarda aslî şekliyle ifanın mümkün\nolmaması durumunda onun yerini alan ifa şekli.\nİrade: Bir davranışı tercih edip gerçekleştirme gücü\nanlamında terim\nTeklif: Allah’ın kulunu bir işi yapma veya yapmama\nhususunda yükümlü tutması anlamında terim."
+    },
+    {
+      "id": "il-090",
+      "number": 90,
+      "topic": "Hac · Kavramlar ve Karma",
+      "year": "2020 DHBT 1",
+      "stem": "Hac ibadeti sırasında erkeklerin yaptığı;\nI.Tavafın, ilk üç şavtında kısa adımlarla koşarak ve Omuzları\nhafifçe silkeleyerek yürüme,\nII. sa’y sırasında kısa adımlarla koşarak canlı ve Çalımlı\nyürüme,\nIII.İhram kıyafetinde sağ kolu ve omuzu ridânın Dışında\nbırakma\nUygulamalarına verilen isimler aşağıdakilerin Hangisinde\ndoğru sıralanmıştır?",
+      "options": {
+        "A": "Hervele-remel – izdıba",
+        "B": "Remel-Hervele – izdıba",
+        "C": "Kudüm – Hervele – nezir",
+        "D": "Hervele-kudüm – remel",
+        "E": "Remel-kudüm – nezir"
+      },
+      "correct": "B",
+      "analysis": ""
+    },
+    {
+      "id": "il-091",
+      "number": 91,
+      "topic": "Hac · Kavramlar ve Karma",
+      "year": "2022 MBSTS",
+      "stem": "Hanefi Mezhebi ’ne mensup olan Ahmet\nAmca ile eşi Hatice Teyze hac yapma niyetiyle ihrama girerler.\nHenüz kudüm tavafını yapma imkânı bulamadan trafik Kazası\ngeçirerek hastaneye kaldırılırlar. Ancak Kurban Bayramı’ndan\nsonra hastaneden çıkabilirler. Daha sonra bu haccı kaza\netmelerinin gerekli olduğunu öğrenirler\nBu parçadaki durumu ifade eden kavram Aşağıdakilerden\nhangisidir?",
+      "options": {
+        "A": "Remel",
+        "B": "Bedel",
+        "C": "Özür",
+        "D": "İhsar",
+        "E": "Hervele"
+      },
+      "correct": "D",
+      "analysis": ""
+    },
+    {
+      "id": "il-092",
+      "number": 92,
+      "topic": "Hac · Kavramlar ve Karma",
+      "year": "2023 KPSS DKAB",
+      "stem": "• Sa'y yaparken koşar adımlarla yürümek\n• Bazı ihram yasaklarının ihlali durumunda büyükbaş hayvan kesmek\n• Tavaf esnasında canlı ve çalımlı bir şekilde yürümek\n• Bazı ihram yasaklarının ihlali durumunda küçükbaş hayvan kesmek\n\nVerilen ifadeler arasında hacla ilgili aşağıdaki kavramlardan hangisinin tanımı yoktur?",
+      "options": {
+        "A": "Bedene",
+        "B": "Hervele",
+        "C": "İhsar",
+        "D": "Dem",
+        "E": "Remel"
+      },
+      "correct": "C",
+      "analysis": "BEDENE: Hac ve umre yapan kimselerin kestikleri deve\nve sığır cinsinden kurbanlar\nHERVELE: Hac ve umrede Safâ ile Merve arasında\nsa‘y yaparken belli bir mesafenin süratli ve canlı bir\nyürüyüşle geçilmesi\nİHSAR: Hac veya umre için ihrama girdikten sonra\nbunların tamamlanmasını engelleyen bir durumun ortaya\nçıkması\nDEM: Hac ve umre yapan kimselerin kestikleri koyun ve\nkeçi cinsinden kurbanlar\nREMEL: Ardından sa ‘y yapılan tavafların ilk üç\nşavtında yapılması sünnet olan hızlıca ve çalımlı\nyürüyüş."
+    },
+    {
+      "id": "il-093",
+      "number": 93,
+      "topic": "Hac · Kavramlar ve Karma",
+      "year": "2024 MBSTS",
+      "stem": "Hanefilere göre vekaletin geçerli olduğu durumlar arasında;\nI. zekât,\nII. hac,\nIII. oruç\nibadetlerinden hangileri yer almaktadır?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "correct": "C",
+      "analysis": "a) Namaz, oruç, itikâf gibi sadece bedenle yapılan\nibadetlerde vekâlet mutlak olarak câiz değildir. Hiç kimse\nbaşkası adına, onun yerine oruç tutamaz, namaz kılamaz. Bu\ntür ibadetlerin vekâleten yapılması ile yükümlünün\nsorumluluğu kalkmaz.\nb) Zekât, kurban, sadaka gibi yalnız mal ile yapılan\nibadetlerde vekâlet, mutlak olarak câizdir. Bir kimse zekâtını\nbizzat verebileceği gibi, kendi adına vermek üzere başkasını\nvekil de edebilir.\nc) Hac gibi hem bedenî hem de malî ibadetlerde ise,\nyükümlünün bizzat edadan aczi halinde vekâlet câizdir; aksi\nhalde câiz değildir. Ölüm, yaşlılık, devamlı hastalık, kadınların\nbirlikte yolculuk yapacak mahremlerinin bulunmayışı gibi\nsebeplerle bizzat haccedemeyecek kimselere vekâleten yapılan\nhac, onlar adına yapılmış olur. Bu durumdaki kimselerden,\nüzerlerine hac farz olmuş olanların, bedel göndererek\nvekâleten hac yaptırmaları gerekir. Vekâleten yapılan hac ile\nbunların hac borçları eda edilmiş sayılır."
+    },
+    {
+      "id": "il-094",
+      "number": 94,
+      "topic": "Hac · Kavramlar ve Karma",
+      "year": "2024 MBSTS",
+      "stem": "Osman kanser hastasıdır ve hastalığı günden güne artmaktadır. Ölmeden önce haccını tamamlamak için eşi Zeynep ile birlikte hac için başvururlar. Nihayet ikinci sene kura kendilerine çıkar. Birlikte hac yapmak üzere Mekke'ye gider ve hac için ihrama girerler. Ancak daha Arafat'ta vakfeyi yapmadan önce Osman fenalaşır ve vefat eder. Eşi Zeynep ise yanında mahremi olmadığı için tavaf ve vakfeyi yapamadan Türkiye'ye dönmek zorunda kalır.\n\nBuna göre Zeynep'in haccının durumunu ifade eden kavram aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Fevat",
+        "B": "Iztıba",
+        "C": "İhsar",
+        "D": "Hedy",
+        "E": "Remel"
+      },
+      "correct": "C",
+      "analysis": "İHSÂR: Hac veya umre için ihrama girdikten sonra bunların\ntamamlanmasını engelleyen bir durumun ortaya çıkması\nanlamında fıkıh terimi\nFEVÂT: haccetmek üzere ihrama giren kişinin Arafat\nvakfesine yetişememesi, vakfe süresi içinde bir an olsun\nArafat'ta bulunamamasıdır.\nIZTIBÂ: İhramlı iken sağ omuzun açık bırakılması anlamında\nbir fıkıh terimi.\nHEDY: Hac ve umre yapan kimselerin Harem sınırları içinde\nkestikleri kurban.\nREMEL: Ardından sa‘y yapılan tavafların ilk üç şavtında\nyapılması sünnet olan hızlıca ve çalımlı yürüyüş"
+    },
+    {
+      "id": "il-095",
+      "number": 95,
+      "topic": "Hac · Hac Çeşitleri",
+      "year": "2018 MBSTS",
+      "stem": "Hac Türlerinden;\nI.İfrad, II. Kıran, III.Temettü\nHangilerinde umre ibadeti de gerçekleştirilmektedir?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "Yalnız III",
+        "D": "I ve ll",
+        "E": "II ve III"
+      },
+      "correct": "E",
+      "analysis": "• HAC ÇEŞİTLERİ\n1. İfrad Haccı: Umresiz yapılan hac\ndemektir. Hacı adayı ihrama girerken sadece\nhacca niyet eder ve hac vazifelerini yerine\ngetirir. Kurban kesmek vâcib değildir.\n2. Temettü Haccı: Umre ve haccı ayrı ayrı\nihrama girerek yapmaktır. Hacı adayı önce\numre için ihrama girip umre vazifelerini yapar\nve ihramdan çıkar. Günü gelince yeniden\nihrama girerek hac vazifelerini yerine getirir.\nKurban kesmek vacibdir.\n3. Kiran Haccı: Umre ve haccı bir ihramda\nyapmaktır. Hacı adayı ihrama girerken hem\numre hem de hacca niyet eder. Önce umreyi\nyapar fakat ihramdan çıkmaz, sonra da haccı\nyapar. Kurban kesmek vacibdir.\n• Şevval, Zilkade ve Zilhicce ayının ilk on\ngününden önce hac ibadeti için ihrama\ngirilmemektedir. Bu aylar dışında ihrama\ngiren bir Müslüman hac ibadeti değil umre\nibadeti yapmış kabul edilmektedir. Çünkü hac\nibadeti için belirtilen aylar bulunmaktadır. Bu\nayların dışında Hac ibadetini yerine getirmek\nsöz konusu olmamaktadır.\nGÜN KIRAN İFRAD TEMETTÜ\nHACCI HACCI HACCI\n1 X X\n2 X X\n3 X X\n4 X X\n5 X\n6 X\n7 X\n8 X\n9 X X X\n10 X X X\n11 X X X\n12 X X X\n13 X X X\n14\n15\n16\n17\n18\n19\n20"
+    },
+    {
+      "id": "il-096",
+      "number": 96,
+      "topic": "Hac · Hac Çeşitleri",
+      "year": "2019 KPSS",
+      "stem": "Hac ve umre yapmak üzere Türkiye’den Mekke’ye giden\nNecmettin ve Sezai isimli iki arkadaştan Necmettin uzun Bir süre ihram\nyasaklarına uymanın kendisine zor Geleceğini düşünmüştür. Bu nedenle\nhac ve umreyi ayrı Ayrı yapmaya niyet etmiş ve umreyi tamamladıktan\nSonra ihramdan çıkarak daha sonra hac için tekrar İhrama girmiştir.\nSezai ise, hac ve umreye birlikte niyet Ederek tek ihramla önce umreyi\nsonra da haccını eda Etmiştir.\nBu kişilerin yaptıkları hac çeşitleri aşağıdakilerden Hangisinde\ndoğru sırayla verilmiştir?\nNecmettin Sezai",
+      "options": {
+        "A": "İfrad Temettü",
+        "B": "Temettü Kıran",
+        "C": "Kiran İfrad",
+        "D": "İfrad Kıran",
+        "E": "Temettü İfrad"
+      },
+      "correct": "B",
+      "analysis": ""
+    },
+    {
+      "id": "il-097",
+      "number": 97,
+      "topic": "Hac · Hac Çeşitleri",
+      "year": "2021 MBSTS",
+      "stem": "Hac ve umre yapan kimselerin Harem sınırları içinde\nKestikleri kurbana hedy denir. Nafile olarak herkes hat Sırasında kurban\nkesebilir. Ancak bazı hac türlerinde Hedy kesmek vacip hükmündedir.\nBu parçadan hareketle Hanefilere göre;\nI.İfrad, II. Temettü, III.Kıran\nHaclarından hangilerinde hedy kurbanı kesilmesi Vaciptir?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "correct": "D",
+      "analysis": ""
+    },
+    {
+      "id": "il-098",
+      "number": 98,
+      "topic": "Hac · Hac Çeşitleri",
+      "year": "2020 MBSTS",
+      "stem": "Tabloda hacca giden bir kişinin zilhicce ayında ihramlı geçirdiği günler X işaretiyle gösterilmiştir:\n• Ali: 1–13. günler kesintisiz ihramlı\n• Alp: 9–13. günler ihramlı\n• İsa: 14–20. günler ihramlı\n• Nuh: 1–4 ve 9–13. günler ihramlı\n• Veli: 1–4 ve 14–20. günler ihramlı\n\nBu tablodaki kişilerden hangisinin geçerli bir Temettü haccı yaptığı söylenebilir?",
+      "options": {
+        "A": "Ali",
+        "B": "Alp",
+        "C": "Isa",
+        "D": "Nuh",
+        "E": "Veli"
+      },
+      "correct": "D",
+      "analysis": ""
+    },
+    {
+      "id": "il-099",
+      "number": 99,
+      "topic": "Hac · Hac Çeşitleri",
+      "year": "2021 KPSS",
+      "stem": "Kafile başkanı havaalanında toplanmış olan hacı\nAdaylarına uçağa binmeden önce nasıl ihrama Gireceklerini\nanlatmış ve ibadetler öncesinde niyetin Önemini vurgulamıştır.\nHaccın çeşitlerini açıkladıktan Sonra, ilk olarak Mekke’ye\ngideceklerini ve umre yapar Yapmaz hiç vakit kaybetmeden\nArafat’ta vakfeye durmak üzere yola çıkacaklarını hatırlatmıştır.\nBuna göre hacı adaylarının;\nI.İfrad,\nII. Kıran,\nIII.Temettü\nHac türlerinden hangilerine niyet etmeleri gerekir?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "Yalnız III",
+        "D": "I ve ll"
+      },
+      "correct": "B",
+      "analysis": "• HAC ÇEŞİTLERİ\n1. İfrad Haccı: Umresiz yapılan hac\ndemektir. Hacı adayı ihrama girerken sadece\nhacca niyet eder ve hac vazifelerini yerine\ngetirir. Kurban kesmek vâcib değildir.\n2. Temettü Haccı: Umre ve haccı ayrı ayrı\nihrama girerek yapmaktır. Hacı adayı önce\numre için ihrama girip umre vazifelerini yapar\nve ihramdan çıkar. Günü gelince yeniden\nihrama girerek hac vazifelerini yerine getirir.\nKurban kesmek vacibdir.\n3. Kiran Haccı: Umre ve haccı bir ihramda\nyapmaktır. Hacı adayı ihrama girerken hem\numre hem de hacca niyet eder. Önce umreyi\nyapar fakat ihramdan çıkmaz, sonra da haccı\nyapar. Kurban kesmek vacibdir."
+    },
+    {
+      "id": "il-100",
+      "number": 100,
+      "topic": "Hac · Hac Çeşitleri",
+      "year": "2024 MBSTS",
+      "stem": "Aşağıdaki tabloda hacca giden bir kişinin zilhicce ayında ihramlı geçirdiği günler X işaretiyle gösterilmiştir:\n• Faruk: 1–4 ve 14–20. günler ihramlı\n• Yunus: 9–13. günler ihramlı\n• Melek: 9–13 ve 17–20. günler ihramlı\n• İshak: 1–4 ve 9–13. günler ihramlı\n• Merve: 1–13. günler kesintisiz ihramlı\n\nHanefilere göre bu kişilerden hangisinin geçerli bir kıran haccı yaptığı söylenebilir?",
+      "options": {
+        "A": "Faruk",
+        "B": "Yunus",
+        "C": "Melek",
+        "D": "İshak",
+        "E": "Merve"
+      },
+      "correct": "E",
+      "analysis": "GÜN KIRAN İFRAD TEMETTÜ\nHACCI HACCI HACCI\n1 X X\n2 X X\n3 X X\n4 X X\n5 X\n6 X\n7 X\n8 X\n9 X X X\n10 X X X\n11 X X X\n12 X X X\n13 X X X\n14\n15\n16\n17\n18\n19\n20"
+    },
+    {
+      "id": "il-101",
+      "number": 101,
+      "topic": "Hac · Tavaf",
+      "year": "2018 DHBT 1",
+      "stem": "“İnsanlar arasında haccı ilan\net ki gerek yaya olarak Gerekse uzak yollardan\ngelen yorgun develer üzerinde sana gelsinler.\nGelsinler ki kendilerine ait birtakım\nMenfaatlere şahit olsunlar... Sonra kirlerini\ngidersinler, Adaklarını yerine getirsinler ve\nBeyt-i Atik’i (Kâbe’yi)\nTavaf etsinler.” (Hac, 22:27-29)\nBu ayette emredilen tavaf aşağıdakilerden\nhangisiyle İsimlendirilmektedir?",
+      "options": {
+        "A": "Ziyaret",
+        "B": "Kudüm",
+        "C": "Nezir",
+        "D": "Tatavvu",
+        "E": "Veda"
+      },
+      "correct": "A",
+      "analysis": "Kudüm: “Kudüm”, sözlükte bir yere gelmek veya varmak anlamına\ngelir. Bir hac terimi olarak, “ifrad haccı” yapanların Mekke’ye\nvardıklarında yaptıkları ilk tavaftır. Bu tavafın yapılması sünnettir.\nİfrad haccı niyetiyle ihrama giren ancak Mekke’ye uğramadan\ndoğrudan Arafat’a çıkan kimseler ile Arafat vakfesinden önce âdetleri\nkesilmeyen kadınların kudüm tavafı yapmaları gerekmez.\nTatavvu: Mekke’de bulunulan süre içinde farz ve vacip tavaflar\ndışında yapılan tavaflara nafile (tatavvu) tavaf denir.\nVeda: Âfâkî (mîkât sınırları dışından gelen) hacıların Mekke’den\nayrılmadan yapmaları gereken son tavaftır. Buna sader (ayrılma) tavafı\nda denir. Veda tavafı, haccın aslî vaciplerinden biridir\nNezir: Kâbe’yi tavaf etmeyi adayan kimsenin bu adağını yerine getirmesi\nvaciptir. Nezredilen tavaf belli bir zaman ile kayıtlanmış ise bu kayda\nuyulması gerekir.\nZiyaret: Ziyaret veya diğer adıyla ifâza tavafı, haccın rüknüdür. “Ve Beyt-i\nAtîk’i (Kâbe’yi) tavaf etsinler.” (Hac, 22/29) âyetinde kastedilenin, bu tavaf\nolduğu hususunda fakihler arasında görüş birliği vardır. Ayette geçen “Tavaf\netsinler.” emri genel bir ifade olduğu için, Mekkeli olan ve olmayan her hacı\nadayının mutlaka bu tavafı yapması gerekir. Ziyaret tavafının geçerli olması\niçin; Arafat vakfesinin yapılmış olması, Belirli vaktinde yapılması şarttır"
+    },
+    {
+      "id": "il-102",
+      "number": 102,
+      "topic": "Hac · Tavaf",
+      "year": "2020 MBSTS",
+      "stem": "Hanefilere göre;\n●Hac ve umre ile ilgili olmayan,\n• nafile bir ibadet olarak kabul edilen,\n•Yıl içerisinde pek çok kez yapılabilen\nTavaf çeşidi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Kudüm",
+        "B": "Tatavvu",
+        "C": "Veda",
+        "D": "Nezir",
+        "E": "Ziyaret"
+      },
+      "correct": "B",
+      "analysis": ""
+    },
+    {
+      "id": "il-103",
+      "number": 103,
+      "topic": "Hac · Hac Uygulama",
+      "year": "2017 MBSTS",
+      "stem": "Hac ibadeti sırasında\ngerçekleştirilen Şeytan taşlama\nUygulamasının yeri ve zamanı,\naşağıdakilerin Hangisinde doğru olarak\nverilmiştir?",
+      "options": {
+        "A": "Mina – Bayram günleri",
+        "B": "Müzdelife – Arefe günü",
+        "C": "Mina – Arefe günü",
+        "D": "Müzdelife – Bayram günleri",
+        "E": "Arafat – Bayram günleri"
+      },
+      "correct": "A",
+      "analysis": "İHRAMA GİRİLİR: Hac yapacak olan kişilerin ilk işleri ihrama girmektir. İhrama\ngirmeden önce detaylı bir vücut temizliği yapılır. Daha sonra mümkünse boy abdesti\nalınarak ihrama hazırlanılır. Beden temizliğinden sonra erkekler iki parça alt ve üstten\noluşan ihram kıyafetini giyerler. Başlar açık ve ayaklar çıplaktır. Ayaklarına, topukları\nve üstü açık olacak şekilde terlik giyebilirler.\nTAVAF YAPILIR: Hacı adayları ihrama girdikten sonra, telbiye ve tekbirler getirerek\nHarem-i Şerif’e giderler. Kabe’yi görünce telbiyeyi kesip, tehlil ve tekbirlerle dua\nederler.\nSAY YAPILIR: Sa’y kelimesi; koşmak, hızlı yürümek anlamına gelmektedir. Hac ve\numrede Kâbe’nin doğu tarafındaki “Safa” tepesinden başlayarak “Merve” ye dört gidiş,\nMerve’den Safa’ya üç dönüş olmak üzere bu iki tepe arasındaki gidiş-gelişe denir.\nSafa’dan Merve’ye her bir gidişe ve Merve’den Safa’ya her bir dönüşe “şavt” denir. Safa\nile Merve arasındaki yaklaşık 400 metre uzunluğundaki yürüme alanına “Mes’a” denir.\nSa’y yapmak vaciptir.\nTIRAŞ OLUP İHRAMDAN ÇIKMAK: İhramdan ancak saçlar tıraş edilmek suretiyle\nçıkılır. Erkekler saçlarını dipten tıraş eder veya kısaltırlar. Kadınlar ise saçlarının\nucundan bir miktar keserler. Kısaltmada saçların uçlarından alınacak miktar, parmak ucu\nuzunluğundan daha az olmaz\nARAFAT: Zilhicce’nin sekizinci gününe gelindiğinde Mekke’de, tekrardan ihrama\ngirmek için hazırlıklar yapılır. Kerahat vakti değilse, iki rekat ihram namazı kılınır.\nSonra: “Allah’ım! Senin rızan için hac yapmak istiyorum. Bunu kolaylaştır ve kabul\neyle.” diyerek niyet edilir. Arkasından telbiye getirilerek hac için ihrama girilir. Böylece\ntekrar ihram yasakları başlamış olur.\nArafat Vakfesi: Vakfe, Hac sırasında Arafat ve Müzdelife’de belirli bir süre bekleme\nanlamında terimdir\nMüzdelife Vakfesi: Müzdelife, Arafat ile Mina arasında ve Harem sınırları içinde kalan\nbir bölgenin adıdır. Müzdelife’nin sınırları levhalarla belirtilmiştir. Müzdelife’de vakfe\nyapmak haccın vaciplerindendir.\nMİNA VE ŞEYTAN TAŞLAMA: Mekke ile Müzdelife arasında Mescid-i Haram’ın\nyaklaşık 7 km. kuzeydoğusunda ve Harem sınırları içinde bulunan Mina şeytan taşlama,\nkurban kesme, bayram günlerinde konaklama gibi hac ibadetlerinin (menâsik) yapıldığı\nyerdir.\nHAC KURBANI: Temettu ve Kıran haccı yapanların, hac kurbanı (şükür hedyi)\nkesmeleri vaciptir. Her ne kadar sünnete uygun olan, hac kurbanının, büyük şeytana taş\nattıktan sonra kesilmesi ise de taş atmadan önce de kesilmesi mümkündür. Hac kurbanı,\nHarem Bölgesi sınırları içerisinde, bayramın birinci günü tan yerinin ağarmaya\nbaşlamasından itibaren kesilir. Hac kurbanının etinden sahibi dahil herkes yiyebilir"
+    },
+    {
+      "id": "il-104",
+      "number": 104,
+      "topic": "Hac · Hac Uygulama",
+      "year": "2018 MBSTS",
+      "stem": "Hac sırasında bulunulan\nmekân ve buralarda yerine Getirilen\nibadetler ile ilgili olarak;\nI.Safa ve Merve – say\nII. Müzdelife – vakfe,\nIII.Arafat – şeytan taşlama\nEşleştirmelerinden hangileri doğrudur?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve ll",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "correct": "C",
+      "analysis": ""
+    },
+    {
+      "id": "il-105",
+      "number": 105,
+      "topic": "Hac · Hac Uygulama",
+      "year": "2019 KPSS",
+      "stem": "Hac ibadeti kapsamında\nyerine getirilen;\nI.Arafat’ta vakfe yapma,\nII. ihrama girme,\nIII.Şeytan taşlama,\nIV. Tavaf yapma\nUygulamalarından hangilerinin umre\nsırasında da Yapılması zorunludur?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "II ve III",
+        "D": "II ve IV",
+        "E": "III ve IV"
+      },
+      "correct": "D",
+      "analysis": "ZİYARET TAVAFI: Ziyaret tavafı, haccın farzlarındandır. Haccın iki rüknünden\nbirisidir. Buna “İfada tavafı” da denir. Ziyaret Tavafının Vakti Ziyaret tavafının vakti,\nbayramın ilk günü gece yarısından itibaren başlar, ömrün sonuna kadar devam eder.\nUygulamada ziyaret tavafı, tıraş olup ihramdan çıktıktan sonra yapılmaktadır.\nVEDA TAVAF’I: Hacca uzaklardan yani Mikat sınırları dışından gelmiş olanların\n(Afakilerin) Mekke’den ayrılmadan “Veda Tavafı” yapmaları vaciptir. Bu, hacıların\nhacla ilgili olarak yapacakları son görevdir (nüsüktür). Buna “Sader Tavafı” da denir.\nVeda Tavafı, “Allah’ım! Senin rızan için Veda tavafı yapmak istiyorum. Bunu\nkolaylaştır ve kabul eyle” diye niyet edilerek tıpkı diğer tavaflar gibi yapılır."
+    },
+    {
+      "id": "il-106",
+      "number": 106,
+      "topic": "Hac · Hac ve İhram Yasakları",
+      "year": "2014 KPSS DIKAB",
+      "stem": "Hac ve umrenin sahih\nolabilmesinin şartlarından birisi Hac veya\numre yapmak niyetiyle ihrama girmektir.\nİhram, Hac veya umreye niyet eden kimsenin\ndiğer zamanlarda Yapması helal olan bazı\ndavranışları, hac ve umrenin Rükünlerini veya\nbütün adabını tamamlayıncaya kadar\nKendisine haram kılması demektir.\nBuna göre, aşağıdaki fiillerden hangisi\nihram Yasakları arasında yer almaz?",
+      "options": {
+        "A": "Saç veya sakalı tıraş etmek",
+        "B": "El ve ayak tırnaklarını kesmek",
+        "C": "Av hayvanı avlamak",
+        "D": "Vücuda güzel koku sürmek",
+        "E": "Yara üzerine sargı sarmak"
+      },
+      "correct": "E",
+      "analysis": "• İHRAMIN YASAKLARI\nKoku sürünmek, Kokulu sabun kullanmak, Tıraş olmak, bıyıkları\nkesmek,\nSüslenmek maksadıyla kına sürmek, ruj ve oje gibi maddeler\nkullanmak,\nTırnakları kesmek, Vücudundan herhangi bir yerinden kıl koparmak\nveya kesmek, Avlanmak.\n1) Haccın veya Umrenin Kazâ Edilmesini Gerektiren Eksiklikler:\na) Hac için ihrama girdikten sonra henüz Arafat vakfesini yapmadan önce\ncinsel ilişkide bulunmak haccı bozar. Bu konuda mezhepler arasında görüş\nbirliği vardır. Böyle bir kimse küçük baş hayvan (dem) kurban ederek\nihramdan çıkar ve sonraki yıllarda bu haccını kaza etmesi gerekir.\nHac yapmakta olan kişi, Arafat vakfesinden sonra, fakat tıraş olup\nihramdan çıkmadan önce cinsel ilişkide bulunsa, haccı bozulmaz, ancak\nsığır veya deve (bedene) kurban etmesi gerekir. Hanefîler dışındaki üç\nmezhebe göre ise, bu durumda da haccı bozulur.\nb) Umre için ihrama girildikten sonra umre tavafının en az dört dolanımını\nyapmadan, cinsel ilişkide bulunan kimsenin umresi de bozulur. Bozulan\numre bırakılmayıp tamamlandıktan sonra ihramdan çıkılır ve küçük baş\nbir hayvan kurban Ayrıca umrenin yeni bir ihramla kaza edilmesi de\ngerekir.\n2) Deve veya Sığır (Bedene) Gerektiren Eksiklikler:\na) Arafat’taki vakfeden sonra fakat tıraş olup ihramdan çıkmazdan (ilk\ntehallül) önce cinsel ilişkide bulunmak.\nb) Ziyaret tavafını cünüp olarak yapmak. Çoğunluğa göre, kadınların\nâdetli veya loğusa iken ziyaret tavafını yapmaları da aynı cezayı gerektirir.\nAzınlıkta kalan kimi âlimlere göre ise, kadının iradesi dışında oluşan bu\nâdet veya loğusalık durumunda, ziyaret tavafı yaptığı takdirde, buna bir\nceza gerekmez. Bu son görüş grup halinde hareket etmek zorunda kalan\nhanımlar için bir kolaylık sağlar.\nCünüp, abdestsiz, âdetli veya loğusa olarak yapılan tavaf, hangi çeşit tavaf\nolursa olsun abdestli olarak yeniden yapılırsa ceza düşer.\n3) Koyun veya Keçi Kesmeyi (Dem) Gerektiren Eksiklikler:\nBunlar, hac ve umrenin vacipleriyle ve ihram yasaklarıyla ilgili eksiklikler\nolmak üzere ikiye ayrılır:\na) Hac ve umrenin vacipleriyle ilgili olanlar:\n1) Mîkâtı ihramsız geçmek. Umre veya kudûm tavafı gibi bir hac\nmenâsikini ifa etmeden önce, geri dönüp mîkâtte yeniden ihrama girilirse\nceza düşer.\n2) Sa’yin tamamını veya en az dört şavtını terk etmek veya özürsüz\nyürüyerek yapmamak.\n3) Müzdelife vakfesini özürsüz olarak terk etmek.\n4) Şeytan taşlamayı hiç yapmamak veya bir günde atılması gereken\ntaşların yarıdan çoğunu atmamak. Yarıdan çoğu atılmışsa, eksik bırakılan\nher bir taş için sadaka vermek gerekir."
+    },
+    {
+      "id": "il-107",
+      "number": 107,
+      "topic": "Hac · Hac ve İhram Yasakları",
+      "year": "2016 DHBT 1",
+      "stem": "Fıkıh terimi olarak dem, hac\nve umre esnasında bir Vacibin terki,\ngeciktirilmesi veya bir ihram yasağının\nÇiğnenmesine ceza olarak küçükbaş\nhayvanların Kesilmesini ifade eder.\nHanefilere göre aşağıdakilerden hangisi bu\ncezayı Gerektiren durumlardan biri\ndeğildir?",
+      "options": {
+        "A": "Müzdelife vakfesini özürsüz terk etmek",
+        "B": "Veda tavafını terk etmek",
+        "C": "Say yapmamak",
+        "D": "Arafatta vakfe yapmamak",
+        "E": "Şeytan taşlamayı terk etmek"
+      },
+      "correct": "D",
+      "analysis": ""
+    },
+    {
+      "id": "il-108",
+      "number": 108,
+      "topic": "Hac · Hac ve İhram Yasakları",
+      "year": "2020 KPSS İHL",
+      "stem": "İhramlı iken Harem\nbölgesinde yapılması yasak olan Şeylerin\nyapılmasına cinayet denir ve bu durum ceza\nGerektirir. Hac veya umrede vacip olan\nmenasikten Birinin mazeretsiz olarak terk\nedilmesi veya zamanında Yapılmaması da ceza\ngerektirmesi açısından cinayet Hükmündedir.\nBu cinayetlerin bazısının işlenmesi\nDurumunda kefaret ve ceza olarak büyükbaş\nhayvan (bedene) kesilmesi gerekir.\nHanefilere göre aşağıdaki cinayetlerden\nhangisi bu Kapsamdadır?",
+      "options": {
+        "A": "Mikat sınırını ihramsız geçmek",
+        "B": "Müzdelife vakfesini özürsüz terk etmek",
+        "C": "Sa’y yapmayı terk etmek",
+        "D": "Şeytan taşlamayı terk etmek",
+        "E": "Ziyaret tavafını cünüp olarak yapmak"
+      },
+      "correct": "E",
+      "analysis": ""
+    },
+    {
+      "id": "il-109",
+      "number": 109,
+      "topic": "Hac · Hac ve İhram Yasakları",
+      "year": "2021 KPSS İHL",
+      "stem": "Hac ibadeti için Mekke’de\nbulunan Ahmet, sa’y Yaptıktan sonra kaldığı\notele gidip duş almış ve bir Müddet\nuyumuştur. Uyandığında ihramdan çıkmak için\nSaçından bir tutam kesmeyi unuttuğunu,\nüstelik güzel Kokulu şampuan ve duş jeli ile\nyıkandığını hatırlamıştır. Hemen din\ngörevlisine gidip bu durumda ne yapması\nGerektiğini sormuştur.\nHanefilerin görüşünü esas alan din\ngörevlisi, Ahmet’e aşağıdaki cevaplardan\nhangisini vermiş Olabilir?",
+      "options": {
+        "A": "Güzel koku kullanmak ihram yasakları arasında yer Almadığından ceza ödemen gerekmez.",
+        "B": "Hac ibadetini tamamladığın için ceza ödemen Gerekmez.",
+        "C": "İhramlı iken güzel koku kullandığın için ceza olarak Küçük baş hayvan (dem) kesmen gerekir.",
+        "D": "Ihramın şartlarına uymadığın için haccını kaza etmen gerekir",
+        "E": "İhramlı iken güzel koku kullandığın için ceza olarak büyük baş (bedene) kesmen gerekir"
+      },
+      "correct": "D",
+      "analysis": "5) Ziyaret veya umre tavafının son üç şavtını veya sadece birini\nyapmamak.\n6) Âfâkî olanların, vedâ tavafını veya bu tavafın en az dört şavtını\nyapmaması.\n7) Ziyaret, umre ve vedâ tavafı gibi farz ve vâcip hükmündeki bir tavafta\nsetr-i avrete uymamak.\n8) Ziyaret ve umre tavaflarını abdestsiz; kudüm, vedâ ve umre tavaflarını\ncünüp olarak yapmak. Tavaf abdestli olarak yeniden yapılırsa, ceza düşer.\n9) Arefe günü, Arafat’tan güneş batmadan önce ayrılmak.\n10) Ebû Hanife’ye göre, Harem bölgesi dışında veya bayram günlerinden\nsonra tıraş olup ihramdan çıkmak, ziyaret tavafını bayramın üçüncü\ngününden sonraya bırakmak ve Akabe cemresine taş atma, kurban kesme\nve tıraş olma fiillerinde sırayı gözetmemek. Ebû Yûsuf, İmam Muhammed\nve diğer üç mezhebe göre bunlar vâcip olmayıp, sünnet sayıldığından ceza\ngerekmez.\nb) İhram yasaklarıyla ilgili olanlar:\n1) Erkeklerin bir tam gündüz veya gece süresince giyim eşyası giymesi,\nbaşını veya yüzünü örtmesi. Elbise, iç çamaşır, çorap ve topukları kapatan\nayakkabı giyim eşyası sayılır. Bir gündüz veya gece süresinden daha kısa\nsüreli giyilirse sadaka yeterlidir.\nŞafii ve Hanbelilere göre, ceza gerekmesi için belli bir süre geçmesi\ngerekmez, eşyanın giyilmesi yeterlidir. Mâlikîler’e göre ise, giyilen şey\nsıcak veya soğuktan koruyorsa, kısa bir süre giymekle, sıcak ve soğuktan\nkorumayan ince bir şeyse, bir tam gün giymekle ceza gerekir.\nKadınlar ihramda normal giysileriyle dolaşır, yalnız yüzlerini örtmezler.\n2) Bir defada, vücudun veya bir uzvun tamamına güzel koku veya yağ\nsürmek. İhrama sürülen güzel kokunun eni ve boyu birer karıştan\nbüyük olur ve kokunun etkisi bir gündüz veya gece boyunca sürerse,\nküçük baş hayvan kurban kesmek gerekir. Aksi halde etkisine göre\nsadaka gerekir.\nHanefîler dışındaki üç mezhebe göre ise, güzel kokudan ceza gerekmesi\niçin, miktar ve zaman söz konusu olmaksızın, sürülmesi yeterlidir.\n3) Vücudun veya saç, sakal gibi bir uzvun tamamına süslemek için yağ,\njöle, briyantin sürmek yahut kına, saç boyası ve benzeri şeylerle boyamak.\nTedavi için sürülen, ilaç ve merhem ya da kokusuz krem ve yağlar için bir\nşey gerekmez.\n4) Saçın veya sakalın en az dörtte birini veya başka bir uzvun tamamını\ntıraş etmek. Daha azında sadaka yeterlidir.\n5) Bir defada bütün tırnakları veya bir elin yahut ayağın tırnaklarının\ntamamını kesmek. El veya ayak tırnaklarının tamamı ayrı yer ve\nzamanlarda kesilirse, her biri için ayrı ceza gerekir. Tamamı değil bir\nkısmı kesilirse, kesilen her bir tırnak için sadaka gerekir. Kendiliğinden\nkopan veya kırılan tırnak için bir şey gerekmez.\n4) Fıtır Sadakası Kadar Bağışta Bulunmayı (Sadaka) Gerektiren\nEksiklikler:\n1) İhramlının bir uzvundan daha azını kokulaması.\n2) Başının veya sakalının dörtte birinden daha azını tıraş etmek.\n3) Bir gün veya bir geceden daha az bir süreyle dikişli elbise giymek veya\nbaşını örtmek.\n4) Çeşitli parmaklardan beşinden daha azının tırnaklarını kesmek.\n5) Kudüm veya vedâ tarafını yahut herhangi bir nâfile tavafı abdestsiz\nolarak yapmak. Kudüm tavafını cünüp veya ziyâret tavafını abdestsiz\nolarak yapanın koç kurban etmesi gerekir.\n6) Vedâ tavafının veya sa’yin şavtlarından birisini terk etmek, şeytan\ntaşlamada eksik sayıda taş kullanmak.\n7) İhrâmlının, ihrâmlı veya ihrâmsız olan başka birisinin başını tıraş\netmesi.\n5) Bedel Ödemeyi Gerektiren Eksiklikler:\nBunlar karada yaşayan av hayvanları, Harem bölgesinin av ve bitki\nörtüsüyle ilgili olmak üzere ikiye ayrılır."
+    },
+    {
+      "id": "il-110",
+      "number": 110,
+      "topic": "Hac · Hac ve İhram Yasakları",
+      "year": "2022 DHBT 1",
+      "stem": "Hanefilere göre hac menasiki\narasında olan;\nI. Müzdelife'de vakfe yapmak,\nII. ziyaret tavafı yapmak\nIII. Şeytan taşlamak\nFiillerinden hangilerinin terki durumunda\nceza kurbanı kesilmesi gerekir?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I ve III"
+      },
+      "correct": "E",
+      "analysis": "a) Karada yaşayan av hayvanlarıyla ilgili olanlar:\nHanefîlere göre, ihramlı iken karada yaşayan av hayvanı avlanırsa, bu\nhayvanın kıymeti takdir edilir. Takdir edilen meblağ, fıtır sadakası\nmiktarlarına bölünerek yoksullara dağıtılır ya da her fıtır sadakası miktarı\niçin bir gün oruç tutulur. Eğer bu meblağ bir hedy kurbanı satın alacak\nseviyede ise, kurban satın alınarak, Harem bölgesinde kesilir. Kurbandan\nartan paranın tasadduk edilmesi gerekmez. Diğer yandan eti yenen av\nhayvanı için, koyun ve keçi bedelinden fazla kıymet takdir edilebilirse de\neti yenmeyen av hayvanı için bunu aşan bir değer takdir edilmez.\nHanefîler dışındaki üç mezhebe göre ise av hayvanları, benzeri olanlar ve\nbenzeri olmayanlar olmak üzere ikiye ayrılır. Meselâ; yaban eşeği sığıra,\nceylan keçiye ve tavşan oğlağa benzetilerek denk sayılmıştır.\nb) Harem bölgesinin avları ve bitki örtüsüyle ilgili olanlar:\nMekke Harem’inde kendiliğinden yetişmiş ot ve ağaçları kesmek de\nbunların kıymetini tasadduk etmeyi gerektirir. Mantar, yer elması gibi\nbitkiler müstesnâdır. Harem bölgesinde av hayvanlarına, kendiliğinden\nyetişen ot ve ağaçlara verilecek zararın kasten, yanlışlıkla veya unutularak\nolması arasında bir fark yoktur. Kur’an-ı Kerim’de, şöyle buyurulur “Ey\niman edenler! İhramlı olduğunuz sürece av hayvanı öldürmeyin. Sizden\nbile bile onu öldürenin cezası; içinizden adaletli iki kişinin vereceği karara\ngöre, evcil hayvanlardan, öldürdüğüne denk ve Kâbe’ye ulaştırılacak bir\nkurbanlıktır. Veya yoksullara yemek yedirmek, ya da yaptığının ağırlığını\ntatmak üzere, bunlara denk oruç tutmaktır…”"
+    },
+    {
+      "id": "il-111",
+      "number": 111,
+      "topic": "Hac · Haccın Vacipleri",
+      "year": "2022 MBSTS",
+      "stem": "Hanefilere göre aşağıdakilerden Hangisi\nhaccın Vacipleri arasında yer almaz?",
+      "options": {
+        "A": "Safa ve Merve arasında sa’y yapmak",
+        "B": "Mina’da Şeytan taşlamak",
+        "C": "İhramdan çıkmak için saçları kısaltmak ya da kesmek",
+        "D": "Mekke’ye varıldığında kudüm tavafı yapmak",
+        "E": "Arife günü Müzdelife’de akşam ve yatsı namazlarını Cemetmek"
+      },
+      "correct": "D",
+      "analysis": "• HACCIN VACİBLERİ\nSa'y\nMüzdelife vakfesi\nŞeytan taşlama\nSaçları tıraş etme ya da kısaltma\nVeda tavafı"
+    },
+    {
+      "id": "il-112",
+      "number": 112,
+      "topic": "Hac · Haccın Farzları",
+      "year": "2018 KPSS",
+      "stem": "Mahsun Dede, hac kafilesinden ayrılarak\nuzunca bir Süre yolunu bulamamış ve bu nedenle hac süresi\nİçerisinde Arafat vakfesine yetişememiştir. Daha sonra\nKafilesini bulunca din görevlisine gidip başından Geçenleri\nanlatmış ve ne yapması gerektiğini sormuştur.\nDin görevlisinin verdiği cevabın aşağıdakilerden Hangisi\nolması beklenir?",
+      "options": {
+        "A": "İfrad haccı için niyet ettiysen vakfeyi kaza etmen Yeterlidir.",
+        "B": "Temettü haccı için umre yapıp sonra hac için ihrama Girdiysen bir şey yapman gerekmez.",
+        "C": "Kiran haccına niyet etmişsen ceza kurbanı kestiğinde Tekrar hac yapmana gerek kalmaz.",
+        "D": "Sonraki yıllarda gelen birisine vekalet vermelisin, o da senin yerine bir tavaf yapmalı.",
+        "E": "Hacca yetişememiş kabul edilirsin, tekrar haccetmen Gereklidir."
+      },
+      "correct": "E",
+      "analysis": "• HACCIN FARZLARI\nİhrama girmek\nArafat'ta vakfe etmek\nKabe'yi tavaf etmek"
+    },
+    {
+      "id": "il-113",
+      "number": 113,
+      "topic": "Hac · Haccın Farzları",
+      "year": "2023 MBSTS",
+      "stem": "Nurbanu hacca niyet ederek ihrama girmiş, Arafat ve Müzdelife'de vakfe yapmış, Mina'da şeytan taşlamıştır. Ziyaret tavafını tamamladıktan sonra bir süre istirahat edip sa'y yapmaya karar vermiştir. Birkaç saatlik istirahat süresinin bitiminde hayız hâlinin başladığını fark etmiştir.\n\nBu durumda, Hanefiliğe göre Nurbanu'nun hac ibadetini tamamlamak için aşağıdakilerden hangisini yapması gerekir?",
+      "options": {
+        "A": "Sonraki yıllarda haccını tekrar eda etmesi gerekir.",
+        "B": "Hayız hâli bitince gusledip tekrar ihrama girerek sa'y yapar.",
+        "C": "Hayız hâli bitmeden Mekke'den ayrılacaksa ceza ödeyip ibadetini tamamlar.",
+        "D": "Hayız hâli devam ederken sa'y yapıp ibadetini ifa eder.",
+        "E": "Hayız hâli sebebiyle, sa'y yapmadan ibadetini tamamlar."
+      },
+      "correct": "D",
+      "analysis": "Nurbanu hacca niyet ederek ihrama girmiş (FARZ),\nArafat (FARZ) ve Müzdelife vakfe yapmış, Minada\nşeytan taşlamış (VACİP). Ziyaret tavafını (FARZ)\ntamamladıktan sonra istirahat etmiş say (VACİP)\nyapmaya karar vermiş ama Hayız hali başlamış\n• 3 FARZ tamamlandığı için ibadetine devam eder\nFARZLAR: İHRAM, ARAFAT VAKFESİ, ZİYARET\nTAVAFI\nVACİPLER: Sa'y, Müzdelife vakfesi, Şeytan taşlama,\nSaçları tıraş etme ya da kısaltma, Veda vakfı"
+    },
+    {
+      "id": "il-114",
+      "number": 114,
+      "topic": "Hac · Haccın Şartları",
+      "year": "2022 MBSTS",
+      "stem": "İbrahim, kardeşi Kürşat ile büyük bir aile\nşirketi yönetmektedir. Şirket işlerinin yoğunluğu sebebiyle hac\nibadetini sürekli ertelemektedir. İbrahim bir yolculuk sırasında\ntrafik kazası geçirir ve ölümcül bir yara alır. Kardeşi Kürşat'a;\nmahrem bir yakını olmadığı için gidemeyen eşi, kendisi ve beş\nyaşındaki kızı için hacca gitmesini vasiyet eder. Kürşat,\nabisinin bu vasiyetin hemen yerine getirme isteğiyle üç yıl\niçinde bu üç kişi için vekâleten hacca gider.\nBu parçaya göre Kürşat'ın;\nI. abisi,\nII. yengesi,\nIII. yeğeni\nİçin yaptığı hac ibadetlerinden hangilerinin geçerli olduğu\nsöylenebilir?",
+      "options": {
+        "A": "Yalnız II",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "correct": "C",
+      "analysis": "• Kadınların hacca gidebilmeleri için yanında kocası veya\nemniyetli, akıllı, baliğ bir mahremi (nikahı kendisine\nebediyyen Haram olan bir akrabasının) bulunması şarttır.\nAyrıca ister boşanmakla, isterse de kocasının ölmesiyle iddet\nbekleyen bir kadın, iddeti bitmeden hacca gidemez.\n• HACCIN FARZ OLMASININ ŞARTLARI, Müslüman\nolmak, Haccın farz olduğunu bilmek.\nBaliğ olmak, Akıllı olmak, Hür olmak.\nNafakaya ve vasıtaya muktedir olmak, Vakit (hac ayları)\nHacca gidip dönünceye kadar bakmakla mükellef olduğu\nkimselerin, geçimlerini sağlayacak imkana sahip olmak"
+    },
+    {
+      "id": "il-115",
+      "number": 115,
+      "topic": "Kurban · Kurban Türleri",
+      "year": "2017 MBSTS",
+      "stem": "Kurban kelimesi, dinî terminolojide\nAllah’a yakınlaşmak ve O’nun rızasını kazanmak\namacıyla kesilen hayvanı İfade eder. İslam hukukunda\nise kurban, hayvanın Cinsine ve kesilme amacına göre\nçeşitli şekillerde İsimlendirilir.\nAşağıdakilerden hangisi bu isimlendirmelerden\nBiridir?",
+      "options": {
+        "A": "Avliye",
+        "B": "Bedene",
+        "C": "Havkale",
+        "D": "İkale",
+        "E": "Semen"
+      },
+      "correct": "B",
+      "analysis": "Bedene: Arapça ’da “semirmek” anlamındaki büdn kökünden\ntüreyen bir isim olup büyükbaş hayvanlar için kullanılır.\nUdhiyye: İbadet amacıyla hayvan kesimi ve bu maksatla\nkesilen hayvan\nDEM: Hac ve umre yapan kimselerin kestikleri koyun ve keçi\ncinsinden kurbanlar için kullanılan bir terim\nAdak: Dinen yapması zorunda olmadığı halde, bir kişinin,\nAllah’tan yardım dilemek maksadıyla veya sırf Allah rızası için\nbir kurban kesmeyi adamasıdır. Bu adak kurbanını kesen kimse,\nkestiği hayvanın etinden yiyemez. Yakın akrabaları (ana-\nbaba, dede-nine, eş, evlatlar ve torunlar) da bu etten istifade\nedemez.\nAkika: Çocuğu doğan bir kimsenin, doğumun ilk günlerinde\nAllah'u Teâlâ'ya şükür için kestiği kurbandır. Bu kurbanın\ndinimizdeki hükmü sünnettir. Akika kurbanı kesen kişinin\nkendisi ve yakınları, bu kurbanın etinden yiyebilir.\nHedy: Hac ve umre ibadetlerini yaparken Kâbe'ye ve Harem\nbölgesine hediye olmak üzere kesilen kurbandır. Kıran ve\ntemettü' haccı yapanların hedy kurbanı kesmesi vaciptir. Umre"
+    },
+    {
+      "id": "il-116",
+      "number": 116,
+      "topic": "Kurban · Kurban Türleri",
+      "year": "2015 KPSS DİKAB",
+      "stem": "İslam Hukukunda,\n• yeni doğmuş çocuk için kesilen,\n• şükür niteliği taşıyan,\n• etinden kurban sahibinin ve tüm aile fertlerinin\nYiyebildiği\nKurban türü aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Adak",
+        "B": "Şükür",
+        "C": "Akika",
+        "D": "Hedy",
+        "E": "Udhiyye"
+      },
+      "correct": "C",
+      "analysis": ""
+    },
+    {
+      "id": "il-117",
+      "number": 117,
+      "topic": "Kurban · Kurban Türleri",
+      "year": "2017 MBSTS",
+      "stem": "Allah rızası için kesilen;\nI.Adak,\nII.Udhiyye,\nIII.Akika\nKurbanlarından hangilerinin etinden kurban\nSahibinin yemesinde sakınca yoktur?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve Il",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "correct": "E",
+      "analysis": "veya ifrad haccı yapanların bu kurbanı kesmesi müstehaptır.\nHac yasaklarını ihlal edenlerin hedy kurban kesmesi ise vaciptir\nŞükür: Kişinin Cenabı Hakk’ın kendisine verdiği bir nimete\nşükür ifadesi olarak kestiği kurbandır. Sevinçli, güzel bir olay\nveya haberden sonra, kişinin Yüce Allah’a şükrünü ifade etmek\nüzere, O’nun rızası için kurban kesmesi müstehaptır, kesen kişi\nve ailesi kurbanın etinden yiyebilir\nAvliye: İslâm miras hukukunda, belirli hisse sahiplerinin\n(ashâbü'l-ferâiz) mirastan alacakları payların toplamının ortak\npaydadan fazla olması hali.\nHavkale: Lâ havle ve lâ kuvvete illâ billâh cümlesinin\nkısaltılmış şekli.\nİkale: Bağlayıcı ve feshi kabil bir akdi bozmayı konu edinen\nakid.\nSemen: Satım akdinde satış bedeli ve tedavüldeki para\nanlamında bir fıkıh terim"
+    },
+    {
+      "id": "il-118",
+      "number": 118,
+      "topic": "Kurban · Kurban Türleri",
+      "year": "2019 MBSTS",
+      "stem": "Hanefilere göre hacda;\nI.Sevap kazanmak amacıyla nafile olarak,\nII. temettü ve kıran haccı yapanlar tarafından şükür\nAmacıyla,\nIII.İhram yasaklarının çiğnenmesi üzerine ceza\nSebebiyle\nKesilen kurbanların hangilerinden sahibi de\nYiyebilir?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve Il",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "correct": "C",
+      "analysis": ""
+    },
+    {
+      "id": "il-119",
+      "number": 119,
+      "topic": "Kurban · Kurbanlık Hayvan Şartları",
+      "year": "2020 KPSS",
+      "stem": "Kurbanlık olması için alınacak bir hayvanda;\nI.Doğuştan boynuzunun bulunmaması,\nII. şaşı olması,\nIII.Bir gözünün kör olması\nIV. Kuyruğunun üçte birinden fazlasının kopmuş Olması\nÖzelliklerinden hangilerinin bulunması kurban Olmasına\nengeldir?",
+      "options": {
+        "A": "I ve II",
+        "B": "I ve III",
+        "C": "II ve III",
+        "D": "II ve IV",
+        "E": "III ve IV"
+      },
+      "correct": "E",
+      "analysis": "• Kurban edilecek hayvanın, sağlıklı, organları tam ve\nbesili olması hem ibadet açısından hem de sağlık\nbakımından önem arz eder. Kötürüm derecesinde hasta,\nzayıf ve düşkün, bir veya iki gözü kör, boynuzlarının biri\nveya ikisi kökünden kırık, dili, kuyruğu, kulakları ve\nmemelerinin yarısı kesik, dişlerinin tamamı veya çoğu\ndökük hayvanlardan kurban olmaz\n• Hayvanın doğuştan boynuzsuz olması, şaşı, topal, hafif\nhasta, bir kulağı delik veya yırtılmış olması, memelerinin\nyarıdan daha azının olmaması, kurban edilmesine engel\ndeğildir.\n• Kesileceği yere gidemeyecek derecede topal olan\nhayvanlar da kurban edilemez. Buna göre hayvanın\ndeğerini düşürücü nitelikteki kusurlar kurbana engeldir.\n• Şafii mezhebinde, genel olarak yukarıda sayılan\nkusurlardan birinin bulunması, bir hayvanın kurban\nolmasına engel teşkil ettiği gibi, uyuz olan hayvanlar ile\nyem yemesini engelleyecek derecede dişlerinin bir kısmı\ndökülmüş olan hayvanların da kurban edilmesi caiz\ndeğildir"
+    },
+    {
+      "id": "il-120",
+      "number": 120,
+      "topic": "Kurban · Adak Kurban",
+      "year": "2017 KPSS",
+      "stem": "Ahmet KPSS’den istediği notu alıp memur\nolarak Atanması durumunda küçükbaş bir hayvan kesmeyi\nAdamıştır. Dileğinin gerçekleşmesi üzerine de adağını\nYerine getirerek bir koyun kesmiş ve bunun etinin bir\nMiktarını dağıtmış, bir miktarını ise ailesiyle birlikte\nYemiştir. Ancak bir arkadaşı ona bazı tür kurbanlardan\nSahibinin yememesi gerektiğine dair bir bilgi verince Kendi\nadak kurbanının durumunu merak etmiş ve bir\nİmama sormuştur.\nBuna göre, imamın aşağıdaki cevaplardan hangisini\nVermesi beklenir?",
+      "options": {
+        "A": "İslam’a göre fakir olduğun için kendi adağından Yemende bir sakınca yoktur.",
+        "B": "Adak kurbanının etinin sadece üçte birini yiyebilirsin, Daha fazla yediysen tekrar kurban kesmen gerekir.",
+        "C": "Etten bir lokma bile yediğinde adak geçersiz olur ve Tekrar kurban kesmen gerekir.",
+        "D": "Adak etinden yemen uygun olmadığı için yediğin Miktar bedelince sadaka vermen gerekir.",
+        "E": "Adağının geçerli olabilmesi için yediğin miktar yerine Bir horoz kurban etmen gerekir."
+      },
+      "correct": "D",
+      "analysis": "• Adak kurbanı kesen kişiler bu eti tüketmemelidir.\nŞayet adak etinden faydalanmak isterseniz, etin\nbedelini yoksul kişilere verdikten sonra eti\nyiyebilirsiniz. Adak kurbanı için böyle bir kural söz\nkonusu iken; akika için bu kural geçerli değildir.\nAkika kurbanı etini önce yoksullara dağıtmanız\nönerilir."
+    },
+    {
+      "id": "il-121",
+      "number": 121,
+      "topic": "Yemin ve Kefaretler · Yemin Bozma",
+      "year": "2019 KPSS",
+      "stem": "Mustafa ve eşi bir mağazadan yemek takımı\nsatın Alırlar. İlk yıkamadan sonra rengi solması sebebiyle\nAldıkları yemek takımını mağazaya geri götürürler. Mağaza\nyetkilileri, bu durumdan kendilerinin sorumlu Olmadığını,\nbundan dolayı da herhangi bir iade veya Değişim işlemi\nyapamayacaklarını söylerler. Mustafa Bunun üzerine çok\nsinirlenir ve Yemin ederim ki bir Daha bu mağazadan alışveriş\nyapmayacağım.” Der. Ancak eşi, Mustafa’nın yemin ettiğini\nbilmesine rağmen Israr ederek bir süre sonra o mağazadan\ntekrar alışveriş Yapmasına sebep olur.\nBuna göre aşağıdaki yargılardan hangisi doğrudur?",
+      "options": {
+        "A": "Herhangi bir kefaret söz konusu değildir.",
+        "B": "Mustafa yeminini bozduğu için kefaret gerekir.",
+        "C": "Mustafa’nın tövbe etmesi kefaret için yeterlidir.",
+        "D": "Hem Mustafa hem de eşi kefaretle yükümlüdür.",
+        "E": "Bu duruma sebep olduğu için kefaret sorumluluğunu Mustafa’nın eşi yüklenir."
+      },
+      "correct": "B",
+      "analysis": "• Yeminini bozan kişi zekat alması caiz durumda olan\non fakire birer fitre (fıtır sadakası) miktarı veya bir\nfakire on ayrı günde her gün birer fitre miktarı para\nvererek veya on yoksulu sabah akşam doyurarak ya da\ngiydirerek “Yemin Kefaretini” yerine getirebilir.\n10 Fakiri Bu keffâret ve sıralama Kur’an-ı\ndoyurması Kerim’de belirtilmiştir (Mâide, 5/89).\n10 Fakiri\ngiydirme\n1 köle azat\netme\n3 gün oruç"
+    },
+    {
+      "id": "il-122",
+      "number": 122,
+      "topic": "Yemin ve Kefaretler · Yemin Bozma",
+      "year": "2020 DHBT 2 Ö.Ö",
+      "stem": "Lisansüstü eğitim almak üzere Roma’ya\ngiden Mustafa, Orada tanıştığı bir Hristiyanla dinî konularda\nsohbet Eder. Hristiyan ona kendi dinlerinde günah çıkarma\nUygulamasının bulunduğunu ve bu şekilde günahlardan\nKurtulabildiklerini anlatır. Bunun üzerine Mustafa, İslam’a\ngöre günahları sadece Allah’ın affedebileceğini Belirtir. Ancak\nİslam’da da yapılmaması gereken bir Davranışın yapılması\nveya yapılması gereken bir Davranışın yapılmaması gibi bazı\ndurumlarda Affedilmeye vesile olması için kefaret\nuygulamasının Bulunduğunu söyler. Örnek olarak da bazı\ndurumlarda Kişinin, yaptığı hatanın affedilmesi için kefaret\nolarak on Fakiri doyurması yahut giydirmesi veya bir köle azat\nEtmesi; bunlara imkân bulamadığında ise üç gün oruç Tutması\nşeklinde bir uygulamanın olduğunu belirtir.\nBu parçada Mustafa’nın örnek verdiği kefaret\nAşağıdakilerden hangisiyle ilgilidir?",
+      "options": {
+        "A": "Yemini bozma",
+        "B": "Zıhar yapma",
+        "C": "Oruç bozma",
+        "D": "Hacda tıraş olma",
+        "E": "Hatayla adam öldürme"
+      },
+      "correct": "A",
+      "analysis": ""
+    },
+    {
+      "id": "il-123",
+      "number": 123,
+      "topic": "Yemin ve Kefaretler · Kefaret Gerektiren Sebepler",
+      "year": "2018 MBSTS",
+      "stem": "Aşağıdakilerden hangisi İslam hukukunda\nkefaret Gerektiren davranışlar kapsamında\nDeğerlendirilemez?",
+      "options": {
+        "A": "Allah’ı şahit tutmak suretiyle borcunu vaktinde Ödeyeceği taahhüdünde bulunan kimsenin sözünden cayması",
+        "B": "Şehir dışından gelen misafirlerini müşkül durumda Bırakmak istemeyen bir kimsenin tuttuğu Şevval Orucunu bozması",
+        "C": "Bir kimsenin, sinirlendiği eşine “Sen bana annemin Sırtı gibisin.” Demesi",
+        "D": "Hac için ihrama giren bir kimsenin yüzü kaşındığı için Sakallarını tıraş etmesi",
+        "E": "Yola aniden fırlayan bir çocuğu fark etmeyen Sürücünün, onun ölümüne sebep olması"
+      },
+      "correct": "B",
+      "analysis": "KEFARET SIRAYA KAYNAK\nUYMA\nHatayla Mümin Köle ŞART NİSA\nbir azat etme süresi 92\nmümini 60 gün\nöldürme aralıksız\noruç\n+DİYET\nBilerek Köle azat ŞART SÜNNET\noruç etme\nbozma 60 gün\naralıksız\noruç\nİhramda 3 gün oruç DEĞİL KURAN\ntıraş olma 6 fakir VE\ndoyurma SÜNNET\n1 koyun BAKARA\n(dem) suresi 196\nKurban\nZıhar 1 köle azat ŞART Mücâdele\netme Suresi- 1-4.\n60 gün Ayet\naralıksız\noruç\n60 fakir\ndoyurmak\nYemin 10 yoksul DEĞİL Maide\ndoyur veya suresi 89\ngiydir\n1 köle azat\netmek\n3 gün oruç\nHayızlı SADAKA\nkadın ile\nilişki"
+    },
+    {
+      "id": "il-124",
+      "number": 124,
+      "topic": "Yemin ve Kefaretler · Kefaret Gerektiren Sebepler",
+      "year": "2017 MBSTS",
+      "stem": "Kefaret gerektiren durumlardan;\nI. Hatayla bir mümini öldürme,\nII. Zıhar yapma,\nIII. Bilerek oruç bozma\nDavranışlarından hangilerinin kefareti, Kur’an-ı Kerim’de\naçıkça belirtilmiştir?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve Il",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "correct": "C",
+      "analysis": ""
+    },
+    {
+      "id": "il-125",
+      "number": 125,
+      "topic": "Yemin ve Kefaretler · Kefaret Gerektiren Sebepler",
+      "year": "2020 MBSTS",
+      "stem": "Tablo (Kefaret özellikleri):\n• Köle azat etme: Yok\n• Oruç tutma: 3 gün\n• Fakir doyurma: 6 kişi\n• Kurban: Var\n• Kaynak: Kur'an + sünnet\n• Sıraya uyma: Gerekli değil\n\nTabloda hakkında bilgi verilen kefaret türü aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Hacda ihramlıyken tıraş olma",
+        "B": "Bilerek oruç bozma",
+        "C": "Zıhar yapma",
+        "D": "Hatayla bir mümini öldürme",
+        "E": "Yapılan yemini bozma"
+      },
+      "correct": "A",
+      "analysis": ""
+    },
+    {
+      "id": "il-126",
+      "number": 126,
+      "topic": "Yemin ve Kefaretler · Kefaret Gerektiren Sebepler",
+      "year": "2017 MBSTS",
+      "stem": "Maide Suresi 89. Ayette bile bile yapılan ve\nyerine getirilmeyen yeminin kefareti ile ilgili olarak belirli\nSayıda;\nI. Yoksul doyurulması veya giydirilmesi,\nII. Oruç tutulması\nGerektiği ifade edilmiştir.\nBu sayılar aşağıdakilerin hangisinde sırasıyla doğru Olarak\nverilmiştir?\nI II",
+      "options": {
+        "A": "10 1",
+        "B": "10 10",
+        "C": "3 3",
+        "D": "10 3"
+      },
+      "correct": "D",
+      "analysis": ""
+    },
+    {
+      "id": "il-127",
+      "number": 127,
+      "topic": "Yemin ve Kefaretler · Kefaret Gerektiren Sebepler",
+      "year": "2021 KPSS",
+      "stem": "Tablo (Kefaret özellikleri):\n• Köle azat etme: Var\n• Oruç tutma: 2 ay\n• Fakiri doyurma: Yok\n• Kurban: Yok\n• Kaynak: Kur'an-ı Kerim\n• Kefaretleri uygulamada sıraya uyma: Gerekli\n\nBu tabloda kefaretiyle ilgili bilgi verilen davranış aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Hacda tıraş olma",
+        "B": "Bilerek oruç bozma",
+        "C": "Zihar yapma",
+        "D": "Hatayla bir mümini öldürme",
+        "E": "Yapılan yemini bozma"
+      },
+      "correct": "D",
+      "analysis": "Not: PDF cevap anahtarında 5-A yazılmış olsa da sorudaki tablo özellikleri (köle azadı var, 2 ay oruç, fakir doyurma yok, Kur'an kaynaklı — Nisa 92, sıraya uyma gerekli) D şıkkı 'Hatayla bir mümini öldürme' kefaretine aittir."
+    },
+    {
+      "id": "il-128",
+      "number": 128,
+      "topic": "Yemin ve Kefaretler · Kefaret Gerektiren Sebepler",
+      "year": "2023 MBSTS",
+      "stem": "I. Yapılan yemini bozma\nII. Bilerek ramazan orucunu bozma\nIII. Hacda ihramlıyken tıraş olma\n\nHanefilere göre verilen durumlardan hangilerinde mükellefin gücü nispetinde öncelik sırasına göre \"bir köle azat etmek, 60 gün oruç tutmak, 60 fakiri sabahlı akşamlı doyurmak\" kefaretlerinden birini yerine getirmesi gerekmektedir?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "Yalnız III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "correct": "B",
+      "analysis": "KEFARET SIRAYA KAYNAK\nUYMA\nHatayla Mümin ŞART NİSA\nbir Köle azat süresi 92\nmümini etme\nöldürme 60 gün\naralıksız\noruç\n+DİYET\nBilerek Köle azat ŞART SÜNNET\noruç etme\nbozma 60 gün\naralıksız\noruç\nİhramda 3 gün oruç DEĞİL KURAN\ntıraş 6 fakir VE\nolma doyurma SÜNNET\n1 koyun BAKARA\n(dem) suresi 196\nKurban\nZıhar 1 köle azat ŞART Mücâdele\netme Suresi- 1-4.\n60 gün Ayet\naralıksız\noruç\n60 fakir\ndoyurmak\nYemin 10 yoksul DEĞİL Maide\ndoyur veya suresi 89\ngiydir\n1 köle azat\netmek\n3 gün oruç\nHayızlı SADAKA\nkadın ile\nilişki"
+    },
+    {
+      "id": "il-129",
+      "number": 129,
+      "topic": "Yemin ve Kefaretler · Kefaret Gerektiren Sebepler",
+      "year": "2024 KPSS",
+      "stem": "İslam dininde bir kişi yemin ettiğinde ve yeminine riayet etmeyip bozması hâlinde kefaret gerekir. Fakat bu kefaret her yemin için geçerli olmayıp sadece münakit yemin için geçerlidir. Kişi, münakit yeminini yerine getirmediğinde Maide Suresi'nin 89. ayetinde geçen yemin kefaretlerinden birini yapması gerekir.\n\nAşağıdakilerden hangisi bu kefaretlerden biri değildir?",
+      "options": {
+        "A": "Bir köle azat etmek",
+        "B": "On fakiri doyurmak",
+        "C": "Fidye vermek",
+        "D": "On fakiri giydirmek",
+        "E": "Üç gün oruç tutmak"
+      },
+      "correct": "C",
+      "analysis": ""
+    },
+    {
+      "id": "il-130",
+      "number": 130,
+      "topic": "Yemin ve Kefaretler · Köle Azat Etme Kefareti",
+      "year": "2016 DHBT 2 Ö.Ö",
+      "stem": "İslam hukukunda bazı yanlış\ndavranışların yapılması Durumunda kefaret olarak birkaç\nalternatif sunulmuştur.\nBuna göre;\nI. Yapılan yemini bozma,\nII. Kazayla bir insanı öldürme,\nIII. Zıhar yemini yapma,\nIV. Ramazan orucunu bilerek bozma\nDavranışlarının hangilerinde kefaret olarak öncelikle\nKöle azat edilmesi; buna imkan yoksa iki ay aralıksız\nOruç tutulması emredilmiştir?",
+      "options": {
+        "A": "Yalnız II",
+        "B": "I ve Ill",
+        "C": "III ve IV",
+        "D": "I, II ve III",
+        "E": "II, III ve IV"
+      },
+      "correct": "E",
+      "analysis": "• KÖLE AZADI: Kasten oruç bozma, Zıhar,\nhata ile adam öldürme, kasten yemin bozma"
+    },
+    {
+      "id": "il-131",
+      "number": 131,
+      "topic": "Yemin ve Kefaretler · Köle Azat Etme Kefareti",
+      "year": "2021 MBSTS",
+      "stem": "İslam dini kişinin yaşam hakkına ve\nözgürlüğüne büyük Önem vermiştir. Bu kapsamda hür bir\ninsanın keyfi Sebeplerle köleleştirilemeyeceğini ve mevcut\nkölelere iyi Davranılması gerektiğini bildirmiştir. Ayrıca\nAllah rızası İçin Müslümanları gönüllü olarak köle azat\netmeye teşvik Ettiği gibi yapılması yasak olan bazı fiillerin\nkefareti Olarak da köle azadında bulunmayı emretmiştir.\nAşağıdaki fiillerden hangisinin keffareti bu parçada\nBahsedilen hususa örnek oluşturmaz?",
+      "options": {
+        "A": "Zıhar yemini yapmak",
+        "B": "Hatayla bir kişiyi öldürmek",
+        "C": "İhramlıyken kara hayvanlarını avlamak",
+        "D": "Mazeretsiz ve kasten ramazan orucunu bozmak",
+        "E": "Bilerek yapılan bir yemini bozmak"
+      },
+      "correct": "C",
+      "analysis": ""
+    },
+    {
+      "id": "il-132",
+      "number": 132,
+      "topic": "Yemin ve Kefaretler · Hırsızlık Cezası",
+      "year": "2020 MBSTS",
+      "stem": "İslam hukukunda hırsızlık cezasının\nuygulanması için aşağıdakilerden hangisi gerekli\ndeğildir?",
+      "options": {
+        "A": "Suçun açlık ve zaruret altında işlenmemiş olması",
+        "B": "Suç eyleminin zaman aşımına uğramamış olması",
+        "C": "Suçun bilerek ve istenerek işlenmesi",
+        "D": "Failin cezai ehliyetinin bulunması",
+        "E": "Çalınan malın belli bir miktardan fazla olması"
+      },
+      "correct": "B",
+      "analysis": "• Kur'an'da, \"Hırsızlık eden erkek ve kadının,\nyaptıklarına karşılık Allah'tan bir ceza olarak ellerini\nkesin\" (el-Mâide 5/38) buyurulur. Hz. Peygamber'in\ntatbikatı da bu yönde olmuştur. Ceza Kur'an'da açıkça\nzikredildiği, Hz. Peygamber tarafından da böylece\nuygulandığı için İslâm ceza hukukunda hırsızlık had\nsuçları arasında, uygulanacak ceza da (hadd-i serika) had\ncezaları arasında yer alır\n• Suç açlık ve zaruret halinde olmayacak, suç bilerek\nisteyerek olacak, fail cezai ehliyeti olacak, çalınan malın\nmiktarı belli olacak"
+    },
+    {
+      "id": "il-133",
+      "number": 133,
+      "topic": "Yemin ve Kefaretler · Mal Tazmini",
+      "year": "2023 MBSTS",
+      "stem": "Mustafa, sahibi Müslüman olan bir restorana aracıyla kazaen girmiştir. Can kaybı olmamakla birlikte maddi hasara sebep olan kazanın sonunda Mustafa sorumluluğu kabul ederek maddi kaybı tazmin edeceğini ancak kaza sonucunda kırılan şarapları tazmin etmeyeceğini söyler. Mal sahibi ise onları da para ile temin ettiği için tazmin etmesi gerektiğini ifade eder. Aralarındaki bu sorunu Hanefi Mezhebi'ne göre çözmesi için bir İslam hukuku uzmanına danışırlar.\n\nBuna göre İslam hukuku uzmanının şarapla ilgili aşağıdakilerden hangisini söylemesi beklenir?",
+      "options": {
+        "A": "Menkul mal olduğundan tazmini gerekir.",
+        "B": "Gayr-ı mütekavvim mal olduğundan tazmini gerekmez.",
+        "C": "Kıyemi mal olduğundan tazmini gerekmez.",
+        "D": "Tüketilen mal olduğundan tazmini gerekir.",
+        "E": "Misli mal olduğundan tazmini gerekir."
+      },
+      "correct": "B",
+      "analysis": "Mütekavvim mal: Hukukî ve teknik anlamda\nmütekavvim mal “kullanılıp faydalanılması mubah olan\nşey”dir. Dolayısıyla bir malın mütekavvim olması için\nİslâm hukuk sisteminin o maldan yararlanmayı\nmüslümanlar açısından mubah görmesi / yasaklamaması\ngereklidir. Malın bu vasfı kazanması (tekavvüm) onun\nhukukî değer taşıması anlamına gelmektedir. Mütekavvim\nolmasa da Hanefîler tarafından mal olarak kabul edilmiş\nşeyler ancak belirli şartlar altında ve kısıtlamalarla aynî\nhaklara konu olabilir. Meselâ hamr (şarap) ve domuz\nHanefîler’e göre maldır. Bundan dolayı bunlar üzerinde\nmülkiyet gibi aynî hakların kurulması hukukî işlemler\ndışındaki bazı sınırlı yollarla ve geçici bir tedbir şeklinde\nmümkündür. Kişinin domuz ve hamra mâlik iken\nmüslüman olması, böyle bir malın miras yoluyla intikali,\nşıranın hamra dönüşmesi gibi durumlar böyledir ve bu\nhukukun devamına, devredilmesine ve hukukî işleme\nkonu olmasına müsaade ettiği ve koruduğu bir hak\ndeğildir. Buna göre meselâ hamrın ya dökülmesi ya da\nsirkeye çevrilmesi gerekir. Mütekavvim olmayan bir\nmalın akdin konusu olması butlân ile sonuçlanırken bedel\nya da semen olması durumunda söz konusu akid in‘ikad\netmekle birlikte fâsid olur ve akde fâsid akdin hükümleri\nuygulanır"
+    },
+    {
+      "id": "il-134",
+      "number": 134,
+      "topic": "Yemin ve Kefaretler · Yemin Çeşitleri",
+      "year": "2018 MBSTS",
+      "stem": "Bazı insanlar yemin kastı\nolmaksızın yemin etmekte ve Bunu alışkanlık hâline\ngetirmektedirler. Bu tür yeminler Hoş\nkarşılanmamakla birlikte Kur’an-ı Kerim’de “Allah,\nBoş bulunarak ettiğiniz yeminlerle sizi sorumlu\ntutmaz...’ (Maide, 5:89) buyrulmak suretiyle bu tür\nyeminlerden Dolayı kefaret gerekmediği\nbildirilmiştir.\nBu yemin türü aşağıdaki kavramlardan hangisiyle\nİfade edilmektedir?",
+      "options": {
+        "A": "Lağv",
+        "B": "Fasit",
+        "C": "Gamus",
+        "D": "Mūnakit",
+        "E": "Nakis"
+      },
+      "correct": "A",
+      "analysis": "• YEMİN ÇEŞİTLERİ\n1) Yemin-i Lağv: Yanlışlıkla yalan yere yapılan yemine denir. Parası\nolduğu halde, olmadığını zannederek “Vallahi param yok” diye\nyemin etmek gibi. Böyle yeminden dolayı keffaret vermek gerekmez.\n2) Yemin-i Gamus: Bilerek yalan yere yemin etmektir. Görmediği\nbir şey için “Vallahi gördüm”, borcunu ödemediği halde “Vallahi\nödedim” diyerek bile bile yalan yere yemin etmek gibi. Böyle yalan\nyere yemin etmek büyük günahtır. Bunun bağışlanması için tevbe\netmeli, Allah’tan af dilemelidir.\nBöyle yemin ederek başkasına haksızlık yapmışsa hakkı sahibine\nvermeli ve helallik almalıdır. Bu gibi yeminlerden dolayı keffâret\nvermek icab etmez. Çünkü bunun günahından kurtulmak için keffâret\nyeterli değildir.\n3) Yemin-i Mun’akıde: Gelecekte bir işi yapacağına veya\nyapmayacağına dair yemin etmektir. “Vallahi yarın borcumu\nödeyeceğim.” “Vallahi falan kimse ile konuşmayacağım” diye yemin\netmek gibi. Eğer yemine uygun olarak dediğini yaparsa keffâret\ngerekmez. Fakat yemin ederek söylemiş olduğu sözü yerine\ngetirmezse yemin bozulmuş olur ve ceza olarak keffâret vermek\ngerekir.\nZIHAR: Kocanın, karısını annesine veya dinen nikâhı düşmeyecek\nyakınlarına benzetmesi anlamında fıkıh terimi\nLİAN: Kadının, kendisini zina ile itham eden kocasıyla\nyeminleşmesini ifade eden bir fıkıh terimi"
+    },
+    {
+      "id": "il-135",
+      "number": 135,
+      "topic": "Yemin ve Kefaretler · Yemin Çeşitleri",
+      "year": "2020 MBSTS",
+      "stem": "Yemin çeşitleri arasında;\n•Yemin ifadelerinin yemin amacı gütmeden\nKullanılmasıyla gerçekleştirilen veya\n• bir konuda doğru olduğu sanılarak yanlışlıkla\nYapılan,\n• gerçekleştiğinde kefaret gerektirmeyen\nYemin aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Zihar",
+        "B": "Gamus",
+        "C": "Lağv",
+        "D": "Münakit",
+        "E": "Lian"
+      },
+      "correct": "C",
+      "analysis": ""
+    },
+    {
+      "id": "il-136",
+      "number": 136,
+      "topic": "Yemin ve Kefaretler · Yemin Çeşitleri",
+      "year": "2022 MBSTS",
+      "stem": "Safa, arkadaşı Yunus’tan bir miktar\nborç para istemiş; Yunus da ona bir sene içinde geri\nödemesi şartıyla bu Parayı vermiştir. Safa geçen süre\niçinde aldığı parayı Ödememiş, Yunus parayı\nistediğinde ise verdiğini Düşünerek “Ben borcumu\nödedim.” Diye yemin etmiştir.\nSafa’nın ettiği bu yemin, aşağıdaki kavramlardan\nHangisiyle ifade edilir?",
+      "options": {
+        "A": "Lağv",
+        "B": "Gamus",
+        "C": "Münakit",
+        "D": "Zihar",
+        "E": "Lian"
+      },
+      "correct": "A",
+      "analysis": ""
+    },
+    {
+      "id": "il-137",
+      "number": 137,
+      "topic": "Yemin ve Kefaretler · Adak",
+      "year": "2022 DHBT 2 Ö.L",
+      "stem": "Bir kişinin işe yerleşmesi hâlinde\nyerine getirmeyi vadettiği aşağıdaki ibadetlerden hangisi\ngeçerli bir adak değildir?",
+      "options": {
+        "A": "Beş yıl içinde ikinci kez hacca gitmek",
+        "B": "40 gün boyunca Teheccud namazına kalkmak",
+        "C": "Bir öğrenciye üniversite eğitimi boyunca burs vermek",
+        "D": "Her gün beş vakit namazı düzenli olarak kılmak",
+        "E": "Recep ve Şaban aylarının tamamını oruçlu geçirmek"
+      },
+      "correct": "D",
+      "analysis": "• Yapılan bir adağın geçerli olabilmesi için hem adakta\nbulunan kimseyle hem de adağın konusu ile ilgili\nbirtakım şartlar vardır.\n*Adağın geçerli olabilmesi için adakta bulunan\nkimsenin Müslüman, akıl sağlığı yerinde ve büluğa\n(ergenlik çağına) ermiş bir kimse olması gereki\nAdağın geçerliliği için adak konusunda aranan\nşartlar ise şunlardır:\na) Adanan şeyin cinsinden bir farz veya vacip ibadetin\nbulunması gerekir.\nb) Adanan şey bizzat hedeflenen (maksut) ibadet\ncinsinden olmalı, başka bir ibadete vesile olan bir\nibadet olmamalıdır.\nc) Adanan husus, adayan şahsın o anda veya daha sonra\nyapması gereken farz veya vacip bir ibadet\nolmamalıdır.\nd) Adanan şeyin meydana gelmesi ve yapılması\nmaddeten ve dinen mümkün ve meşru olmalı, adak mal\nise adayan şahsın mülkiyetinde bulunmalıdır.\ne) Adanan fiil Allah’a isyanı, bid’at, günah ve mâsiyeti\niçermemelidir."
+    },
+    {
+      "id": "il-138",
+      "number": 138,
+      "topic": "Yemin ve Kefaretler · Adak",
+      "year": "2023 MBSTS",
+      "stem": "Ebu Zer'in oğlu ve hanımı Hz. Muhammed'in develerini Medine'nin dışında bir yerde otlatmaktadır. Müşrik bedevilerden bir grup gelerek Ebu Zer'in oğlunu öldürür, hanımını ve develeri de kaçırır. Ancak Ebu Zer'in hanımı bir fırsatını bulup develerden birine binerek kaçar ve Hz. Muhammed'in huzuruna gelir.\nHz. Muhammed'e, kurtulması durumunda üzerine binerek kaçtığı deveyi kurban etmeyi adadığını söyler. Hz. Muhammed ise bu adağın geçerli olmadığını belirterek devenin kesilmesine izin vermez.\n\nBu olayda adağın geçerliliğiyle ilgili aşağıdaki şartlardan hangisi ihlal edilmiştir?",
+      "options": {
+        "A": "Adanan şeyin cinsinden bir farz veya vacip ibadet bulunmalıdır.",
+        "B": "Adanan şey başka bir ibadete vesile olan bir fiil olmamalı, bizzat kendisi ibadet cinsinden olmalıdır.",
+        "C": "Adanan şeyin yapılması maddeten ve dinen mümkün ve meşru olmalı, adayan şahsın mülkiyetinde bulunmalıdır.",
+        "D": "Adanan şey Allah'a isyan ve bidat içermemelidir.",
+        "E": "Adanan şey, adayan kişinin o anda veya daha sonra yapması gereken farz veya vacip bir ibadet olmamalıdır."
+      },
+      "correct": "C",
+      "analysis": "• Adanan deve Ebu Zer’e ait değil Hz Muhammed’e\n(sav) ait olduğu için şahıs mülkiyeti şartına uymadığı\niçin geçersizdir\n(sav) ait olduğu için şahıs mülkiyeti şartına uymadığı\niçin geçersizdir"
+    },
+    {
+      "id": "il-139",
+      "number": 139,
+      "topic": "Yemin ve Kefaretler · Zıhar Yapma",
+      "year": "2022 DHBT 2 Ö.L",
+      "stem": "Kur'an-ı Kerim'de bir fiilden söz\nedilmekte, bu fiilin işlenmesi durumunda da yerine getirilmesi\ngereken kefaretler şu şekilde sıralanmaktadır: \"... bir köle azat\netmelidirler. İşte bu hüküm ile size öğüt veriliyor. Allah,\nyaptıklarınızdan hakkıyla haberdardır. Kim (köle azat etme\nimkânı) bulamazsa, art arda iki ay oruç tutmalıdır. Kimin de\nbuna gücü yetmezse altmış fakiri doyurmalıdır.\nBunlar, Allah'a ve Resulüne hakkıyla iman edesiniz, diyedir.\nİşte bunlar Allah'ın sınırlarıdır. Kâfirler için elem dolu bir\nazap vardır.\" (Mücadele, 58:3-4)\nBu fiil aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Zıhar yapma",
+        "B": "Ramazan’ı oruçsuz geçirme",
+        "C": "İhram yasaklarını çiğneme",
+        "D": "Yemini bozma",
+        "E": "Hacda tıraş olma"
+      },
+      "correct": "A",
+      "analysis": "• Zıhar yemini yapan bir kişi eşi ile tekrar karı koca\nolmak için Zıhar kefareti ödemelidir. Bunun için de 2\nay oruç tutması gerekmektedir. Buna gücü\nyetmeyen kişilerin ise 60 tane fakiri doyurması\ngerekmektedir"
+    },
+    {
+      "id": "il-140",
+      "number": 140,
+      "topic": "Yemin ve Kefaretler · Zıhar Yapma",
+      "year": "2022 KPSS İHL",
+      "stem": "Temettü haccı yapan bir kişi kesecek\nkurban bulamadığı takdirde aşağıdakilerden hangisini\nyapması gerekir?",
+      "options": {
+        "A": "Memleketine dönünce kurban keser.",
+        "B": "Kurbanlık hayvanın bedelini hayır kurumuna sadaka olarak verir.",
+        "C": "Memleketindeki yakınlarına telefon ederek kendi adına kurban kesmelerini ister.",
+        "D": "Üç gününü hac esnasında, kalan yedi gününü de memleketinde olmak üzere toplam on gün oruç tutar.",
+        "E": "Ceza olarak on fakiri doyurur."
+      },
+      "correct": "D",
+      "analysis": "Temettu’ veya kıran haccı yapanların kurban\nkesmesinden söz eden âyetin devamında şöyle\nbuyurulur: “..Kurban bulamayan kimseye hac sırasında\nüç gün, döndüğünüzden sonra da yedi gün olmak üzere\ntam on gün oruç tutmak vardır. Bu, ailesi Mescid-i\nHaram çevresinde oturmayan kimseler içindir.”\nBu oruçtan ilk üç günün, hac ayları içinde, ihrama\ngirdikten sonra ve kurban bayramının ilk gününden\nönce tutulması gerekir. Temettu’ haccında bu üç gün\noruç, henüz hac için ihrama girmeden, umre\nihramından sonra da tutulabilir."
+    }
+  ]
+}
