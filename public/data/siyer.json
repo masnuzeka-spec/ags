@@ -1,0 +1,1988 @@
+{
+  "id": "siyer",
+  "title": "Siyer",
+  "category": "alan",
+  "categoryLabel": "Alan Dersleri (DKAB / İHL)",
+  "description": "KPSS, DKAB, İHL, DHBT ve MBSTS çıkmış Siyer soruları ve konu analizleri.",
+  "questionCount": 124,
+  "questions": [
+    {
+      "id": "sy-001",
+      "number": 1,
+      "topic": "Cahiliye Dönemi · İslam Öncesi Devletler",
+      "year": "2017 MBSTS",
+      "stem": "İslam Öncesi dönemde Filistin’in güneyinde Akabe Körfezi ile Lut Gölü arasında hüküm süren, Arap Yarımadası ile Roma İmparatorluğu arasında tampon vazifesi gören, Günümüzde harabeleriyle ünlü Petra şehrini başkent yapan Arap devleti aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Tedmürlüler",
+        "B": "Nebatiler",
+        "C": "Gassaniler",
+        "D": "Hireliler",
+        "E": "Himyeriler"
+      },
+      "correct": "B",
+      "analysis": "TEDMÜRLÜLER\n• Nebatilerin yıkılması ile birinci yüzyıldan itibaren bölgede\npalmiralılar gelişip güçlenmiştir\n• 1. justinyan burayı Araplara karşı Garnizon haline getirerek\nşehrin surlarını inşa ettirmiş ve bir de kilise yaptırmıştır İslam\ndöneminde Halid bin Velid tarafından fethedilmiştir\nNABATİLER\n• Akabe Körfezi ile Lut Gölü arasındaki edom bölgesinde hüküm\nsürmüştür\n• Roma ile çöl arasında tampon görevi üstlenmiştir\n• Peygamberimiz zamanında Medine’de bir Nabat pazarının\nmevcut olduğu bilinmektedir\n• Devlet yıkıldıktan sonra nebati tüccarlardan Yesrib’e yerleşenler\nolmuştur.\nGASSANİLER\n• Kahtanilerden Suriye bölgesine göç edenler Gassaniyi kurmuştur.\n• Başta putperest iken Bizans etkisiyle Hristiyan olmuşlardır\n• Bizans’ın uydusudurlar\n• Hz. Peygamberin emriyle İslam’a davet mektubu götüren Haris\nbin umeyr’i öldürmüşlerdir bunun üzerine Mute ve Tebük Seferleri\ndüzenlenmiştir\n• Hz. Ömer döneminde yermük savaşında Gassani emirlerinden\ncebele bin eyham Bizans’a destek verdi bölgenin fethi ile Gassani\nsona erdi\nHİRELİLER\n• Kahtani kolundandır\n• Lahmiler diğer adı\n• Bizans’a karşı akıncı güç olarak İran nüfusu altında yaşamışlardır\n• En önemli hükümdar Numan bin Münzir. Numan bin Münzir\nHristiyanlığı kabul edince Sasani ile arası açılmıştır\n• Hire 4 yüzyılda Nesturi Hristiyanlığının merkezi olur.\n• Lahmiler döneminde Hire ve Enbar şehirlerinde Arap dili\nedebiyatı ve yazısı büyük gelişme göstermiştir\n• İslam ordularının Doğu fetihleri sırasında 633’te İslam idaresine\ngirdi\nHİMYERİLİLER\n• Arapların kahtaniler koluna mensuptur\n• Savaşçı bir millettir İran ve Habeşlilerle mücadele etmişlerdir.\n• Tuba kudretli anlamına gelip krallarından bazılarına demişlerdi\n• Zü nüvas Hristiyanları Yahudiliği kabul etmeye zorladı kabul\netmeyen Necranlı Hristiyanları Uhdud denilen Ateş çukurlarında\nDiri diri yaktı (Buruc Suresi)\n• Hristiyanların yardım çağrısı üzerine Habeş Aksum Krallığı’na\nbağlı bir Ordu Eryat kumandasında (Ebrehe de orduda) yemene\nGirdi.\n• Zü Nüvas yenildi atını denize sürerek intihar etti. Himyeri son\nbuldu Habeş hakimiyeti başladı\nZÜKAR SAVAŞI\n• Bekir bin vail Kabilesi önderliğinde Arap kabilelerinin Sasanileri\nmağlup ettiği savaş\n• Kisra 2. Hüsrev’in katibi ve mütercim olan Hristiyan Arap şairi\nAdi b. Zeyd’in son Hire (Lahmi) hükümdarı 3. Numan b. Münzir\ntarafından Numan’ın da Kisra tarafından öldürülmesi ve ardından\ngelişen olaylar genelde savaşın sebebi olarak gösterilmektedir\nHABEŞİŞTAN: Afrika’da olan Hristiyan devlet"
+    },
+    {
+      "id": "sy-002",
+      "number": 2,
+      "topic": "Cahiliye Dönemi · İslam Öncesi Devletler",
+      "year": "2020 KPSS – İHL",
+      "stem": "İslam öncesi Arap devletleri içerisinde; Suriye’de M.S. 200-636 yılları arasında varlığını sürdüren. Roma İmparatorluğu’nun hâkimiyetine girerek Hristiyanlığı kabul eden, Yöneticilerden birinin Hz. Muhammed’in gönderdiği elçiyi şehit etmesiyle Mute savaşına sebep olan Devlet aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Gassaniler",
+        "B": "Nebatîler",
+        "C": "Tedmürlüler",
+        "D": "Hireliler",
+        "E": "Himyeriler"
+      },
+      "correct": "A",
+      "analysis": ""
+    },
+    {
+      "id": "sy-003",
+      "number": 3,
+      "topic": "Cahiliye Dönemi · İslam Öncesi Devletler",
+      "year": "2018 MBSTS",
+      "stem": "İslam öncesi Arap Yarımadası’nda yaşayan devletlerden Gassaniler ile ilgili:\nI-Zû-kar Savaşı’nda Sasanilerle karşı karşıya gelmişlerdir. II-Bizans’ın siyasi himayesi altında olmuşlardır. III-Başta putperest olmalarına karşın sonradan Hristiyanlığı benimsemişlerdir. Yargılardan hangileri doğrudur?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "correct": "D",
+      "analysis": ""
+    },
+    {
+      "id": "sy-004",
+      "number": 4,
+      "topic": "Cahiliye Dönemi · İslam Öncesi Devletler",
+      "year": "2023 MBSTS",
+      "stem": "İslam öncesi Arapların yaşadığı kuzey ve güney Arabistan bölgelerinde Bizans ve Sasani devletleri etkiliydi. Bu coğrafyadaki küçük devletler, bazen antlaşmalar ile bunların etkisi altına giriyor, bazen de işgale uğrayarak bu iki devletten birinin hâkimiyetini tanımak zorunda kalıyordu.\n\nBu kapsamda aşağıdaki devletlerden hangisi Hristiyanlığın yaygın olmadığı ve Sasani hâkimiyetini tanıyan devletlere örnek verilebilir?",
+      "options": {
+        "A": "Habeşliler",
+        "B": "Hireliler",
+        "C": "Gassaniler",
+        "D": "Himyeriler",
+        "E": "Tedmürlüler"
+      },
+      "correct": "B",
+      "analysis": ""
+    },
+    {
+      "id": "sy-005",
+      "number": 5,
+      "topic": "Cahiliye Dönemi · Görevler",
+      "year": "2020 DHBT",
+      "stem": "Kusay b. Kilab tarafından belirlenmiş olan; Kâbe’nin perdedarlığını ve bakımını yapmak, anahtarını muhafaza etmek, Mekkelilerden para toplayıp fakir hacılara yemek vermek, Hacıların su ihtiyacını karşılaşmak Şekildeki görevlerin isimleri aşağıdakilerin hangisinde doğru sırayla verilmiştir?",
+      "options": {
+        "A": "Sikaye Hicabe Rifade",
+        "B": "Hicabe Sikaye Rifade",
+        "C": "Rifade Hicabe Sikaye",
+        "D": "Rifade Sikaye Hicabe",
+        "E": "Hicabe Rifade Sikaye"
+      },
+      "correct": "E",
+      "analysis": "SİKAYE\n• Sözlükte “sulamak, su kabı, sulama yeri, suculuk” gibi\nanlamlara gelen Sikaye, terim olarak “Mekkeliler ’in ve hac\nGünlerinde Kâbe’yi ziyaret için gelenlerin su ihtiyaçlarının\nkarşılanması görevi” demektir. Kelime Kur’ân-ı Kerîm’de bir\nayette “su Kabı” manasında (Yusuf 12/70), diğer bir ayette\nise terim anlamıyla (et-Tevbe 9/19) geçmektedir.\n• Bu görevi Hz. Peygamber’in dördüncü kuşaktan dedesi\nKusay b. Kilab kurumsallaştırmıştır.\n• Bazan hacılara süt de ikram ediliyordu. Kusay yaşlanınca\nSikâye görevini oğlu Abdüddâr’a vasiyet etti ve ölümünden\nsonra bu Hizmet onun tarafından sürdürüldü.\n• Abdulmuttalib’den sonra Sikaye görevi oğlu Ebû Tâlib’e\ngeçti\n• Mekke’nin fethi sırasında Abbas ve Hz. Ali Sikaye ve\nHicabe görevlerinin kendilerine verilmesini isteyince Hz.\nPeygamber Sikaye görevini Abbas’a verdi\n• Emevîler, Haşimoğlularına hiçbir idarî görev vermedikleri\nhalde bu hizmetin onlarda kalmasına müsaade ettiler.\nNEDVE: Dini, siyasi bütün meseleleri çözmek için\ntoplanılan yer. Kusay b Kilab tarafından kuruldu. Katılan\nliderlere MELE denir. Seçkin kimseler burada toplanırdı\nKarar cemiyetine katılmak için 40 yaşını doldurmak gerekirdi\nSavaş, barış kararları burada alınırdı\n• Ordu komutanları savaşa çıkarken sancağı buradan alırdı\n• Ergenlik çağına gelen genç kızların gömlek giyme törenleri\nyapılırdı\nHİCABE +SİDANE: Kâbe’nin bakımı ve anahtarını\nmuhafaza görevi. Görevliye hacib ve sadin denir\n(Abduddaroğulları)\nLİVA: Sancağı koruma görevi. (Sancaktarlık) Kureyş’in\nsancağı “Ukab” (Kara Kartal) (Abduddaroğulları)\nEŞNAK: Diyetlerin ödenmesi ve zararların tespiti. (Hz.\nEbubekir’in Görevi (Teymoğulları)\nKubbe: Savaşa hazırlık için kurulan çadır.\nEİNNE: Süvari birliğine komutanlık yapmak.\nMahzumoğullarından Halid b Velid e aittir.\nSİFARET: Kureyş’in yabancılara karşı temsil edilmesi (Hz\nÖmer’in görevi) (Ady Kabilesi)\nİSAR VE EYSAR: Bir iş yapmak için fal oku (Ezlam)\nçekmek.\nMEŞURA VE MEŞVERET: Kabile reislerinin karar\nalmadan önce bu işe bakan kişiye istişare etmesi.\nHUKUME veya EMVAL-İ MUHACCERE: Putlara\nsunulan malların saklanması görevi\nNESİ UYGULAMASI: On ikinci ay bittikten sonra hac\naylarını sıcak aylara denk Getirmek amacıyla yapılan\nuygulama.! KUR’AN İLE YASAKLANDI (Kameri Takvime\n3 yılda bir, 1 ay eklenir)\nRİFADE: Hacıları ağırlama ve yemek ihtiyaçlarını\nkarşılama. (Haşimoğluları)\nASABİYET: Aynı Soydan gelenlerin muhaliflere karşı\nbirlikte hareket etmelerini sağlayan dayanışma Ebu Talip ve\nHaşimoğlularının çoğu İslam’ı kabul etmemiş olmalarına\nrağmen Hz Muhammed’e her şart ne durumda sonuna kadar\nKoruyacaklarını bildirmeleri"
+    },
+    {
+      "id": "sy-006",
+      "number": 6,
+      "topic": "Cahiliye Dönemi · Görevler",
+      "year": "2019 KPSS – DKAB",
+      "stem": "“Haram ayları ertelemek, ancak inkârda daha da ileri gitmektir ki bununla inkâr edenler saptırılır. Allah’ın haram kıldığı ayların Sayısına uygun getirip böylece Allah’ın haram kıldığını helal kılmak için haram ayı bir yıl helal, bir yıl haram sayıyorlar. Onların bu Çirkin işleri, kendilerine süslenip güzel gösterildi. Allah, inkârcı toplumu doğru yola iletmez.” (Tevbe, 9:37)\nBu ayette kınanan Cahiliye uygulaması aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Sikaye",
+        "B": "Liva",
+        "C": "Nesi",
+        "D": "Asabiyet",
+        "E": "Hicabe"
+      },
+      "correct": "C",
+      "analysis": ""
+    },
+    {
+      "id": "sy-007",
+      "number": 7,
+      "topic": "Cahiliye Dönemi · Görevler",
+      "year": "2024 MBSTS",
+      "stem": "Hz. Muhammed'in beşinci göbekten dedesi Kusay b. Kilab, Huzaalıların elinde bulunan Mekke yönetimini ele geçirdi. Daha sonra Mekke çevresinde dağınık bir şekilde bulunan Kureyş kabilesini Kâbe'nin çevresine yerleştirdi. Ayrıca o, Kâbe'nin ve şehrin yönetimiyle ilgili bazı yenilikler yaptı. Bu kapsamda yeni görevler ihdas ederek bunları Kureyş kabilesinin farklı kolları arasında taksim etti.\n\nBu görevlerle ilgili olarak aşağıdaki açıklamalardan hangisi yanlıştır?",
+      "options": {
+        "A": "Rifade: Mekkelilerden para toplayıp fakir hacılara yemek verilmesi",
+        "B": "Sikaye: Hac için gelenlerin su ihtiyacının karşılanması",
+        "C": "Nedve: Önemli işlerin görüşüldüğü toplantıya başkanlık yapılması",
+        "D": "Hicabe: Kureyş'in yabancı elçiler nezdinde temsil edilmesi",
+        "E": "Liva: Savaşlarda Kureyş'in bayrağını taşıma imtiyazı"
+      },
+      "correct": "D",
+      "analysis": ""
+    },
+    {
+      "id": "sy-008",
+      "number": 8,
+      "topic": "Cahiliye Dönemi · Şehirler",
+      "year": "2019 KPSS – DKAB",
+      "stem": "Hicaz bölgesindeki şehirler arasında; Mekke’nin doğusunda Sakif Kabilesinin yaşadığı, Mekkelilerin sayfiye yeri olarak kullandığı, Üretilen ziraat mahsulü ve deri gibi ürünlerinin Kureyş tacirleri tarafından, Arap Yarımadası dışında ihraç edildiği, Halkının başta karşı çıkmasına rağmen daha sonra heyet göndererek İslam’ı kabul ettiği Şehir aşağıdakilerde hangisidir?",
+      "options": {
+        "A": "Taif",
+        "B": "Hayber",
+        "C": "Tebük",
+        "D": "Yemen",
+        "E": "Yesrib"
+      },
+      "correct": "A",
+      "analysis": ""
+    },
+    {
+      "id": "sy-009",
+      "number": 9,
+      "topic": "Cahiliye Dönemi · Arap Toplumu",
+      "year": "2020 DHBT",
+      "stem": "Hz. İbrahim, oğlu İsmail’i Kâbe’nin yakınına bıraktığı sırada Mekke’de Arap asıllı Cürhümlüler yaşıyordu. Aslen Arap kökenli Olmayan Hz. İsmail’in Arap kökenli biriyle evlenip onun neslinin de bu kabile içinde yaşamasıyla Araplar arasında aslen Arap Kökenli olmayıp sonradan Araplaşmış olarak kabul edilen bir sınıf oluştu. Hz. Muhammed’in de mensup olduğu bu grup, Araplarla bir arada yaşamış ve Arapların kültürel, etnik özelliklerinin birçoğu taşımaya başlamıştır.\nBu parçada bahsedilen gruba verilen isim aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Arab- ı Mustaribe",
+        "B": "Arab- ı Baide",
+        "C": "Arab- ı Aribe",
+        "D": "Arab- ı Müstaceme",
+        "E": "Arab- ı Garibe"
+      },
+      "correct": "A",
+      "analysis": "ARABI BAİDE: Bunlar tarihin eski devirlerinde yaşamış\nolup çeşitli sebeplerle yok olmuşlardır. Ad, Semud, Medyen,\nAmalika.\nARABI BAKİYE: Soyları devam eden Araplar olup iki ana\nkola ayrılırlar\n1)Arabı Aribe: Asıl Araplar bunlardır. Kahtaniler denilen bu\ngrubun esas vatanı Yemendir. Bunlara Güney Arapları da\ndenir. Evs ve Hazrec bu soydandır.\n2) Arabı Müstaribe: aslen Arap olmayıp sonradan araplaşan\nkabilelerden meydana gelmektedir. Bunların soyu Hz.\nİsmail’e Dayandığı için ismaililer veya onun soyundan gelen\nuzak torunlarına nispetle Adnaniler, Meaddiler, Nizariler de\ndenmektedir\nARABI MÜSTACEME: İslam ortaya çıkışından sonra\nçeşitli ülkeleri fetheden Arap ordularının bu memleketlerin\nasıl sakinleri ile karışması sonucu Ortaya çıkan Araplara\n(acemleşmiş Araplar) denir.\nARABI GARİBE: Garip kelimesi yurdundan uzak kalan\nkendi cinsi arasında eşi ve benzeri bulunmayan tek ve nadir\nolan; bilinmeyen bir müphem Kapalı olan anlamına gelir."
+    },
+    {
+      "id": "sy-010",
+      "number": 10,
+      "topic": "Cahiliye Dönemi · Arap Toplumu",
+      "year": "2013 KPSS – DKAB",
+      "stem": "İslam öncesi Arap toplumu; hürler, köleler ve azatlılar şeklinde üç sınıftan oluşmaktaydı. Azatlılar, hürler ile köleler arasında bir Statüye sahipti. Bir köle, sahibi tarafından azat edilirse azat edenin azatlısı olur ve onun kabilesinin bir üyesi sayılırdı. Bunlar, Köleler gibi alınıp satılmaz, fakat hürlerin haklarına da sahip olamazlardı. Bu toplumsal statü, Emevîler Dönemi’nde daha da genelleştirilmiş ve Arap olmayan yeni Müslümanları tanımlamak için kullanılmıştır.\nBu parçada sözü edilen toplumsal statü aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Ensab",
+        "B": "Mutayyebun",
+        "C": "Halif",
+        "D": "Mevali",
+        "E": "Zımmi"
+      },
+      "correct": "D",
+      "analysis": "ENSAB: Kabilelerin soyunu inceleyen ilim adı\nASABİYET\n• Aynı Soydan gelenlerin veya bir başka sebeple aralarında\nyakınlık bulunanların muhaliflere karşı birlikte hareket\netmelerini Sağlayan dayanışma duygusuna denir\n• Ebu Talib ’in Peygamber Efendimizi koruması boykot\nesnasında Haşimoğlularının peygamber efendimizi koruması\nMEVALİ\n• Azat edilen kölelere denir Bunlar hür insanlar\nevlenemezler\n• Emevîler döneminde Arap olmayan Müslümanlara\ndenilmiştir\nMUTAYYEBUN\n• Cahiliye döneminde Abdümenaf oğullarının\nAbduddaroğulları karşı bazı Kureyş kabileleri ile yaptığı\nittifak\nHİLF – HALİF\n• Cahiliye döneminde Araplar arasında yapılan ittifak\ndostluk ve dayanışma yemini\nZIMMİ\n• İslam ülkelerinde yaşayan gayrimüslim tebaa için\nkullanılan terim\n• Resulullah’ın sağlığında İslam ülkelerinde yaşamak\nistediği halde Müslümanlığı kabul etmeyenlere mali\nsorumluluk yüklenerek Kendilerine Zımmi statüsü verilmesi\nTevbe suresinin cizye ayeti denilen 29. Ayetine dayanır"
+    },
+    {
+      "id": "sy-011",
+      "number": 11,
+      "topic": "Cahiliye Dönemi · Arap Toplumu",
+      "year": "2022 KPSS",
+      "stem": "Hz. Muhammed döneminde azat edilen köleler için kullanılan mevali kavramı Emevîler döneminde anlam genişlemesine Uğramış ve farklı bir grubun adı haline gelmiştir. Bu grup ile Emevi yönetimi arasında artarak devam eden huzursuzluklar Emevîlerin yıkılışında da etkili olmuştur. Parçada bahsedilen bu grup aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Arap olmayan Müslümanlar",
+        "B": "Yahudiler ve Hristiyanlar",
+        "C": "Müslüman olmayan Araplar",
+        "D": "Hz. Ali taraftarları",
+        "E": "Bedevi Araplar"
+      },
+      "correct": "A",
+      "analysis": ""
+    },
+    {
+      "id": "sy-012",
+      "number": 12,
+      "topic": "Cahiliye Dönemi · Arap Toplumu",
+      "year": "2014 KPSS- DKAB",
+      "stem": "İslam öncesi Arap toplumu, kabile esası üzerine kuruluydu. Kabileler; aynı soydan gelen, kan ve nesep yoluyla birbirine bağlı Şahıslardan oluşmaktaydı. Bir kimsenin; baba tarafından akrabalarını ve kabilesini, ne pahasına olursa olsun savunmaya hazır Olması beklenmekteydi. Kabilelerden herhangi birisi, dışarıdan bir tehdit hissettiğinde diğer tüm üyeler harekete geçmek ve Gerekirse birlikte savaşmak durumundaydı.\nBu parçada anlatılan kabilecilik dayanışması aşağıdakilerden hangisiyle adlandırılır?",
+      "options": {
+        "A": "Mürrüvet",
+        "B": "Vela",
+        "C": "Asabiyet",
+        "D": "Secciye",
+        "E": "Hicabe"
+      },
+      "correct": "C",
+      "analysis": "VELA: Azat olmaktan veya muallak sözleşmesinden Doğan\nhükmüyle akrabalık bağı\n• Vela yoluyla Arap kabilelerinden birinin himayesine giren\nmuktedir o kabileye nispetle anılır\n• Köle iken hürriyetine kavuşan Müslümanlığı yeni kabul\neden veya buluntu çocuk olduğu için ne nesebi bilinmeyen\nkişilerin\n• Hukuki bir statü elde ederek kabile dayanışmasına bağlı\nbazı haklardan istifade etmelerine imkan sağlayan bir tür\nsosyal Yardımlaşma ve güvenlik gibi işlem görmüştür. Hz\nPeygamberin evlatlığı Zeyd böyledir\nMÜRRÜVET: İnsani hasretler ve erdemli davranışlar için\nkullanılan ahlak terimi\nSüfyan b Uyeyne = Kur’an’da kolaylığı seç iyi olanı Emret\ncahillerden yüz çevir mealindeki ayeti Mürüvvet için cevap\nvermiştir\nSECİYE: Tabiat huy karakter anlamında psikoloji ve ahlak\nterimi\nHİCABE: Kabe bakım ve onarımı\nASABİYET\n• Aynı Soydan gelenlerin veya bir başka sebeple aralarında\nyakınlık bulunanların muhaliflere karşı birlikte hareket\netmelerini Sağlayan dayanışma duygusuna denir\n• Ebu Talib ‘in Peygamber Efendimizi koruması boykot\nesnasında Haşimoğlularının peygamber efendimizi koruması"
+    },
+    {
+      "id": "sy-013",
+      "number": 13,
+      "topic": "Cahiliye Dönemi · Arap Toplumu",
+      "year": "2018 – DHBT-1",
+      "stem": "Mekkeli müşriklerin her türlü engelleme çabasına rağmen Müslümanların hiçbiri dininde dönmüyor aksine sayıları da giderek Artıyor ve gün geçtikçe güçleniyorlardı. Bunun üzerine Hz. Muhammed’i öldürmeden İslam’ı ortadan kaldıramayacaklarını Düşündüler ve Haşimoğlularının lideri konumundaki Ebu Talip’e giderek Hz. Muhammed’i kendilerine teslim etmesi karşılığında İstediği şeyleri verebileceklerini belirttiler. Ancak hem Ebu Talip hem de Haşimoğlularının çoğu, İslam’ı kabul etmemiş olmalarına rağmen Hz. Muhammed’i her şart ve durumda sonuna kadar savunacaklarını bildirdiler. Haşimoğlularının bu tavrının gerekçesi\nAşağıdaki kavramlardan hangisiyle ifade edilir?",
+      "options": {
+        "A": "Hilf",
+        "B": "Civar",
+        "C": "Asabiyet",
+        "D": "Vela",
+        "E": "Hicabe"
+      },
+      "correct": "C",
+      "analysis": ""
+    },
+    {
+      "id": "sy-014",
+      "number": 14,
+      "topic": "Cahiliye Dönemi · Arap Toplumu",
+      "year": "2019 KPSS -İHL",
+      "stem": "Hayat şartlarının ve geçim kaynaklarının farklı olmasına rağmen gerek bedevilerde ve gerekse hadarilerde toplumsal yapının tek Bir temeli vardı. O da bağları, gelenekleri ve ahlaki değerleriyle kabileydi. Kabilelerin hem bireysel hem de toplumsal hayatta Oldukça belirleyici bir rolü vardı.\nBuna göre, Arap kabile anlayışıyla ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+      "options": {
+        "A": "Kabile üyeliği, kan bağışı dışında, evlilik ve korumaya alma (vela) gibi yollarla da kurulabiliyordu.",
+        "B": "Kabileyle ilgili kararlar kabile ileri gelenlerinin istişaresiyle alınıyordu.",
+        "C": "Kabile başkanı öldüğünde herkesin onun en büyük erkek çocuğuna biat etmesi gerekiyordu.",
+        "D": "Kabile içinde anlaşmazlıklar örf esas alınarak başkanın inisiyatifinde çözüme kavuşturuluyordu.",
+        "E": "Başkanın, kabilenin ihtiyaçları ve yöntemiyle ilgili sorumlulukları vardı."
+      },
+      "correct": "C",
+      "analysis": "ARAPLARIN KABİLE YAPISI\n• Kabile daha çok erkek soyundan gelen akrabalık bağına dayanır\n• Hilf (Antlaşma), civar (resmi koruma teminatı), Vela (dost kılma)\nyoluyla da akrabalık bağı kurulabilir\n• Sosyal hayat örf ve asabiyet duygusu ile sağlanmaktadır. Düzenli\nsiyasi yapı yoktur\n• Hangi sebeple olursa olsun saldırıya maruz kalan kişi kabilesini\nyardıma çağırır ve Kabilesi asabiyet gereği yardıma koşardı\n• Herhangi bir ölüm olayında kısas uygulanırdı\n• Yakını öldürülen taraf yas tutar İntikam alıncaya kadar yemin\nederdi şarap içmeme vesaire\n• Kabile başkalarına Reis Şeyh veya Seyyid denirdi Cömert Cesur\nve birleştirici olmaları istenirdi\n• Kabile Başkanlığı ırsi değildi fakat Başkan yerine istediği birini\ntayin edebilirdi\n• Şeyhin görevi emretmekten ziyade hakemlik yapmaktı kimseye\nceza veremezdi\n• Şeyh kabile toplantılarını İdare eder diğer kabilelerle ilişkilerde\nkabilesini temsil eder kabile üyeleri arasında ortaya çıkan İhtilafları\nhallederdi\n• Kabile kurallarının ve geleneklerinin dışına çıkan kabilenin\nşerefine leke sürenler cezalandırılır aile ve kabileleri ile bağları\nKoparılmış olurdu (Tard)\n• Kabilede şeyhe danışmanlık yapan bir Meclis bulunmaktaydı bu\nmeclise Mele denirdi\n• Arap toplumu hürler Mevali ve kölelerden oluşmaktaydı\n• Hürler de eşref ve avam olmak üzere ikiye ayrılırdı\n• Köle ve cariyeler en alt tabakadaydı mal gibi miras bırakılır alınır\nve satılırdı\nEMAN VERMEK\n• İslam ülkelerine (darülislam) girmek veya İslam ordusuna teslim\nolmak isteyen yabancı gayrimüslime can ve mal güvenlisi Sağlayan\ntaahhüt veya akdi ifade eder"
+    },
+    {
+      "id": "sy-015",
+      "number": 15,
+      "topic": "Cahiliye Dönemi · Arap Toplumu",
+      "year": "2016 DHBT -1",
+      "stem": "Yemenli bir tüccar Kureyş’ten As b. Vail’e sattığı malın parasını alamaz. Bunun üzerine, bu tür mağduriyetleri gidermek amacıyla Hz. Muhammed’in amcası Zübeyr ve Teymoğullarından Abdullah b. Cüdan’ın önderliğinde bir cemiyet kurulur. Bu cemiyet aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Hilfü’l- Ahlaf",
+        "B": "Hilfü’l- Mutayyebun",
+        "C": "Hilfü’l- Fudûl",
+        "D": "Darunnedve",
+        "E": "Sikâye"
+      },
+      "correct": "C",
+      "analysis": "HİLFÜ’L AHLAF: Kan yalayıcılar Abduddaroğulları ve\nmüttefikleri\nHİLFÜ’L MUTAYYEBUN: Abdimenafoğulları ve müttefikleri\ngüzel kokular\nSİKAYE: Hacılara su temini görevli Abdulmuttalip\nHİLFÜ’L FUDÛL (ERDEMLİLER YEMİNİ): Muhtevası:\n“Allah’a andolsun ki Mekke’de biri haksızlık veya zulme uğradığı\nzaman hepimiz ister iyi ister kötü ister bizden ister Yabancı olsun\nkendisine Hakkı verilinceye kadar tek bir el gibi hareket edeceğiz;\nDeniz süngeri ıslattığı ve Hira ve Sebil dağları Yerlerinde kaldığı\nsürece bu yemine aykırı davranmayacağız ve birbirimize mali\nyardımda bulunacağız”\n• Toplantıdan sonra Kabe’ye gidip hacer-ül esvedi yıkadılar ve bu\nMukaddes sudan teker teker içtiler\n• Yemenli Zübeyd kabilesinden bir tüccar, Mekkeli As B. Vail\n’den Parasını alamayınca Ebu Kubeys dağına çıkıp yardım istedi.\n• Mekkeli duyarlı insanlar Abdullah b. Cudan ‘ın evinde toplandı\nve haksızlıkları önlemek üzere yeminleştiler.\n• Hz. Peygamber: Yine çağırsalar yine giderim!\nDARUNNEDVE İŞLERİ\n• Nikah merasimleri sünnet törenleri • Ordunun savaşa çıkmadan\nSancak alma yeri • Ergenlik çağına giren kızların gömlek giyme\ntörenleri burada yapılır\nHUMS: Cahiliye devrinde dini iktisadi imtiyazlara sahip olan\nKureyş ve müttefikleri hakkında kullanılan bir tabir.\nHums ve Hille ilgili adetler: Humslar Hacda ihrama girdikten sonra\nsüt içmez ve ondan yapılmış herhangi bir şeyi yemez avlanmaz\nkoku sürülmez ve Kadınlara yaklaşmazlar. Ayakta sandal elbise\nyeni ve kıldan yünden olmaz • Deve tüyünden yapılan çadırlarda\noturmazlar • Arapların kendileriyle bir olmadıklarını iddia ederler"
+    },
+    {
+      "id": "sy-016",
+      "number": 16,
+      "topic": "Cahiliye Dönemi · Arap Toplumu",
+      "year": "2022 KPSS",
+      "stem": "Haram aylarda kurulan panayırlar ve kuzey- güney yönlü ticaretin organizasyonu Mekke için hayati derece önemliydi. Bazı Dönemlerde kabilesinin gücüne güvenen isimlerin özellikle zayıf kabilelere mensup tacirlere yönelik haksız uygulamaları ise Mekke’de ticaretin güvenliğini tehlikeye atıyordu. Olumsuz bir durumun yaşanmaması adına bir araya gelen bazı Mekkeliler, Zulme uğrayanların yanında yer alacaklarına dair anlaşma üzerinde uzlaşmışlardı.\nBu parçada bahsedilen anlaşma aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Hilfü’l – Ribab",
+        "B": "Hilfü’l – Hums",
+        "C": "Hilfü’l – Ahlaf",
+        "D": "Hilfü’l – Mutayyebun",
+        "E": "Hilfü’l – Fudûl"
+      },
+      "correct": "E",
+      "analysis": ""
+    },
+    {
+      "id": "sy-017",
+      "number": 17,
+      "topic": "Cahiliye Dönemi · Arap Toplumu",
+      "year": "2023 KPSS-DKAB",
+      "stem": "Hicretten 33 yıl önce Yemen'den Mekke'ye gelen bir tüccar Kureyş'in Sehm kabilesinden As b. Vail'e satmış olduğu malın parasını alamaz. Mağdur Yemenli bunun üzerine Kureyşlilerden kendisine yardımcı olmalarını ister. Onun çağrısına ilk cevap veren Teym kabilesi reisi Abdullah b. Cudan olur. Daha sonra Teym'in eski müttefikleri Haşimoğulları, Muttaliboğulları, Esedoğulları ve Zühreoğulları da kendisine katıldıklarını ilan ederek toplanırlar ve Mekke'de haksızlığa uğrayan herkese yardımcı olacaklarına dair Hilfü'l-Fudul adı verilen bir cemiyet kurarlar.\n\nBu cemiyete Haşimoğullarını temsilen aşağıdakilerden hangisi katılmıştır?",
+      "options": {
+        "A": "Abdülmuttalib",
+        "B": "Ebu Talib",
+        "C": "Hamza b. Abdülmuttalib",
+        "D": "Ebu Leheb",
+        "E": "Zübeyr b. Abdülmuttalib"
+      },
+      "correct": "E",
+      "analysis": ""
+    },
+    {
+      "id": "sy-018",
+      "number": 18,
+      "topic": "Cahiliye Dönemi · Arap Toplumu",
+      "year": "2016 KPSS – DKAB",
+      "stem": "Arap toplumu kabileler hâlinde örgütlenmişti. Her Arabın güvenli bir şekilde yaşamını devam ettirebilmesi için bir kabilenin Koruyuculuğuna ihtiyacı vardı. Kan ve nesep bağı dışında birinin kabileye geçici veya sürekli olarak dâhil olması üç şekilde Mümkündü: Hilf (antlaşma), civar (resmî koruma talimatı) ve velâ (dost kılma) idi.\nAşağıdaki olay ve durumlardan hangisinde bu tür bir ilişki vardır?",
+      "options": {
+        "A": "Hz. Muhammed’in, amcası Ebu Talib’in himayesi altında yaşaması",
+        "B": "Bedir savaşı sonrası, esirlerin canlarının koruma altına alınması",
+        "C": "Necaşi’nin ülkesine göç eden Müslümanlara yaşam imkânı tanıması",
+        "D": "Taif dönüşü Hz. Muhammed’in, Mutim b. Adi’in himayesinde Mekke’ye girmesi",
+        "E": "Müslümanların savaşlarda çocuk ve kadınların canlarına dokunmaması"
+      },
+      "correct": "D",
+      "analysis": "EMAN VERMEK\n• İslam ülkelerine (darülislam) girmek veya İslam ordusuna\nteslim olmak isteyen yabancı gayrimüslime can ve mal\ngüvenlisi Sağlayan taahhüt veya akdi ifade eder\nASABİYET\n• Aynı Soydan gelenlerin veya bir başka sebeple aralarında\nyakınlık bulunanların muhaliflere karşı birlikte hareket\netmelerini Sağlayan dayanışma duygusuna denir\n• Ebu Talib’in Peygamber Efendimizi koruması boykot\nesnasında Haşimoğlularının peygamber efendimizi koruması\nVELA\n• Azat olmaktan veya muallak sözleşmesinden Doğan\nhükmüyle akrabalık bağı\n• Vela yoluyla Arap kabilelerinden birinin himayesine giren\nmuktedir o kabileye nispetle anılır\n• Köle iken hürriyetine kavuşan Müslümanlığı yeni kabul\neden veya buluntu çocuk olduğu için ne nesebi bilinmeyen\nkişilerin Hukuki bir statü elde ederek kabile dayanışmasına\nbağlı bazı haklardan istifade etmelerine imkan sağlayan bir tür\nsosyal Yardımlaşma ve güvenlik gibi işlem görmüştür. Hz.\nPeygamberin evlatlığı Zeyd böyledir"
+    },
+    {
+      "id": "sy-019",
+      "number": 19,
+      "topic": "Cahiliye Dönemi · Arap Toplumu",
+      "year": "2018 MBSTS",
+      "stem": "Aşağıdakilerden hangisi Hz. Muhammed’e ve Müslümanlara uzunca bir süre düşmanlık yaptıktan sonra Müslüman Olanlardan biri değildir?",
+      "options": {
+        "A": "İkrime b. Ebi Cehil",
+        "B": "Ebu Süfyan",
+        "C": "Amr b. As",
+        "D": "Mutim b. Adiy",
+        "E": "Halid b. Velid"
+      },
+      "correct": "D",
+      "analysis": "İkramiye b. Ebi Cehil (MEKKE FETHİNDEN SONRA)\nEbu Süfyan (MEKKE FETHİNDEN HEMEN ÖNCE)\nAmr b. As (MEKKE FETHİNDENN ÖNCE UMRETUL\nKAZADAN SONRA)\nMutim b. Adiy (MÜSLÜMAN OLMADI)\nHalid b. Velid (UMRETUL KAZADANN SONRA)"
+    },
+    {
+      "id": "sy-020",
+      "number": 20,
+      "topic": "Cahiliye Dönemi · Arap Toplumu",
+      "year": "2014 DHBT- 1",
+      "stem": "İslam Öncesi Dönemde Arap kabileleri arasında siyasi ve sosyal nedenlerle sık sık savaşlar olurdu. Ancak Zilkade, Zilhicce, Muharrem ve Recep ayları; haram aylar olarak kabul edilir ve bu aylarda savaş yapılması hoş karşılanmazdı. Buna rağmen bu aylarda zaman zaman savaşlar söz konusu olmuştur.\nBu savaşlar aşağıdakilerden hangisiyle adlandırılmıştır?",
+      "options": {
+        "A": "Liva",
+        "B": "Nedve",
+        "C": "Tard",
+        "D": "Ficar D) Hılf E) Ficâr"
+      },
+      "correct": "D",
+      "analysis": "MESSALİBU’L ARAP (Arapların ayıpları): Cimrilik, kibir,\nkötü ayıp sayılır.\nFEZAİLÜ’L ARAP: “Artmak, fazlalaşmak, üstün olmak”\nanlamındaki fazl kökünden türeyen fazîletin çoğulu olan fezâil\nKelimesi, İslâmî literatürde “bir şeyi veya bir kimseyi üstün\nkılan özellikler” anlamıyla amellerin, zamanların, Şahısların,\nkabilelerin, milletlerin, yer ve şehirlerin benzerlerinden\nüstünlüğünü anlatmak için kullanılmış.\nÖRNEK: Ahde Vefa, Misafirperverlik, Yiğitlik, Zayıfı\nkorumak"
+    },
+    {
+      "id": "sy-021",
+      "number": 21,
+      "topic": "Cahiliye Dönemi · Arap Toplumu",
+      "year": "2020 KPSS- DKAB",
+      "stem": "Arap kabileleri arasında siyasi, sosyal veya psikolojik sebeplerden dolayı bir tartışma meydana gelir ve bu savaşa yol Açabilirdi. Bu savaş olayın geçtiği yere sebebe veya sonuca göre farklı isimlerle anılırdı. Yevmü Buâs, Yevmü Zû-kar ve Yevmü Ficâr bu isimlere örnek verilebilir.\nBu parçada bahsedilen savaşlara verilen isim aşağıdakilerden Hangisidir?",
+      "options": {
+        "A": "Messalibu’l- Arab",
+        "B": "Eyyamü’l- Arab",
+        "C": "Fezailü’l- Arab",
+        "D": "Nesi",
+        "E": "Civar"
+      },
+      "correct": "B",
+      "analysis": "FİCAR: Haram aylarda yapılan savaşlara adı verilmiştir. Bu\nsavaşlar kabileler arasında kin ve nefretin yayılmasına, çok\nsayıda İnsanın ölümüne ve sonuçta Kuzey ve Güney\nArabistan’da yabancı güçlerin Arapları hâkimiyetleri altına\nalmalarına Yol açmıştır.\nCİVAR: “Komşu” demek olan câr kelimesi hem haksızlığa\nuğrayan kimseyi koruyanı hem de ona sığınan şahsı ifade\nEder. Kur’ân-ı Kerîm’de, müşrikleri “Ben sizin\nyardımcınızım” (diyerek Bedir Gazvesi ’ne teşvik eden\nŞeytanın yardım vaadi câr kelimesiyle anlatılmıştır (el-Enfal\n8/48).\nTARD: Kabile kurallarının ve geleneklerinin dışına çıkan\nkabilenin şerefine leke sürenler cezalandırılır aile ve kabileleri\nile bağları Koparılmış olurdu\nNESİ: Kelime genel olarak haram aylarda savaşa izin\nverebilmek ve hac mevsimini sabitlemek için “kamerî takvimi\nŞemsî takvime dönüştürüp ikisini eşitlemek” ve “bu işlem\nsırasında eklenen ay veya gün sayısı” anlamlarında\nKullanılmıştır.\n• Biruni, Araplar ’ın nesi İslâmiyet’ten iki asır kadar önce\nkomşuları olan Yahudilerden öğrendiklerini ve İlk nesi yapanın\n(nâsi’) Huzeyfe b. Abd olduğunu belirtir.\n• Nesi uygulaması sonucunda yılın ilk ayı olarak ilâve edilen\nbu aya bazı rivayetlerde “saferülevvel” denildiği, bazılarında\nise nesî isminin verildiği görülmektedir.\n• Peygamber Nesî yasaklamak için Veda haccına kadar\nbeklemiş (Biruni, s. 62-63), ayların sayısının on iki olduğunu\nbildiren ve nesî Yasaklayan Âyetler (et-Tevbe 9/36-37) hicretin\n9. Ve daha kuvvetli bir ihtimale göre 10. (632) yılında nazil\nolmuştur. Biruni, Resulullah’ın nesî ilga etmek için Veda\nhaccını yaptığı 10. Yılı beklemesinin sebebinin bu yılda ayların\ngerçek Yerlerine denk gelmesi olduğunu söyler; böylece Hz.\nPeygamber’in bu yıla kadar hac yapmamasını ayların gerçek\nYerlerinde olmamasına bağlar. Ayların sayısının on iki ve\nnesîin yasak olduğunu bildiren ayetleri Veda haccı Hutbesinde\ntekrarlayan Resulullah, “Zaman Allah’ın yerleri ve gökleri\nyarattığı gündeki şekline döndü” diyerek bu Âdeti yürürlükten\nkaldırmıştır."
+    },
+    {
+      "id": "sy-022",
+      "number": 22,
+      "topic": "Cahiliye Dönemi · Arap Toplumu",
+      "year": "2022 KPSS",
+      "stem": "İslam öncesi dönem, genel bir başlık altında Cahiliye olarak isimlendirilir. Haz ve bencillik merkezli bir yaşam benimsenen ve bu dönemde pek çok olumsuz davranış sıradan hâle gelmiştir. Ancak Cahiliye Arapları içerisinde yiğitlik, cesaret, sabır, cömertlik, ahde vefa, misafirperverlik gibi güzel davranışlar sergileyenlerde bulunmuştur.\nBu parçada bahsedilen olumlu davranışlar için kullanılan kavram aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Eyyamü’l- Arab",
+        "B": "Mesalibü’l- Arab",
+        "C": "Ensabü’l- Arab",
+        "D": "Fezailü’l- Arab",
+        "E": "Esmaü’l- Arab"
+      },
+      "correct": "D",
+      "analysis": ""
+    },
+    {
+      "id": "sy-023",
+      "number": 23,
+      "topic": "Cahiliye Dönemi · Arap Toplumu",
+      "year": "2015 KPSS",
+      "stem": "İslam öncesi Arap toplumuna, olumsuz bazı dini ve ahlaki özellikleri sebebiyle Cahiliye ismi verilmiştir. Bununla birlikte Hz. Muhammed’in, Cahiliye dönemi Araplarının kültürel yapısını ve değerlerini tamamen reddetmediği, İslam’ın temel hükümlerine aykırı olmayan bazı hususları kabul ettiği görülmektedir. Bu çerçevede İslam öncesi dönemde güzel kabul edilen bazı ahlaki davranışlar İslam’da da yaşatılmıştır.\nAşağıdakilerde hangisi bunlardan biri değildir?",
+      "options": {
+        "A": "Ahde Vefa",
+        "B": "Misafirperverlik",
+        "C": "Yiğitlik",
+        "D": "Zayıfı korumak",
+        "E": "Neseple iftihar"
+      },
+      "correct": "E",
+      "analysis": ""
+    },
+    {
+      "id": "sy-024",
+      "number": 24,
+      "topic": "Cahiliye Dönemi · Arap Toplumu",
+      "year": "2021 KPSS",
+      "stem": "Kur’an- ı Kerim’de “eşhuru’l – hurum” olarak isimlendirilen ve saygı gösterilmesi gerektiği bildirilen haram ay uygulaması Cahiliye Dönemi’ndeki en önemli uygulamalardan biridir. Haram olarak kabul edilen aylarda kan dökmek, savaşmak, düşmanlık yapmak daha büyük bir kötülük olarak görülmüş ve yasaklanmıştır. Bu uygulama sürekli birbiriyle mücadele hâlinde olan Arap kabileleri için çok önemli işlevlere sahiptir. Aşağıdakilerden hangisi bu işlevlerde biri değildir?",
+      "options": {
+        "A": "Geçici bir barış ortamı tesis etmek",
+        "B": "Uzaktan gelenlerin güven içinde hac yapmalarına imkân vermek",
+        "C": "Ticari faaliyetlerin gelişmesine yardımcı olmak",
+        "D": "Savaşlarda esir alınmış köleleri azat etmek",
+        "E": "Yağma ve baskılardan emin olmak"
+      },
+      "correct": "D",
+      "analysis": "HARAM AYLAR\nBu uygulamayı Hz. İbrâhim ve İsmail’in şeriatından alan Cahiliye\ndevri Arapları, haram aylar girdiği zaman bunların kutsallığına karşı\ngösterilmesi gereken saygının bir işareti olarak savaştan ve her\ntürlü saldırıdan kaçınırlardı; hatta bir kişi babasının veya\nkardeşinin katiline dahi rastlasa ona saldırmaz, kötü bir söz bile\nsöylemezdi. Bütün bunlar, geçimlerini kervanlardan haraç alarak,\nsu ve otlak bulmak için zaman zaman birbirleriyle çarpışarak\nsürdüren bedevîler için de geçerliydi. Araplar bu aylara olan\nsaygılarını nesî ihdas edilinceye kadar sürdürmüşlerdir\n• Geçici bir barış ortamı tesis etmek\n• Uzaktan gelenlerin güven içinde hac yapmalarına imkân vermek\n• Ticari faaliyetlerin gelişmesine yardımcı olmak\n• Yağma ve baskılardan emin olmak"
+    },
+    {
+      "id": "sy-025",
+      "number": 25,
+      "topic": "Cahiliye Dönemi · Arap Toplumu",
+      "year": "2023 KPSS-İHL",
+      "stem": "İslam öncesi dönemde zilkade, zilhicce, muharrem ve recep ayları haram olarak nitelenmiş ve bunlarda savaşmak yasaklanmıştır. Ancak zaman zaman bu aylarda da savaşlar yaşanmıştır. Bu savaşların ilk üçü Kinane ile Hevazin kabileleri arasında, en şiddetlisi olan dördüncüsü ise Kureyş-Kinane ittifakı ile Kays-ı Aylan kabileleri arasında gerçekleşmiştir. Bu savaşa Haşimoğulları, Zübeyr b. Abdülmuttalib komutasında iştirak etmiş ve kaynaklara göre Hz. Muhammed de 14 veya 15 yaşlarındayken bu savaşta yer almıştır.\n\nBu parçada bahsedilen savaşlara genel olarak verilen isim aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Nesî",
+        "B": "Buas",
+        "C": "Ficar",
+        "D": "Vela",
+        "E": "Civar"
+      },
+      "correct": "C",
+      "analysis": ""
+    },
+    {
+      "id": "sy-026",
+      "number": 26,
+      "topic": "Cahiliye Dönemi · Sureler",
+      "year": "2022 KPSS",
+      "stem": "Bizans ve Sasani devletleri birçok Arap kabilesini ve devletini kendilerine bağlamalarına rağmen Mekke daima bağımsız olmuştur. Ayrıca Kâbe Mekke’de bulunduğu için Arap kabileleri de Mekke’yi kutsal kabul ederek saygı göstermiştir. Böylece Mekkeliler rahat bir şekilde yaz ve kış mevsimlerinde ticari yolculuklarını yapmışlar ve güven içinde yaşamışlardır. Kur’an’da bu güven ortamının Allah’ın bir lütfu olduğu dile getirilmiş ve bunun karşılığında insanlar kulluğa çağırılmışlardır.\nBu durum dile getirildiği sure aşağıdakilerden hangisidir.",
+      "options": {
+        "A": "Maun",
+        "B": "Nasr",
+        "C": "Kureyş",
+        "D": "Tebbet",
+        "E": "Fil"
+      },
+      "correct": "C",
+      "analysis": ""
+    },
+    {
+      "id": "sy-027",
+      "number": 27,
+      "topic": "Cahiliye Dönemi · İnanç Yapısı",
+      "year": "2020 DHBT",
+      "stem": "Cahiliye Dönemi’nde;\n*Amr b. Luhay tarafından Kuzey Arabistan’dan Mekke’ye getirilen,\n*Kâbe’deki putların en önemlisi ve en büyüğü olarak kabul edilen,\n*Önünde fal oku çekilen Put aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Lat",
+        "B": "Menat",
+        "C": "Hübel",
+        "D": "Uzza",
+        "E": "Vedd"
+      },
+      "correct": "C",
+      "analysis": "PUTLAR\nHUBEL: Kabede bulunan en büyük put ve Kureyş kabilesinin\nputu\n• Akik taşından yapılmış ve insan suretindendir\n• Amr b. Luhay tarafından Kuzey Arabistan’dan Mekke’ye\ngetirilmiştir\n• Önünde fal oku çekilir\nLAT: Taif’te yaşayan Sakif kabilesinin putu\n• Dört köşe, nakışlı, beyaz kaya parçası\n• Araplar yolculuk öncesi ve sonrası ziyaret eder\n• Kureyş ve Sakif düşmanlığından dolayı Hacer-ül esved\nkarşılığı kabul etmiş ve hac mekanı olmuş\n• LAT, MENAT VE UZZA ALLAHIN KIZLARI OLARAK\nGÖRÜNÜR\nMENAT: En eski putlardandır\n• Mekke ile Medine arasında Müşelsel denilen yerde deniz\nkenarında Hüzeyl kabilesinin putu\n• Siyah kaya parçası\n• Sunağında kurban kesilir\n• Rüzgar, bulut, yağmur getirdiğine inanılır\n• Evs ve Hazrec kabilesi başta olmak üzere ziyaret edilip tıraş\nolmadıkça hac kabul olmaz inanışı vardı\nUZZA: Beytul uzza denilen evde üç küme dikenli bir ağaç\n(semüre) karşılığında kullanılmıştır\n• Çocuklara genelde verilen isimdir Abduluzza\n• Uzza aziz isminden türemiştir\nVEDD: Kur’ân-ı Kerîm’de Nuh kavminin taptığı belirtilen ve\nCahiliye döneminde de tapınılan putlardan biri."
+    },
+    {
+      "id": "sy-028",
+      "number": 28,
+      "topic": "Cahiliye Dönemi · İnanç Yapısı",
+      "year": "2021 KPSS",
+      "stem": "İslam öncesi Arap toplumunun inançlarıyla ilgili,\nI. Putların Allah katında aracı olduğu düşünüyordu.\nII. Yaratıcı bir tanrının varlığı kabul ediliyordu.\nIII. Meleklere, Allah’ın kızları yakıştırması yapılıyordu. İfadelerinden hangilerinin doğru olduğu söylenebilir?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "I, II ve II"
+      },
+      "correct": "E",
+      "analysis": ""
+    },
+    {
+      "id": "sy-029",
+      "number": 29,
+      "topic": "Mekke Dönemi · Peygamberlik Öncesi",
+      "year": "2017 KPSS- DKAB",
+      "stem": "Hz. Muhammed öncesi dönemde yeni doğanların süt anneye verilmesinde çocukların;\nI.Kabileler arası savaş ve baskınlara karşı güvende olmalarının sağlanması,\nII.Çölün sağlıklı havasında büyümelerinin istenmesi,\nIII.Fasih bir Arapça öğrenmelerine imkân tanınması Gibi gerekçelerinden hangileri etkilidir?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "Yalnız III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "correct": "E",
+      "analysis": "• SÜT ANNEYE VERİLİŞ SEBEBLERİ\nSağlıklı havada büyümelerinin istenmesi\nFasih bir Arapça öğrenmelerine imkân tanınması\nSüveybe: Ebû Leheb'in cariyesi bulunan Süveybe, oğlu Mesruh ile\nPeygamber (s.a.v.)'i emzirmiştir. Daha önce, Hz. Hamza’ya da süt\nannelik yapmıştır\nHalime-i Sâdiye: Halime binti Ebi Züeyb (r. anha), Sa'd kabilesine\nmensuptur. Kocası Hâris bin Abdüluzza'dır. Oğlu Abdullah ile\nPeygamber Efendimiz (asv)'ı emzirmiş bulunmaktadır. Halime binti\nEbi Züeyb'in Cüdâme (Şeyma) ve Üneyse isminde iki kızı da vardır.\nOnlar yaşça, Abdullah'tan daha büyük olduğu için Peygamber\n(s.a.v.)'in bakımı ile ilgilenirlerdi. Peygamber (s.a.v.), Halime-i\nSâdiye'nin yurdunda dört yaşına kadar kaldı.\nÜmmü Eymen: Peygamber Efendimizin (s.a.v) Ümmü Eymen\nadında bir süt annesinin olduğu kaynaklarda geçmekle birlikte\nnetliği kesin değildir."
+    },
+    {
+      "id": "sy-030",
+      "number": 30,
+      "topic": "Mekke Dönemi · Peygamberlik Öncesi",
+      "year": "2022 DHBT",
+      "stem": "Cahiliye döneminde Mekke’de ileri gelen aileler, yeni doğan bebeklerini göçebe kabilelere mensup sütannelere verirlerdi. Verilen bu çocuklar genellikle on yaşına kadar bu kişilerin yanında kalırlar sonra ailelerine teslim edilirlerdi. Bu uygulama kapsamında Hz. Muhammed de Hevazin Kabinesi’nden Halime’ye verilmiş ve beş yaşına kadar onun yanında kalmıştır. Parçada bahsedilen bu uygulamanın temel gerekçesi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Çocukların sağlıklı bir ortamda fasih bir Arapça öğrenerek yetişmelerini sağlamak",
+        "B": "Mekke sürekli saldırılara uğradığı için çocukların güvenli bölgelere göndermek",
+        "C": "Civardaki kabilelerle akrabalık ilişkilerini kuvvetlendirmek",
+        "D": "Mekkeli kadınların ticari faaliyetlerinde eşlerine yardımcı olmaların imkân vermek",
+        "E": "Çocuklara hayvan bakımı ve savaş aletlerinin"
+      },
+      "correct": "A",
+      "analysis": ""
+    },
+    {
+      "id": "sy-031",
+      "number": 31,
+      "topic": "Mekke Dönemi · Peygamberlik Öncesi",
+      "year": "2016 DHBT- 1",
+      "stem": "Hz. Muhammed, peygamberlik öncesi yaşamında da iletişim becerileri ile öne çıkan bir kişiydi. Toplumun her kesimi ile ilişki kurar, onların problemleri ile ilgilenir ve zaman zaman toplumsal sorunlara çözüm üretirdi.\nAşağıdakilerin hangisinin, Hz. Muhammed’in bu yönünün gelişmesinde daha etkili olduğu söylenebilir?",
+      "options": {
+        "A": "Çobanlık yapması",
+        "B": "Ticaretle meşgul olması",
+        "C": "Fakir olarak büyümesi",
+        "D": "Ümmi olması",
+        "E": "Küçük yaşta yetim kalması"
+      },
+      "correct": "B",
+      "analysis": "• Çobanlık yapan kimselerde, tefekkür ufku, vakar ve\nmerhamet duygusu gelişir.\n• Ticaretin haksız, çoğunlukla da kuralsız yürüdüğü bir\nzamanda, dürüst ve hak odaklı ticaret yapıyordu. Toplum\nnazarında emin sıfatını almış herkesin güvenini kazanmıştı."
+    },
+    {
+      "id": "sy-032",
+      "number": 32,
+      "topic": "Mekke Dönemi · Gizli Davet",
+      "year": "2018 DHBT- 1",
+      "stem": "Aşağıdakilerden hangisi Hz. Muhammed’in İslama daveti gizli yaptığı dönemin özelliklerinden biri değildir?",
+      "options": {
+        "A": "Davet yakın akraba ve arkadaşlara bireysel olarak yapılmıştır.",
+        "B": "Yaklaşık üç dört yıllık bir süreyi kapsamaktadır.",
+        "C": "Az sayıda fakat samimi Müslümanlar yetişmiştir.",
+        "D": "Müşriklerin saldırı ve düşmanlıklarının seviyesi düşüktür.",
+        "E": "Hz. Ömer’in Müslüman olmasıyla sona ermiştir."
+      },
+      "correct": "E",
+      "analysis": "• Hz. Hatice, Hz. Ebu Bekir, Bilal-i Habeşi, Osman b.\nAffan, Habbab b. Eret gibi sahabeler hep gizli davet\ndöneminde Müslüman olmuşlardır\n• Nübüvvetin üçüncü yılı (613) senesinde Hicr suresinin 94.\nayeti nazil olunca, Resulullah ayetin emrine uyarak\nMekke'de Safa tepesinde müşriklere ilk defa açıktan bir\nkonuşma yaptı ve böylece açık davet dönemi başladı\n• Kureyş'in bazı ileri gelenleri gibi putperestliğe bağlı\nkalarak önceleri Hz. Peygamber'e ve İslâmiyet'e karşı\ndüşmanlık gösteren, bilhassa kabilesinden Müslüman\nolanlara işkence yapan Ömer bi'setin 6. yılında\n(616) Müslüman oldu"
+    },
+    {
+      "id": "sy-033",
+      "number": 33,
+      "topic": "Mekke Dönemi · Müşriklerin Tepkileri",
+      "year": "2019 KPSS- DKAB",
+      "stem": "Mekkeli müşriklerin Hz. Muhammed’i tebliğ faaliyetinden vazgeçirmek ve ona inananları İslam’dan döndürmek için giriştikleri bütün mücadeleler başarısız olmuş ve inananların sayısı gün geçtikçe artmaya devam etmiştir. Bunun üzerine onlar, Hz. Muhammed’i bu faaliyetinden güzellikle vazgeçirmeyi planlamışlar ve bu amaçla ona bazı tekliflerde bulunmuşlardır.\nAşağıdakilerden hangisi bunlardan biri değildir?",
+      "options": {
+        "A": "Yöneticilik verme",
+        "B": "İstediği kadınla evlendirme",
+        "C": "Maddi imkânlar sağlama",
+        "D": "Birbirlerinin tanrılarını kabul etme",
+        "E": "Tebliğini Mekke dışında yapmasını istemesi"
+      },
+      "correct": "E",
+      "analysis": "• Zengin olmak istiyorsa onu zengin yapalım, Başımıza\nyetkili olmak istiyorsa onu başımıza başkan yapalım, Arzu\nediyorsa onu Mekke’nin en güzel kızı ile evlendirelim, Ne\nolur Muhammed ilâhlarımızı kötülemekten vazgeçsin.\n• Muhammed bizim ilâhlarımıza bir sene tapsın, inansın.\nBiz de onun ilâhına bir sene tapalım. Böylece biz ve o\nbütün işlerimizde anlaşmış oluruz"
+    },
+    {
+      "id": "sy-034",
+      "number": 34,
+      "topic": "Mekke Dönemi · Müşriklerin Tepkileri",
+      "year": "2022 DHBT",
+      "stem": "Hz. Muhammed, Allah tarafından insanları hak din olan İslam’a davet etmekle görevlendirilmeden önce de olumlu kişilik özellikleriyle tanınan biriydi. Gençliğinde onun putlara tapmadığı, kötü ve yanlış davranışlarda uzak durduğu ve yardıma muhtaç olanlara destek olduğu herkes tarafından biliniyordu. Bundan dolayı da seviliyor ve “Muhammedü’l- Emin” (Güvenilir Muhammed) olarak anılıyordu. Mekkeli müşriklerin ona karşı olan tutum ve davranışları, Hz. Muhammed’in İslam dinini açıktan açığa yaymaya başlamasından sonra değişti. Artık Mekkeli inkârcılar, Hz. Muhammed’e ve inananlara ellerinden gelen her türlü kötülüğü ve işkenceyi yapmaya başlamışlardı. Mekkelilerin bu tavır değişikliğinde aşağıdakilerden hangisinin etkisinin olduğu söylenemez?",
+      "options": {
+        "A": "Müslümanların bölge dışından destek almalarından korkmaları",
+        "B": "Kâbe’nin Araplar arasındaki önemini kaybedeceğinden endişelenmeleri",
+        "C": "İslam’ın köle-hür ayrımını toplumsal bir tehdit olarak görmeleri",
+        "D": "İslam’ın putların aracılığını reddetmesinden rahatsızlık duymaları",
+        "E": "Ekonomik imtiyazlarını kaybetme kaygıları"
+      },
+      "correct": "A",
+      "analysis": "Mekkelilerin İslâmiyet’e karşı çıkmalarının nedenleri;\n• İslâmiyet’in kölelere diğer insanlarla aynı hakkı tanıması\n• İslâmiyet’in putlara tapmayı yasaklaması\n• Arap kabileleri arasında rekabet olması\n• Arapların kabilelerine ve geçmişlerine bağlılıkları\n• İslamiyet’teki sosyal adalet\n• Ekonomi putlar ve kabeden gelen gelir"
+    },
+    {
+      "id": "sy-035",
+      "number": 35,
+      "topic": "Mekke Dönemi · Habeşistan Hicreti",
+      "year": "2022 DHBT",
+      "stem": "Mekke’de müşriklerin Müslümanlara uyguladığı baskılar iyice artınca özellikle güçlü bir kabile desteğine sahip olmayan Müslümanlar bu dönemde çok fazla sıkıntı çekmişlerdir. Bunun üzerine Hz. Muhammed bazı sahabelerin ticaret etmelerine izin vermiş ve “Allah çektiğiniz sıkıntılardan kurtulmanız için yol gösterinceye kadar Habeşistan’a göç etseydiniz iyi olur…” demiştir. Hz. Muhammed’in bu tercihinde Habeşistan’ın hangi özelliğinin belirleyici olduğu söylenebilir?",
+      "options": {
+        "A": "Halkın Müslümanlara yakın ilişkilerinin bulunması",
+        "B": "Ekonomik açıdan iyi bir durumda olması",
+        "C": "Müşriklerle aralarında düşmanlık bulunması",
+        "D": "Yöneticisinin adil ve yardımsever bir kişi olması",
+        "E": "İkliminin Mekke ile benzerlik göstermesi"
+      },
+      "correct": "D",
+      "analysis": "• Müslümanların Mekke müşriklerinin zulmünden\nkurtularak İslâm'ın öngördüğü biçimde özgürce\nyaşayabilmek amacıyla Habeşistan'a yaptıkları göç.\nMüslümanlar, ilki Hz. Muhammed'in peygamberlikle\ngörevlendirilişinin beşinci yılında (614), ikincisi de altınca\nyılın (615) başlarında olmak üzere iki defa hicret ettiler\n• Habeşistan Necâşîsi Ashame'nin semâvî bir dine mensup\nadaletli bir hükümdar olması ve Arapça bilmesi hicret için\nHabeşistan'ın seçilmesinde önemli bir sebep teşkil\nediyordu. Ayrıca ulaşım kolaylığı ve muhacirlerin malî\nsıkıntılarını daha rahat şekilde giderebilmeleri imkânı da\nbu seçimi etkilemişti"
+    },
+    {
+      "id": "sy-036",
+      "number": 36,
+      "topic": "Mekke Dönemi · Boykot Kararı",
+      "year": "2020 KPSS- DKAB",
+      "stem": "Müşriklerin Mekke’de Müslümanlara boykot uygula sebepleri arasında;\nI. Müslümanların sayısının giderek çoğalması,\nII. Müslümanların saldırılara karşı koymaya başlamaları,\nIII. Hz. Hamza ve Hz. Ömer’in Müslüman olması,\nIV. Habeşistan’a hicret eden Müslümanların güven içerisinde yaşaması Gelişmelerinden hangilerinin etkili olduğu söylenebilir?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "II ve IV",
+        "D": "I, II ve III",
+        "E": "I, III, IV"
+      },
+      "correct": "E",
+      "analysis": "1-Müslümanların sayısının giderek artması\n2-HZ. HAMZA ve ÖMER gibi güçlü ve nüfuslu kişilerin\nmüslüman olması\n3-Habeşiştana hicret edenlerin güven içinde olması\n1) Haşim ve Muttaliboğulları ailelerinden kız alınmayacak.\n2) Haşim ve Muttaliboğulları ailelerine kız verilmeyecek.\n3) Haşim ve Muttaliboğullarına hiçbir şey satılmayacak.\n4) Haşim ve Muttaliboğullarından hiçbir şey satın alınmayacak"
+    },
+    {
+      "id": "sy-037",
+      "number": 37,
+      "topic": "Mekke Dönemi · Boykot Kararı",
+      "year": "2022 KPSS",
+      "stem": "Mekkeli müşrikler Müslümanların sayılarının artması ve Mekke dışında göç etmeleri üzerine onları cezalandırmak için çeşitli mücadele yöntemleri geliştirmişlerdir. Bunlardan biri Hz. Muhammed’e ve İslam’ı seçenlere toplumsal boykot uygulanmasıdır. Müslümanlar bu boykot dolayısıyla Mekke’nin belirli bölgesinde toplanmak zorunda kalmışlardır ve böylelikle sıkıntılı sürecin üstesinden gelebilmişlerdir. Müslümanların bu süreçte toplandıkları bölge aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Hamraülesed",
+        "B": "Ranuna Vadisi",
+        "C": "Şi’bü Ebi Talib",
+        "D": "Gadir-i Hum",
+        "E": "Fedek"
+      },
+      "correct": "C",
+      "analysis": "• Bu boykot, Hâşim ve Muttaliboğullarının vücudunu\nortadan kaldırmaya ve köklerini kazımaya müteveccihti.\nBu durum karşısında Haşim ve Muttaliboğulları aileleri\nartık dağınık bir şekilde ayrı ayrı semtlerde oturamazlardı.\nEbu Leheb hariç, Mekke'nin kuzey tarafında bulunan Şi'b-i\nEbu Talib (Ebu Talib Mahallesi) denilen yere topluca\ntaşındılar\nGadir-i Hum: Hz. Muhammed’in Hz. Ali'ye kendisinin\nhalefi olarak tayin olduğu gün olarak ilan eden Aleviler,\nbugünü bazı ibadetler ile geçirirler\nRânûnâ: HZ Muhammed'in ilk cuma hutbesini okuyup ilk\ncuma namazını kıldırdığı vadidir.\nHamraülesed: Uhud Gazvesinin ertesi günü Kureyş\nordusunu takip için gerçekleştirilen gazve (3/625).\nFedek: Hayber’in fethinden sonra barış yoluyla alınan ve\nyarısı Hz. Peygamber’e tahsis edilen köy."
+    },
+    {
+      "id": "sy-038",
+      "number": 38,
+      "topic": "Mekke Dönemi · Boykot Kararı",
+      "year": "2018 DHBT-1",
+      "stem": "Mekkeli müşrikler, 616 yılında akrabalarının Hz. Muhammed’e olan desteğini kırmak amacıyla Haşimoğullarına ve Müslümanlara boykot uygulamaya başlar. Bu amaçla, Hz. Muhammed kendilerine teslim edilmeyinceye veya öldürülünceye kadar onlarla alışveriş yapmamak, kız alıp vermemek, konuşmamak ve oturup kararlarını Kâbe’nin duvarına asarlar. Ancak müşrikler istedikleri sonucu alamadıkları hâlde yaklaşık üç yıl sonra boykotu kaldırmaya karar verirler. Müşriklerin bu kararı vermelerinde aşağıdakilerden hangisinin etkili olduğu söylenemez?",
+      "options": {
+        "A": "Bir ağaç kurdunun karar metninin besmele dışındaki kısımlarını yemesi",
+        "B": "Akrabalarının Müslümanları desteklemeye sürdürmesi",
+        "C": "Bazı müşriklerin Müslümanlara gizlice yardım etmesi",
+        "D": "Mekke’nin bazı ileri gelenlerinin insaflı davranarak boykotu kaldırmak istemesi",
+        "E": "Çevredeki kabile ve devletlerin müşriklere baskı yapması"
+      },
+      "correct": "E",
+      "analysis": "• Müşriklerin Kâbe içine astıkları sahifeye bir kurt\nmusallat etti ve durumu vahiy ile Resulüne bildirdi.\nSahifede, güvenin yemediği sadece \"Bismike Allahümme\n(Allah'ım senin isminle başlarım)\" yazısı kalmıştı\n• ASABİYET: Akrabalarının Müslümanları desteklemeye\nsürdürmesi\n• Bazı müşriklerin Müslümanlara gizlice yardım etmesi\nMUT ‘İM b. ADÎ gibi\nMut ‘im’in Müslümanların Ebû Tâlib mahallesinde\nkuşatılması esnasında onlara gizlice yiyecek gönderdiği\nbilinmektedir. Ayrıca birkaç arkadaşıyla beraber boykotun\nkaldırılması için çaba göstermiş ve sonunda boykotu\nkaldırma kararını açıklama ve Kâbe’nin içinde asılı boykot\nmetnini kaldırma görevini üstlenmiştir. Bu sırada Cahiliye\nAraplar’ın kullandığı besmele (bi’smikellāhume) dışındaki\nbütün metnin ağaç kurtları tarafından yenilmiş olduğunu\ngördüğü rivayet edilir\n• Mekke’nin bazı ileri gelenlerinin insaflı davranarak\nboykotu kaldırmak istemesi"
+    },
+    {
+      "id": "sy-039",
+      "number": 39,
+      "topic": "Mekke Dönemi · Boykot Kararı",
+      "year": "2020 MBSTS",
+      "stem": "Haşimoğullarının lideri Ebu Talib Müslüman olmamasına rağmen, yeğenini ve Müslümanları her fırsatta müşriklere karşı korumuş ve desteklemiştir. Ancak peygamberliğin onuncu yılında Ebu Talib’in vefat etmesi müşrikleri cesaretlendirmiş, bunun üzerine müşrikler Hz. Muhammed’e ve Müslümanlara karşı saldırılarını arttırmışlardır.\nAşağıdakilerden hangisi bu parçada bahsedilen durumun sonuçlarından biridir?",
+      "options": {
+        "A": "Müslümanların irtidat etmek zorunda kalmaları",
+        "B": "Müslümanlara boykot uygulanması",
+        "C": "Müslümanların Habeşistan’a hicret etmek zorunda kalmaları",
+        "D": "Zayıf ve kimsesiz Müslümanların işkencelere maruz kalmaya başlamaları",
+        "E": "Hz. Muhammed’in Taif dönüşü Mekke’ye girmekte zorlanması"
+      },
+      "correct": "E",
+      "analysis": ""
+    },
+    {
+      "id": "sy-040",
+      "number": 40,
+      "topic": "Mekke Dönemi · Sahabeler",
+      "year": "2019 KPSS- İHL",
+      "stem": "Hicretten önceki süreçte Hz. Muhammed’in Medinelilere İslam’ı öğretmesi ve imamlık yapması için gönderdiği sahabe aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Muaz b. Cebel",
+        "B": "Abdurrahman b. Avf",
+        "C": "Mus’ab b. Umeyr",
+        "D": "Talha b. Ubeydullah",
+        "E": "Cafer b. Ebu Talip"
+      },
+      "correct": "C",
+      "analysis": "2-2024 MBSTS"
+    },
+    {
+      "id": "sy-041",
+      "number": 41,
+      "topic": "Mekke Dönemi · Sahabeler",
+      "year": "2024 MBSTS",
+      "stem": "İlk Müslümanlar arasında;\n• Haşimoğulları'na mensup olan,\n• Habeşistan'a hicret eden Müslümanların başkanlığını yapan,\n• Mute Savaşı'nda komutanlık yaparak şehit düşen\nsahabe aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Osman b. Affan",
+        "B": "Ebu Huzeyfe b. Utbe",
+        "C": "Cafer b. Ebu Talib",
+        "D": "Hamza b. Abdülmuttalip",
+        "E": "Abdurrahman b. Avf"
+      },
+      "correct": "C",
+      "analysis": ""
+    },
+    {
+      "id": "sy-042",
+      "number": 42,
+      "topic": "Medine Dönemi · Mekke'nin Önemi",
+      "year": "2020 KPSS- İHL",
+      "stem": "Mekke’nin Müslümanlarca çok önem verilen bir yer olmasında aşağıdakilerden hangisinin etkili olduğu söylenemez?",
+      "options": {
+        "A": "Uzun bir süre boyunca İslam Devleti’nin merkezi olması",
+        "B": "Hz. Muhammed’in doğup büyüdüğü şehir olması",
+        "C": "İçerisinde pek çok kutsal mekânı barındırması",
+        "D": "Müslümanlara göre yeryüzünde inşa edilen ilk mabede ev sahipliği yapması",
+        "E": "Hz. Muhammed’e ilk vahyin burada gelmesi"
+      },
+      "correct": "A",
+      "analysis": "• Mekke’nin asıl önemi, Allah’a kulluk maksadıyla yapılmış\nilk mâbed olan Kâbe’nin (Âl-i İmrân 3/96) burada\nbulunmasından kaynaklanmaktadır. Kur’an’da, Allah’ın evi\nkabul edilen Kâbe’nin yer aldığı Mekke ve çevresinin her\ntürlü tecavüzden korunmuş güvenli bir yer (harem) ve\ninsanların mânen temizlenip arındığı bir mahal olduğuna\nişaret edilmiş, bu alanla ilgili birtakım özel hükümler\nkonularak çevresi alemlerle sınırlanmıştır. Mekke bizzat\nAllah tarafından harem kılınmış ve bu durum, şehrin emin bir\nyer yapılması için dua eden (el-Bakara 2/126; İbrâhîm 14/35)\nHz. İbrâhim tarafından ilân edilmiştir. Kâbe’yi kuşatan\nMescid-i Harâm ile çeşitli dönemlerde yenilenen alemler\narasındaki uzaklık 6-18 km. arasında değişmektedir\nKur’an’da “ümmülkurâ” (şehirlerin anası) olarak\nnitelendirilen (el-En ‘âm 6/92; eş-Şûrâ 42/7)\nİlk vahiy geldiği mekan Hira mağarası burada bulunur, Hz.\nMuhammed (sav) doğum yeri"
+    },
+    {
+      "id": "sy-043",
+      "number": 43,
+      "topic": "Medine Dönemi · Yahudi Nüfusu",
+      "year": "2022 DHBT",
+      "stem": "Aşağıdakilerin hangisi, Hz. Muhammed döneminde Arap Yarımadası’nda kayda değer oranda Yahudi nüfusun bulunduğu bölgelerden biri değildir?",
+      "options": {
+        "A": "Yesrib",
+        "B": "Vadi’l- Kura",
+        "C": "Fedek",
+        "D": "Taif",
+        "E": "Hayber"
+      },
+      "correct": "D",
+      "analysis": ""
+    },
+    {
+      "id": "sy-044",
+      "number": 44,
+      "topic": "Medine Dönemi · Medine'ye Hicret",
+      "year": "2016 KPSS- DKAB",
+      "stem": "Müşriklerin günden güne artan baskıları, Mekke’yi Müslümanlar için yaşanabilir olmaktan uzaklaştırdı. Bu durum, Hz. Muhammed’i yeni yurt arayışlarına yöneltti. Bu maksatla, önce iki kez Habeşistan’a, daha sonra da kalıcı bir şekilde ikamet edecekleri Medine’ye hicret gerçekleştirildi. İslam toplumunun temellerinin atıldığı Medine, Müslümanlar için yeni bir başlangıç oldu.\nBuna göre, hicret için Medine’nin seçilmesinin en önemli nedeni aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Hz. Muhammed’in Medine’de akrabalarının olması",
+        "B": "Medinelilerin Hz. Muhammed’e güvence vermesi",
+        "C": "Medine’nin Mekke’ye oldukça uzak olması",
+        "D": "Medine’nin ticaret yolu üzerinde olması",
+        "E": "Medine’de ehlikitaba mensup kimselerin bulunması"
+      },
+      "correct": "B",
+      "analysis": "• NEDEN MEDİNE\nHz. Muhammed’e güvence verilmesi, Medine’de siyasi\nboşluk olması, Mekke’ye yakın olması, Medine’deki ortamın\nİslam dininin yayılmasına müsait oluşu\n• HİCRET NEDENLERİ\n1. Mekkeli müşriklerin Müslümanları Mekke'de istememesi\nve onlara zulmetmeye başlaması.\n2. Müslümanların dini yükümlülüklerini Mekke'de özgür bir\nşekilde yapamaması\n3. Peygamber Efendimizin İslamiyet’i farklı yerlere yayma\nistediğinde olması\n4. Mekke'de Müslümanların, can ve mal güvenliğinin\nkalmaması\n• HİCRET SONUÇLAR\n1. Müslümanlar dini görevlerini özgür bir şekilde yerine\ngetirme şansını elde etti.\n2. İslamiyet farklı bölgelere yayılma imkanı buldu.\n3.Hz. Muhammed Medine'de 53 maddelik anayasa yazarak\nMüslümanların haklarını Medine'de garanti altına aldı.\n4. Medine topraklarına Mescid-i Nebi inşa edildi.\n5. Hicret Hicri takvimin başlangıcı olarak kabul edildi.\n6. İslam devletlerinin temeli atıldı. Peygamber efendimiz ilk\ndevlet başkanı oldu. Nüfus sayımı yapıldı\n7. Hicret sırasında göç eden Müslümanlara muhacir, onları\nMedine'de güler yüz ile karşılayan Medinelilere ise Ensar adı\nverildi. Muahat kardeşliği yapıldı\n8. Hz. Muhammed’in hazırlamış olduğu anayasa ile\nMüslümanların, Yahudilerin ve putperestlerin arasındaki\nilişkiler siyasi boyut kazandı"
+    },
+    {
+      "id": "sy-045",
+      "number": 45,
+      "topic": "Medine Dönemi · Medine'ye Hicret",
+      "year": "2017 MBSTS",
+      "stem": "Hz. Muhammed, Medine’ye hicret ettikten hemen sonra dinî, siyasi ve sosyal alanlarda birtakım faaliyetler gerçekleştirmiştir. Bu faaliyetlerle sosyal dokuyu korumayı, şehrin savunmasını sağlamayı ve farklı inanca sahip kişilerarasında huzurlu bir ortam oluşturmayı amaçlamıştır.\nAşağıdakilerden hangisi bu faaliyetlerden biri değildir?",
+      "options": {
+        "A": "Şehir pazarının kurulması",
+        "B": "Muahat uygulamasının gerçekleştirilmesi",
+        "C": "Mescid- i Nebi’nin inşa edilmesi",
+        "D": "Medine Sözleşmesi’nin yapılması",
+        "E": "Nüfus sayımının gerçekleştirilmesi"
+      },
+      "correct": "A",
+      "analysis": ""
+    },
+    {
+      "id": "sy-046",
+      "number": 46,
+      "topic": "Medine Dönemi · Medine'ye Hicret",
+      "year": "2024 MBSTS",
+      "stem": "Hz. Muhammed, Medine'ye hicret ettikten hemen sonra Medine Sözleşmesi adı verilen bir antlaşma gerçekleştirmiştir. Bu antlaşma ile o, Medine halkının huzur ve güvenliğini sağlamayı, Medine ile çevresinde yaşayanlar arasında kalıcı barışı temin etmeyi amaçlamıştır.\n\nParçada bahsedilen bu antlaşma, öncelikle aşağıdaki gruplardan hangileri arasındaki ilişkileri düzenlemiştir?",
+      "options": {
+        "A": "Mekke'den göç eden Müslümanlar ile Medineli Müslümanlar",
+        "B": "Müslüman olan Araplar ile henüz Müslüman olmamış Araplar",
+        "C": "Medine'de yaşayan halk ile çevrede yaşayan bedevi kabileler",
+        "D": "Medine'ye göç eden Mekkeliler ile göç etmeyen Mekkeliler",
+        "E": "Medine'de yaşayan Müslümanlar ile Medine'de yaşayan Yahudiler"
+      },
+      "correct": "E",
+      "analysis": ""
+    },
+    {
+      "id": "sy-047",
+      "number": 47,
+      "topic": "Medine Dönemi · Mescitler",
+      "year": "2021 KPSS",
+      "stem": "İslam tarihinde ilk inşa edilen mescit aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Mescid- i Kıbleteyn",
+        "B": "Mescid- i Kuba",
+        "C": "Mescid- i Dırar",
+        "D": "Mescid- i Benî Harise",
+        "E": "Mescid- i Nebi"
+      },
+      "correct": "B",
+      "analysis": "3-2024 MBSTS"
+    },
+    {
+      "id": "sy-048",
+      "number": 48,
+      "topic": "Medine Dönemi · Mescitler",
+      "year": "2018 DHBT- 1",
+      "stem": "Aşağıdakilerden hangisi Hz. Muhammed Dönemi’nde Müslümanlar tarafından yapılan ve içinde Hz. Muhammed’in de bizzat namaz kıldığı mescitler arasında yer almaz?",
+      "options": {
+        "A": "Cuma",
+        "B": "Kuba",
+        "C": "Kıbleteyn",
+        "D": "Dırar",
+        "E": "Nebi"
+      },
+      "correct": "D",
+      "analysis": ""
+    },
+    {
+      "id": "sy-049",
+      "number": 49,
+      "topic": "Medine Dönemi · Mescitler",
+      "year": "2024 MBSTS",
+      "stem": "\"(Münafıklar arasında) bir de (müminlere) zarar vermek, (hakkı) inkâr etmek, müminlerin arasına ayrılık sokmak ve daha önce Allah ve Resulüne karşı savaşmış olan adamı beklemek için bir mescit kuranlar ve: (Bununla) iyilikten başka bir şey istemedik, diye mutlaka yemin edecek olanlar da vardır. Hâlbuki Allah onların kesinlikle yalancı olduklarına şahitlik eder.\" (Tevbe, 9:107)\n\nBu ayette bahsedilen mescit aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Cuma",
+        "B": "Kıbleteyn",
+        "C": "Dırar",
+        "D": "Kuba",
+        "E": "Aksa"
+      },
+      "correct": "C",
+      "analysis": ""
+    },
+    {
+      "id": "sy-050",
+      "number": 50,
+      "topic": "Medine Dönemi · Mescitler",
+      "year": "2019 MBSTS",
+      "stem": "Aşağıdakilerden hangisi Hz. Muhammed döneminde Mescid- i Nebi’ye yüklenen fonksiyonlardan biri değildir.",
+      "options": {
+        "A": "Eğitim-öğretim etkinliklerinin yerine getirilmesi",
+        "B": "Hukuki problemlerin çözüme kavuşturulması",
+        "C": "Yabancı heyetlerin kabul edilmesi",
+        "D": "Savaş durumunda sığınak olarak kullanılması",
+        "E": "Fakir ve kimsesizlere barınma imkânı sunulması"
+      },
+      "correct": "D",
+      "analysis": "• İslâmiyet'in ilk yıllarında Mescid-i Nebevî bütün resmî\nfaaliyetlerin gerçekleştirildiği bir mekândı. Hz. Peygamber'in\ndevlet başkanı olması dolayısıyla siyasetin, muallimlik vasfı\nsebebiyle eğitimin, ordu kumandanı olarak askerî teşkilâtın,\nkadılık vasfıyla adalet teşkilâtının merkezi durumundaydı"
+    },
+    {
+      "id": "sy-051",
+      "number": 51,
+      "topic": "Medine Dönemi · Mescitler",
+      "year": "2016 DHBT- 1",
+      "stem": "Müslümanlar, Hicret sonrasında toplu hâlde ibadet amacıyla Medine’de Mescid- i Nebî’yi inşa ettiler. Bu mescit ibadet dışında, hukuki, askerî ve siyasi işlerin yürütüldüğü bir merkez işlevi gördü. Ancak bu, Medine’deki tek mescit değildi; Beni Harise, Beni Saide, Gıfar, Beni Adiy, Beni Mazin, Beni Ubeyd, Eslem, Cuheyne gibi çok sayıda mescit de inşa edilmişti. Vakit namazları için bu mescitler, Cuma namazı için ise mescid-i Nebi kullanılıyordu. Hicret sonrası bu mescitlerin inşa edilmiş olması aşağıdakilerin hangisiyle ilişkilidir?",
+      "options": {
+        "A": "Yerleşimin dağınık olmasıyla",
+        "B": "Eğitimin halka yayılmak istenmesiyle",
+        "C": "Kabileler arası rekabetle",
+        "D": "Ekonomik yapının güçlü olmasıyla",
+        "E": "Yahudilere galip gelme isteğiyle"
+      },
+      "correct": "A",
+      "analysis": "• Yerleşimin dağınık yapıda olmasından dolayı vakit\nnamazları için bir çok mescid yapılmıştır"
+    },
+    {
+      "id": "sy-052",
+      "number": 52,
+      "topic": "Medine Dönemi · Muâhât (Kardeşleştirme)",
+      "year": "2016 DHBT- 1",
+      "stem": "Hz. Muhammed, Müslümanlar arasında birliktelik ve dayanışmayı sağlamak için iki defa muâhât (kardeşleştirme)yapmıştır. Bunlardan ikincisi Medine’de, Ensar ile Muhacir arasında olmuştur.\nBu uygulamanın ilk örneği nerede ve kimler arasında gerçekleştirilmiştir?",
+      "options": {
+        "A": "Mekke’de, Habeşistan’a hicret eden hürlerle köleler arasında",
+        "B": "Mekke’de, hürlerle azatlı köleler arasında",
+        "C": "Darü’l- Erkam’da zenginlerle fakirler arasında",
+        "D": "Medine’de, Muhacirlerin içindeki zenginlerle fakirler arasında",
+        "E": "Akabe’de, Mekkelilerle Medineli Müslümanlar arasında"
+      },
+      "correct": "C",
+      "analysis": "• MUAHATLAR\nMekke’de, hürlerle azatlı köleler arasında\nHz. Peygamber’in Medine’de ensar ve muhacirlerden\nbazılarını birbirleriyle kardeş ilân etmesi"
+    },
+    {
+      "id": "sy-053",
+      "number": 53,
+      "topic": "Medine Dönemi · Buas Harbi ve Evs-Hazrec",
+      "year": "2018 DHBT- 1",
+      "stem": "İslam’ın doğduğu yıllarda Medine’de Evs ve Hazreç adlarında iki Arap kabilesi bulunuyordu ve bunlar arasında sürekli savaşlar yaşanmaktaydı. Özellikle hicretten 5-6 yıl kadar önce meydana gelen savaş çok şiddetli olmuş iki taraf da büyük kayıplar vermişti. Bu savaşın etkisiyle her iki kabile de İslam kolaylıkla ve hızlı bir şekilde benimsemiş ve Hz. Muhammed’i Medine’ye çağırarak İslam devletinin temellerinin atılmasını sağlamıştır. Hz. Aişe’nin hicretin hemen öncesinde gerçekleşmiş olan bu savaşı “Allah’ın, Resulullah için hazırlamış olduğu bir gündü…” sözüyle tanımlaması da bu duruma işaret etmektedir.\nBu parçada bahsedilen savaş aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Buas",
+        "B": "Ficar",
+        "C": "Rabiğ",
+        "D": "Huneyn",
+        "E": "Sifülbahr"
+      },
+      "correct": "A",
+      "analysis": ""
+    },
+    {
+      "id": "sy-054",
+      "number": 54,
+      "topic": "Medine Dönemi · Buas Harbi ve Evs-Hazrec",
+      "year": "2022 KPSS",
+      "stem": "“Hep birlikte Allah’ın ipine (Kur’an’a) sımsıkı sarılın. Parçalanıp bölünmeyin. Allah’ın olan nimetini hatırlayın. Hani sizler birbirinize düşmanlar idinizde O, kalplerinizi birleştirmişti. İşte O’nun bu nimeti sayesinde kardeşler olmuştunuz. Yine siz, bir ateş çukurunun tam kenarında idinizde O sizi oradan kurtarmıştı. İşte Allah size ayetlerini böyle apaçık bildiriyor ki doğru yola eresiniz.” (Al-i İmran,3:103).\nBu ayette bahsedilen kabileler aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Evs ve Hazrec",
+        "B": "Huzaa ve Bekr",
+        "C": "Kaynuka ve Kurayza",
+        "D": "Hevazin ve Sakif",
+        "E": "Gatafan ve Gıfar"
+      },
+      "correct": "A",
+      "analysis": ""
+    },
+    {
+      "id": "sy-055",
+      "number": 55,
+      "topic": "Seriyye ve Gazveler · Giriş",
+      "year": "2021 MBSTS",
+      "stem": "İslam tarihinin ilk dönemlerinde gerçekleşen silahlı mücadelelerin gazve ve serriye olarak ayrılmasında aşağıdakilerden hangisi esas alınmıştır.",
+      "options": {
+        "A": "Komuta eden kişi",
+        "B": "Yapılış amacı",
+        "C": "Yapıldığı bölge",
+        "D": "Katılan kişi sayısı",
+        "E": "Çarpışma olup olmaması"
+      },
+      "correct": "A",
+      "analysis": "• GAZVE: Komutan HZ Muhammed (sav)\nSERİYYE: Komutan HZ Muhammed harici"
+    },
+    {
+      "id": "sy-056",
+      "number": 56,
+      "topic": "Seriyye ve Gazveler · Batn-ı Nahle",
+      "year": "2016 DHBT- 1",
+      "stem": "“Sana haram ayı, yani onda savaşmayı soruyorlar. De ki: o ayda savaşmak büyük bir günahtır. (İnsanları)Allah yolundan çevirmek, Allah’ı inkâr etmek, Mescid- i Haram’ın ziyaretine mâni olmak ve halkını oradan çıkarmak ise Allah katında daha büyük bir günahtır…” Bakara, 2:217).\nBu ayette aşağıdaki seriyyelerin hangisinden bahsedilmektedir?",
+      "options": {
+        "A": "Îs",
+        "B": "Rabiğ",
+        "C": "Sîlfülbahr",
+        "D": "Hârrar",
+        "E": "Batn- ı Nahle"
+      },
+      "correct": "E",
+      "analysis": "1)Sîfülbahr: Hicretin 1. Yılı Ramazan ayında, Hz. Hamza\nkomutasında gerçekleşmiştir.\n2)Râbiğ: Hicretin 1. Yılı Şevval ayında, Ubeyde b. Hâris'in\nkomutasında gerçekleşmiştir.\n3)Harrâr: Hicretin 1.yılı zilkade ayında, Sa'd b. Ebû Vakkâs\nkomutasında gerçekleşmiştir.\n4)Îs: Hz. Peygamber’in Kureyş kervanı üzerine Zeyd b.\nHârise kumandasında gönderdiği seriyye."
+    },
+    {
+      "id": "sy-057",
+      "number": 57,
+      "topic": "Seriyye ve Gazveler · Batn-ı Nahle",
+      "year": "2017 MBSTS",
+      "stem": "“Sana haram ayda savaşmayı soruyorlar. De ki: O ayda savaşmak büyük bir günahtır. Allah’ın yolundan alıkoymak, onu inkâr etmek, Mescid- i Haram’ın ziyaretine engel olmak ve halkını oradan çıkarmak, Allah karında daha büyük günahtır. Zulüm ve baskı ise adam öldürmekten daha büyüktür…” (Bakara, 2:217)\nBu ayetin sebeb- i nüzulü, aşağıdaki olaylardan hangisidir?",
+      "options": {
+        "A": "Reci Vakası",
+        "B": "Huneyn Gazvesi",
+        "C": "Batn- ı Nahle Seriyyesi",
+        "D": "Mute Savaşı",
+        "E": "Akabe Biatları"
+      },
+      "correct": "C",
+      "analysis": "• Batn- ı Nahle Seriyyesi: Hz. Peygamber hicretten on yedi\nay sonra (Receb 2 / Ocak 624), Nahle Seriyyesi veya\nAbdullah b. Cahş Seriyyesi diye de bilinen Batn-ı Nahle\nSeriyyesi’ni düzenledi. Bu seriyyenin nereye ve ne maksatla\ngönderildiğini çok gizli tutmaya karar verdi ve bunun için\nbazı tedbirler aldı. Halası Ümeyme’nin oğlu ve aynı zamanda\nsüt kardeşi olan Abdullah b. Cahş el-Esedî’ye bir akşam\nsabah namazına silâhlarıyla birlikte gelmesini söyledi. Sabah\nnamazı kılındıktan sonra muhacirlerden yedi veya sekiz kişi\nile bir araya geldiler. Hz. Peygamber kâtibi Übey b. Kâ‘b’a\nbir mektup yazdırarak Abdullah’a verdi ve kendisini seriyye\nkumandanı tayin ettiğini bildirdi. Medine’nin doğu\nyönündeki Necid yolunu takip ederek iki gece yol aldıktan\nsonra mektubu açmasını ve içindeki emri yerine getirmesini\nsöyledi. Abdullah iki gece sonra Batn-ı Melel’deki İbn\nDümeyra kuyusuna varınca mektubu açtı ve arkadaşlarına\nokudu. Batn-ı Nahle Seriyyesi, müslümanların ilk defa bir\ndüşmanı öldürdüğü, onlardan esir alıp ganimet ele geçirdiği\nbir seriyyedir. Bu seriyye ile Hz. Peygamber, Mekke’nin\ngüneyinden böyle bir saldırı beklemeyen Kureyşli müşriklere\ngözdağı verdi. Asırlardan beri kullandıkları ticaret yollarını\nkesebileceğini, hatta isterse Mekke’ye kadar\nyaklaşabileceğini onlara gösterdiği gibi Medine İslâm\ndevletini ciddiye almak mecburiyetinde olduklarını da\nhissettirdi. Bu sefer aynı zamanda iki taraf arasındaki savaş\nateşini tutuşturan bir kıvılcım vazifesi gördü. Nitekim iki ay\nsonra büyük Bedir Gazvesi meydana geldi ve onu diğerleri\ntakip etti."
+    },
+    {
+      "id": "sy-058",
+      "number": 58,
+      "topic": "Seriyye ve Gazveler · Batn-ı Nahle",
+      "year": "2020 KPSS- İHL",
+      "stem": "Hz. Muhammed, hicretin ikinci yılında Abdullah b. Cahş komutasındaki sekiz kişilik bir müfrezeyi Kureyş’in durumunu tespit etmek üzere görevlendirdi. Müfreze, karşılaştıkları bir Kureyş kervanına ani bir baskında bulunup bir kişiyi öldürdü ve iki kişiyi de esir aldı. Bu olayın, haram ay olan Recep’in son günü mü yoksa Şaban’ın ilk günü mü olduğu belli değildi. Bu yüzden Yahudiler ve müşrikler, “Muhammed, haram ayda savaşıyor.” Diye propagandaya başladılar. Söz konusu tartışmanın yaşandığı bu seriyye aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Batn- ı Nahle",
+        "B": "Bi’ri Maune",
+        "C": "Sevik",
+        "D": "Hamraü’l- Esed",
+        "E": "Beni Müstalik"
+      },
+      "correct": "A",
+      "analysis": ""
+    },
+    {
+      "id": "sy-059",
+      "number": 59,
+      "topic": "Seriyye ve Gazveler · Sevik",
+      "year": "2017 KPSS- DKAB",
+      "stem": "Müşriklerin lideri Ebu Süfyan Bedir Gazvesi’nin intikamını almak üzere savaştan iki buçuk ay kadar sonra iki yüz kişilik silahla birlikte Medine’ye doğru harekete geçer. Ancak bu şehre doğrudan saldırmaya cesaret edemez ve dış mahallelere saldırır. Bu saldırıda bir hurma bahçesinde çalışan iki Müslümanı öldürür. Olayın Medine’de duyulmasının ardından Hz. Muhammed hemen otuz süvari ve yüz yirmi yayadan oluşan askerî birlikle onun peşine düşer. Bunu haber alan Ebu Süfyan sefere çıkarken yanına erzak olarak aldığı kavrulmuş un torbalarını da bırakarak hızla kaçar. Müslümanlar da onun uzaklaştığını öğrenince Medine’ye geri dönerler.\nBu parçada anlatılan gazve aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Batn- ı Nahle",
+        "B": "Sifülbahr",
+        "C": "Sevik",
+        "D": "Evtas",
+        "E": "Huneyn"
+      },
+      "correct": "C",
+      "analysis": "Batn- ı Nahle: Abdullah b. Cahş, Haram Savaş, Amr b.\nHadramî’, Bakara 217- 18, Savaş Olan Tek Serriye,\nEvtas: Huneyn Gazvesin’den sonra kaçan düşmanı\nkovalamak için yapılmıştır.\nSifülahr: Ebu Ubeyde b. Cerrah komutasındaki seriyye.\nHuneyn: Hevâzin ve Sakif, Tevbe 25, Bolca Ganimet,\nÇokluk ile böbürlenme, Pusuya Düşme,\nSEVİK: Bedir mağlûbiyetinden sonra, maktul düşen Ebû\nCehil’in yerine Mekke’nin liderliğini üstlenen Ebû Süfyân\nHz. Peygamber ve ashabından müşriklere büyük bir üzüntü\nveren savaştaki kayıplarının intikamını almadıkça eşiyle\nbirlikte olmamaya, yıkanmamaya ve koku sürünmemeye\nyemin etmişti.\nBunun üzerine yeminini yerine getirdiğini söyleyen Ebû Süfyân\nbirliğini toplayarak Mekke’ye doğru yola çıktı. Baskın haberi\nMedine’ye ulaşınca Hz. Peygamber, yerine Ebû Lübâbe el-Ensârî’yi\nvekil bırakarak 200 kişiyle birlikte onları takip için harekete geçti,\nancak Karkaratülküdr denilen mevkiye kadar vardığı halde\nyetişemedi. Çünkü müşrikler, yüklerini hafifletmek amacıyla azık\nolarak yanlarında getirdikleri kavrulmuş un (sevîk) çuvallarını\natarak büyük bir hızla kaçmışlardı. Toplanıp Medine’ye getirilen\nçuvallar sebebiyle bu gazveye Sevîk Gazvesi adı verildi. Gidiş\ndönüşü beş gün (bazı rivayetlerde on beş gün) süren bu sefere\nkatılanlar yaptıkları takibin gazve sayılıp sayılmayacağını\nsorduklarında Hz. Peygamber gazve sayılacağını söyledi."
+    },
+    {
+      "id": "sy-060",
+      "number": 60,
+      "topic": "Seriyye ve Gazveler · Sevik",
+      "year": "2022 MBSTS",
+      "stem": "Ebu Süfyan’ın;\n* Bedir’de ölen yakınlarının intikamını almak için gerçekleştirdiği,\n* Medine’nin dışındaki iki Müslümanı şehit ettiği,\n* Hz. Muhammed’in geldiğini duyunca erzaklarını bırakıp kaçtığı Olay aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Gatafan",
+        "B": "Hamraülesed",
+        "C": "Sevik",
+        "D": "Ebva",
+        "E": "Rabiğ"
+      },
+      "correct": "C",
+      "analysis": ""
+    },
+    {
+      "id": "sy-061",
+      "number": 61,
+      "topic": "Seriyye ve Gazveler · Bedir",
+      "year": "2018 MBSTS",
+      "stem": "Hz. Muhammed devri olaylarından;\n*Duhan Suresi’nde hakkında “batşe-i Kübra (şiddetli yakalayış)” (44:16) ifadesinin kullanıldığı,\n* Musab b. Umeyr. Hz. Ali ve Sa’d b. Muaz’ın sancaktar tayin edildiği,\n* Ukbe b. Ebi Muayt ve Nadr b. Haris gibi müşriklerin esir alındığı Savaş aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Uhud",
+        "B": "Tebük",
+        "C": "Bedir",
+        "D": "Hendek",
+        "E": "Huneyn"
+      },
+      "correct": "C",
+      "analysis": "• 624 yılında Kureyşlilerden birçok kimsenin katıldığı büyük bir ticaret\nkervanı Ebû Süfyan idaresinde Şam’a gitti.\n• Peygamber Efendimiz bunu haber alınca ashabını topladı ve Mekke’de\nbıraktıkları mallarına karşılık bu kervanın mallarını ele geçirmeye davet etti.\n• Sancaktarlık görevine Musab Bin Umeyr, Hz. Ali ve Sad Bin Muâz’ın\ntayin edildiği İslâm ordusunun sayısı, yetmiş dördü muhacir, geri kalanı\nensardan olmak üzere 305 idi. Orduda yetmiş deve ve iki de at bulunuyordu.\nSuriye’den dönmekte olan Ebû Süfyan Hicaz’a yaklaştığı sırada\nMüslümanların baskın yapacağını haber aldı ve Kureyşlilerden yardım\nistemek üzere Mekke’ye bir haberci gönderdi. Kendisi de kervanın pusuya\ndüşmemesi için Bedir’den uzak olan ve nâdiren kullanılan sahil yolunu\nkullandı. Kureyşliler Cuhfe’ye geldiklerinde Ebû Süfyân’ın habercisinden\nkervanın kurtulduğunu öğrenmelerine ve içlerinden bazılarının savaşa gerek\nkalmadığını söyleyerek geri dönmelerine rağmen hazırladıkları ordunun\nbüyüklüğünü ve gücünü Müslümanlara göstermek için yollarına devam\nettiler.\n• 14 Mart 624 Cuma sabahı her iki ordu erken saatlerde Bedir’e doğru yola\nçıktı. Hz. Peygamber Bedir kuyularına Kureyşlilerden daha önce ulaştı.\nSavaştan önce Hz. Peygamber, Hz. Ömer’i Kureyşlilere göndererek savaş\nyapılmadan Mekke’ye dönmelerini teklif etti. Fakat Kureyşliler savaşmakta\nısrar ettiler. Eski Arap âdetine göre savaşı kızıştırıp başlatmak üzere\nKureyşlilerden Esved b. Abdülesed el-Mahzûmî, Müslümanlardan da Hz.\nHamza meydana çıktılar. Hamza hasmını öldürdü. Bunun üzerine\nKureyşlilerden Utbe, kardeşi Şeybe ve oğlu Velîd, İslâm ordusundan da\nUbeyde Bin Hâris, Hz. Hamza ve Ali meydana çıktılar. Hz. Hamza ile Ali\nhasımlarını öldürdükten sonra, ağır yaralanan ve daha sonra aldığı yaralardan\ndolayı şehit düşen Ubeyde’nin yardımına gidip Utbe’yi öldürdüler."
+    },
+    {
+      "id": "sy-062",
+      "number": 62,
+      "topic": "Seriyye ve Gazveler · Bedir",
+      "year": "2021 KPSS",
+      "stem": "Hz. Muhammed bir savaş öncesinde ordusunu konumlandırmak için talimat verdi. Hubab b. Münzir Hz. Muhammed’e gelerek “Ey Allah’ın Resulü! Burayı karargâh olarak siz mi seçtiniz yoksa bu yer vahiyle mi bildirildi?” dedi. Hz. Muhammed “Hayır, bu benim kendi takdirimdir.” Cevabını verdi. Bunun üzerine Hubab, “Şu kuyunun başında orduyu konumlandırmak daha uygundur. Çünkü oraya karargâh kurduğumuz takdirde bizim suyumuz olur; düşmanın ise olmaz.\nBu da bizi üstün kılar.” Şeklinde görüşünü belirtti.\nBu parçada anlatılan olay hangi gazve esnasında gerçekleşmiştir?",
+      "options": {
+        "A": "Benî Mustalik",
+        "B": "Gabe",
+        "C": "Huneyn",
+        "D": "Bedir",
+        "E": "Benî İhyan"
+      },
+      "correct": "D",
+      "analysis": ""
+    },
+    {
+      "id": "sy-063",
+      "number": 63,
+      "topic": "Seriyye ve Gazveler · Bedir",
+      "year": "2022 KPSS",
+      "stem": "Huzeyfe b. Yeman İslam ordusuna katılmak üzere yola çıkmış ancak babası ile hedeflerine ulaşamadan düşman tarafında yakalanmıştır. Özgürlüklerine ise Hz. Muhammed ile birlikte hareket etmeyeceklerine dair söz vermeleri sonucunda kavuşabilmişlerdir. Hz. Muhammed, yaşananlardan haberdar olunca savaşta yer almamalarını söyleyerek her iki ismi de Medine’ye göndermiştir. Bu durum Hz. Muhammed’in en güç anında ve askere ihtiyacı olduğu bir zamanda bile doğruluğa ve ahde vefaya verdiği önemi göstermektedir.\nBu parçada bahsedilen olay hangi gazve sırasında gerçekleşmiştir.",
+      "options": {
+        "A": "Bedir",
+        "B": "Uhud",
+        "C": "Hendek",
+        "D": "Tebük",
+        "E": "Huneyn"
+      },
+      "correct": "A",
+      "analysis": "Bedir Savaşı’nın Sonuçları\nBedir Savaşı ikindiye doğru Müslümanların kesin zaferiyle sona erdi. Başta\nİslâm’ın ve Hz. Peygamber’in en büyük düşmanı Ebû Cehil olmak üzere\nyetmiş müşrik öldürüldü, yetmiş kişi de esir alındı. Buna karşılık\nMüslümanlar sadece on dört şehit verdiler. Hz. Peygamber şehitlerin\nnamazını kılarak onları defnettirdi, Kureyş’in ölülerini de gömdürdü.\nEsirlere Mualeme ve Ganimetlerin Taksimi\nEsirlere karşı iyi davranılmasını emreden Hz. Peygamber onlardan sadece\nUkbe Bin Ebû Muayt ile Nadr Bin Hâris’i, vaktiyle Müslümanlara yaptıkları\nişkenceye karşılık ölüme mahkûm etti. Diğer esirlerin malî durumlarına göre\nfidye ve Müslümanlara okuma-yazma karşılık, bazı esirlerin karşılıksız\nolarak serbest bırakılmaları kararlaştırıldı. Ganimetler savaşa katılanlar\narasında eşit şekilde bölüştürüldü.\nBedir Savaşı’nın Önemi\nBedir Gazvesi, Hz. Muhammed’in (s.a.v.) askerî dehasını, strateji ve taktik\nkabiliyetini gösterdi. İslâm Devleti’nin başta Medine olmak üzere bütün Arap\nyarımadasında büyük bir itibar kazanmasını sağladı. Peygamber Efendimiz\nİslâmiyet’i tebliğ için daha geniş imkânlara sahip oldu. Bedir Savaşı’na\nkatılanların günahları Allah tarafından bağışlandı."
+    },
+    {
+      "id": "sy-064",
+      "number": 64,
+      "topic": "Seriyye ve Gazveler · Uhud",
+      "year": "2020 MBSTS",
+      "stem": "“Peygamber arkanızdan sizi çağırırken siz durmadan yukarıya doğru kaçıyor, hiç kimseye dönüp bakmıyordunuz. Bundan dolayı Allah, size keder üstüne keder verdi ki (bu durumlara alışsanız ve daha sonra) elinizden gidene ve başınıza gelene üzülmeseydiniz. Allah, yaptıklarınızdan hakkıyla haberdardır.” (Al-i İmran,3: 153)\nBu ayette aşağıdaki savaşların hangisinden bahsedilmektedir?",
+      "options": {
+        "A": "Bedir",
+        "B": "Uhud",
+        "C": "Hendek",
+        "D": "Evtas",
+        "E": "Mute"
+      },
+      "correct": "B",
+      "analysis": ""
+    },
+    {
+      "id": "sy-065",
+      "number": 65,
+      "topic": "Seriyye ve Gazveler · Hamraülesed",
+      "year": "2020 DHBT- 1",
+      "stem": "Hz. Muhammed, Uhud Savaşı’ndan döndükten bir gün sonra Kureyş ordusunun Medine’ye baskın düzenlemek istediğine dair bir haber aldı. Hem düşmanın baskınını önlemek hem de Müslümanların zayıf düşmediğini göstermek amacıyla Kureyş ordusunu takip etmeye karar verdi. Sadece Uhud’da bulunmuş olanlardan müteşekkil beş yüz kişilik bir orduyla Medine’ye yaklaşık 10 km uzaklıktaki bir mevkiye giderek burada beş gün boyunca Mekkelilerin muhtemel saldırısını bekledi. Müslümanların büyük bir orduyla kendilerini takip ettiğini öğrenen ve bunun tehlikeli olacağını anlayan müşrikler saldırmaktan vazgeçerek Mekke’ye döndü.\nBu parçada anlatılan gazve aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Benî Müstalik",
+        "B": "Evtas",
+        "C": "Huneyn",
+        "D": "Gatafan",
+        "E": "Hamraülesed"
+      },
+      "correct": "E",
+      "analysis": ""
+    },
+    {
+      "id": "sy-066",
+      "number": 66,
+      "topic": "Seriyye ve Gazveler · Bi'r-i Maune",
+      "year": "2017 MBSTS",
+      "stem": "Amr b. Sasaa kabilesinin reisi Ebu Bera, İslam’a davet teklifini kabul etmediği hâlde Hz. Muhammed’den kendilerine İslam’ı anlatmak üzere birilerini göndermesini istemiş ve bunların can güvenliğini garanti etmişti. Bunu üzerine gönderilen ve hepsi de kurradan olan yetmiş kadar sahabe, Ebu Bera’nın yeğeni Amr b. Tufeyl tarafından tuzağa düşürülmüş ve birçoğu şehit edilmişti. Hz. Muhammed’i derinden yaralayan bu olay, aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Batn- ı Nahle",
+        "B": "Bi’r- i Maune",
+        "C": "Reci",
+        "D": "Sifülbahr",
+        "E": "Evtas"
+      },
+      "correct": "B",
+      "analysis": "• Amr b. Sasaa kabilesinin reisi Ebu Bera, İslam’a davet\nteklifini kabul etmediği hâlde Hz. Muhammed’den\nkendilerine İslam’ı anlatmak üzere birilerini göndermesini\nistemiş ve bunların can güvenliğini garanti etmişti. Bunu\nüzerine gönderilen ve hepsi de kurradan olan yetmiş kadar\nsahabe, Ebu Bera’nın yeğeni Amr b. Tufeyl ve Süleym\nkabilesinden topladığı kişilerle onlara saldırdı ve birçoğunu\nşehit etti."
+    },
+    {
+      "id": "sy-067",
+      "number": 67,
+      "topic": "Seriyye ve Gazveler · Bi'r-i Maune",
+      "year": "2020 MBSTS",
+      "stem": "Uhud Savaşı’ndan dört ay sonra Müslümanları üzüntüye boğan bir olay meydana geldi. Ebu Bera isimli bir kabile reisi Hz. Muhammed’den kabilesi için davetçiler istedi. Hz. Muhammed, Ebu Bera’nın eman vermesi üzerine yetmiş kadar sahabeyi onunla gönderdi. Heyet konakladığı sırada Ebu Bera’nın yeğeni, Süleym kabilesinden topladığı kişilerle onlara saldırdı ve birçoğunu öldürdü.\nBu parçada bahsedilen olay aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Bi’r- i Maune Vakası",
+        "B": "Kırtas Olayı B) Mübahele Hadisesi D) Gadir- i Hum Vakası E) İfk Hadisesi"
+      },
+      "correct": "A",
+      "analysis": ""
+    },
+    {
+      "id": "sy-068",
+      "number": 68,
+      "topic": "Seriyye ve Gazveler · Bi'r-i Maune",
+      "year": "2023 KPSS-İHL",
+      "stem": "Arap kabileleri Hz. Muhammed'den İslam'ı anlatacak kişiler göndermesini istemiş, o da gerekli şartlar sağlanınca bunu kabul etmiştir. Örneğin Ebu Bera'nın talebi ve eman vermesi üzerine Suffe ehlinden seçilen isimler Amir b. Sasaa kabilesine gönderilmiştir. Ancak Ebu Bera'nın İslam'a karşı olan yeğeni Amir b. Tufeyl, Hz. Muhammed'in mektubunu getiren elçiyi ve iki kişi hariç heyetteki herkesi öldürmüştür. Bu durum Hz. Muhammed'i ziyadesiyle üzmüş, âdeti olmadığı hâlde sebep olanlara beddua etmiştir.\n\nBu parçada bahsedilen olay aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Bi'r-i Maune",
+        "B": "Sifulbahr",
+        "C": "Batn-ı Nahle",
+        "D": "Rabiğ",
+        "E": "Zatü's-selasil"
+      },
+      "correct": "A",
+      "analysis": ""
+    },
+    {
+      "id": "sy-069",
+      "number": 69,
+      "topic": "Seriyye ve Gazveler · Reci Vakası - Beni Lihyan",
+      "year": "2013 KPSS- DKAB",
+      "stem": "Müslümanların Medine’ye hicreti sonrasında Arap kabileleri, Hz. Muhammed’den kendilerine yeni dini anlatmaları için temsilciler gönderilmesini istiyordu. Adal ve Kâre kabileleri de bunlardandı. Hz. Muhammet onlara, aralarında Hubeyb b. Adiy’in de bulunduğu on sahabiden oluşan bir heyet gönderdi. Ancak yolda Lihyaoğulları’ndan silahlı bir birlik yollarını kesti ve Mekkelilere teslim etmek üzere onları esir almak istedi. Sahabiler buna karşı çıktı ve sonrasında meydana gelen çarpışmada çoğu şehit oldu. Hz. Muhammed’i derinden yaralayan bu olay, aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Bi’r- i Maune",
+        "B": "Huneyn",
+        "C": "Dumetu’l- Cendel",
+        "D": "Reci",
+        "E": "Evtas"
+      },
+      "correct": "D",
+      "analysis": "• Adal ve Kāre kabilelerinin kendilerine İslâm’ı öğretmek\niçin davet ettikleri heyete düzenledikleri suikast.\nMüslümanlar üzerine saldırıya geçmek için hazırlık yapan\nHüzeyl kabilesinin Lihyânoğulları boyunun lideri Ebû\nSüfyân b. Hâlid, Hz. Peygamber (sas) tarafından gönderilen\nbir birlik tarafından pusuya düşürülerek öldürülmüştü.\nBenî Lihyân’ın müslümanlara karşı düşmanlığını daha da\narttırdı. Kabilenin bazı mensupları akrabaları olan Adal ve\nKāre kabilelerine giderek onlarla müslümanlardan öç almak\niçin bir plan hazırladılar. Buna göre Adal ve Kâre, Resûl-i\nEkrem’e bir heyet yollayıp kendilerine İslâm’ı öğretecek\nkimselerin gönderilmesini isteyecekler, bunların bir kısmını\nHâlid’in intikamını almak için öldürecek, diğerlerini de Bedir\nve Uhud’da yakınları öldürülen Mekkeli müşriklere\nsatacaklardı. Hâlid’in öldürülmesinden bir ay sonra Adal ve\nKāre’den altı yedi kişilik bir heyet Medine’ye geldi.\nBir- i Maune: Amr b. Sa’saa, 75 elçi 625, Beddua,\nHuneyn: 630, Hevâzin ve Sâkif, Tevbe/25,\nDumetu’l Cendel: Tebük/Hâlid b. Velid.\nEvtas: Huneyn Gazvesi’nde müşriklerin savaştan önce\ntoplandıkları ve savaşın son merhalesinin cereyan ettiği vadi."
+    },
+    {
+      "id": "sy-070",
+      "number": 70,
+      "topic": "Seriyye ve Gazveler · Reci Vakası - Beni Lihyan",
+      "year": "2020 KPSS- DKAB",
+      "stem": "Hz. Muhammed, Medine döneminde İslam’ı öğrenmeyi talep edenlere öğreticiler göndermiştir. Bu öğreticilerin başına bazen olumsuz olaylar gelmiştir. Bir seferinde Mersed b. Ebu Mersed başkanlığında gönderilen on kişilik öğretici heyeti Hüzeyl kabilesine mensup Lihyaoğulları’ndan yüz kişilik bir grubun saldırısına maruz kalmıştır. Saldırı sonucunda heyet üyelerinden sekiz sahabe şehit edilmiş iki sahabe ise Mekkeli müşriklere teslim edilmiştir.\nBu parçada bahsedilen olay aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Reci Olayı",
+        "B": "Bi’r-i Maune Olayı",
+        "C": "Gadir- i Hum",
+        "D": "İfk Hadisesi",
+        "E": "Taif Muhasarası"
+      },
+      "correct": "A",
+      "analysis": ""
+    },
+    {
+      "id": "sy-071",
+      "number": 71,
+      "topic": "Seriyye ve Gazveler · Reci Vakası - Beni Lihyan",
+      "year": "2018 KPSS- DKAB",
+      "stem": "İslam’ı tebliğ etmekle görevlendirilen bir grup Müslümanın Adal ve Kâre kabileleri tarafından pusuya düşürülüp şehit edildiği Reci Vakası, Müslümanları derinden yaralamıştır. Bunun üzerine hem bu olaya karışan kabilelerin cezalandırılması hem de Mekkeli müşriklere gözdağı verilmesi amacıyla Hz. Muhammed’in komutasında bir sefer düzenlemiştir. Bu seferde, İslam ordusu önce asil hedefini gizleyerek Suriye’ye gidiyor gibi yapmış, daha sonra esas hedefini gizleyerek Suriye’ye gidiyor gibi yapmış, daha sonra esas hedefine yönelmiştir. Usfan bölgesine kadar ilerleyen ordunun haberini alan kabileler direnemeyeceklerini anlayıp kaçmıştır.\nBu parçada sözü edilen gazve aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Benî Müstalik",
+        "B": "Tebük",
+        "C": "Benî Lihyan",
+        "D": "Evtas",
+        "E": "Huneyn"
+      },
+      "correct": "C",
+      "analysis": "• Hz. Peygamber Reci vakasından iki yıl sonra\nLihyânoğulları’nı cezalandırmak için bir sefer düzenledi.\nBenî Lihyân Gazvesi adı verilen bu seferi önceden haber alan\nkabile mensupları dağlara çekildiler. Onların topraklarında iki\ngün kalan Resûl-i Ekrem Medine’ye döndü (6/627) Benî\nLihyan Gazvesi: Rec’i Vakas’ının intikamı için\ndüzenlenmiştir.\nB. M. Gazvesi: 626, Haris b. Ebi Dırar, İfk Hadisesi, Irkçılık,\nCüveyriye, Nur ve Münafikun. Abdullah b. Ubey ve Zed b.\nErkam.\nEvtas: Huneyn Gazvesinin gerçekleştiği vadi.\nTebük: Zorluk Savaşı, Hz. Osman, Bizans, Kaçan 3 Sahabi\n(Ka’b b. Malik, Mürare b. Rebi, Hilal b. Ümmeye)"
+    },
+    {
+      "id": "sy-072",
+      "number": 72,
+      "topic": "Seriyye ve Gazveler · Gabe",
+      "year": "2022 KPSS",
+      "stem": "Arap Yarımadası’ndaki bedevi kabileler zaman zaman Medine’ye baskınlar düzenleyerek Müslümanlara rahatsızlık veriyorlardı. Yine böyle bir girişimde bulunan Fezare kabilesi mensupları Hz. Muhammed’e ait yirmi deveye el koyup develerin çobanlığını yapan Ebu Zer’in oğlunu şehit etmişlerdi. Bunun üzerine Hz. Muhammed, şehit edilen Zer’in kanının yerde kalmaması ve el konulan develerin geri alınması için Fezare kabilesi üzerine bir gazve düzenlenmişti.\nBu parçada bahsedilen gazve aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Demetülcendel",
+        "B": "Hamraülesed",
+        "C": "Benî Lihyan",
+        "D": "Gabe",
+        "E": "Müreysi"
+      },
+      "correct": "D",
+      "analysis": "Hz. Peygamber’e ait sağmal yirmi deve, kuraklık yüzünden Medine\nyakınında uygun bir otlak olmadığı için Medine-Suriye yolu üzerindeki\nGābe mevkiinde otlatılıyordu. Hayvanların muhafazası isteği üzerine Ebû\nZer el-Gıfârî’ye tevdi edilmişti. Gatafân kabilesinin Fezâre kolundan\nUyeyne b. Hısn bir gece kırk süvariyle birlikte meraya baskın düzenleyip\nEbû Zerr’in develeri gütmekte olan oğlu Zer’i şehit etti; Durumu\nöğrenen Hz. Peygamber Sa ‘d b. Zeyd kumandasında sekiz kişilik bir öncü\nsüvari birliği yolladı, arkasından da sefer hazırlığına başladı. Medine’de\nİbn Ümmü Mektûm’u vekil bıraktı; Sa ‘d b. Ubâde’yi de 300 kişilik askerî\nbirlikle Medine’yi korumak üzere görevlendirdi.\nResûl-i Ekrem’in gönderdiği öncü birlikten Ebû Katâde Abdurrahman b.\nUyeyne’yi öldürdü. Ancak Muhriz b. Nadle ile Vakkâs b. Mücezziz şehit\noldu. Seleme b. Ekva ve İslâm öncü birliği tarafından sıkı bir takibe alınan\nbaskıncılar yolları üzerindeki Zûkared suyundan faydalanamadan kaçmak\nmecburiyetinde kaldılar. Resûl-i Ekrem, Zûkared ’de bulunduğu sırada\nnamazları herhangi bir baskın tehlikesine karşı “korku namazı” (salâtü’l-\nhavf) şeklinde kıldırdı. Baskıncıların müslümanların karşısına çıkmaktan\nçekinip kaçtıkları anlaşılınca Hz. Peygamber beş gün süren bu seferden\nordusu ile Medine’ye döndü"
+    },
+    {
+      "id": "sy-073",
+      "number": 73,
+      "topic": "Seriyye ve Gazveler · Hendek Savaşı",
+      "year": "2015 KPSS DKAB",
+      "stem": "“Ey iman edenler! Allah’ın size olan nimetini hatırlayın; hani size ordular saldırmıştı da biz onlara karşı bir rüzgâr ve sizin görmediğiniz ordular göndermiştik. Allah ne yaptığınızı çok iyi görmekteydi. Onlar hem yukarınızdan hem aşağı tarafınızdan üzerinize yürüdükleri zaman; gözler yıldığı, yürekler gırtlağa geldiği ve siz Allah hakkında türlü türlü şeyler düşündüğünüz zaman; iste orada iman sahipleri imtihandan geçirilmiş ve şiddetli bir sarsıntıya uğramışlardı.” Hendek Savaşı’yla ilgili bu ayetler hangi surede geçmektedir?",
+      "options": {
+        "A": "Azhab",
+        "B": "Enfal",
+        "C": "Bakara",
+        "D": "Tevbe",
+        "E": "Yunus"
+      },
+      "correct": "A",
+      "analysis": "HENDEK: Mekkelilerin amacı, Müslüman topluluğun bu şekilde\nyok edilmesinden veya Hazreti Muhammed'in otorite\nkonumundan çıkarılmasından başka bir şey değildi. Kureyş iki yıl\niçinde on bin savaşçıdan oluşan bir savaş gücü oluşturdu. Bu, o\nzamana kadar Araplar tarafından toplanan en büyük güçtü. Büyük\ntantana ve özveriyle, bu müthiş güç Medine'yi ele geçirmek ve\nİslam'a karşı savaşmak için Şubat 627'de Mekke'den ayrıldı.\nHendek Savaşı'nda kuşatma yaklaşık 20 gün sürdü. Meydan\nSavaşı olmadığı için ölen ve yaralanan sayısı azdı. Müşrikler\nkazılan hendeklerle karşılaşınca planları bozuldu ve karşıya\ngeçemedikleri için kuşatma çok kısa bir süre içinde sona erdi. Bu\ngazve müşriklerin Hz. Peygamberi ve Müslümanları öldürmek ve\nİslam dininin yayılmasını engellemek için topladıkları tüm eforu\nbitirmiştir. Öte yandan Müslümanların göç güzergahları\nüzerindeki hakimiyeti bir kez daha güvence altına alınarak\nispatlandı. Hendek Savaşı, Bedir ve Uhud Savaşlarının yanında\nİslamiyet'in hızla yayılmasını kolaylaştıran savaştır. Bu sebeple\nMüslümanların zaferiyle sonuçlanan Hendek Savaşı İslam tarihi\naçısından önemi oldukça büyüktür."
+    },
+    {
+      "id": "sy-074",
+      "number": 74,
+      "topic": "Seriyye ve Gazveler · Hendek Savaşı",
+      "year": "2021 KPSS",
+      "stem": "“Hani onlardan bir grup, ‘Ey Yesrib halkı! Sizin burada durmak imkânınız yok. Haydi geri dönün’ demişti. Onlardan bir başka grup da ‘Evlerimiz açık (korumasız)’ diyerek Peygamberden izin istiyorlardı. Oysa evleri açık (korumasız) değildi. Onlar sadece kaçmak istiyorlardı. Eğer Medine’nin her tarafından üzerlerine gelinse ve orada karışıklık çıkarmaları istenseydi, onu mutlaka yaparlardı; o konuda fazla gecikmezlerdi.” (33:13-14)\nBu ayetler aşağıdaki savaşlardan hangisiyle ilişkilidir?",
+      "options": {
+        "A": "Tebük",
+        "B": "Hayber",
+        "C": "Bedir",
+        "D": "Hendek",
+        "E": "Uhud"
+      },
+      "correct": "D",
+      "analysis": "HENDEK SAVAŞI NEDENLERİ\n- Uhud Savaşı sonrasında bazı kabile reisleri şehirden\nuzaklaştırılmıştır. Şehirden uzaklaştırılan bu liderler Medine\nYahudileri ile bir araya gelerek Mekkelileri kışkırtma ve\nörgütleme girişiminde bulunmuştur.\n- Mekke'de yaşayan ve Hazreti Muhammed'den veİslamiyet'in\nyayılmasından rahatsız olan müşriklerin bu niyetleri nedeniyle\nbaşlamıştır.\n- Müşriklerin, Müslümanlara, Hazreti Peygamber'e ve İslamiyet'e\nson darbeyi vurmak istemeleridir.\n- Uhud Savaşı'nda yaşanan yenilginin acısıyla başlatılan bir\nsavaştır ve müşriklerin yaşadıkları büyük yenilginin zararını\nkarşılama niyetiyle çıkan bir savaştır.\nHENDEK SAVAŞI SONUÇLARI: Hendek Savaşı, Müslümanlar\niçin son savunma savaşı olarak tarihe geçen bir savaştır. Hendeği\ngörünce şaşıran ve kısa sürede pes ederek hendeğin ötesine\ngeçemeyen müşrikler kuşatmayı bitirerek geri çekildi. Savunmayı\nsonlandıran Müslümanlar artık taarruza geçmiştir."
+    },
+    {
+      "id": "sy-075",
+      "number": 75,
+      "topic": "Seriyye ve Gazveler · Yahudi Kabileleri",
+      "year": "2021 MBSTS",
+      "stem": "I. Hendek Savaşı’nda müşriklerle ortak hareket etmişlerdir.\nII. Hz. Muhammed’e suikast girişiminde bulunmuşlardır.\nIII. Müslümanlarla yaptıkları anlaşmayı bozan ilk Yahudi kabilesidir. Kaynukaoğullarıyla ilgili olarak yukarıda verilen bilgilerden hangileri doğrudur?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "Yalnız III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "correct": "C",
+      "analysis": "Benî Kaynukā: çarşısına giden müslüman bir kadının tacize\nuğraması ve çıkan olayda karşılıklı kan dökülmesi anlaşmanın\nbozulmasına sebep oldu (el-Enfal 8/58). Kabile mensuplarının\ntamamının Medine’den sürülmesini emretti.\nBeni nadir: Medine Mukavelesi’nde yer alan “Ödemesi gereken bir\ndiyet, şehirde yaşayan herkesin ortak borcudur.” Maddesine\nuymadıkları ve Hz. Muhammed’e suikast tertip ettikleri gerekçesiyle\nMedine’den uzaklaştırılan\nKurayza: Hendek Savaşı sırasında müşriklerle iş birliği yaparak\nMüslümanlara ihanet etmeleri\nKABİLE SEBEB\nBEN-İ * Müslümanlarla yaptıkları anlaşmayı bozan ilk\nKAYNUKA Yahudi kabilesidir\n* Müslüman bir kadını tahkir edip yardımına\ngelen Müslümanı da şehit etmeleri\nBENİ NADİR * Hz. Muhammed’e suikast girişiminde\nbulunmuşlardır.\n* Medine Mukavelesi’nde yer alan\n“Ödemesi gereken bir diyet, şehirde\nyaşayan herkesin ortak borcudur.”\nMaddesine uymadıkları için\n*Fey kavramı ilk kez kullanıldı\nBENİ KUREYZA * Hendek Savaşı’nda müşriklerle ortak hareket\netmişlerdir.\n*Son sürgün edilen kabile"
+    },
+    {
+      "id": "sy-076",
+      "number": 76,
+      "topic": "Seriyye ve Gazveler · Yahudi Kabileleri",
+      "year": "2022 DHBT",
+      "stem": "Medine Mukavelesi’nde yer alan “Ödemesi gereken bir diyet, şehirde yaşayan herkesin ortak borcudur.” Maddesine uymadıkları ve Hz. Muhammed’e suikast tertip ettikleri gerekçesiyle Medine’den uzaklaştırılan Yahudi kabilesi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Benî Nadir",
+        "B": "Benî Kaynuka",
+        "C": "Benî Kurayza",
+        "D": "Benî Saide",
+        "E": "Benî Sakif"
+      },
+      "correct": "A",
+      "analysis": ""
+    },
+    {
+      "id": "sy-077",
+      "number": 77,
+      "topic": "Seriyye ve Gazveler · Yahudi Kabileleri",
+      "year": "2021 KPSS",
+      "stem": "Hendek Savaşı sırasında Medine Vesikası’na aykırı hareket ederek Müslümanlarla olan antlaşmasını bozan kabile aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Kurayza",
+        "B": "Kaynuka",
+        "C": "Gatafan",
+        "D": "Nadir",
+        "E": "Hevazin"
+      },
+      "correct": "A",
+      "analysis": ""
+    },
+    {
+      "id": "sy-078",
+      "number": 78,
+      "topic": "Seriyye ve Gazveler · Yahudi Kabileleri",
+      "year": "2020 DHBT- 1",
+      "stem": "Müslümanların mücadele ettikleri Yahudi grupları ve mücadele sebepleri ile ilgili olarak;\nI. Benî Kurayza – Hendek Savaşı sırasında müşriklerle iş birliği yaparak Müslümanlara ihanet etmeleri,\nII. Benî Nadir- Müslüman bir kadını tahkir edip yardımına gelen Müslümanı da şehit etmeleri,\nIII. Hayberliler – Müslümanlara karşı savaş hazırlığı yapmaları Şeklindeki eşleştirmelerden hangileri doğrudur?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "correct": "D",
+      "analysis": ""
+    },
+    {
+      "id": "sy-079",
+      "number": 79,
+      "topic": "Seriyye ve Gazveler · Yahudi Kabileleri",
+      "year": "2023 KPSS-DKAB",
+      "stem": "Müslümanların Uhud Savaşı'nda yaşadıkları sıkıntı, İslam düşmanlarını umutlandırdı. Nitekim bir Yahudi kabilesi bu olaydan sonra Müslümanlarla yapmış olduğu antlaşmayı bozdu ve sonrasında da Hz. Muhammed'e suikast tertip etti. Bu tuzakları Allah'ın bildirmesi sayesinde Hz. Muhammed kurtuldu ve bu Yahudi kabilesini bulundukları yerden sürdü. Onların bu durumu Kur'an-ı Kerim'de şu şekilde karşılık bulmuştur: \"O, kitap ehlinden inkâr edenleri ilk toplu sürgünde yurtlarından çıkarandır. Siz onların çıkacaklarını sanmamıştınız. Onlar da kalelerinin kendilerini Allah'tan koruyacağını sanmışlardı. Ama Allah'ın emri onlara ummadıkları yerden geldi. O, yüreklerine korku düşürdü. Öyle ki, evlerini kendi elleriyle, hem de müminlerin elleriyle yıkıyorlardı. Ey basiret sahipleri, ibret alın.\" (Haşr, 59:2)\n\nBu ayette bahsedilen Yahudi grubu aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Kaynukaoğulları",
+        "B": "Nadiroğulları",
+        "C": "Hayberliler",
+        "D": "Fedek Yahudileri",
+        "E": "Kurayzaoğulları"
+      },
+      "correct": "B",
+      "analysis": ""
+    },
+    {
+      "id": "sy-080",
+      "number": 80,
+      "topic": "Seriyye ve Gazveler · Beni Müstalik ve İfk",
+      "year": "2020 KPSS- DKAB",
+      "stem": "Hz. Muhammed, Huzaa kabilesi reislerinden biri olan Haris b. Ebu Dırar’ın savaş hazırlığı kapsamında at ve silah satın aldığını ayrıca bazı kabileleri yanına alarak Medine üzerine yürümeyi planladığını haber aldı. Bu haberin doğruluğunu teyit amacıyla Büreyde b. Husayb’ı casus olarak gönderdi. O da haberin doğruluğunu öğrenerek Hz. Muhammed’e bildirdi. Bunun üzerine Hz. Muhammed bin kişilik bir güçle Medine’den ayrıldı. Müreysi kuyusunun başında Haris b. Ebu Dırar ile karşı karşıya gelindi. İslam ’a davet edilmesine rağmen Haris, bunu kabul etmeyerek hemen saldırıya geçti. Ancak Hz. Muhammed’in karşısında tutunamayarak ağır bir yenilgiye uğradı.\nBu parçada sözü edilen gazve aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Hamraülesed",
+        "B": "Beni Lihyan",
+        "C": "Sevik",
+        "D": "Evtas",
+        "E": "Benî Müstalik"
+      },
+      "correct": "E",
+      "analysis": "Müreysi Gazvesi de denir. Haris b. Ebu Dırâr Cüveyriye\n(berre) Evlilik İfk Hadisesi ve Nur Suresi\nAbdullah b. Ubey- Zeyd b. Erkâm Münafıkun Suresi ilk 8\nayeti.\n• Bu gazve, 6. yılın Şaban ayında, Müstalikoğulları’na karşı\nyapılmıştır. Sebebi, Uhud gazvesinde Kureyşliler’e yardımcı\nolan bu kabilenin Medine'ye saldırı için asker toplamasıdır.\nPeygamberimiz, Müstalikoğulları lideri Ebû Dırar oğlu\nHâris'in Medine’yi basmak için hazırlık yapmakta olduğunu\nhaber almıştı. Yaptırdığı tahkikat neticesinde, bu haberin doğru\nolduğu ortaya çıktı. Bu durum karşısında, Harise oğlu Zeyd'i\nMedine'de vekil bırakarak hazırlattığı bin kişilik ordusunun\nbaşında Müstalikoğulları topraklarına doğru hareket etti.\nNiyeti, düşmana Medine'ye saldırı fırsatı vermemek ve onları\nhazırlıksız yakalamaktı. Hz. Peygamber, bu seferine\nhanımlarından Hz. Âişe ve Ümmü Seleme'yi de birlikte\ngötürmüştü. Ganimet arzusu, çok sayıda münafığın bu savaşa\nkatılmasına sebep olmuştu. En fazla münafığın katıldığı gazve\nolduğu bildirilen bu askeri harekat sırasında münafıklar,\nMüslümanları birbirine düşürmek için ellerinden geleni\nyaptılar.\nPeygamberimiz, düşman ordusuyla, Kudeyd'de Müreysi isimli\nsuyun yanında karşılaştı. Hâris'in ordusuna kabilelerden çok\nsayıda asker katılmıştı. Onlar İslam ordusunu görünce korkuya\nkapılıp Hâris'in ordusundan ayrıldılar. Onun etrafında sadece\nkendi kabilesinden askerler kaldı. Peygamberimiz, önce onları\nİslam'a davet etti. Bu teklifi kabul etmemeleri üzerine ok\natışlarıyla başlayan savaş, kısa süre içinde Müslümanların\nkesin zaferiyle sonuçlandı.\nPeygamberimizin Cüveyriye Evlenmesi: Ashâb'tan Sabit b.\nKays'ın hissesine düşen Cüveyriye, kurtuluş fidyesi ödemek\nhususunda Peygamberimizin yardımına başvurmuştu. Ona\nyardımcı olan Peygamberimiz, ayrıca kendisiyle evlenmek\nistediğini bildirdi. Teklifi kabul edilince, Cüveyriye ile evlendi.\nTeyemmümün Farz Kılınması: Bu gazve esnasında yolda\nHz. Aişe gerdanlığını kaybetmişti. Bütün aramalara rağmen\ngerdanlık bulunamadı ve bu yüzden ordunun hareketi gecikti."
+    },
+    {
+      "id": "sy-081",
+      "number": 81,
+      "topic": "Seriyye ve Gazveler · Beni Müstalik ve İfk",
+      "year": "2022- MBSTS",
+      "stem": "Hz. Muhammed, Müslümanlara saldırı hazırlığında olan bir kabileyi kuşattı ve Hz. Ömer’i göndererek onları İslam’a davet etti. Bu teklifin kabul edilmemesi üzerine gerçekleşen savaşta Müslümanlar çok sayıda esir ve büyük miktarda ganimet elde ettiler. Hz. Muhammed, bu esirler arasında bulunan kabile reisinin kızını özgür bıraktı ve onunla evlendi. Sahabeler de onun bu davranışını takip ederek diğer esirleri serbest bıraktılar.\nBu parçada bahsedilen hadiseler aşağıdaki gazvelerden hangisi sırasında yaşanmıştır?",
+      "options": {
+        "A": "Benî Lihyan",
+        "B": "Gabe",
+        "C": "Benî Mustalik",
+        "D": "Gatafan",
+        "E": "Huneyn"
+      },
+      "correct": "C",
+      "analysis": ""
+    },
+    {
+      "id": "sy-082",
+      "number": 82,
+      "topic": "Seriyye ve Gazveler · Beni Müstalik ve İfk",
+      "year": "2022- MBSTS",
+      "stem": "Abdullah b. Übey b. Selul gibi çok sayıda münafık, Hz. Muhammed’le birlikte gazveye katılmış ve bu sırada Müslümanlar arasında fitne sokmak için bazı küçük anlaşmazlıkları abartmaya çalışmışlar ancak bir netice alamamışlardı. Dönüş yolunda ise Hz. Aişe’nin arkada kalarak ordunun artçısıyla birlikte gelmesi münafıklara bekledikleri fırsatı verdi. Ona iftira atarak Hz. Muhammed’i ve Hz. Ebu Bekir’i küçük düşürmeyi ve aralarını açmayı hedeflediler. Hassan b. Sabit, Mistah b. Üsase ve Hamne bint Cahş gibi bazı müminlerin onların bu asılsız iddiasına alet olmasıyla iftira yayıldı ve birçok Müslüman da bu olaya inandı. Neticede yüce Allah vahit göndererek Hz. Aişe’nin masumiyetini teyit etti ve bu iftiraya inanıp yayanları kınadı.\nBu parçada bahsedilen olaylar aşağıdaki gazvelerden hangisi sırasında gerçekleşmiştir?",
+      "options": {
+        "A": "Karkaratülküdr",
+        "B": "Sifülbahr",
+        "C": "Buvat",
+        "D": "Beni Mustalik",
+        "E": "Hamraülesed"
+      },
+      "correct": "D",
+      "analysis": "Üstelik beklenilen yerde abdest alınacak su da yoktu. Bu\nduruma üzülen Hz. Ebubekir, \"Ey kızım, katıldığın her\ngazvede başımıza bir problem çıkarıyorsun.\" diyerek Hz.\nAişe'yi hafifçe azarlamak zorunda kalmıştı. İşte tam bu\nsıralarda Peygamberimize teyemmüm ayeti nazil oldu.\nMünâfıkların, Müslümanların Arasına Fitne Sokma\nTeşebbüsü: Savaş bittikten sonra, biri muhacirlerden diğeri\nensardan olan iki Müslüman, Müreysi kuyusundan su çekmek\niçin gelmişler ancak su çekme sırası yüzünden münakaşaya\nbaşlamışlardı. Her ikisi de daha önce su doldurmak hususunda\nısrar edince münakaşa giderek kavgaya dönüştü. Neticede\nonlar mensup oldukları grupları yardımlarına çağırdılar. Bu\nesnada, onların etrafında toplanan Muhacirler ile Ensar\narasında kavga başladı ve neredeyse çatışma çıkacaktı. Ancak\nPeygamberimiz (s.a.v.) yetişerek muhtemel çatışmayı önledi.\nİfk Hâdisesi: Mustalik gazvesi esnasında yaşanan en önemli\nhadisesidir. Savaş dönüşü yolda ortaya çıkan bu hadise,\ndoğrudan doğruya Peygamberimizin hanımı Hz. Âişe'nin şeref\nve namusuna yönelik çirkin bir iftiradır. Konaklama yerine\ndöndüğünde boynundaki gerdanlığın düşmüş olduğunu fark\netti. Gerdanlığı aramak için tekrar oraya gitmiş ve onu bulup\ngelmişti. Ne var ki, geriye geldiğinde ordunun konak yerinden\nayrılmış olduğunu gördü. Kendisi bir devenin üstünde\ntamamen örtülü tahta bir mahfil içinde yolculuk ettiğinden\ngörevliler onun mahfil içerisinde bulunduğunu zannederek\ndeveyi çekip götürmüşlerdi. Kilosu az olduğundan mahfilin\niçinde olmadığını fark etmemişlerdi.\nHz. Âişe, yokluğunu anladıklarında geriye gelip kendisini\nalacaklarını düşünerek konaklama yerinde beklemeye başladı.\nBu sırada bazı ihtiyaçları sebebiyle geride kalmış Muattal oğlu\nSafvan yoldan geçerken onu gördü. Yanına yaklaşıp devesine\nbindirerek Hz. Aişe'yi süratli bir şekilde orduya yetiştirdi.\nBu olay üzerine münafıklar, Hz. Âişe'ye açık bir iftirada\nbulundular. Birkaç Müslüman da münafıkların sözlerine\nkanmıştı. Şayia kısa sürede yayıldı. Bu durum Peygamberimizi\nve bütün Müslümanları üzdü."
+    },
+    {
+      "id": "sy-083",
+      "number": 83,
+      "topic": "Seriyye ve Gazveler · Beni Müstalik ve İfk",
+      "year": "2017 MBSTS",
+      "stem": "“O ağır iftirayı uyduranlar, sizin içinizden bir güruhtur. Bu iftirayı kendini için bir hayırdır. Onlardan her biri için, işledikleri günahın cezası vardır. İçlerinden (elebaşılık ederek) o günahın büyüğünü üstlenen için ise ağır bir azap vardır.” (Nur, 24:11) İfk hadisesinin merkezinde yer alan ve bu ayette ağır bir azaba uğratılacağına bildirilen kişi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Abdullah b. Übey",
+        "B": "Ümmeye b. Halef",
+        "C": "Ka’b b. Eşref",
+        "D": "Süheyl b. Amr",
+        "E": "As b. Vail"
+      },
+      "correct": "A",
+      "analysis": ""
+    },
+    {
+      "id": "sy-084",
+      "number": 84,
+      "topic": "Seriyye ve Gazveler · Beni Müstalik ve İfk",
+      "year": "2018 MBSTS",
+      "stem": "Müslümanların Medine’ye hicretinden kısa bir süre önce, Evs ve Hazreç kabileleri arasındaki savaş bir suhle neticenmiş ve Abdullah b. Übey başkanlığında birlik tesis edilmesi kararlaştırılmıştı. Ancak Müslümanların Medine’ye hicreti ile Abdullah b. Übey’in Medine’nin reisi olma hayali suya düşmüştü. Her ne kadar Bedir Savaşı sonrasında Müslüman olmuş gibi görünse de o, yaşadığı hayal kırıklığının sorumlusu olarak gördüğü Hz. Muhammed’e ve Müslümanlara her fırsatta zarar verme isteğinde olmuştur.\nAşağıdakilerden hangisi Abdullah b. Übey’in bu kapsamındaki eylemleri arasında yer almaz?",
+      "options": {
+        "A": "İfk hadisesinin baş sorumlusu olması",
+        "B": "Uhud’da beraberindeki 300 kişiyle Müslümanları terk etmesi",
+        "C": "Müslümanları, Kaynukaoğullarının masum olduğuna ikna etmeye çalışması",
+        "D": "Bi’r- i Maune’de 70 kadar sahabenin tuzağa düşürülmesine aracılık etmesi",
+        "E": "Hayber Yahudilerini, Müslümanlara karşı savaşmaya teşvik etmesi"
+      },
+      "correct": "D",
+      "analysis": ""
+    },
+    {
+      "id": "sy-085",
+      "number": 85,
+      "topic": "Seriyye ve Gazveler · Beni Müstalik ve İfk",
+      "year": "2019 KPSS- İHL",
+      "stem": "Hz. Aile Mustalikoğulları Gazvesi sonrasında Medine’ye dönerken kısa bir süreliğine ordunun bulunduğu yerden uzaklaşır. Geri döndüğünde ordunun gittiğini görür ve kendisini almaya geleceklerini düşünerek orada beklemeye başlar. Bu sırada ordunun geride bıraktıklarını toplamakla görevli bir sahabe onu görür ve deveye bindirerek orduya yetiştirir. Ancak ordunun içerisinde bulunan bir münafık, Hz. Aişe’ye iftira atar ve Müslümanlardan bazıları da bu iftirayı yayarlar. Bu olay üzerine Nur Suresi’nin 11-21. Ayetleri nazil olur. Ayetlerde Hz. Aişe’nin masum olduğunu bildirerek iftiraya ortak olanlar kınanır ve mü’minlerin bu ve benzeri haberleri işittiklerinde daha dikkatli olmaları istenir.\nAşağıdakilerden hangisi bu parçadan çıkarılabilecek bir sonuç değildir?",
+      "options": {
+        "A": "Kadınların ordu gibi erkeklerin yoğun olarak bulunduğu ortamlara girmeleri sakıncalıdır.",
+        "B": "Kur’an, o günün şartlarında gerçekleşen olaylar hakkında da çözümler getirir.",
+        "C": "İlk bakışta bireysel olarak görülen bir olayın evrensel sonuçları olabilir.",
+        "D": "Müslümanların münafıklar hususunda her zaman dikkatli olmaları gerekir.",
+        "E": "Müslüman, kendisine gelen bir haberin öncelikle doğruluğunu araştırmalıdır."
+      },
+      "correct": "A",
+      "analysis": "İfk Hâdisesi: Mustalik gazvesi esnasında yaşanan en önemli\nhadisesidir. Savaş dönüşü yolda ortaya çıkan bu hadise,\ndoğrudan doğruya Peygamberimizin hanımı Hz. Âişe'nin şeref\nve namusuna yönelik çirkin bir iftiradır. Konaklama yerine\ndöndüğünde boynundaki gerdanlığın düşmüş olduğunu fark\netti. Gerdanlığı aramak için tekrar oraya gitmiş ve onu bulup\ngelmişti. Ne var ki, geriye geldiğinde ordunun konak yerinden\nayrılmış olduğunu gördü. Kendisi bir devenin üstünde\ntamamen örtülü tahta bir mahfil içinde yolculuk ettiğinden\ngörevliler onun mahfil içerisinde bulunduğunu zannederek\ndeveyi çekip götürmüşlerdi. Kilosu az olduğundan mahfilin\niçinde olmadığını fark etmemişlerdi.\nHz. Âişe, yokluğunu anladıklarında geriye gelip kendisini\nalacaklarını düşünerek konaklama yerinde beklemeye başladı.\nBu sırada bazı ihtiyaçları sebebiyle geride kalmış Muattal oğlu\nSafvan yoldan geçerken onu gördü. Yanına yaklaşıp devesine\nbindirerek Hz. Aişe'yi süratli bir şekilde orduya yetiştirdi.\nBu olay üzerine münafıklar, Hz. Âişe'ye açık bir iftirada\nbulundular. Birkaç Müslüman da münafıkların sözlerine\nkanmıştı. Şayia kısa sürede yayıldı. Bu durum Peygamberimizi\nve bütün Müslümanları üzdü."
+    },
+    {
+      "id": "sy-086",
+      "number": 86,
+      "topic": "Seriyye ve Gazveler · Hudeybiye",
+      "year": "2017 MBSTS",
+      "stem": "“O gün bin dört yüz kişi idik. Allah’ın Resulü bize şöyle buyurdu: Siz şu anda yeryüzünde bulunan en değerli topluluksunuz!” Cabir b. Abdullah’ın bu rivayetinde işaret ettiği olay, aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Uhud Savaşı",
+        "B": "Hudeybiye Antlaşması",
+        "C": "Hendek Savaşı",
+        "D": "Bedir Savaşı",
+        "E": "Akabe Biatları"
+      },
+      "correct": "B",
+      "analysis": "• *Esirler karşılıksız serbest bırakılacak.\n*Mekke'den bir müslüman Medine'ye gidemeyecek,\nMedine'ye girmeye çalışırsa geri çevrilecektir.\n*Medine'den Mekke'ye sığınan olursa geri çevrilmeyecek ve\ngeri verilmeyecektir.\n*Müslümanlarla karşı taraf arasında 10 yıl savaş olmayacak,\niki tarafın hiçbiri diğerinin malına ve canına dokunmayacak.\n*Müslümanlar bu yıl Kâbe'yi ziyaret etmeksizin geri\ndönecekler. Gelecek yıl üç günden fazla olmamak üzere\nMekke'ye gelip Kâbe'yi ziyaret edecekler. Bu üç gün\nsüresince Mekkeliler şehir dışına çıkacaklar.\n*Müslümanlardan Kureyş'e sığınacak olursa geri\ndöndürülmeyecek, fakat onlardan Müslümanlara sığınanlar\ngeri döndürülecek.\n*Müslümanlardan hac, umre ve ticaret için Mekke'ye\ngideceklerin canları ve malları güven altında olacak. Kureyş\ntarafında Mısır'a ve Şam'a gidenlerle ticarette bulunmak\nüzere Medine'ye gelenlerin de canları ve malları güven\naltında bulunacak.\n*Kureyş'ten başka diğer kabileler isterlerse Müslümanların,\nisterlerse Kureyş'in koruması altına girebilecek.\n• ÖNEMİ\nMekkeliler, Müslümanların siyasi varlığını resmen kabul\nettiler, barış ortamının oluşması İslamiyet'e geçişi hızlandırdı,\nMekke'nin fethi kolaylaştı.\n• MÜSLÜMANLARI RAHATSIZ EDEN DURUMLAR\nMekke’den Medine’ye iltica edenlerin iade edilmesi şeklinde\nbir maddenin yer alması\nBaş kısmına \"besmele\" yerine \"bismikellahumme\",\n\"Resulullah\" yerine. \"Muhammed b. Abdullah\" ibarelerinin\nyazılmış olması."
+    },
+    {
+      "id": "sy-087",
+      "number": 87,
+      "topic": "Seriyye ve Gazveler · Hudeybiye",
+      "year": "2018 MBSTS",
+      "stem": "Hicretin 6. Yılında Müslümanlar ile müşrikler arasında Hudeybiye Antlaşması imzalanmıştır. Büyük oranda müşriklerin istekleri doğrultusunda şekillenen antlaşmanın bir maddesi Müslümanlar arasında huzursuzluğa neden olmuştur. Israrla koydurdukları bu maddenin kısa bir süre sonra aleyhlerine dönmesi üzerine müşrikler, Hz. Muhammed’e gelerek söz konusu maddenin kaldırılması talebinde bulunmuşlardır.\nBu madde aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Müslümanlar Kâbe’yi ziyaret edebilmek için bir yıl beklemek zorunda kalacaklardır.",
+        "B": "Arap kabileleri istedikleri tarafla ittifak kurabileceklerdir.",
+        "C": "Kureyş’ten Müslümanlara sığınanlar iade edilecek; fakat Mekke’ye iltica edenler iade edilmeyecektir",
+        "D": "Taraflardan biri bu ittifaka dâhil olmayan bir kabile ile savaşa girerse diğeri tarafsız kalacaktır.",
+        "E": "Taraflar ticaret kervanlarının geçiş ve seyahat güvenliğini sağlamakla mükellef olacaklardır."
+      },
+      "correct": "C",
+      "analysis": ""
+    },
+    {
+      "id": "sy-088",
+      "number": 88,
+      "topic": "Seriyye ve Gazveler · Hudeybiye",
+      "year": "2020 DHBT- 1",
+      "stem": "Hz. Muhammed, 628 yılında 1500 kadar sahabe ile birlikte umre yapmak amacıyla Mekke’ye doğru yola çıktı. Ancak müşrikler onların Mekke’ye girmelerini ve Kâbe’yi tavaf etmelerini istemiyordu. Hz. Muhammed ashabıyla birlikte Hudeybiye denilen bölgeye geldi ve burada elçiler vasıtasıyla yapılan müzakereler sonucunda antlaşmaya varıldı.\nBu antlaşmayla ilgili;\nI. Hz. Muhammed’in “Resulullah” olarak yazılmasına müşriklerin karşı çıkarak sildirmeleri\nII. Arap kabilelerine istedikleri tarafla ittifak kurma izni verilmesinin kabul edilmesi,\nIII. Mekke’den Medine’ye iltica edenlerin iade edilmesi şeklinde bir maddenin yer alması\nHususlarından hangileri Müslümanları rahatsız etmiştir.",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve IV",
+        "E": "I, II ve III"
+      },
+      "correct": "C",
+      "analysis": "• *Esirler karşılıksız serbest bırakılacak.\n*Mekke'den bir müslüman Medine'ye gidemeyecek,\nMedine'ye girmeye çalışırsa geri çevrilecektir.\n*Medine'den Mekke'ye sığınan olursa geri çevrilmeyecek ve\ngeri verilmeyecektir.\n*Müslümanlarla karşı taraf arasında 10 yıl savaş olmayacak,\niki tarafın hiçbiri diğerinin malına ve canına dokunmayacak.\n*Müslümanlar bu yıl Kâbe'yi ziyaret etmeksizin geri\ndönecekler. Gelecek yıl üç günden fazla olmamak üzere\nMekke'ye gelip Kâbe'yi ziyaret edecekler. Bu üç gün\nsüresince Mekkeliler şehir dışına çıkacaklar.\n*Müslümanlardan Kureyş'e sığınacak olursa geri\ndöndürülmeyecek, fakat onlardan Müslümanlara sığınanlar\ngeri döndürülecek.\n*Müslümanlardan hac, umre ve ticaret için Mekke'ye\ngideceklerin canları ve malları güven altında olacak. Kureyş\ntarafında Mısır'a ve Şam'a gidenlerle ticarette bulunmak\nüzere Medine'ye gelenlerin de canları ve malları güven\naltında bulunacak.\n*Kureyş'ten başka diğer kabileler isterlerse Müslümanların,\nisterlerse Kureyş'in koruması altına girebilecek.\n• ÖNEMİ\nMekkeliler, Müslümanların siyasi varlığını resmen kabul\nettiler, barış ortamının oluşması İslamiyet'e geçişi hızlandırdı,\nMekke'nin fethi kolaylaştı.\n• MÜSLÜMANLARI RAHATSIZ EDEN DURUMLAR\nMekke’den Medine’ye iltica edenlerin iade edilmesi şeklinde\nbir maddenin yer alması\nBaş kısmına \"besmele\" yerine \"bismikellahumme\",\n\"Resulullah\" yerine. \"Muhammed b. Abdullah\" ibarelerinin\nyazılmış olması."
+    },
+    {
+      "id": "sy-089",
+      "number": 89,
+      "topic": "Seriyye ve Gazveler · Hudeybiye",
+      "year": "2019 KPSS- İHL",
+      "stem": "Aşağıdakilerden hangisi Hudeybiye Antlaşması’nın sonuçları arasında gösterilmez.",
+      "options": {
+        "A": "İslam’ın hızla yayılmasına imkân vermiştir.",
+        "B": "Hayber’in ve Mekke’nin fethine zemin hazırlamıştır.",
+        "C": "İslam toplumunun müşrikler tarafından siyasi bir güç olarak tanınmasını beraberinde getirmiştir.",
+        "D": "Müslümanlara Medine dışındaki topluluklarla ilişkileri geliştirmek için ortam oluşturmuştur.",
+        "E": "Müslümanların Medine’deki Yahudi kabilelerinin tehdidinde kurtulmalarını sağlamıştır."
+      },
+      "correct": "E",
+      "analysis": ""
+    },
+    {
+      "id": "sy-090",
+      "number": 90,
+      "topic": "Seriyye ve Gazveler · Hayber'in Fethi",
+      "year": "2018 KPSS- DKAB",
+      "stem": "Hz. Muhammed, Hayber’in fethinden sonra ensardan birini, İslam’a davet için bir bölge gönderdi. Bölge halkı ile topraklarının yarısı karşılığında bir antlaşmaya varıldı. Buradan elde edilen gelirden Hz. Muhammed kendi payına düşen kısmını amme işlerine, yolcu ve misafirlere ayrıca ailesine sarf etti. Onun vefatında sonra kızı Hz. Fatıma, arazinin miras yoluyla kendine verilmesi için Halife Hz. Ebu Bekir’e başvurdu. Ancak Hz. Muhammed’in “Biz peygamberler miras bırakmayız, bizim bıraktıklarımız sadakadır.” Sözünün nakledilmesi üzerine bu talep karşılanmadı.\nBu parçada sözü edilen arazi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Fedek",
+        "B": "Sevad",
+        "C": "Hayber",
+        "D": "Tebük"
+      },
+      "correct": "A",
+      "analysis": "• Hendek Savaşı'ndan sonra Yahudilerin Müslümanlara karşı\ntaraf alması ve Mekkeli paganlarla ittifak etmeleri savaşa\nzemin hazırladı. Müslümanların aleyhine propagandalar\nbaşlatıldı. Dönemin en önemli ticaret yollarından Mekke-\nMedine ve Şam ticaret yolu üzerinde Yahudilerin tehlike\noluşturması savaşın en önemi sebepleri arasında yer alıyordu.\nHz. Muhammed eşliğindeki 1.600 askeri birlik Hayber\nKalesi'ni kuşatma altına aldı. 10 gün süren kuşatma sonucu\nYahudiler fazla dayanamayarak teslim oldular. Hayber\nMuharebesi Müslümanların ilk saldırı savaşı olarak tarihe\ngeçmiştir"
+    },
+    {
+      "id": "sy-091",
+      "number": 91,
+      "topic": "Seriyye ve Gazveler · Hayber'in Fethi",
+      "year": "2023 MBSTS",
+      "stem": "Hayber Savaşı ve sonuçlarıyla ilgili aşağıdakilerden hangisi söylenemez?",
+      "options": {
+        "A": "Müslümanlar için büyük iktisadi rahatlık sağlamıştır.",
+        "B": "Hicaz'daki Yahudi tehdidi ortadan kalkmıştır.",
+        "C": "Yahudilerin, müşrikleri Müslümanlara karşı kışkırtmaları savaşın gerçekleşmesinde etkili olmuştur.",
+        "D": "Mekkeli müşriklerin ilerleyen yıllarda Müslümanlara saldırmalarına yol açmıştır.",
+        "E": "Hz. Ali'nin zaferde önemli bir katkısı olmuştur."
+      },
+      "correct": "D",
+      "analysis": ""
+    },
+    {
+      "id": "sy-092",
+      "number": 92,
+      "topic": "Seriyye ve Gazveler · Rıdvan Biatı",
+      "year": "2014 KPSS- DKAB",
+      "stem": "Hz. Muhammed, hicretin altıncı yılında 1500 kadar sahabi ile birlikte umre yapmak üzere Medine’den Mekke’ye hareket etti. Sadece umre ibadeti amacıyla çıkılan bu seferde Müslümanlar yanlarına silahlarını almadılar. Mekke’ye yakın bir yere gelindiğinde Hz. Muhammed konaklama emri verdi ve Mekkelilere ibadet amacıyla geldiklerini bildirmesi için Hz. Osman’ı elçi gönderdi. Hz. Osman’ın Mekkeliler tarafından öldürüldüğü yönünde bir haber ulaşması üzerine Hz. Muhammed, sahabeyi topladı ve müşriklerle savaşmadan oradan ayrılmayacaklarına dair onlardan biat (bağlılık yemini) aldı. Hz. Muhammed’in sahabeden aldığı bu biat, aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Rıdvan",
+        "B": "Akabe",
+        "C": "Tebük",
+        "D": "Sıdk",
+        "E": "Muahede"
+      },
+      "correct": "A",
+      "analysis": "Akabe Biatları: 620, Hazrec 6 kişidir. 621, 12 kişi ikisi Evs. Musab.\nB. Umeyr Hoca olarak gönderildi. (Ahlaki)\n622, 75 kişi 2 kadın (Siyasi)\nTebük Gazvesi: 630, Bizans, Zorluk Gazvesi, tevbe Suresi, Cizye\nUygulaması,\nMuahede: Ateşkes\n• Mekke’deki bu gelişmenin Hz. Peygamber’e ve müslümanlara Hz.\nOsman’ın öldürüldüğü şeklinde ulaşması üzerine Hz. Peygamber\nmüşriklerle savaşmadan oradan ayrılmayacaklarına dair ashabından\nbiat almaya karar verdi ve Hudeybiye ’deki ikameti sırasında\ngölgelendiği “semure” denilen sakız veya mugaylân cinsi bir çeşit çöl\nağacının altında ashabından, bir rivayete göre “ölüm üzerine”, bir\nbaşka rivayete göre ise “savaştan kaçmamak üzere”"
+    },
+    {
+      "id": "sy-093",
+      "number": 93,
+      "topic": "Seriyye ve Gazveler · Sifulbahr",
+      "year": "2021 KPSS",
+      "stem": "Ebu Ubeyde b. Cerrah komutasında Medine’den hareket eden askerî birlik, sefer sırasında azığı tükenince “habat” adı verilen ağaç yapraklarını su ile ıslatarak yemek zorunda kaldı. Müslüman askerler varılacak yere ulaştıklarında ise açlıklarını sahile vurmuş balıkla gidermek durumunda kaldılar. Bu süre zarfında Kureyş kervanlarını gözetleyen Müslümanlar herhangi bir çatışmaya girmeden Medine’ye geri döndüler.\nBu parçada sözü edilen serriye aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Sifülbahr",
+        "B": "Rabiğ",
+        "C": "Batn- ı Nahle",
+        "D": "Zatüsselasil",
+        "E": "Îs"
+      },
+      "correct": "A",
+      "analysis": ""
+    },
+    {
+      "id": "sy-094",
+      "number": 94,
+      "topic": "Seriyye ve Gazveler · Mekke'nin Fethi",
+      "year": "2014 DHBT- 1",
+      "stem": "Hz. Muhammed, Mekke’nin fethi sonrasında kendilerine yapılacak muameleyi endişe ile bekleyen Mekkelilere “Size ne yapacağımı düşünüyorsunuz?” diye sormuş, onlar da “Senden iyilik bekliyoruz, çünkü sen hayırlı bir kardeşsin” cevabını vermişlerdi. Bunun üzerine Hz. Muhammed, “Size Yusuf’un kardeşlerine hitap ettiği gibi hitap edeceğim; bugün sizler kınanmayacaksınız, gidin, hepiniz serbestsiniz.” Demiştir. Hz. Muhammed’in bu sözleri üzerine Müslüman olanlara verilen isim aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Tukelâ",
+        "B": "Muteyyabûn",
+        "C": "Fürrâr",
+        "D": "Müsta’rebe",
+        "E": "Ebnâ"
+      },
+      "correct": "A",
+      "analysis": "Tukelâ: Mekke’nin fethinden sonra Müslüman Mekkeliler.\nMutayyebun: Koku sürünenler.\nEbnâ: İranlı ve yerli kadınların birlikteliğinden ortaya çıkan\netnik yapı.\nMüsta’rebe: Sonradan Araplaşmış Araplar.\nFürrâr: Savaştan kaçanlar, Döne Döne savaşanlar, Halid b.\nVelid."
+    },
+    {
+      "id": "sy-095",
+      "number": 95,
+      "topic": "Seriyye ve Gazveler · Rum Suresi",
+      "year": "2019 MBSTS",
+      "stem": "Mekke döneminin sonlarına doğru Farslılar, Rumlar’a (Bizans’a) karşı büyük bir zafer kazanırlar. Bu olaya müşrikler çok sevinirler. Bunun üzerine Yüce Allah “Rumlar, yakın bir yerde yenilgiye uğratıldılar. Onlar yenilgilerinden sonra birkaç yıl içinde galip geleceklerdir. Önce de sonra da emir Allah’ındır. O gün Allah’ın (Rumlar’a) zafer vermesiyle müminler sevineceklerdir. Allah, dilediğine yardım eder. O mutlak güç sahibidir, çok merhametlidir.” (Rum, 30:2-5) ayetleriyle Müslümanları teselli eder.\nBu olayda Bizans’ın yenilmesine müşriklerin sevinmesinin temel sebebi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Bizans’ın Mekke’yi ele geçirmesinden korkmaları",
+        "B": "Bizans’a karşı savaşıyor olmaları",
+        "C": "Bizans’ın ehlikitap olması",
+        "D": "Bizans’ın kendilerine ticari rahip olması",
+        "E": "Bizans’ın Müslümanlara yardım edecek olması"
+      },
+      "correct": "C",
+      "analysis": ""
+    },
+    {
+      "id": "sy-096",
+      "number": 96,
+      "topic": "Seriyye ve Gazveler · Usame Ordusu",
+      "year": "2014 DHBT- 1",
+      "stem": "Hz. Muhammed idari ve askerî işlerde genellikle ehliyeti esas alır, belli bir konuda bilgisi ve deneyimi bulunan kişilerin bu özelliklerinden istifade ederdi. Bununla birlikte bilgi ve deneyimlerin insanlar arasında kibir ve üstünlük oluşturmasına da asla izin vermezdi. Tecrübeli insanların bulunduğu bir ortamda deneyimi olmasa bile bir işi yapabileceğine inandığı kimselere imkân verirdi.\nAşağıdakilerden hangisinde bu türden bir durum söz konusudur?",
+      "options": {
+        "A": "Amr b. Ümmeye ed- Damri’yi Habeşistan’a elçi olarak göndermesi",
+        "B": "Hicret yolculuğu sırasında Abdullah b. Uraykıt’ın rehberliğine başvurması",
+        "C": "Abdullah b. Huzafe’yi İran Kisrası’na elçi olarak göndermesi",
+        "D": "Üsame b. Zeyd’i ordu komutanı olarak tayin etmesi",
+        "E": "Hudeybiye Antlaşması öncesi Hz. Ömer’i Mekkelilere elçi olarak göndermek istemesi"
+      },
+      "correct": "D",
+      "analysis": "• Hz. Peygamber, 11. yılın Safer ayında (Mayıs 632) Suriye\nbölgesine göndermek üzere Üsâme b. Zeyd kumandasında bir\nordu hazırladı. Hz. Ebû Bekir ile Ömer gibi önde gelen\nsahâbîleri de onun emrine verdi. Üsâme, Medine’nin dışında\nCurf denilen yerde karargâhını kurdu. Bu arada Resûl-i\nEkrem’in hastalığı şiddetlendi. Bazıları Resûlullah’ın, Hz.\nEbû Bekir ile Ömer gibi sahâbîlerin bulunduğu bir orduya\nazatlı bir kölenin genç ve tecrübesiz oğlunu kumandan tayin\netmesini eleştirmeye başlamıştı. Bunu duyan Hz. Peygamber\nmescide gitti; Zeyd b. Hârise’yi Mûte Savaşı için kumandan\ntayin ettiği günleri hatırlatarak, “Daha önce onun babasını\nkumandan tayin etmeme de karşı çıkmıştınız. Babası\nkumandanlığa nasıl lâyıksa oğlu da lâyıktır” diyerek\nitirazların yersizliğini belirtti. Resûl-i Ekrem’in Mûte\nSavaşı’nda şehit olanların intikamının alınması için\nhazırladığı bu ordu onun rahatsızlığı ve vefatı dolayısıyla\nyola çıkamadı. Resûlullah vefat ettiğinde Üsâme, Hz. Ali ile\nonun yıkanıp kefenlenmesiyle ilgilendi.\nHz. Ebû Bekir hilâfete geldikten sonra ilk icraatı Resûl-i\nEkrem’in hazırladığı orduyu sefere yollamak oldu. Usame\nordusu Suriye'ye ulaştı ve Bizans topraklarına başarılı bir\nşekilde baskın düzenleyen ilk Müslüman güç oldu, böylece\nBizans İmparatorluğu'ndan Suriye ve Mısır'ın gelecekteki\nMüslüman fetihlerinin önünü açtı."
+    },
+    {
+      "id": "sy-097",
+      "number": 97,
+      "topic": "Seriyye ve Gazveler · Usame Ordusu",
+      "year": "2022 DHBT",
+      "stem": "Hz. Muhammed, vefatına yakın bir zamanda Mute Savaşı’nda şehit düşenlerin intikamını almak amacıyla Bizans’a bir sefer hazırlanması talimatını verir. Sefer hazırlıkları onun hastalığı süresince devam eder ve ölümüyle bir süre ertelenir. Hz. Ebu Bekir Halife olduğunda, komutanın değiştirilmesi ile ilgili tekliflere, komutanın zaten Hz. Muhammed tarafından belirlendiğini belirterek ordunun mevcut komutanının idaresinde yola çıkmasını emreder.\nBu parçada bahsedilen komutan aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Üsame b. Zeyd",
+        "B": "Halid b. Velid",
+        "C": "Amr b. As",
+        "D": "Sad b. Ebu Vakkas",
+        "E": "Ebu Ubeyde b. Cerrah"
+      },
+      "correct": "A",
+      "analysis": ""
+    },
+    {
+      "id": "sy-098",
+      "number": 98,
+      "topic": "Seriyye ve Gazveler · Usame Ordusu",
+      "year": "2020 MBSTS",
+      "stem": "Hz. Muhammed vefatına yakın bir dönemde yakın bir dönemde, bir ordu hazırlanmasını emretmiş ve kumandanlığına Üsame b. Zeyd’i getirmiş. Bizans’la savaşmak üzere hazırlanan bu ordu Hz. Muhammed’in vefatıyla biraz bekletilmiş; Hz. Ebu Bekir halife olduktan sonra onun emriyle ordu sefere çıkmıştır. Parçada bahsedilen bu seferin yapılmasının temel sebebi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Bizans’ın bir ordu hazırladığı bilgisinin Medine’ye ulaşması",
+        "B": "Bizans-Sasani yakınlaşmasının engellenmeye çalışılması",
+        "C": "Mute Savaşı’nda şehit düşenlerin intikamının alınmak istenmesi",
+        "D": "Bizans’ın putperest Arap kabilelere yardımlarını sürdürmesi",
+        "E": "Bizans imparatorunun, Hz. Muhammed’in elçisine kötü muamelede bulunması."
+      },
+      "correct": "C",
+      "analysis": ""
+    },
+    {
+      "id": "sy-099",
+      "number": 99,
+      "topic": "Seriyye ve Gazveler · Savaşlar",
+      "year": "2019 MBSTS",
+      "stem": "Medine’ye hicret ettikten sonra, Müslümanlara, kendilerini savunabilmeleri içi savaşma izni verilmiştir. Bunun üzerine onlar, yapılan saldırıları engellemek, kendilerine karşı harekete geçmeden düşmanlarını durdurmak ve İslamı yaymak için pek çok grupla savaşmak durumunda kalmışlardır.\nAşağıdakilerden hangisi Hz. Muhammed döneminde savaşılan bu gruplardan biri değildir.",
+      "options": {
+        "A": "Sasaniler",
+        "B": "Rumlar",
+        "C": "Havazin kabilesi",
+        "D": "Yahudiler",
+        "E": "Sakif Kabilesi"
+      },
+      "correct": "A",
+      "analysis": "Mute: Bizans.\nBatn- ı Nahle: Müşrikler\nHuneyn: Hevâzin ve Sakif\nTâif: Sakif Kabilesi."
+    },
+    {
+      "id": "sy-100",
+      "number": 100,
+      "topic": "Seriyye ve Gazveler · Savaşlar",
+      "year": "2017 KPSS- DKAB",
+      "stem": "Medine Dönemi askerî faaliyetleri ve mücadele edilen gruplarla ilgili olarak;\nI. Mute Savaşı – Kureyş\nII. Huneyn Gazvesi – Hevazin\nIII. Taif Kuşatması – Sakif\nIV. Batn- ı Nahle Seriyyesi – Yahudiler Şeklindeki eşleştirmelerden hangileri doğrudur?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "III ve IV"
+      },
+      "correct": "D",
+      "analysis": ""
+    },
+    {
+      "id": "sy-101",
+      "number": 101,
+      "topic": "Seriyye ve Gazveler · Mute Savaşı",
+      "year": "2016 KPSS- DKAB",
+      "stem": "Hz. Peygamber, bir devlet başkanı olarak uluslararası ilişkilerde diplomatik kurallara riayet etmiştir. O bu çerçevede elçi dokunulmazlığına da büyük özen göstermiş, inancına veya söylemine bakmaksızın elçilere hoşgörüyle davranmıştır. Elçi olarak gönderdiği sahabelere karşıda aynı hoşgörünün gösterilmesini beklemiş, bunun ihlal edildiği durumlarda ise askerî harekât düzenlemekte tereddüt etmemiştir.\nAşağıdakilerden hangisi bu tür bir ihlal sebebiyle gerçekleştirilmiştir?",
+      "options": {
+        "A": "Tebük Seferi",
+        "B": "Mekke’nin fethi",
+        "C": "Mute Savaşı",
+        "D": "Huneyn Savaşı",
+        "E": "Beni Mustalik Gazvesi"
+      },
+      "correct": "C",
+      "analysis": "Tebük: Bekkâin, 630, Bizans, Zorluk Gazvesi, Tevbe Suresi,\nCizye Uygulanması. Taif: Sakif Kabilesi.\nHuneyn: Hevâzin ve Sakif, Tevbe 25, Bolca Ganimet,\nÇokluk ile böbürlenme, Pusuya düşme\nMekke’nin Fethi: Bekiroğluları (Hudeybiye İhlali), Hatıb b.\nEbu Beltea, 630,\nB. M. Gazvesi: 626, Haris b. Ebi Dırar, İfk Hadisesi, Irkçılık,\nCüveyriye, Nur ve Münafikun.\nEVTAS: Huneyn Gazvesi’nde müşriklerin savaştan önce\ntoplandıkları ve savaşın son merhalesinin cereyan ettiği vadi\n• Mute: 629, Bizans, 3 Komutan, Hâlid b. Velid, Çekilme,\nElçi Öldürülmesi. Gassânî-hıristiyan Araplar’ın reislerinden\nŞürahbîl b. Amr’ın, Resûlullah’ın bir mektubunu Busrâ-\nFilistin valisine götürmekte olan Hâris b. Umeyr’i\nöldürerek kabileler ve devletler arası bir teamülü bozması\nHz. Peygamber’i ciddi bir tavır almaya sevketti. Hemen bir\nordu hazırlığına girişen Resûl-i Ekrem kısa zamanda ortaya\nçıkan 3000 kişilik kuvvetin kumandanlığına sırasıyla Zeyd b.\nHârise, Ca‘fer b. Ebû Tâlib ve Abdullah b. Revâha’yı\ngetirdi. Bunlardan biri şehit olduğu takdirde diğeri\nkumandayı ele alacaktı; hepsi şehit düşerse müslümanlar\nkendi aralarından birini kumandan seçeceklerdi. Hz.\nPeygamber ordunun elçinin öldürüldüğü yere kadar\nilerlemesini, oradakileri İslâmiyet’e davet etmelerini, kabul\nettikleri takdirde savaşmamalarını emretti. Bizans ordusuyla\nkarşı karşıya gelen müslümanlar Maan’da kaldıkları iki gün\niçinde vaziyeti müzakere ettiler. Bazıları, bu durumu Hz.\nPeygamber’e bildirip onun vereceği karara göre hareket\nedilmesini istedi. Bu sırada Abdullah b. Revâha savaş için at,\nsilâh ve sayı üstünlüğünün önemi olmadığını ifade ettikten\nsonra düşmanla savaşmak gerektiğini belirtti. Bunun üzerine\nsavaşa karar verildi ve Maan’dan ayrılan İslâm ordusu\nMeşârif’te Bizans ordusuyla karşılaştı. İki ordu Mûte’de\nsavaş düzenine geçti. Birinci kumandan sıfatıyla sancağı\ntaşıyan Zeyd b. Hârise daha savaşın başında şehit düşünce\nkumanda Ca ‘fer b. Ebû Tâlib’e geçti. Sağ eli kesilen Ca ‘fer\nsancağı sol eline aldı, sol eli de kesilince iki koluyla göğsü\narasında tuttu, fakat bir mızrak darbesiyle şehit oldu. Onun\nardından sancağı Abdullah b. Revâha aldı. Bir süre sonra o da\nşehit düştü. Ka ‘b b. Umeyr sancağı alıp Sâbit b. Erkam’a\nverdi. Sâbit Hz. Peygamber’in talimatı gereği bir\nkumandanın seçilmesini istedi. Kendisi kumandanlığı kabul\netmeyince sancak Hâlid b. Velîd’e teslim edildi. Bu sırada\nResûl-i Ekrem, Mescid-i Nebevî’de savaş alanında cereyan\neden gelişmeleri, kumandanların birer birer şehit oluşunu\nnakletmiş ve, “En sonunda sancağı Allah’ın kılıçlarından bir\nkılıç aldı. Nihayet Allah mücahidlere fethi müyesser kıldı”\ndemiştir İslâm ordusunun sayıca kendisinden çok üstün olan\ndüşmanla planlı şekilde vuruşarak Medine’ye ulaşması bir\nzafer sayılabilir. Medine’deki müslümanlar arasında İslâm\nordusunun bu şekilde dönmesini doğru bulmayanlar olmuşsa\nda Resûl-i Ekrem bunun bir firar değil toparlanıp\ndüşmanla tekrar karşılaşmayı amaçlayan bir hareket\nolduğunu bildirmiş, böylece dedikodulara son vermiştir"
+    },
+    {
+      "id": "sy-102",
+      "number": 102,
+      "topic": "Seriyye ve Gazveler · Mute Savaşı",
+      "year": "2014 DHBT- 1",
+      "stem": "Hz. Muhammed, Hicret’in sekizinci yılında Haris b. Umeyr el- Ezdi’yi İslam’a davet mektubunu ulaştırmak üzere Bursa’ya gönderdi. Ancak Haris, mektubu ulaştırmadan Gassani emirlerinden Şurahbil b. Amr tarafından yakalanarak öldürüldü. Bunun üzerine Hz. Muhammed, Zeyd b. Harise komutasındaki bir orduyu bu bölgeye gönderdi. Müslümanlar, Hristiyan Arapların da dâhil olduğu büyük bir Bizans ordusuyla karşılaştı. Komutanlarını kaybetmelerine rağmen Halid b. Velid ‘in gayretiyle Müslümanlar fazla zaiyat vermeden Medine’ye dönmeyi başardılar.\nBu gelişmelerin yaşandığı savaş aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Tebük",
+        "B": "Mûte",
+        "C": "Taif",
+        "D": "Evtas",
+        "E": "Huneyn"
+      },
+      "correct": "B",
+      "analysis": ""
+    },
+    {
+      "id": "sy-103",
+      "number": 103,
+      "topic": "Seriyye ve Gazveler · Mute Savaşı",
+      "year": "2019 KPSS- DKAB",
+      "stem": "Hz. Muhammed’in Hicret’in sekizinci yılında İslam’a davet için Bursa’ya gönderdiği elçi yolda şehit edildi. Bunun üzerine Hz. Muhammed üç bin kişilik bir ordu hazırladı ve bölgeye gönderdi. Orduyu komuta etmek üzere de sırasıyla üç kişi görevlendirdi ve bunların ölümü hâlinde istedikleri birini komutan seçebileceklerini söyledi. Bizans’ı gönderdiği yüz bin kişilik orduyla üç bin kişilik İslam ordusu arasında gerçekleşen savaşta Hz. Muhammed’in görevlendirdiği komutanların hepsi şehit oldu ve daha sonra sancağı alan Halid b. Velid ’in taktik başarısı sayesinde büyük bir kayıp yaşanmadan savaş son buldu.\nBu parçada bahsedilen savaş aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Huneyn",
+        "B": "Mute",
+        "C": "Batn- ı Nahle",
+        "D": "Evtas",
+        "E": "Müstalikoğulları"
+      },
+      "correct": "B",
+      "analysis": ""
+    },
+    {
+      "id": "sy-104",
+      "number": 104,
+      "topic": "Seriyye ve Gazveler · Mute Savaşı",
+      "year": "2021 MBSTS",
+      "stem": "Müslümanlar, Cürf mevkiinde karşıladı. Savaşta kesin bir galibiyet kazanamamış olmaları ve düşman ordusunun gitmesine müsaade etmeleri sebebiyle içlerinden bazıları, gazilere firar edenler anlamına gelen “ferrar” diye hitap etti. Bundan dolayı gaziler, utançlarından evlerinden çıkamaz hâle geldi. Hz. Muhammed ise onlara, döne döne hamle yapan savaşçı anlamına “kerrar” denilmesini emretti. Onlar teker teker haber gönderip kendilerinin firari olmadığını söyleyerek gönüllerini aldı.\nBu parçada sözü edilen durum aşağıdaki savaşlardan hangisinin sonrasında yaşanmıştır?",
+      "options": {
+        "A": "Zatüsselasil",
+        "B": "Evtas",
+        "C": "Sevik",
+        "D": "Sifülbahr",
+        "E": "Mute"
+      },
+      "correct": "E",
+      "analysis": ""
+    },
+    {
+      "id": "sy-105",
+      "number": 105,
+      "topic": "Seriyye ve Gazveler · Tebük Seferi",
+      "year": "2015 KPSS- DKAB",
+      "stem": "Bizans imparatorunun Müslümanlara karşı savaş hazırlığında olduğu haberini alan Hz. Muhammed, otuz bin kişilik bir ordu hazırladı. Genellikle sefer için gideceği yeri gizli tuttuğu halde bu kez hedefin Bizans ordusu olduğunu açıkça bildirdi. Yol uzun, düşman kalabalık ve güçlü, hava ise fazlasıyla sıcaktı. Hurmalar olgunlaşmış, hasat zamanı gelmişti. Bu nedenle bazı sahabeler mazeret bildirerek sefere katılmak istemediler. Onların bu tutumu Kur’an- ı Kerim’de sert bir şekilde eleştirildi: “Ey iman edenler! Size ne oldu ki, ‘Allah yolunda savaşa çıkın.’ Denildiği zaman yere yığılıp kalıyorsunuz? Dünya hayatını ahirete tercih mi ediyorsunuz?” (Tevbe, 9:37)\nBu parçada anlatılan söz konusu gazve aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Mute",
+        "B": "Tebük",
+        "C": "Hayber",
+        "D": "Dûmetü’l Cendel",
+        "E": "Huneyn"
+      },
+      "correct": "B",
+      "analysis": "Tebük Gazvesi: 630, Bizans Zorluk Gazvesi, Tevbe Suresi,\nCizye Uygulanması.\nHayber: 628, Yahudiler, Cafer b. Ebu Tâlib Dönüşü,\nZehirlenme, Saffiye ile Evlilik, Kuzey Hicaz Yahudilerinin\nSonu.\nHuneyn: Hevâzin ve Sakif, Tevbe 25, Bolca Ganimet.\nD. Cendel: 626, K. Arapları, Saldırı Tehlikesi Bastırıldı.\n• Tebük Gazvesi esnasında büyük güçlükler ve sıkıntılarla\nkarşılaşıldığından bu zaman için Kur’an’da “sâatü’l-usre”\n(güçlük zamanı) tabiri geçer (et-Tevbe 9/117). Bu sebeple\norduya “ceyşü’l-usre”, gazveye “Gazvetü’l-usre” adı\nverilmiştir. Gazve sırasında münafıkların çıkardığı fitne ve\nfesadı anlatan, iç yüzlerini ortaya koyan âyetlerin inmesi\ndolayısıyla buna “Gazvetü’l-fâdıha” da denilir. İslâm-Bizans\nilişkileri, Resûl-i Ekrem’in Herakleios’a İslâm’a davet\nmektubu göndermesi ve onun elçiye güzel muamelede\nbulunup elçiyi hediyelerle uğurlamasıyla dostane başlamıştı.\nAncak Mûte Savaşı’ndan itibaren o yıllarda Sâsânîler’e karşı\nönemli zaferler kazanan Bizans’ın âni bir saldırısından endişe\nediliyordu. Vâkıdî müslümanların bu dönemde en çok\nRumlar’dan çekindiklerini bildirir. Sefer tâlimatının\nverilmesinden itibaren münafıklar savaş hazırlıklarını\nengellemek amacıyla harekete geçtiler. Çeşitli bahaneler\nuydurarak bozgunculuk yapıyorlar, havanın sıcaklığını öne\nsürüp savaşa gitmek isteyenleri caydırmaya uğraşıyorlardı\n(et-Tevbe 9/81). Bu arada bazı münafıkların, faaliyetlerini\nSüveylim adındaki bir yahudinin evinden yürüttüğü\nöğrenilince bu ev Hz. Peygamber’in emriyle yakıldı. Yalan\nbeyanda bulunarak izin isteyen seksen civarında münafığa\nizin verildi. Kur’ân-ı Kerîm’de bu münafıkların fitne çıkarıp\nmüslümanlara zarar verecekleri ve Allah’ın onların sefere\nçıkmasını istemediği bildirilmektedir (et-Tevbe 9/42-47).\nBedevî Araplar’dan da bir bahane ile savaşa katılmamak için\nizin talep edenler olduysa da Resûlullah onlara izin vermedi.\nBunun yanında bazı müslümanlarda sefere karşı bir\nisteksizlik ve durgunluk görüldüğünden Allah Teâlâ\nmüminleri uyarmıştır: “Ey iman edenler! Size ne oldu ki,\n‘Allah yolunda seferber olunuz’ denilince yerinize yığılıp\nkaldınız; yoksa ahiretten vazgeçip dünya hayatına mı razı\noldunuz? Fakat dünya hayatının nimetleri âhiret saadetinin\nyanında pek az bir şeydir. Eğer seferber olmazsanız Allah sizi\nacıklı bir azapla cezalandırır ve yerinize başka bir kavim\ngetirir de siz Peygamber’e hiçbir şekilde zarar veremezsiniz.\nAllah her şeye kadirdir. Eğer siz Peygamber’e yardım\netmezseniz Allah ona yardım eder” (et-Tevbe 9/38-40). Bu\nuyarı üzerine ashap sefer hazırlıklarını hızlandırdı. Sefere\nkatılmayı arzu ettikleri halde binek bulamayan yedi sahâbî\nHz. Peygamber’e başvurdu ve onun da binek temin\nedememesi üzerine ağlayarak geri döndü. Haklarında âyet\nnâzil olan (et-Tevbe 9/92) ve “bekkâîn” diye anılan bu yedi\nkişi üç sahâbî tarafından binekleri sağlanınca gazveye katıldı.\nBöylece kısa sürede 30.000 kişilik bir ordu hazırlandı.\nResûlullah, Tebük’te bulunduğu sırada İslâmiyet’i kabul etme\nveya cizye ödeme şartıyla itaate davet için Akabe körfezinin\nkuzeyindeki halkının temsilcileri Hz. Peygamber’in huzuruna\ngelerek cizye ödemeyi kabul ettiklerini bildirdiler.\nMaknâ’da yaşayan Benî Cenbe yahudilerinin yetiştirdiği\nmeyvelerin, denizden avladıkları ürünlerin ve hanımlarının\ndokuduğu bezlerin dörtte birinin cizye olarak alınması"
+    },
+    {
+      "id": "sy-106",
+      "number": 106,
+      "topic": "Seriyye ve Gazveler · Tebük Seferi",
+      "year": "2016 KPSS DKAB",
+      "stem": "“Ey iman edenler! Size ne oldu ki, ‘Allah yolunda savaşa çıkın.’ Denildiği zaman yere çakılıp kalıyorsunuz? Fakat dünya hayatının faydası ahirete tercih mi ediyorsunuz?\nFakat dünya hayatının faydası ahiretin yanında pek azdır. Eğer (gerektiğinde savaşa) çıkamazsınız, (Allah) sizi pek elem verici bir azap ile cezalandırır ve yerinize sizden başkabir kavim getirir; siz (savaşa çıkmakla) O’na hiçbir zarar veremezsiniz. Allah her şeye kadirdir.” (Tevbe, 9:38-39).\nBu ayetler, aşağıdaki olaylarda hangisiyle ilişkili olarak nazil olmuştur?",
+      "options": {
+        "A": "Huneyn Savaşı",
+        "B": "Mute Savaşı",
+        "C": "Tebük Seferi",
+        "D": "Evtas Savaşı",
+        "E": "Ahzab Savaşı"
+      },
+      "correct": "C",
+      "analysis": ""
+    },
+    {
+      "id": "sy-107",
+      "number": 107,
+      "topic": "Seriyye ve Gazveler · Tebük Seferi",
+      "year": "2020 KPSS- İHL",
+      "stem": "Hz. Muhammed döneminde gerçekleşen bir sefer sırasında bazı Müslümanlara gerekli silah ve teçhizat sağlanamadı. Sefere katılmayacaklarını düşünen söz konusu kişiler, aşırı derecede üzülüp gözyaşı döktüler. İslam tarihinde “Bekkain” (çok ağlayanlar) olarak isimlendirilen bu Müslümanlara Kur’an- ı Kerim aracılığıyla sefere katılmadıkları için sorumlu olmadıkları bildirilmiştir.\nBu parçada bahsedilen durum hangi sefer esnasında gerçekleşmiştir?",
+      "options": {
+        "A": "Hayber",
+        "B": "Mute",
+        "C": "Huneyn",
+        "D": "Mekke’nin Fethi",
+        "E": "Tebük seferi"
+      },
+      "correct": "E",
+      "analysis": ""
+    },
+    {
+      "id": "sy-108",
+      "number": 108,
+      "topic": "Seriyye ve Gazveler · Tebük Seferi",
+      "year": "2022 MBSTS",
+      "stem": "“Eğer yakın bir dünya menfaati ve kolay bir yolculuk olsaydı, mutlaka sana uyarlardı. Fakat meşakkatli yol, onlara uzak geldi. Gerçi onlar, “Eğer gücümüz yetseydi, elbette sizinle çıkardık.’ Diye Allah’a yemin edeceklerdir. Onlar kendilerini helake sürüklüyorlar. Allah, biliyor ki onlar kesinlikle yalancıdırlar. (Tevbe, 9:42)\nBu ayette bahsedilen gazve aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Tebük",
+        "B": "Uhud",
+        "C": "Hendek",
+        "D": "Sevik",
+        "E": "Huneyn"
+      },
+      "correct": "A",
+      "analysis": ""
+    },
+    {
+      "id": "sy-109",
+      "number": 109,
+      "topic": "Seriyye ve Gazveler · Tebük Seferi",
+      "year": "2014 DHBT- 2 Orta Öğr",
+      "stem": "Hz. Peygamber, her seferinde dönüşünde önce mescide girip iki rekât namaz kılar, ardından da sefere katılmayanların mazeretlerini dinlerdi. Yine bir sefer dönüşü bunu tekrarladı. Gazveye katılmayan seksen kadar kişi Mescid- i Nebevi’ye gelerek katılmama gerekçelerini anlattılar. Ancak Ensar’dan Kab. b. Malik, Mürare b. Rebi ve Hilal b. Ümeyye herhangi bir mazeret olmaksızın sefere katılmadıklarını belirttiler. Hz. Peygamber bu üç sahabiye toplumdan tecrit cezası verdi ve en yakınları dâhil hiçbir Müslümanın onlarla konuşmamasını emretti. Elli gün süren bu tecrit sonunda ve üç sahabenin affedildiklerini bildiren ayet nazil oldu ve tecrit cezaları kaldırıldı.\nBu parçada anlatılan olay aşağıdakilerin hangisinden sonra yaşanmıştır?",
+      "options": {
+        "A": "Tebük",
+        "B": "Evtas",
+        "C": "Huneyn",
+        "D": "Mureysi",
+        "E": "Mûte"
+      },
+      "correct": "A",
+      "analysis": ""
+    },
+    {
+      "id": "sy-110",
+      "number": 110,
+      "topic": "Seriyye ve Gazveler · Tebük Seferi",
+      "year": "2022 MBSTS",
+      "stem": "“(Allah) savaştan geri kalan üç kişinin de tövbelerini kabul etti. Yeryüzü bütün genişliğine rağmen onlara dar gelmiş, vicdanları da kendilerini sıktıkça sıkmış böylece Allah’ın azabın tan yine O’na sığınmaktan başka çare olmadığını anlamışlardı. Sonra (eski hâllerine) dönsünler diye onların tövbelerini de kabul etti. Şüphesiz Allah, tövbeyi çok kabul eden ve çok merhamet edendir.” (Tevbe, 9:\n118)\nBu ayetin sebeb- i nüzulü aşağıdaki olaylardan hangisidir?",
+      "options": {
+        "A": "Tebük Seferi",
+        "B": "Mute Savaşı",
+        "C": "Taif Kuşatması",
+        "D": "Hudeybiye Musalahası"
+      },
+      "correct": "A",
+      "analysis": "kararlaştırıldı. Resûl-i Ekrem onlara canları ve mallarının\ngüvence altına alındığını belirten ahidnâmeler verdi. Resûl-i\nEkrem her sefer dönüşü Medine’ye gelince önce mescide\ngirip iki rekat namaz kılar, ardından oturup sefere\nkatılmayanların mazeretlerini dinlerdi. Tebük Gazvesi’ne\nmazeretleri olmadığı halde katılmayan seksen kişi Mescid-i\nNebevî’ye gelerek sözde mazeretlerini açıkladılar. Resûlullah\nonların söylediklerini esas alıp kalplerinde gizledikleri şeyleri\nAllah’a havale etti (et-Tevbe 9/94-98). Bu arada ensardan Kâ\n‘b b. Mâlik, Mürâre b. Rebî ve Hilâl b. Ümeyye nefislerine\naldanıp sefere gitmemişlerdi. Bu üç sahâbî gerçeği Resûl-i\nEkrem’e anlattı. Hz. Peygamber onlara toplumdan tecrit\ncezası verdi; en yakınları dahil hiçbir müslüman onlarla\nkonuşmadı. Allah’tan başka sığınacak bir yer kalmadığını\nanlayan üç kişiye bütün genişliğine rağmen yeryüzü dar\ngeliyordu. Elli gün sonra affedildiklerini bildiren âyetler nâzil\noldu (et-Tevbe 9/117-118)."
+    },
+    {
+      "id": "sy-111",
+      "number": 111,
+      "topic": "Seriyye ve Gazveler · Huneyn",
+      "year": "2024 MBSTS",
+      "stem": "Araplar arasında yaygın olan uygulamaya göre savaşta, kazanan taraf kaybeden tarafın savaş meydanına getirdiği malları ganimet olarak alırdı. İslam'dan sonra da bu uygulama devam etmiştir. Öyle ki Müslümanların yaptığı savaşların birinde çok fazla ganimet kazanılmış sadece devlet başkanı olarak Hz. Muhammed'e kalan beşte birlik pay bile büyük miktarlara ulaşmıştır. Hz. Muhammed bu maldan henüz İslam'a girmemiş ve yeni İslam'a girmiş pek çok kişiye özellikle kabilelerinin ileri gelenlerine pay vererek onların İslam'a ısınmalarını sağlamıştır.\n\nBu parçadaki olayların yaşandığı savaş aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Huneyn",
+        "B": "Bedir",
+        "C": "Müstalikoğulları",
+        "D": "Taif",
+        "E": "Hayber"
+      },
+      "correct": "A",
+      "analysis": ""
+    },
+    {
+      "id": "sy-112",
+      "number": 112,
+      "topic": "Kronoloji",
+      "year": "2020 KPSS- İHL",
+      "stem": "Hz. Muhammed döneminde gerçekleşen;\nI. Medine Sözleşmesi,\nII. Hudeybiye Antlaşması\nIII. Bedir Savaşı,\nIV. Hicret\nOlaylarının kronolojik sırası aşağıdakilerin hangisinde doğru olarak verilmiştir.",
+      "options": {
+        "A": "I – II – III – IV",
+        "B": "IV – III – II – I",
+        "C": "IV – I – III – II",
+        "D": "II – I – IV – III",
+        "E": "I – III – IV- II"
+      },
+      "correct": "C",
+      "analysis": ""
+    },
+    {
+      "id": "sy-113",
+      "number": 113,
+      "topic": "Kronoloji",
+      "year": "2019 KPSS- DKAB",
+      "stem": "Hz. Muhammed;\nI. Mekkeli müşriklerle Hudeybiye Antlaşması’nı imzalama,\nII. Çevredeki devletlerin yöneticilerine İslam’a davet mektupları gönderme\nIII. Hac için kalabalık bir Müslüman topluluğuyla Medine’den yola çıkma,\nIV. Cemaate imamlık yaparak namaz kıldırmak üzere, yerine Hz. Ebu Bekir’i görevlendirme Fiillerinden hangilerini Mekke’nin fethinden sonra gerçekleştirmiştir?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız IV",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "III ve IV"
+      },
+      "correct": "E",
+      "analysis": ""
+    },
+    {
+      "id": "sy-114",
+      "number": 114,
+      "topic": "Kronoloji",
+      "year": "2022 MBSTS",
+      "stem": "Hz. Muhammed’in Medine döneminde gerçekleşen;\nI. Dırar Mescidi’nin yıkılması\nII. Hayber’in Fethi,\nIII. Uhud Savaşı,\nIV. Muahat\nOlaylarının kronolojik sırası aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "I – II – III – IV",
+        "B": "II – IV – III – I",
+        "C": "III – IV – II – I",
+        "D": "IV – III – II – I",
+        "E": "II – I – IV- III"
+      },
+      "correct": "D",
+      "analysis": "622 Hicret -Kubâ Mescidi’nin inşası\n622 Rânûnâ vadisinde ilk cuma namazını kıldırması\n622 Mescid-i Nebevî’nin inşası, Namaza çağrı için ezanın teşrii\n623 Muahat -Medine Sözleşmesi- Savaşa izin verilmesi, Hz. Hamza’nın Îs\n(Sîfülbahr) Seriyyesi\n624 Kıble Kâbe olması, zekat, oruç farz- Bedir Savaşı\n625 Uhud Savaşı\n627 Beni Müstalik gazvesi ve İfk olayı\n628 Hudeybiye Antlaşması\n629 Hayber’in Fethi\n630 Mekke’nin fethi- Dırar Mescidi’nin yıkılması\n630 Hac için kalabalık bir Müslüman topluluğuyla Medine’den yola çıkma\n631 Cemaate imamlık için Hz. Ebu Bekir’i görevlendirme"
+    },
+    {
+      "id": "sy-115",
+      "number": 115,
+      "topic": "Kronoloji",
+      "year": "2023 KPSS-DKAB",
+      "stem": "İslam'ın Mekke döneminde gerçekleşen;\nI. Hz. Hatice'nin vefatı,\nII. İsra ve Miraç,\nIII. Hz. Ömer'in Müslüman olması,\nIV. Boykot\nolaylarının kronolojik sıralaması aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "I, II, III, IV",
+        "B": "II, III, IV, I",
+        "C": "II, IV, III, I",
+        "D": "III, I, IV, II",
+        "E": "III, IV, I, II"
+      },
+      "correct": "E",
+      "analysis": ""
+    },
+    {
+      "id": "sy-116",
+      "number": 116,
+      "topic": "Kronoloji",
+      "year": "2022 MBSTS",
+      "stem": "Hz. Muhammed’in peygamberliğinin Mekke döneminde gerçekleşen;\nI. Habeşistan’a hicret edilmesi,\nII. Açıktan davetin başlaması,\nIII. Tebliğ amacıyla Taif’e gidilmesi,\nIV. Müslümanlara boykot uygulanması\nFaaliyetlerinin kronolojik sıralaması aşağıdakilerin hangisinde doğru verilmiştir.",
+      "options": {
+        "A": "I, II, III, IV",
+        "B": "II, I, IV, III",
+        "C": "IV, II, III, I",
+        "D": "I, IV, II, III",
+        "E": "II, III, IV, I"
+      },
+      "correct": "B",
+      "analysis": "• MEKKE DÖNEMİ KRONOLOJİ\n569 Sütannesi Halîme’ye verilmesi\n575 Annesi Âmine’nin Ebvâ’da vefatı\n577 Dedesi Adülmuttalib’in vefatı ve amcası Ebû\nTâlib’e emanet edilmesi\n589 Ficâr Savaşı\n589 Hilfü’l-Fudûl Antlaşması\n594 HZ Hatice ile evlilik\n605 Kâbe hekimliği\n610 ilk vahiy\n613 Açıktan davetin başlaması\n615 Habeşistan’a hicret edilmesi\n616 HZ Ömer ve HZ Hamza müslüman olması\n616 Müslümanlara boykot uygulanması\n619 Boykotun sona ermesi\n620 Hüzün yılı\n620 Tebliğ amacıyla Taif’e gidilmesi\n621 İsra ve Miraç hadisesi 5 vakit namaz farz\n621 Birinci Akabe Biatı ve Mus ‘ab b. Umeyr’i\nMedine’ye göndermesi\n622 İkinci Akabe Biatı\n622 hicret\n630 Hz Zeyneb vefatı"
+    },
+    {
+      "id": "sy-117",
+      "number": 117,
+      "topic": "Kronoloji",
+      "year": "2022 KPSS",
+      "stem": "Hz. Muhammed’in hayatında gerçekleşen;\nI. Sakif kabilesi’ni ziyareti,\nII. Açıktan davetin başlaması,\nIII. Kâbe hekimliği,\nIV. İsra ve Miraç hadisesi\nOlaylarının kronolojik sırası aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "I, II, III, IV",
+        "B": "II, I, IV, III",
+        "C": "III, II, I, IV",
+        "D": "IV, II, I, III",
+        "E": "III, I, II, IV"
+      },
+      "correct": "C",
+      "analysis": ""
+    },
+    {
+      "id": "sy-118",
+      "number": 118,
+      "topic": "Kronoloji",
+      "year": "2023 MBSTS",
+      "stem": "Aşağıdakilerden hangisi risaletin Medine dönemi hadiseleri arasında yer alır?",
+      "options": {
+        "A": "İsra hadisesinin vuku bulması",
+        "B": "Akabe biatlarının gerçekleşmesi",
+        "C": "Hz. Muhammed'in kızı Zeyneb'in vefatı",
+        "D": "Habeşistan hicreti",
+        "E": "Hz. Hatice ve Ebu Talib'in ölümü"
+      },
+      "correct": "C",
+      "analysis": ""
+    },
+    {
+      "id": "sy-119",
+      "number": 119,
+      "topic": "Hz. Muhammed'in (sav) İstişare Yönü",
+      "year": "2023 MBSTS",
+      "stem": "Hz. Muhammed önemli kararlar alacağı zaman istişareye önem verirdi. Bu istişarelerde çoğunluğun görüşü kendi görüşünden farklı olsa da çoğunluğun görüşüne göre hareket eder, kendi görüşünden vazgeçerdi.\n\nAşağıdaki hususlardan hangisi parçada anlatılan bu duruma örnek verilebilir?",
+      "options": {
+        "A": "Medine'ye hicret etme kararının alınması",
+        "B": "Uhud Savaşı öncesinde savaş stratejisine karar verilmesi",
+        "C": "Hudeybiye'de müşriklerin önerdikleri maddelerin kabul edilmesi",
+        "D": "Mute Seferi'nde orduyu komuta edecek kişilerin belirlenmesi",
+        "E": "Beni Kaynuka kabilesine verilecek cezanın tespit edilmesi"
+      },
+      "correct": "B",
+      "analysis": ""
+    },
+    {
+      "id": "sy-120",
+      "number": 120,
+      "topic": "İslam'a Davet Mektupları",
+      "year": "2023 KPSS-İHL",
+      "stem": "Aşağıdakilerden hangisi Hz. Muhammed'in Hudeybiye Antlaşması'ndan sonra İslam'a davet mektubu gönderdiği devletlerden biri değildir?",
+      "options": {
+        "A": "Bizans",
+        "B": "Sasani",
+        "C": "Habeşistan",
+        "D": "Gassani",
+        "E": "Himyeri"
+      },
+      "correct": "E",
+      "analysis": ""
+    },
+    {
+      "id": "sy-121",
+      "number": 121,
+      "topic": "Ayet ve Olay İlişkisi",
+      "year": "2014 KPSS-DKAB",
+      "stem": "Hz. Peygamber Dönemi’nde yapılan gazveler ve söz konusu edildiği sureler ile ilgili olarak aşağıda verilenlerden hangisi yanlıştır?",
+      "options": {
+        "A": "Huneyn – Tevbe",
+        "B": "Uhud – Bakara",
+        "C": "Bedir – Enfal",
+        "D": "Hendek – Azhab",
+        "E": "Uhud – Al- i İmran"
+      },
+      "correct": "B",
+      "analysis": ""
+    },
+    {
+      "id": "sy-122",
+      "number": 122,
+      "topic": "Ayet ve Olay İlişkisi",
+      "year": "2022 KPSS- İHL",
+      "stem": "Kur’an- ı Kerim’de;\n*Huneyn Savaşı’nda nasıl gerçekleştiğinden bahseden,\n*Tebük Seferi’nin hazırlıklarını ve münafıkların bu sefer esnasındaki tutumlarını anlatan,\n*Kuba Mescidi’nin karşısına yaptırılan Mescid- i Dırar’a değinen Sure aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Tevbe",
+        "B": "Enfal",
+        "C": "Ahzab",
+        "D": "Haşr",
+        "E": "Teğabün"
+      },
+      "correct": "A",
+      "analysis": ""
+    },
+    {
+      "id": "sy-123",
+      "number": 123,
+      "topic": "Ekstra Sorular",
+      "year": "2023 KPSS-DKAB",
+      "stem": "Halid b. Velid'le ilgili aşağıdaki bilgilerden hangisi yanlıştır?",
+      "options": {
+        "A": "Uhud Savaşı'nda birliğiyle arkadan saldırarak Müslümanların ağır kayıplar vermesine sebep olmuştur.",
+        "B": "Habeşistan'a hicret eden Müslümanları geri istemek amacıyla Necaşi'ye elçi olarak gönderilmiştir.",
+        "C": "Hudeybiye Antlaşması ile Mekke'nin Fethi arasındaki süreçte İslam'a girmiştir.",
+        "D": "Mute Savaşı'nda gösterdiği başarılar sebebiyle Hz. Muhammed tarafından \"seyfullah\" lakabı verilmiştir.",
+        "E": "Komutan olarak girdiği Ecnadeyn Savaşı'nda Bizans'a karşı büyük bir zafer kazanmıştır."
+      },
+      "correct": "B",
+      "analysis": ""
+    },
+    {
+      "id": "sy-124",
+      "number": 124,
+      "topic": "Ekstra Sorular",
+      "year": "2023 KPSS-İHL",
+      "stem": "Hz. Muhammed'in, önemli yararlılıklar gösteren sahabeleri çeşitli şekillerde övdüğü hatta bazılarını cennetle müjdelediği rivayet edilmektedir. Kaynaklarda buna dair farklı ifadeler bulunsa da özellikle on sahabenin adının bir arada zikredildiği ve bu kişilere on müjdelenen anlamında aşere-i mübeşşere ismi verildiği bilinmektedir. Söz konusu on kişi Hz. Ebu Bekir, Ömer, Osman, Ali, Talha b. Ubeydullah, Zübeyr b. Avvam, Abdurrahman b. Avf, Sad b. Ebu Vakkas, Ebu Ubeyde b. Cerrah ve Said b. Zeyd'dir. Bu kişilerin hayatları incelendiğinde bazı ortak özelliklere sahip oldukları görülmektedir.\n\nAşağıdakilerden hangisi bu ortak özellikler arasında yer almaz?",
+      "options": {
+        "A": "Erken dönemde İslam'a girmiş olmaları",
+        "B": "Kureyş kabilesine mensup olmaları",
+        "C": "Kendi aralarında hiçbir ayrılığa düşmemiş olmaları",
+        "D": "İslam'a önemli hizmetlerde bulunmuş olmaları",
+        "E": "Mekke'den Medine'ye hicret etmeleri"
+      },
+      "correct": "C",
+      "analysis": ""
+    }
+  ]
+}
