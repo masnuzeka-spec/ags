@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react'
+import React, { useEffect, useRef, useState } from 'react'
 import {
   ArrowLeft,
   BookOpenText,
@@ -39,6 +39,8 @@ export default function QuizView({
   const [showMap, setShowMap] = useState(false)
   const [showAnalysis, setShowAnalysis] = useState(true)
   const [zoomedImage, setZoomedImage] = useState(null)
+  const [showFinishConfirm, setShowFinishConfirm] = useState(false)
+  const touchStartRef = useRef(null)
 
   const q = questions[currentIndex]
 
@@ -54,9 +56,45 @@ export default function QuizView({
   const fClass = FONT_CLASSES[fontSize] || FONT_CLASSES.md
   const optionEntries = Object.entries(q.options || {})
   const answeredCount = questions.filter((item) => answers[item.id]).length
+  const unansweredCount = questions.length - answeredCount
+
+  const requestFinish = () => {
+    if (unansweredCount > 0) {
+      setShowFinishConfirm(true)
+    } else {
+      onFinish()
+    }
+  }
+
+  const handleTouchStart = (e) => {
+    if (zoomedImage || showMap || showFinishConfirm) return
+    const t = e.touches?.[0]
+    if (!t) return
+    touchStartRef.current = { x: t.clientX, y: t.clientY }
+  }
+
+  const handleTouchEnd = (e) => {
+    if (!touchStartRef.current) return
+    const t = e.changedTouches?.[0]
+    if (!t) return
+    const dx = t.clientX - touchStartRef.current.x
+    const dy = t.clientY - touchStartRef.current.y
+    touchStartRef.current = null
+    if (Math.abs(dx) >= 55 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+      if (dx < 0 && currentIndex < questions.length - 1) {
+        onChangeIndex(currentIndex + 1)
+      } else if (dx > 0 && currentIndex > 0) {
+        onChangeIndex(currentIndex - 1)
+      }
+    }
+  }
 
   return (
-    <div className="flex min-h-screen flex-col pb-24">
+    <div
+      className="flex min-h-screen flex-col pb-24"
+      onTouchStart={handleTouchStart}
+      onTouchEnd={handleTouchEnd}
+    >
       {/* Sticky Top Bar */}
       <header className="sticky top-0 z-20 border-b border-zinc-200/80 bg-paper/95 backdrop-blur-md dark:border-slate-800 dark:bg-slate-950/95">
         <div className="mx-auto flex max-w-2xl items-center justify-between gap-2 px-4 py-3">
@@ -126,7 +164,7 @@ export default function QuizView({
       </header>
 
       {/* Main Question Area */}
-      <main className="mx-auto w-full max-w-2xl flex-1 space-y-4 px-4 pt-5">
+      <main className="mx-auto w-full max-w-2xl flex-1 space-y-4 px-4 pt-5" lang="tr">
         {/* Topic & Year pill */}
         <div className="flex flex-wrap items-center gap-2 text-xs">
           <span className="rounded-lg bg-zinc-200/80 px-2.5 py-1 font-semibold text-zinc-700 dark:bg-slate-800 dark:text-slate-300">
@@ -168,7 +206,7 @@ export default function QuizView({
             </div>
           )}
           <div
-            className={`whitespace-pre-line font-serif text-ink dark:text-slate-100 ${fClass.stem}`}
+            className={`whitespace-pre-line text-justify hyphens-auto font-serif text-ink dark:text-slate-100 ${fClass.stem}`}
           >
             {q.stem}
           </div>
@@ -222,7 +260,9 @@ export default function QuizView({
                     letter
                   )}
                 </span>
-                <span className={`flex-1 leading-snug ${fClass.opt}`}>{text}</span>
+                <span className={`flex-1 text-justify hyphens-auto leading-snug ${fClass.opt}`}>
+                  {text}
+                </span>
               </button>
             )
           })}
@@ -245,7 +285,7 @@ export default function QuizView({
               </span>
             </button>
             {showAnalysis && (
-              <div className="mt-3 whitespace-pre-line text-sm leading-relaxed text-zinc-800 dark:text-slate-200">
+              <div className="mt-3 whitespace-pre-line text-justify hyphens-auto text-sm leading-relaxed text-zinc-800 dark:text-slate-200">
                 {q.analysis}
               </div>
             )}
@@ -289,7 +329,7 @@ export default function QuizView({
           ) : (
             <button
               type="button"
-              onClick={onFinish}
+              onClick={requestFinish}
               className="flex h-11 items-center gap-1.5 rounded-xl bg-emeraldBrand-600 px-4 text-sm font-semibold text-white transition-colors duration-150 ease-brisk hover:bg-emeraldBrand-700"
             >
               <Flag className="h-4 w-4" />
@@ -298,6 +338,46 @@ export default function QuizView({
           )}
         </div>
       </footer>
+
+      {/* Unanswered Questions Confirm Modal */}
+      {showFinishConfirm && (
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4"
+          onClick={() => setShowFinishConfirm(false)}
+        >
+          <div
+            className="w-full max-w-sm rounded-3xl bg-white p-5 shadow-xl dark:bg-slate-900"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <h3 className="text-base font-bold text-ink dark:text-white">
+              Testi bitirmek istiyor musun?
+            </h3>
+            <p className="mt-2 text-sm leading-relaxed text-zinc-600 dark:text-slate-300">
+              Bu testte henüz cevaplanmamış <strong>{unansweredCount} soru</strong> bulunuyor.
+              Yine de bitirip sonucu görmek istiyor musun?
+            </p>
+            <div className="mt-5 flex gap-2.5">
+              <button
+                type="button"
+                onClick={() => setShowFinishConfirm(false)}
+                className="flex-1 rounded-xl border border-zinc-200 bg-white py-2.5 text-sm font-semibold text-zinc-700 hover:bg-zinc-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200"
+              >
+                Çözmeye Devam Et
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  setShowFinishConfirm(false)
+                  onFinish()
+                }}
+                className="flex-1 rounded-xl bg-emeraldBrand-600 py-2.5 text-sm font-semibold text-white hover:bg-emeraldBrand-700"
+              >
+                Evet, Bitir
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
 
       {/* Image Lightbox Modal */}
       {zoomedImage && (
@@ -390,7 +470,7 @@ export default function QuizView({
               type="button"
               onClick={() => {
                 setShowMap(false)
-                onFinish()
+                requestFinish()
               }}
               className="mt-5 flex w-full items-center justify-center gap-2 rounded-xl bg-emeraldBrand-600 py-3 text-sm font-semibold text-white hover:bg-emeraldBrand-700"
             >

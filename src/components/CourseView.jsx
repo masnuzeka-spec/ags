@@ -1,8 +1,9 @@
-import React from 'react'
+import React, { useMemo, useState } from 'react'
 import {
   ArrowLeft,
   CheckCircle2,
   Clock,
+  Image as ImageIcon,
   Play,
   RotateCcw,
   Trash2,
@@ -13,6 +14,29 @@ import {
   splitIntoTests,
 } from '../utils/storage'
 
+function extractUnitLabel(topic) {
+  if (!topic) return ''
+  // e.g. "3. Ünite · Doğal Afetler" -> "3. Ünite" or clean short topic
+  const parts = topic.split('·').map((s) => s.trim()).filter(Boolean)
+  return parts[0] || topic.trim()
+}
+
+function summarizeTestTopics(questions) {
+  const seen = []
+  for (const q of questions) {
+    const t = (q.topic || '').trim()
+    if (!t) continue
+    // Prefer subtopic if format is "X. Ünite · Alt Konu"
+    const parts = t.split('·').map((s) => s.trim()).filter(Boolean)
+    const label = parts.length > 1 ? parts[1] : parts[0]
+    if (label && !seen.includes(label)) {
+      seen.push(label)
+    }
+    if (seen.length >= 2) break
+  }
+  return seen.join(' · ')
+}
+
 export default function CourseView({
   courseData,
   perTest = 20,
@@ -22,7 +46,45 @@ export default function CourseView({
   onResetTest,
   onStartCourseWrongs,
 }) {
-  const tests = splitIntoTests(courseData.questions, perTest)
+  const [unitFilter, setUnitFilter] = useState('all')
+
+  const tests = useMemo(() => {
+    return splitIntoTests(courseData.questions, perTest).map((t) => {
+      const units = Array.from(
+        new Set(t.questions.map((q) => extractUnitLabel(q.topic)).filter(Boolean))
+      )
+      const imageCount = t.questions.filter((q) => Boolean(q.image)).length
+      return {
+        ...t,
+        units,
+        topicSummary: summarizeTestTopics(t.questions),
+        imageCount,
+      }
+    })
+  }, [courseData.questions, perTest])
+
+  // Build unit filter chips if there are multiple distinct units and 4+ tests
+  const unitOptions = useMemo(() => {
+    if (tests.length < 4) return []
+    const seen = []
+    for (const t of tests) {
+      for (const u of t.units) {
+        if (!seen.includes(u)) seen.push(u)
+      }
+    }
+    return seen.length >= 2 ? seen : []
+  }, [tests])
+
+  const filteredTests = useMemo(() => {
+    if (unitFilter === 'all') return tests
+    if (unitFilter === 'unfinished') {
+      return tests.filter((t) => {
+        const key = getTestKey(courseData.id, t.index)
+        return !appState.sessions[key]?.completed
+      })
+    }
+    return tests.filter((t) => t.units.includes(unitFilter))
+  }, [tests, unitFilter, courseData.id, appState.sessions])
 
   // Count wrong questions belonging to this course
   const courseWrongItems = Object.values(appState.wrongPool || {}).filter(
@@ -75,92 +137,152 @@ export default function CourseView({
           </button>
         )}
 
-        <div className="space-y-3">
-          {tests.map((test) => {
-            const key = getTestKey(courseData.id, test.index)
-            const session = appState.sessions[key]
-            const stats = computeSessionStats(test.questions, session?.answers)
-            const isCompleted = Boolean(session?.completed)
-            const isInProgress = !isCompleted && stats.answered > 0
-
-            return (
-              <div
-                key={key}
-                className="rounded-2xl border border-zinc-200/90 bg-white p-4 shadow-[0_1px_2px_rgba(0,0,0,0.03)] dark:border-slate-800 dark:bg-slate-900"
+        {/* Unit / Status filter pills for multi-test courses */}
+        {tests.length >= 4 && (
+          <div className="flex gap-1.5 overflow-x-auto pb-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+            <button
+              type="button"
+              onClick={() => setUnitFilter('all')}
+              className={`shrink-0 rounded-xl px-3 py-1.5 text-xs font-semibold transition-colors ${
+                unitFilter === 'all'
+                  ? 'bg-emeraldBrand-600 text-white dark:bg-emerald-600'
+                  : 'border border-zinc-200/90 bg-white text-zinc-600 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300'
+              }`}
+            >
+              Tümü ({tests.length})
+            </button>
+            <button
+              type="button"
+              onClick={() => setUnitFilter('unfinished')}
+              className={`shrink-0 rounded-xl px-3 py-1.5 text-xs font-semibold transition-colors ${
+                unitFilter === 'unfinished'
+                  ? 'bg-emeraldBrand-600 text-white dark:bg-emerald-600'
+                  : 'border border-zinc-200/90 bg-white text-zinc-600 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300'
+              }`}
+            >
+              Çözülmemişler
+            </button>
+            {unitOptions.map((u) => (
+              <button
+                key={u}
+                type="button"
+                onClick={() => setUnitFilter(u)}
+                className={`shrink-0 rounded-xl px-3 py-1.5 text-xs font-semibold transition-colors ${
+                  unitFilter === u
+                    ? 'bg-emeraldBrand-600 text-white dark:bg-emerald-600'
+                    : 'border border-zinc-200/90 bg-white text-zinc-600 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300'
+                }`}
               >
-                <div className="flex items-start justify-between gap-3">
-                  <div>
-                    <div className="flex items-center gap-2">
-                      <h2 className="text-base font-bold text-ink dark:text-white">
-                        {test.title}
-                      </h2>
-                      <span className="rounded-md bg-zinc-100 px-2 py-0.5 text-[11px] font-semibold text-zinc-600 dark:bg-slate-800 dark:text-slate-300">
-                        {test.rangeLabel}
-                      </span>
+                {u}
+              </button>
+            ))}
+          </div>
+        )}
+
+        <div className="space-y-3">
+          {filteredTests.length === 0 ? (
+            <div className="rounded-2xl border border-dashed border-zinc-300 bg-white/60 p-8 text-center text-sm text-zinc-500 dark:border-slate-700 dark:bg-slate-900/40 dark:text-slate-400">
+              Bu filtreye uygun test bulunmuyor.
+            </div>
+          ) : (
+            filteredTests.map((test) => {
+              const key = getTestKey(courseData.id, test.index)
+              const session = appState.sessions[key]
+              const stats = computeSessionStats(test.questions, session?.answers)
+              const isCompleted = Boolean(session?.completed)
+              const isInProgress = !isCompleted && stats.answered > 0
+
+              return (
+                <div
+                  key={key}
+                  className="rounded-2xl border border-zinc-200/90 bg-white p-4 shadow-[0_1px_2px_rgba(0,0,0,0.03)] dark:border-slate-800 dark:bg-slate-900"
+                >
+                  <div className="flex items-start justify-between gap-3">
+                    <div className="min-w-0">
+                      <div className="flex flex-wrap items-center gap-1.5">
+                        <h2 className="text-base font-bold text-ink dark:text-white">
+                          {test.title}
+                        </h2>
+                        <span className="rounded-md bg-zinc-100 px-2 py-0.5 text-[11px] font-semibold text-zinc-600 dark:bg-slate-800 dark:text-slate-300">
+                          {test.rangeLabel}
+                        </span>
+                        {test.imageCount > 0 && (
+                          <span className="inline-flex items-center gap-1 rounded-md bg-sky-50 px-1.5 py-0.5 text-[11px] font-semibold text-sky-700 dark:bg-sky-950/60 dark:text-sky-300">
+                            <ImageIcon className="h-3 w-3" />
+                            {test.imageCount}
+                          </span>
+                        )}
+                      </div>
+
+                      {test.topicSummary && (
+                        <div className="mt-1 truncate text-xs font-medium text-emerald-800 dark:text-emerald-300">
+                          {test.topicSummary}
+                        </div>
+                      )}
+
+                      <div className="mt-1.5 flex flex-wrap items-center gap-2 text-xs">
+                        {isCompleted ? (
+                          <span className="inline-flex items-center gap-1 font-semibold text-emerald-700 dark:text-emerald-400">
+                            <CheckCircle2 className="h-3.5 w-3.5" />
+                            Tamamlandı · {stats.correct}D {stats.wrong}Y ({stats.net} Net)
+                          </span>
+                        ) : isInProgress ? (
+                          <span className="inline-flex items-center gap-1 font-semibold text-amber-700 dark:text-amber-400">
+                            <Clock className="h-3.5 w-3.5" />
+                            Devam ediyor · {stats.answered}/{stats.total} cevaplandı
+                          </span>
+                        ) : (
+                          <span className="text-zinc-500 dark:text-slate-400">
+                            {test.questions.length} soru · Henüz başlanmadı
+                          </span>
+                        )}
+                      </div>
                     </div>
 
-                    <div className="mt-1.5 flex flex-wrap items-center gap-2 text-xs">
-                      {isCompleted ? (
-                        <span className="inline-flex items-center gap-1 font-semibold text-emerald-700 dark:text-emerald-400">
-                          <CheckCircle2 className="h-3.5 w-3.5" />
-                          Tamamlandı · {stats.correct}D {stats.wrong}Y ({stats.net} Net)
-                        </span>
-                      ) : isInProgress ? (
-                        <span className="inline-flex items-center gap-1 font-semibold text-amber-700 dark:text-amber-400">
-                          <Clock className="h-3.5 w-3.5" />
-                          Devam ediyor · {stats.answered}/{stats.total} cevaplandı
-                        </span>
-                      ) : (
-                        <span className="text-zinc-500 dark:text-slate-400">
-                          {test.questions.length} soru · Henüz başlanmadı
-                        </span>
-                      )}
-                    </div>
+                    {session && (
+                      <button
+                        type="button"
+                        onClick={() => onResetTest(key)}
+                        title="Testi Sıfırla"
+                        className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg text-zinc-400 transition-colors duration-150 ease-brisk hover:bg-zinc-100 hover:text-rose-600 dark:hover:bg-slate-800 dark:hover:text-rose-400"
+                      >
+                        <Trash2 className="h-4 w-4" />
+                      </button>
+                    )}
                   </div>
 
-                  {session && (
+                  {/* Progress bar */}
+                  <div className="mt-3 h-1.5 w-full overflow-hidden rounded-full bg-zinc-100 dark:bg-slate-800">
+                    <div
+                      className={`h-full rounded-full transition-[width] duration-200 ease-brisk ${
+                        isCompleted
+                          ? 'bg-emerald-600 dark:bg-emerald-500'
+                          : 'bg-amber-500'
+                      }`}
+                      style={{
+                        width: `${Math.round((stats.answered / stats.total) * 100)}%`,
+                      }}
+                    />
+                  </div>
+
+                  <div className="mt-3.5 flex gap-2">
                     <button
                       type="button"
-                      onClick={() => onResetTest(key)}
-                      title="Testi Sıfırla"
-                      className="flex h-8 w-8 items-center justify-center rounded-lg text-zinc-400 transition-colors duration-150 ease-brisk hover:bg-zinc-100 hover:text-rose-600 dark:hover:bg-slate-800 dark:hover:text-rose-400"
+                      onClick={() => onStartTest(test)}
+                      className="flex flex-1 items-center justify-center gap-2 rounded-xl bg-emeraldBrand-600 px-4 py-2.5 text-sm font-semibold text-white transition-colors duration-150 ease-brisk hover:bg-emeraldBrand-700 active:scale-[0.99]"
                     >
-                      <Trash2 className="h-4 w-4" />
+                      <Play className="h-4 w-4 fill-current" />
+                      {isCompleted
+                        ? 'Sonucu Gör / İncele'
+                        : isInProgress
+                        ? 'Kaldığın Yerden Devam Et'
+                        : 'Testi Başlat'}
                     </button>
-                  )}
+                  </div>
                 </div>
-
-                {/* Progress bar */}
-                <div className="mt-3 h-1.5 w-full overflow-hidden rounded-full bg-zinc-100 dark:bg-slate-800">
-                  <div
-                    className={`h-full rounded-full transition-[width] duration-200 ease-brisk ${
-                      isCompleted
-                        ? 'bg-emerald-600 dark:bg-emerald-500'
-                        : 'bg-amber-500'
-                    }`}
-                    style={{
-                      width: `${Math.round((stats.answered / stats.total) * 100)}%`,
-                    }}
-                  />
-                </div>
-
-                <div className="mt-3.5 flex gap-2">
-                  <button
-                    type="button"
-                    onClick={() => onStartTest(test)}
-                    className="flex flex-1 items-center justify-center gap-2 rounded-xl bg-emeraldBrand-600 px-4 py-2.5 text-sm font-semibold text-white transition-colors duration-150 ease-brisk hover:bg-emeraldBrand-700 active:scale-[0.99]"
-                  >
-                    <Play className="h-4 w-4 fill-current" />
-                    {isCompleted
-                      ? 'Sonucu Gör / İncele'
-                      : isInProgress
-                      ? 'Kaldığın Yerden Devam Et'
-                      : 'Testi Başlat'}
-                  </button>
-                </div>
-              </div>
-            )
-          })}
+              )
+            })
+          )}
         </div>
       </main>
     </div>
