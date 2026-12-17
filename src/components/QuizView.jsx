@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import React, { useEffect, useState } from 'react'
 import {
   ArrowLeft,
   BookOpenText,
@@ -10,6 +10,7 @@ import {
   Star,
   Type,
   X,
+  ZoomIn,
 } from 'lucide-react'
 
 const FONT_CLASSES = {
@@ -37,8 +38,14 @@ export default function QuizView({
 }) {
   const [showMap, setShowMap] = useState(false)
   const [showAnalysis, setShowAnalysis] = useState(true)
+  const [zoomedImage, setZoomedImage] = useState(null)
 
   const q = questions[currentIndex]
+
+  useEffect(() => {
+    setZoomedImage(null)
+  }, [currentIndex])
+
   if (!q) return null
 
   const picked = answers[q.id]
@@ -137,8 +144,29 @@ export default function QuizView({
           )}
         </div>
 
-        {/* Question Stem */}
+        {/* Question Stem & Optional Map/Graph Image */}
         <article className="rounded-2xl border border-zinc-200/90 bg-white p-5 shadow-[0_1px_2px_rgba(0,0,0,0.03)] dark:border-slate-800 dark:bg-slate-900">
+          {q.image && (
+            <div className="mb-4">
+              <button
+                type="button"
+                onClick={() => setZoomedImage(q.image)}
+                className="group relative flex w-full flex-col items-center overflow-hidden rounded-xl border border-zinc-200 bg-white p-2.5 transition-colors hover:border-emeraldBrand-600/60 dark:border-slate-700"
+                title="Görseli büyüt"
+              >
+                <img
+                  src={q.image}
+                  alt={`Soru ${currentIndex + 1} görseli`}
+                  loading="lazy"
+                  className="max-h-72 w-auto max-w-full object-contain"
+                />
+                <span className="mt-2 inline-flex items-center gap-1 rounded-full bg-zinc-100 px-2.5 py-0.5 text-[11px] font-medium text-zinc-600 group-hover:bg-emerald-50 group-hover:text-emerald-800">
+                  <ZoomIn className="h-3 w-3" />
+                  Büyütmek için dokun
+                </span>
+              </button>
+            </div>
+          )}
           <div
             className={`whitespace-pre-line font-serif text-ink dark:text-slate-100 ${fClass.stem}`}
           >
@@ -270,6 +298,33 @@ export default function QuizView({
           )}
         </div>
       </footer>
+
+      {/* Image Lightbox Modal */}
+      {zoomedImage && (
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4 backdrop-blur-xs"
+          onClick={() => setZoomedImage(null)}
+        >
+          <button
+            type="button"
+            onClick={() => setZoomedImage(null)}
+            aria-label="Görseli kapat"
+            className="fixed right-4 top-4 flex h-10 w-10 items-center justify-center rounded-full bg-white/90 text-zinc-900 shadow-lg hover:bg-white"
+          >
+            <X className="h-5 w-5" />
+          </button>
+          <div
+            className="max-h-[88vh] max-w-[94vw] overflow-auto rounded-2xl bg-white p-3 shadow-2xl"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <img
+              src={zoomedImage}
+              alt={`Soru ${currentIndex + 1} büyütülmüş görsel`}
+              className="mx-auto max-h-[82vh] w-auto max-w-full object-contain"
+            />
+          </div>
+        </div>
+      )}
 
       {/* Question Map Drawer */}
       {showMap && (
