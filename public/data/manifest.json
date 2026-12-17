@@ -1,5 +1,5 @@
 {
-  "version": "1.9.0",
+  "version": "1.10.0",
   "updatedAt": "2026-12-17",
   "questionsPerTest": 20,
   "courses": [
@@ -102,6 +102,16 @@
       "questionCount": 197,
       "accent": "#0F5132",
       "shortTag": "Tefsir"
+    },
+    {
+      "id": "islam-kultur-medeniyeti",
+      "title": "İslam Kültür ve Medeniyeti",
+      "category": "alan",
+      "categoryLabel": "Alan Dersleri",
+      "file": "/data/islam-kultur-medeniyeti.json",
+      "questionCount": 59,
+      "accent": "#0F5132",
+      "shortTag": "Kültür & Sanat"
     }
   ]
 }

@@ -1,0 +1,954 @@
+{
+  "id": "islam-kultur-medeniyeti",
+  "title": "İslam Kültür ve Medeniyeti",
+  "category": "alan",
+  "categoryLabel": "Alan Dersleri (DKAB / İHL)",
+  "description": "KPSS, DKAB, İHL, DHBT ve MBSTS çıkmış İslam Mimarisi, İslam Sanatları, Dini Musiki ve Medeniyet Tarihi soruları ve konu analizleri.",
+  "questionCount": 59,
+  "questions": [
+    {
+      "id": "km-001",
+      "number": 1,
+      "topic": "Mimari Eserler",
+      "year": "2023 KPSS DİKAB",
+      "stem": "Müslüman Türklerin, mimari eserlerde\ngenellikle yer verdikleri ortak öge\naşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Şadırvan",
+        "B": "Eyvan",
+        "C": "Minare",
+        "D": "Tonoz",
+        "E": "Revak"
+      },
+      "correct": "B",
+      "analysis": "ŞADIRVAN: Abdest almak için camilerin yanına yapılan su tesisi. Cami ve\nmescidlerin yanına İslâmiyet’in ilk devirlerinden itibaren insanların abdest\nalabilmesi için havuz, kuyu veya çeşme gibi çeşitli su tesisleri yapılmıştır.\nZamanla, bu su tesislerinden başka bilhassa Türkler’in hâkim olduğu coğrafyada\nşadırvanlar inşa edilmiştir\nEYVAN: İslâm mimarisinin en önemli elemanlarından biri. Genel olarak\nbinaların ortasında bulunan ve iç avluya açılan üç tarafı kapalı, üstü tonoz\nörtülü bir mekândır; özellikle İran ve Orta Asya’da tercih edilmiş ve cami,\nmedrese, bîmâristan gibi binalarla birlikte evlerin planlarında da sıkça\nkullanılmıştır. İslâm dünyasının batısında fazla ilgi çekmediği anlaşılan bu mimari\nelemanın en mükemmel örneklerine daha çok büyük Türk devletleri zamanında\nyapılan binalarda rastlanır.\nMİNARE: Hz. Peygamber döneminde Mescid-i Nebevî’nin kıble tarafında Bilâl-\ni Habeşî’nin ezan okumak için üzerine iple tırmanarak çıktığı “üstüvâne”\n(silindir) denilen özel bir yer bulunmaktaydı. Minarenin ilk şekli olarak\ndüşünülebilecek bu yerin dışında mescidin çevresindeki bazı yüksek yerler\nkullanılıyordu. Camiye ilk minareyi ekleyen kişi Emevî Halifesi I. Muâviye’nin\nMısır valisi Mesleme b. Muhalled’dir. Mesleme, Mısır fâtihi Amr b. Âs’ın Fustat\n’ta yaptırmaya başladığı, fakat bitiremediği Amr b. Âs Camii’ni tamamlatırken\nbinanın köşelerine birer minare koydurmuştur (53/673).\nTONOZ: Geleneksel mimaride sıkça kullanılan yarım silindir formunda örtü.\nGrekçe ’deki tholostan (kubbe, yuvarlak yapı) Orta çağ Rumcası ile Türkçe ’ye\naktarılan tonoz Osmanlı yapı teknolojisine ilişkin kayıtlarda bu şekliyle\nyerleşmiştir. Çoğunlukla dikdörtgen planlı mekânları örten üst yapı unsurudur.\nÇelik putrel ve betonarme kirişin henüz bulunmadığı geleneksel mimaride uzun\naçıklıkları tek parçalı atkılarla geçmek statik bakımdan elverişsiz, malzeme\nkullanımı bakımından ekonomik sayılmadığı için kemerin tekrarlanarak\nsürdürülmesiyle daha uygun bir örtü elemanı bulunmuştur. Böylece mekânın\nplanıyla örtüşen içbükey bir kabuk elde edilmiş, bu örtünün taşıyıcı gücü de\narttırılmış olduğundan bu kabuk aynı zamanda üst katın tabanını teşkil etmiştir.\nREVAK: Bina duvarına bitişik, üstü örtülü, önü açık, galeri şeklindeki mimari\nmekân. Genellikle bir binanın avlusunda ya da dış cephelerinde yer alan revâk\n(Ar. rivâk) çatısı sütunlarla desteklenmiş, yarı kapalı, uzunlamasına bir mekân\nhalindedir. Üstü düz dam, tonoz ya da kubbelerle örtülü olabilen revakta desteği\nsağlayan dizi halindeki sütunlar kemerlerle birbirine bağlanır. Böylece cephe\ntasarımında görsel bakımdan hareketli bir akış sağlanmakta, ışık-gölge\noyunlarıyla çok daha etkili bir cephe elde edilmektedir. Ancak revak\nuygulamasının asıl sebebi güneşten korunmuş gölgelik bir hacim elde\nedebilmektir."
+    },
+    {
+      "id": "km-002",
+      "number": 2,
+      "topic": "Mimari Eserler",
+      "year": "2014 KPSS DİKAB",
+      "stem": "İslam mimarisinde, özgün şekliyle günümüze\nkadar gelen en eski yapı aşağıdakilerden\nhangisidir?",
+      "options": {
+        "A": "Kuba Mescidi",
+        "B": "Mescid-i Nebevi",
+        "C": "Kubbetü’s-Sahra",
+        "D": "Kusayr-ı Amra",
+        "E": "Şam Ümeyye Camisi"
+      },
+      "correct": "C",
+      "analysis": "MESCİD-i KUBÂ: Hz. Peygamber’in hicreti sırasında Medine’den önce\nson durağı olan Kubâ’da yapılan mescid.\nMESCİD-i NEBEVÎ: Medine’de içerisinde Hz. Peygamber’in kabrinin\nde bulunduğu mescid. Hz. Osman döneminde Mescid-i Nebevî\ngenişletilerek yeniden inşa edildi. Osmanlılar döneminde Mescid-i\nNebevî’de en büyük imar faaliyeti Sultan Abdülmecid zamanında\ngerçekleştirildi.\nKUBBETÜ’s-SAHRE: Kudüs haremindeki kutsal kaya üzerinde yer\nalan, Emevî Halifesi Abdülmelik b. Mervân’ın yaptırdığı ortası kubbeli\nsekizgen yapı. İslâm mimarisinin bilinen ilk kubbeli eserlerindendir ve\nKudüs’ün fethinden sonra Hz. Ömer tarafından yaptırılan mescidin yerine\ninşa edildiği için -daha çok Batılılar tarafından- Ömer Camii olarak da\ntanınır. Binanın üzerinde bulunduğu kutsal kaya (sahre, hacerü’l-muallak)\nrivayete göre Hz. Mûsâ’nın kıblesidir. Kubbet-üs Sahra İslâm mimârîsinde\nbilinen ilk kubbeli eserlerdendir. Kubbet'üs-Sahra, kubbe iç\nsüslemelerinde İslam inancını yansıtan ilk tarihi eser ve İslam\nmimarisinin günümüze ulaşmış en eski eserlerinden biri kabul edilir."
+    },
+    {
+      "id": "km-003",
+      "number": 3,
+      "topic": "Mimari Eserler",
+      "year": "2022 KPSS",
+      "stem": "iHL\nEmevi Dénemi mimari eserlerinden;\n« Kitab-1 Mukaddes'te gecen Kutsal Kaya’nin\nlizerine insa edilen,\n¢ bircok ela hil ve tiirbesinin\nbulundugu Kudiis'teki Merve tepesinde yer alan,\n«Hz. Ibrahim'in, Hz. Ismail'i kurban etmek icin\nsectigi yerde yapilan\ntarihi yap! aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Kubbeti’s-Sahra",
+        "B": "Sam Umeyye Camii",
+        "C": "Kasru'l-Hayri's-Sarki",
+        "D": "Misatta Saray",
+        "E": "Kusayru Amra"
+      },
+      "correct": "A",
+      "analysis": "KUBBETÜ’s-SAHRE: Kudüs haremindeki kutsal kaya üzerinde yer alan, Emevî\nHalifesi Abdülmelik b. Mervân’ın yaptırdığı ortası kubbeli sekizgen yapı.\nİslâm mimarisinin bilinen ilk kubbeli eserlerindendir ve Kudüs’ün fethinden\nsonra Hz. Ömer tarafından yaptırılan mescidin yerine inşa edildiği için -daha çok\nBatılılar tarafından- Ömer Camii olarak da tanınır. Binanın üzerinde bulunduğu\nkutsal kaya (sahre, hacerü’l-muallak) rivayete göre Hz. Mûsâ’nın kıblesidir.\nKubbet-üs Sahra İslâm mimârîsinde bilinen ilk kubbeli eserlerdendir. Kubbet'üs-\nSahra, kubbe iç süslemelerinde İslam inancını yansıtan ilk tarihi eser ve İslam\nmimarisinin günümüze ulaşmış en eski eserlerinden biri kabul edilir.\nEMEVİYYE CAMİİ: İslâm dinî mimarisinin bugüne kadar ayakta kalabilen ilk\nmuhteşem örneği. Şam’da Emevîler devrinde yapılmış olan Emeviyye Camii (el-\nCâmiu’l-Ümevî, Câmiu Benî Ümeyye) mimari özellikleri, süslemelerindeki\nihtişam ve haiz olduğu mânevî değerleriyle bütün İslâm âleminde müstesna bir\nyere sahiptir. Tarih boyunca birçok müellif tarafından söz konusu edilen cami,\ninşasından sonraki bütün devirlerde methiyelere mazhar olmuş ve görenleri\nbüyülemiştir.\nKASRÜ’l-HAYR: Suriye’de Tedmür yakınlarında bulunan Emevî devrine ait iki\nkasır. Emevî Halifesi Hişâm b. Abdülmelik tarafından Tedmür (Palmira/Palmyra)\nşehri yakınlarında yaptırılan bu iki kasırdan kuzeydoğudaki Kasrü’l-hayr(hâir)i’ş-\nşarkī, güneybatıdaki Kasrü’l-hayri’l-garbî adıyla anılmaktadır. Emevîler\ndöneminde bir tür av ve sayfiye sarayı olarak kullanılan kasırlar Abbâsîler\nzamanında kendi hallerine terkedilmiştir. 289’da (902) Karmatîler, 702’de (1303)\nMoğollar tarafından tahrip edilmekle birlikte Halep Eyyûbîleri ve Mısır’daki\nMemlükler döneminde ziyaret edildikleri anlaşılmaktadır. Günümüze bazı\nkalıntıları ulaşabilmiş\nKASRÜ’l-MÜŞETTÂ: Ürdün’ün başşehri Amman’ın 42 km. güneyinde yer alan\nbir Emevî sarayı. Diğer birçok Emevî çöl kasrı gibi uzun süre terkedilip\nunutulduktan sonra ancak XIX. yüzyılın içlerinde tekrar keşfedilmiştir. 1872\nsenesinde H. B. Tristram tarafından bulunan binayı 1898’de Kusayru Amre’nin\nkâşifi ve ilk defa neşriyatını yapan, Suriye ile Ürdün çöllerinde önemli keşif\nfaaliyetlerini sürdüren Alois Musil ziyaret etmiştir."
+    },
+    {
+      "id": "km-004",
+      "number": 4,
+      "topic": "Mimari Eserler",
+      "year": "",
+      "stem": "Soru 4: 2019 KPSS-İHL\nErken dönem Islam mimarisinin énemli érneklerinden\nbiri, Emevi halifesi |. Velid tarafindan ingsa ettirildigi\ntahmin edilen ve gunUmUuzde Urdin topraklarinda\nbulunan saraydir. Bu saray, halifenin yénetime\ngelmeden énce i Halen eed etek ve E sebebiyle\nolduk¢a kigUktir. Helenisttk ve Bizans etkisi\ngdérUlen duvar resimlerinde gok sayida insan figrl,\ngesitli av ve eGlence sahneleri yer almaktadir.\nBu parçada bahsedilen saray aşağıdakilerden\nhangisidir?",
+      "options": {
+        "A": "Wurtuba",
+        "B": "Elnamra",
+        "C": "Kusayru Amre",
+        "D": "Medinetuzzehra",
+        "E": "Gelkuvera"
+      },
+      "correct": "C",
+      "analysis": "KUSAYRU AMRE: Erken İslâm sivil mimarisinin en önemli örneklerinden biri.\nÜrdün Krallığı topraklarının batısındaki Emevîler’e ait çöl kasırlarının bulunduğu\nAmman bölgesinde ve Amman’ın 100 km. doğusunda Ezrak vahasının baş\ntaraflarındadır; benzerleri arasında günümüze iyi durumda ulaşmış olmasıyla\ndikkat çeker. Kusayru Amre’nin duvar resimleri arasında en önemli olanı, salonun\nbatı duvarının güney ucunda yer alan Altı Kral panosudur. Bu resimde altı kişi\nayakta durmakta ve başları üzerindeki Arapça ve Grekçe yazılardan bunların\ndördünün Bizans, İran ve Habeş imparatorları ile Vizigot (İspanya) kralı oldukları\nanlaşılmakta, yazıları okunamayan diğer ikisinin de Türk hakanıyla Çin\nimparatoru veya Hindistan hükümdarı oldukları tahmin edilmektedir. İslâm\nfetihleri sırasında Araplar’a yenilen dünyanın bu en büyük altı hükümdarı, biraz\nileride elinde hükümranlık alâmeti olarak “lituus” (ucu kıvrık asâ) tutan bir şahsa\nyönelmişlerdir. Kompleks yapı, Emevilerin önemli halifelerinden olan ve birçok\neser inşa eden I. Velid tarafından 705-715 yılları arasında inşa edilmiştir.\nKURTUBA: Endülüs Emevî Devleti’nin başşehri. CORDOBA"
+    },
+    {
+      "id": "km-005",
+      "number": 5,
+      "topic": "Mimari Eserler",
+      "year": "",
+      "stem": "Soru 5: 2020 KPSS-DKAB\nIslam mimarisinin önemli Grneklerinden;\ne Nasiriler tarafindan inga edilen,\ne Endalus'teki Ist atinin zirvesi kabul\nedilen, cost wr\ne Arsiani Aviu olarak dilinen 12 arslanh fiskiyeli\nhavuza sahip\nsaray aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Alkazar",
+        "B": "kusayu Amre",
+        "C": "Elhamra",
+        "D": "Belkuvera",
+        "E": "Medineticzerra"
+      },
+      "correct": "C",
+      "analysis": "ELHAMRA SARAYI: İslâm mimarisinin İspanya’daki en önemli\nyapılarından biri. Endülüs mimarisi kadar bütün İslâm sanatı için de\nbüyük bir gurur kaynağı teşkil eden Elhamra Sarayı (Kasrü’l-hamrâ),\nNasrîler (Benî Ahmer) Devleti’nin başşehri olan Gırnata’da (Granada)\nbulunmaktadır. 12 Arslanlı fıskiyeli havuza sahiptir\nMEDÎNETÜZZEHRÂ: Endülüs’te İslâm mimarisinin önemli bir sarayı\nve bu saray çevresinde gelişen şehir. 316 (929) yılında halifeliğini ilân\nederek İslâm dünyasında Abbâsî ve Fâtımîler’den ayrı olarak üçüncü\nhalifeliği kuran III. Abdurrahman’ın, câriyelerinden birinin ölümü üzerine\nkendisine kalan mirası Frenk ülkelerinde esir olarak bulunan\nmüslümanların âzat edilmesi için kullanmayı düşündüğü, ancak bu\nülkelerde herhangi bir müslüman esire rastlanılmayınca büyük bir sevgiyle\nbağlandığı câriyesi Zehrâ’nın, kendi adıyla anılan bir şehir kurmasını rica\netmesi üzerine bu sarayşehri inşa ettirdiği rivayet edilmektedir.\nBELKÜVÂRÂ SARAYI: Sâmerrâ’nın güneyinde 854-859 yılları\narasında inşa edilen ve günümüze bazı kalıntıları ulaşan büyük Abbâsî\nsarayı.\nALKAZAR: Endülüs’te bulunan ve en önemlileri Sevilla Alkazarı olan\nmüstahkem Orta çağ saraylar"
+    },
+    {
+      "id": "km-006",
+      "number": 6,
+      "topic": "Mimari Eserler",
+      "year": "2019 KPSS-İHL",
+      "stem": "Tirkler, Misliiman olduktan sonra yasadiklari\nbdlgelerde Tirk-islam sentezini tasiyan cami, medrese,\nanit mezar ve kervansaray gibi mimari eserler vicuda\ngetirmislerdir. Bunlardan biri, 17. yuzyilda Baburlu\nDeveti’nin hUkiim sUrdUgU topraklarda yUkselmistir.\nHikiimdar Sah Cihan tarafindan dlen esi için\nyaptirilan bu eser, yirmi yl! askin bir sUrede ancak\ntamamlanabilmistir. afi pOlgelere ait degerli\ntaslarin kullanildig! in yapiminda Osmanli\nDeveti'nden sanatka imarlar da görev almistir.\nGlintmize kadar ayakta kalmay! basarmis bu eser,\nessiz gorUnUmiyle dUnyanin en énemli mimari\nyapilarindan biri kabul edilmektedir.\n\nBu parçada s6zii edilen tiirbe aşağıdakilerden\nhangisidir?",
+      "options": {
+        "A": "Gulbahar Hatun",
+        "B": "Gevher Nesibe",
+        "C": "Tac Mahal",
+        "D": "Sah-1 Zinde",
+        "E": "Huand Hatun"
+      },
+      "correct": "C",
+      "analysis": "TAC MAHAL: Hindistan’ın Agra şehrinde XVII. yüzyılda inşa edilen, İslâm\ntürbe mimarisinin en başta gelen eseri. Türbenin mimari güzelliği kadar\nçevresinde oluşan romantik hâtıralar da esere ayrı bir özellik katar. Bu durum\nbinanın yapıldığı günlerden bugüne kadar devam etmiş ve âbide, Şah Cihan ile eşi\nErcümend Bânû Begüm (Mümtaz Mahal) arasındaki muhabbetin timsali haline\ngelmiştir. Tac Mahal’in planı, yapıyı Hint-İslâm ve Timurlu mimarisi\ngelenekleriyle irtibatlı kılar. Tac Mahal’in binası ve çevresi, mimari bakımdan\ntam anlamıyla bir Bâbürlü eseri olduğunu ispatlayan özelliklere sahiptir\nGÜLBAHAR HATUN CAMİİ ve TÜRBESİ: Trabzon’da XVI. yüzyıla ait cami\nve türbe. Yavuz Sultan Selim’in annesi Gülbahar Hatun tarafından yaptırılan\nkülliyenin en önemli birimidir. Külliyenin diğer binaları ortadan kalkmış,\ngünümüze sadece cami ile türbe ve yakın yıllarda yenilenmiş olan şadırvan\nkalmıştır. Caminin üzerinde bir kitabe bulunmamakla birlikte türbenin kitabesine\ngöre onun da 911 (1505-1506) yılına doğru yapıldığı sanılmaktadır.\nGEVHER NESİBE DÂRÜŞŞİFÂSI ve TIP MEDRESESİ: Anadolu’da İslâmî\ndöneme ait en eski hastahane ve dünyanın ilk tıp fakültesi. Kayseri’nin Yenice\nmahallesinde bulunan ve günümüzde Erciyes Üniversitesi Tıp Tarihi Müzesi\nolarak kullanılan külliye, Anadolu Selçuklu Hükümdarı I. Gıyâseddin Keyhusrev\ntarafından kız kardeşi Gevher Nesibe Sultan adına yaptırılmıştır.\nŞÂH-ı ZİNDE: Özbekistan’ın Semerkant şehrinde Kusem b. Abbas’ın türbesi\netrafında zamanla oluşan yapılar topluluğu.\nHUAND HATUN KÜLLİYESİ: Kayseri’de Selçuklular’a ait külliye. I.\nAlâeddin Keykubad’ın eşi ve II. Gıyâseddin Keyhusrev’in annesi Mahperi Huand\n(Hunad, Hunat) Hatun tarafından şehrin merkezinde yaptırılmış olan külliye cami,\nmedrese, hamam ve türbe"
+    },
+    {
+      "id": "km-007",
+      "number": 7,
+      "topic": "Mimari Eserler",
+      "year": "2018 KPSS",
+      "stem": "Islam sanatlari tarihi dersinde dgretmen, bir sonraki\nhafta islenecek konunun gini sanati oldugunu\nsoylemistir. Ogrencilerinin hazirlikli gelmelerini\nsaglamak amaciyla onlardan Anadolu’da cini sanatinin\nen gizel orneklerinin hangi mimari eserlerde\nbulunduguna dair Ce ve topladiklari\nbilgileri gérsellerle d leyerek sunuya\ndéniistiirmelerini ister.\nBuna gore ogrencilerin hazirladiklar’ sunularda\naşağıdakilerden hangisine ait gorselin bulunmasi\nbeklenmez?",
+      "options": {
+        "A": "Konya Karatay Medresesi",
+        "B": "Birgi Ulu Cami",
+        "C": "Ankara Arslanhane Cami",
+        "D": "Corum Ulu Cami",
+        "E": "Sivas Gok Medrese"
+      },
+      "correct": "D",
+      "analysis": "KARATAY MEDRESESİ: Konya’da XIII. yüzyıla ait en önemli Selçuklu\nmedreselerinden biri. Alâeddin tepesi eteğinde Kemaliye Medresesi karşısında yer\nalan yapı merkezî avlusunu örten kubbesi, çini dekorasyonundaki zenginlik ve\nincelik bakımından diğer medreselerden ayrılır.\nBirgi Ulucami: İzmir’in Ödemiş ilçesine bağlı Birgi kasabasındadır. İnşa\nkitabesinden 712 (1312) yılında Aydınoğlu Mehmed Bey tarafından\nyaptırıldığı anlaşılan yapı Aydınoğulları’nın ilk camisi özelliğini taşır. İç\nmekân çini ve ahşap işçiliği açısından önemlidir. Mihrapla mihrap önü\nmekânının orta nefe bakan kemeri koyu mor ve fîrûze renginde mozaik-\nçini süslemelidir.\nAHÎ ŞERAFEDDİN CAMİİ: Ankara’da Samanpazarı semtinde XIII.\nyüzyıla ait cami. Evvelce önünde ve etrafında pek çok arslan heykeli\nbulunduğu için halk arasında Arslanhane Camii olarak da anılan yapı,\nCaminin yapımında moloz taşlarla arasında Roma ve Bizans devirlerine\nait pek çok işlenmiş devşirme parça da kullanılmıştır.\nÇorum Ulucamii: Sultan Alâeddin Camii, Câmi-i Kebîr, Murâd-ı Râbi\n‘Ulucamii olarak da tanınır. İnşa kitâbesi bulunmamakla birlikte hurufat\ndefterlerindeki kayıtlardan hareketle Selçuklu Sultanı III. Alâeddin\nKeykubad’ın âzat ettiği kölelerinden Hayreddin Bey tarafından XIII.\nyüzyılın sonlarında yaptırıldığı kabul edilmektedir\nGÖKMEDRESE: Sivas’ta Selçuklular dönemine ait medrese. Sâhibiye\nMedresesi diye de bilinen yapı fîrûze renkli çinilerinden dolayı\nGökmedrese adıyla tanınmaktadır. III. Gıyâseddin Keyhusrev devrinde\nvezir Fahreddin Ali b. Hüseyin Sâhib Ata tarafından 1271 yılında\nyaptırılmıştır."
+    },
+    {
+      "id": "km-008",
+      "number": 8,
+      "topic": "Mimari Eserler",
+      "year": "",
+      "stem": "Soru 8: 2017 KPSS\nIslam devietlerinde, ticaretin gelismesine gok önem\nverilmistir. Bu amacia ticaret yollar! Gzerinde ve\nsehirlerin içinde ticcarlann barinmasi ve konaklamas!\niçin binalar, ayrica ticccarlarin mallanni rahatga alip\nsatabilecekleri ¢arsi ve pazarlar inga edilmistir. Bu\nyapilann bir kisminda sadece beliri mallarin satisi\nyapilirken bazilarinda ise pek gok irin yer almis, hatta\nbir kisminda iretim de yapilmistir.\nAsagidakilerden hangisi parçada bahsedilen\namaglarla yapiimis eserler arasinda yer almaz?",
+      "options": {
+        "A": "Arasta",
+        "B": "Bedesten",
+        "C": "Kervansaray",
+        "D": "Ribat",
+        "E": "Han"
+      },
+      "correct": "D",
+      "analysis": "ARASTA: Üstü genellikle tonoz veya çatıyla örtülü bir sokağın iki\nyanında karşılıklı sıralanan ve aynı cins malları satan dükkânların\nmeydana getirdiği çarşı.\nBEDESTEN: Osmanlı dönemi Türk şehirlerinde ticaret bölgesinin çarşı\niçindeki merkezi ve değerli malların saklanıp satıldığı bir bina türü.\nKERVANSARAY: Kervanların güvenliği ve konaklaması için anayol\nkenarında tesis edilen vakıf yapı.\nRİBÂT: Sınır boylarında ve stratejik mevkilerde askerî amaçlı\nmüstahkem yapılara verilen ad.\nHAN: genellikle uzun yollarda yol üzerinde, kentlerde, kasabalarda\nyolcuların hayvanlarıyla birlikte konaklamalarına yarayan yapı."
+    },
+    {
+      "id": "km-009",
+      "number": 9,
+      "topic": "Mimari Eserler",
+      "year": "2019 KPSS DKAB",
+      "stem": "islam kurumlan igerisinde;\ne sinir givenliçini saglama maksadiyla insa edilen,\ne sinirlarin genisl = ‘bin liste kervansaray\nolarak hizmet teuioe\ne lslam'in teblig edilmesi ve ilmi faaliyetler için de\nkullanilan\nyap! aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Ribat",
+        "B": "Zaviye",
+        "C": "Imaret",
+        "D": "Berid",
+        "E": "Menzil"
+      },
+      "correct": "A",
+      "analysis": "RİBÂT: Sınır boylarında ve stratejik mevkilerde askerî amaçlı müstahkem\nyapılara verilen ad. Ticaret yolları üzerindeki geçitlerde inşa edilen ribâtlar ise\nbölgede İslâmlaşma’nın tamamlanmasından sonra kervanların yol güvenliğini ve\nkonaklama ihtiyaçlarını sağlamaya yönelik birer kervansaraya dönüştü.\nZÂVİYE-TEKKE: Bir şeyhin yönetiminde tasavvuf eğitiminin verildiği mekân.\nİMARET: Osmanlı döneminde fakirlere ve medrese talebesine sıcak yiyecek\ndağıtmak amacıyla kurulmuş hayır müessesesi.\nBent (bend): Farsça olup Arapça’sı seddir. Bugün Türkçe’de suyu depolamak\namacıyla yapılanlara baraj, kabartmak amacıyla yapılanlara bağlama denmektedir.\nMENZİL: Osmanlı Devleti’nde resmî haberleşmeyi sağlayan posta teşkilâtı ve\nordunun konaklama noktaları için kullanılan bir terim"
+    },
+    {
+      "id": "km-010",
+      "number": 10,
+      "topic": "Mimari Eserler",
+      "year": "2021 KPSS",
+      "stem": "Hz. Omer devrinde sinirlara yakin bölgelere, savasta\nkullanilmak Uzere hazir bekletilen atlar ve savas\naletlerini koymak amacuyla binalar yapilmistir. Bu binalar\ndaha sonra askerlerin yerlesmesi amaciyla kullanilmis\nve sayilari gittikce artmistir. Emeviler ve Abbasiler\ndönemlerinde bu amar lapels ok yap1 insa edilmistir. Bu\nbinalarin bir kismi sinirlarin genislemesiyle birlikte i¢\nbölgelerde kalarak askeri énemini yitirmis ve ticcarlar,\nkimsesizler veya sufiler tarafindan kullanilmistir.\nBu parçada bahsedilen yapilar aşağıdakilerden\nhangisiyle isimlendirilmektedir?",
+      "options": {
+        "A": "Arasta",
+        "B": "Ribat",
+        "C": "Han",
+        "D": "Kervansaray",
+        "E": "Kümbet"
+      },
+      "correct": "B",
+      "analysis": "RİBÂT: Sınır boylarında ve stratejik mevkilerde askerî amaçlı müstahkem\nyapılara verilen ad. Ticaret yolları üzerindeki geçitlerde inşa edilen ribâtlar ise\nbölgede İslâmlaşma’nın tamamlanmasından sonra kervanların yol güvenliğini ve\nkonaklama ihtiyaçlarını sağlamaya yönelik birer kervansaraya dönüştü.\nARASTA: Üstü genellikle tonoz veya çatıyla örtülü bir sokağın iki yanında\nkarşılıklı sıralanan ve aynı cins malları satan dükkânların meydana getirdiği çarşı.\nKERVANSARAY: Kervanların güvenliği ve konaklaması için anayol kenarında\ntesis edilen vakıf yapı.\nHAN: genellikle uzun yollarda yol üzerinde, kentlerde, kasabalarda yolcuların\nhayvanlarıyla birlikte konaklamalarına yarayan yapı."
+    },
+    {
+      "id": "km-011",
+      "number": 11,
+      "topic": "Mimari Eserler",
+      "year": "",
+      "stem": "SORU 11 2020 KPSS İHL\nAsagidaki fotografta igten kubbe, distan piramidal gati\nile SrtWlU gift katli bir mezar aniti yer alir.\nme\n’ bay a IC) = \\\nPRs. hae\nAnnies, sz\nBu yap! formu aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Bedesten",
+        "B": "Ribat",
+        "C": "Kumbet",
+        "D": "Arasta",
+        "E": "Tekke"
+      },
+      "correct": "C",
+      "analysis": "KÜMBET: Bir mumyalık katı üzerinde silindirik veya çokgen gövdeli, içten\nkubbe, dıştan konik ya da piramidal çatı ile örtülü mezar anıtı.\nZÂVİYE-TEKKE: Bir şeyhin yönetiminde tasavvuf eğitiminin verildiği mekân."
+    },
+    {
+      "id": "km-012",
+      "number": 12,
+      "topic": "Mimari Eserler",
+      "year": "",
+      "stem": "Bi 2022 KPSS DİKAB\n\nislam mimari sanatinda;\n\ne Tiirklerle birlikte yayginlasan,\n\n¢ cenazelik veya mumyalik gibi isimlerle anilan bir\n\nbodrum kata sahip@a’™\ne silindirik veya cokgen gévde iizeri icten kubbe,\ndistan konik gat ile értiilen\n\nanitsal yap! aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Kimbet",
+        "B": "Kulliye",
+        "C": "Ribat",
+        "D": "Arasta",
+        "E": "Alem"
+      },
+      "correct": "A",
+      "analysis": "KÜMBET: Bir mumyalık katı üzerinde silindirik veya çokgen gövdeli, içten\nkubbe, dıştan konik ya da piramidal çatı ile örtülü mezar anıtı. Türkler’in\nİslâmiyet’ten önceki dönemlerden itibaren zengin bir mezar anıtı geleneğinin\nbulunması, İslâmî devirde türbe ve kümbet adı verilen iki değişik forma sahip\nmezar anıtının geniş ölçüde uygulanmasına yol açmıştır\nALEM: Tuğ, bayrak ve sancak gönderleriyle kubbe, külâh ve çatıların tepesine\ntakılan sembol; sınır taşı. MİMARİ. Yapıların kubbe, külâh ve çatıları üzerinde\nyer alan alemler, mimari görünüş ve ifadeyi tamamlayan, sembolize ettiği dinî\ninanç ve felsefî değerleri yücelten, ayrıca kurşun örtü kaplamasını tepede\nkuvvetlendirip açılmalarını önleyen unsurlardır."
+    },
+    {
+      "id": "km-013",
+      "number": 13,
+      "topic": "Mimari Eserler",
+      "year": "2022 KPSS",
+      "stem": "iHL\nElif, Osmanli'dan kalma tarihi bir evi gezmeye gider.\nEvin bahcesinde dolasirken ist iste yapilmis\nyalakgiklardan meydana getirilmis bir yapi dikkatini\ngeker. Incelediçinde yapinin, yalakgiklarin en\nUsttekinden birbirine akan ve énlerindeki havuza\ndokiilen bir sisteme sanidSatblinu gorir. Bir sre bu\nmimari unsuru izleyen Elif, akan suyun sinitisinin\nkendisinde ferahlik duygusu uyandirdiçini hisseder.\nBu parcgada bahsedilen mimari unsur\naşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Sarni¢",
+        "B": "Gesme",
+        "C": "Selsebil",
+        "D": "Sadirvan",
+        "E": "Alem"
+      },
+      "correct": "C",
+      "analysis": "SARNIÇ: Yağmur suyunu biriktirmek veya temiz su saklamak için kullanılan\ndepo.\nÇeşme: kelimesinin Farsça’da “göz” anlamındaki çeşmden geldiği umumiyetle\nkabul edilir. Su çıkan kaynak, pınar ve gözlere çeşm denilmesi, bunların akıtıldığı\nküçük yapılara çeşme adının verilmesine sebep olmuştur. Nitekim bahçe ve\nbostan kuyuları yer altı sularından beslendiği takdirde bunlara su sağlayan\ndeliklere de bugün göz denilir.\nSELSEBİL: İslâm mimarlığında ve bahçe geleneğinde su şırıltısı ve serinlik\nyayan estetik görünümlü su öğelerine verilen ad.\nŞADIRVAN: Abdest almak için camilerin yanına yapılan su tesisi. su\ntesislerinden başka bilhassa Türkler’in hâkim olduğu coğrafyada şadırvanlar inşa\nedilmiştir"
+    },
+    {
+      "id": "km-014",
+      "number": 14,
+      "topic": "Mimari Eserler",
+      "year": "",
+      "stem": "— 2023KPSSDKAB\ne Geometrik bir tasarimin igiincii boyuta aktarilmis\nuygulamasidir.\ne Petekler dizisi ya da hiicreler halinde istiflenmis\ngörüntii verir.\ne Bulundugu yerde hem tasiyici hem sisleyici islev\ngoriir. Gr\ne Dis yiizeylerdeki en etkili görüntisii minare\nserefelerindedir.\nOzellikleri verilen mimari unsur aşağıdakilerden\nhangisidir?",
+      "options": {
+        "A": "Mukarnas",
+        "B": "Cini",
+        "C": "Kalem isi",
+        "D": "Nis",
+        "E": "Kemer"
+      },
+      "correct": "A",
+      "analysis": "MUKARNAS: İslâm mimarisinde uygulanan bir geçiş unsuru. Petekler\ndizisi ya da hücreler halinde istiflenmiş görüntü veren mukarnas, bulunduğu\nyerde hem taşıyıcı hem süsleyici işlev gördüğünden statik ve plastik\ngörevleri birlikte üstlenerek diğer formlara göre çok farklı bir özellik taşır.\nMukarnas, geometrik bir tasarımın üçüncü boyuta aktarılmış bir uygulaması\nolduğu için ışık-gölge oyunlarıyla soyut anlamlara açılabilen, bu sebeple de\ngörünüş olarak müslüman sanatçının tasvirden uzak duran anlayışına cevap\nveren bir buluştur.\nÇİNİ (KÂŞÎ-SIRÇA) BEZEME. Çini Türk ve İslâm mimarisinde\ntezyinatın vazgeçilmez parçası olmuştur. Teknik farklılıklardan dolayı\ndeğişik özellikler gösteren çini sanatı sanat zevki ve teknolojinin\ngelişmesiyle her çağda farklı üslûplarla ortaya çıkmaktadır\nKALEM İŞİ (KALEMKÂRÎ). Binaların el değmeyecek kadar\nyükseklikteki kısımlarını bezemek için sıva üzerine doğal boyalarla yapılan\nsüslemeye bu ad verilmektedir. Kumaş üzerine fırça ile resim yapma tekniği\nde aynı adla anılmaktadır. Sıva yaşken yapılan resimleme tarzına “fresk”\ndenir.\nNİŞ: Kendisinden geniş bir mekana açılan ve duvar içine oyulmuş,\ngenellikle üstü kemer ya da mukarnas ile örtülü girinti ya da hücre.\nKEMER: Duvar yüzeylerinde veya kapı, pencere gibi açıklıkların üstünde\nyer alan ve çok defa eğri profiller veren kemerler bir yay biçiminde olup\nyarım daire, basık, sivri veya dilimli olabilmektedir. Bölge, devir, yapı tipi\nve kültürlere göre değişen kemer şekilleri bir mimarlık üslûbunun kimlik\nkazanmasında genellikle temel bir rol oynar. Her durumda strüktür değeri\ntaşıyan bir kemer, taşıyıcı unsurla örtücü unsurlar arasında yer alan geçiş\nkısmını teşkil eder. Bazan düz cepheleri hareketlendirmek üzere tamamen\ntezyinî bir değer taşıyan sağır kemerler de kullanılmaktadır."
+    },
+    {
+      "id": "km-015",
+      "number": 15,
+      "topic": "Mimari Eserler",
+      "year": "",
+      "stem": "— 2023 KPSS DKAB\nHz. Muhammed döneminden itibaren ezan sesinin uzak\nmesafelere ulastirilmasina ¢aba gösterilmistir. Bu\namagia ilk olarak Emevi valisi Mesleme b. Muhalled\ntarafindan Misir'da camiye eklenen minareler, baslarda\nbelli bir forma sahip değildir. Sonraki suirecte yapildiklari\nbölgede bulunan malzemelerden de yararlanarak cesitli\nformlarda yapilmaya baslanmistir. Ormegin ispanya ve\nMisir'da tas; Suriye ve Anadolu’da tas ve tugla; Irak,\nIran ve Afganistan’da tugla-gibj,malzemelerin kullanildigi\ngériilmektedir. mush iat yuvarlak, dort kése,\nsade yahut bezemeli olan minareler Islam diinyasinin\ndogusunda ve batisinda farkli 6zellikler kazanmistir.\nZamania dini mimarinin en éönemli unsurlarindan biri\nhaline gelen minarelerin en giizel 6meklerine Osmanli\nd6éneminde ulasilmistir.\nBu parçadan hareketle islam mimarisi hakkinda\nasaQidaki yargilarin hangisine ulasilamaz?",
+      "options": {
+        "A": "Yerel unsurlarla harmanlanmis bir yapiya sahiptir.",
+        "B": "Gelismesinde pratik ihtiyaglarin etkisi vardir.",
+        "C": "Islevselliçin yaninda sanatsal ézelliklere de énem verilmistir.",
+        "D": "Belli bir sekle ve standarda ulagmak amaclanmistir.",
+        "E": "Yenilik ve degisimlere agiktir."
+      },
+      "correct": "D",
+      "analysis": "→ Yerel unsurlardan faydalanmıştır (Yapı malzemeleri)\n → Gelişimleri hızlı ve pratik olmuştur\n → Sanat ve işlevselliğe önem verilmiştir\n → Yenilik ve değişime açık olmuştur\n → Farklı kültürler, Farklı yapı malzemelerinden dolayı şekil ve standart\nolmamış"
+    },
+    {
+      "id": "km-016",
+      "number": 16,
+      "topic": "Mimari Eserler",
+      "year": "",
+      "stem": "0s KPSSHLSSSSSSSSSSSS\nOsmanli padisah ve hanedan ilyelerinin birgogu basta\nIstanbul olmak iizere cesitli sehirlerde camiler insa\nettirmislerdir. Bu camilerin diger pasalarin ve devietin\nileri gelenlerinin yaptirdig: camilerden ayirt edici\n6zellikleri; iglerinde padisahlarin namaz kilmasi için\nayrilmis sultan mahfili bulugnmasi, birden fazla minarenin\nve minarelerde birden fazla serefenin yer almasidir.\nSultan veya onlarin en yakinlan tarafindan yaptirilmalan\nsebebiyle bu camilere selatin camileri denilmistir.\nAsagidakilerden hangisi bu parçada bahsedilen\ncamilere Ornek verilemez?",
+      "options": {
+        "A": "Nuruosmaniye Camii",
+        "B": "Beyazit Camii",
+        "C": "Sehzade Camii",
+        "D": "Sah Melek Camii",
+        "E": "Bursa Ulu Camii"
+      },
+      "correct": "D",
+      "analysis": "NURUOSMANİYE KÜLLİYESİ: İstanbul’da XVIII.\nyüzyılın ilk yarısında I. Mahmud tarafından yaptırılan külliye\nBEYAZIT II CAMİİ ve KÜLLİYESİ: İstanbul’da Sultan II.\nBayezid tarafından yaptırılan selâtin camii ile ek binaları.\nŞEHZADE KÜLLİYESİ: İstanbul’da XVI. yüzyılın ilk yarısı\nsonunda inşa edilen külliye. Kanuni Sultan Süleyman’ın,\nManisa sancağında vali iken 950 (1543) yılında vefat eden oğlu\nMehmed adına yaptırdığı Şehzade Külliyesi\nBURSA ULUCAMİİ: Minberindeki tarihten 802 (1399-1400)\nyılında tamamlandığı anlaşılan cami ve külliyeyi I. Bayezid\nyaptırmıştır.\nŞAH MELEK CAMİİ: Edirne’de XV. yüzyılın ilk yarısında\ninşa edilen cami ve türbe. Şehrin batısında Kapıkule yolu\nüzerinde Gazi Mihal Köprüsü başında yer alan cami, I.\nMehmed ve II. Murad dönemlerinde Rumeli beylerbeyi olan\nŞah Melek Paşa tarafından 832 (1429) yılında yaptırılmıştır."
+    },
+    {
+      "id": "km-017",
+      "number": 17,
+      "topic": "İslam Sanatları",
+      "year": "",
+      "stem": "SORU 1- 2019 KPSS DKAB\n\nMinyatir sanati ile ilailhotasels aşağıdaki ifadelerden\n\nhangisi yanlistir?",
+      "options": {
+        "A": "Turk Islam minyaturleri, genellikie sematik tarzda ve bilimsel amaglarla yapilmistir.",
+        "B": "Derinlik duygusu verilmeden gerceklikten uzak olarak yapilan ku¢uk boyutlu resimlerdir.",
+        "C": "Kitreli suya od ilave edilmis boyalar kullanilarak hazirianir.",
+        "D": "Cografya, tip, anatomi ve astronomi gibi alanlarda yazilan eserierde kullanilmistir.",
+        "E": "Donemin yasayis bigimini ortaya koyan Onemli tarihi bilgiler sunmaktadir."
+      },
+      "correct": "C",
+      "analysis": "MİNYATÜR: Genellikle el yazması kitaplarda yer alan küçük boyutlu renkli\nresim. Metni açıklamak amacıyla kitap sayfalarına veya bir albüm içinde\ntoplanmak için tek yaprak halinde suluboya ve altın, gümüş yaldızla yapılan\nminyatürler, ışık-gölge oyunlarıyla derinlik duygusu kazandırılmayan küçük\nboyutlu resimlerdir. Papirüs, parşömen ve fildişi gibi farklı malzemeler\nüzerine yapılan küçük resimlere de minyatür denilmekte ve bunların ilk\nörneklerinin eski Mısırlılara ait olduğu görülmektedir.\nEBRU: Kitreli su üzerine serpilen boyalarla bezenmiş kâğıt ve bunu\nhazırlama sanatı."
+    },
+    {
+      "id": "km-018",
+      "number": 18,
+      "topic": "İslam Sanatları",
+      "year": "2022 KPSS İHL",
+      "stem": "Kutupnanege arasurma yapan bir ogrenci, Musiuman bir\nAlim tarafindan bitki tirlerine dair erken dönemlerde\nkaleme alinmis yazma bir eseri incelemektedir. Esere\ndikkatlice baktiçinda kimi sayfalarin ortalarinda kigik\ncigek resimlerine yer verildiçini gérir. Kullanilan bu\nfigiirlerin ilgili sayfalarda bahsedilen bitki turlerini tasvir\nettiçini anlar. Okumaya EproPetininde bunlarin kitabin\nkonusunu agiklayan birer araci unsur ve anlatimt\nkolaylastiran gorse! malzeme olarak kullanildigt\nsonucuna ulasir.\nBu parçada bahsedilen eserdeki islam sanati\naşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Tezhip",
+        "B": "Minyatar",
+        "C": "Hat",
+        "D": "Kati",
+        "E": "Hilye"
+      },
+      "correct": "B",
+      "analysis": "MİNYATÜR: Genellikle el yazması kitaplarda yer alan küçük boyutlu renkli\nresim. Metni açıklamak amacıyla kitap sayfalarına veya bir albüm içinde\ntoplanmak için tek yaprak halinde suluboya ve altın, gümüş yaldızla yapılan\nminyatürler, ışık-gölge oyunlarıyla derinlik duygusu kazandırılmayan küçük\nboyutlu resimlerdir. Papirüs, parşömen ve fildişi gibi farklı malzemeler\nüzerine yapılan küçük resimlere de minyatür denilmekte ve bunların ilk\nörneklerinin eski Mısırlılara ait olduğu görülmektedir.\nTEZHİP: Yazma kitap, levha ve murakka ‘ların bezenmesinde ezilmiş varak\naltın ve çeşitli renklerin kullanılmasıyla uygulanan süsleme sanatı.\nHAT: Arap harflerinden doğarak İslâm medeniyetinde müstakil ve olağan üstü\nbir mevki kazanan güzel yazı sanatı.\nKATI ‘: Kâğıt veya deri oyma sanatı.\nHİLYE: Bilhassa Hz. Peygamber’in fizikî özellikleri, bunları anlatan\nedebî eserler ve aynı konuda hüsn-i hatla yazılmış levhalar için\nkullanılan terim."
+    },
+    {
+      "id": "km-019",
+      "number": 19,
+      "topic": "İslam Sanatları",
+      "year": "",
+      "stem": "SORU 3 2019 KPSS DKAB\nEl sanatlar! kursunda 6gretmen, dgrencilerine birer 6dev\nvermistir. Ayse, bir kagit Uzerindeki sekli cikartip deri,\ncam veya karton Uzerine yapistiracaktir. Ahmet ise,\ngesitli bigimlerdeki levhalari renklendirip sirladiktan\nsonra uno @ow\nBuna gore, 6grenci azirlayacaklari Gdevierin\nilgili oldugu isiam sanatlari aşağıdakilerin\nhangisinde sirastyla verilmistir?\n\nAyse Ahmet",
+      "options": {
+        "A": "Ebru gini",
+        "B": "Kat\" tezhip",
+        "C": "Cini tezhip",
+        "D": "Kat’: gini",
+        "E": "Gini ebru"
+      },
+      "correct": "D",
+      "analysis": "KATI ‘(KAT ‘): kâğıt veya deri üzerine çizilmiş yazı, motif yahut bir\nşekli oyup çıkararak bir başka kâğıt ya da deriye yapıştırmak suretiyle\ngerçekleştirilen bir sanatın adıdır. Bu şekilde yapılmış esere kātıa\n(mukatta ‘), sanatkârına kātı‘ ve kattâ‘ denir.\nÇİNİ: Türk-İslâm sanatında zirveye ulaşan en renkli iç ve dış mimari\nsüsleme unsuru. Çeşitli biçimlerdeki levhaların renklendirilip\nsırlanarak fırınlanması sonucu, eriyen sırın çini hamurundan yapılmış\nlevha üzerinde meydana getirdiği koruyucu saydam tabaka çini\nsanatının esası olmuş ve kullanıldığı mimari süslemeye solmayan bir\nrenklilik sağlamıştır."
+    },
+    {
+      "id": "km-020",
+      "number": 20,
+      "topic": "İslam Sanatları",
+      "year": "",
+      "stem": "Soru 4: 2021 KPSS-DKAB-D\nMislimaniar ilahi kelam olmasi sebebiyle Kur'an-t\nKerim’e 6zel bir nem vermislerdir. Bu önem sadece\nonun emirlerinin uygulanmasi ve hayata tatbik\nedilmesiyle sinirli değildir. Ayni zamanda yogun bir\nestetik kaygiy! da beraberinde getirmistir. Mislimanlar,\nonun kagidindan cildine, murekkebinden yazisina kadar\nher unsurunu giizellestirmeighn caba sarf etmislerdir.\nKur'an mushaflarinin ilk sayfalarinin farkli renkler ve\nfigdrlerle sislenmesi bunun dikkat cekici érnegini\nolusturmaktadir.\nBu érmnekle kastedilen siisleme sanati\naşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Murakka",
+        "B": "Minyator",
+        "C": "Ebru",
+        "D": "Tezhip",
+        "E": "Hat"
+      },
+      "correct": "D",
+      "analysis": "MURAKKA ‘: Güzel yazı örneklerinin bir araya getirilmesiyle\nhazırlanan albüm.\nTEZHİP: Yazma kitap, levha ve murakka ‘ların bezenmesinde ezilmiş varak\naltın ve çeşitli renklerin kullanılmasıyla uygulanan süsleme sanatı."
+    },
+    {
+      "id": "km-021",
+      "number": 21,
+      "topic": "İslam Sanatları",
+      "year": "",
+      "stem": "a eS eS Se\nBir televizyon kanalinda gergeklestirilen bilgi\nyarigmasinda, yarigmactya su şekilde bir soru\nydneltilmistir: :\n\n“El yazmasi eserlerd CARA hgicint olusturan\n\ntezhiplenmis sayfala id verilir?”\n\nBuna g6re yarigmaci, aşağıdakilerden hangisini\n\ntercih ederse soruyu dogru cevaplamis olur?",
+      "options": {
+        "A": "Serievha",
+        "B": "Murakka",
+        "C": "Peng",
+        "D": "Akkase",
+        "E": "Basmakam"
+      },
+      "correct": "A",
+      "analysis": "SERLEVHA: Yazma eserlerde metnin başladığı karşılıklı\ntezhiplenmiş sayfalar.\nPENÇ: tezhip sanatının başlıca motiflerinden biridir. Çeşitli çiçeklerin\nenine kesitinin stilize edilmesiyle ortaya çıkmıştır.\nAKKÂSE: Eski yazma kitaplarda kâğıdın yazı sahasının ayrı, etrafının\nayrı renge boyanmasına “akkâse”, böyle kâğıtlara da “akkâseli kâğıt”\ndenilir.\nBAŞMAKAM: Hilye bölümü Buraya besmele veya eûzû besmele,\nbazan da besmelenin içinde geçtiği âyet (en-Neml 27/30) yazılır."
+    },
+    {
+      "id": "km-022",
+      "number": 22,
+      "topic": "İslam Sanatları",
+      "year": "",
+      "stem": "SORU 6-2017 KPSS.\nHisnihat, Arap harflerinden dogarak Islam\nMedeniyeti’nde mistakil ve olaganistii bir mevki\nkazanan giizel yazi sanatina verilen isimdir. islam’in ilk\nyillarindan itibaren Kur’an-1 Kerim’e verilen degerin bir\ng6stergesi olarak geligen bu sanat dalinda pek cok tir\nortaya cikmistir ve bunlarin önemli,bir kismi Osmanli\nDénemi’nde geliserek zirveye ulasmistir.\nBuna g6re, aşağıdakilerden hangisi Osmanli'da\nzirveye ulasgan bu tiirlere 6rnek verilemez? |",
+      "options": {
+        "A": "Siilis",
+        "B": "Nesih",
+        "C": "Kufi",
+        "D": "Divani",
+        "E": "Rik'a |"
+      },
+      "correct": "C",
+      "analysis": "SÜLÜS: hat sanatında genellikle ağzı 3 mm. genişliğindeki kamış\nkalemle yazılan çok işlenmiş en eski yazı çeşididir.\nNESH: hat sanatında özellikle kitap istinsahında ve basma eserlerde\nyaygın biçimde kullanılan bir yazı çeşididir.\nKÛFÎ: Düzenli, köşeli, dik ve yatay harfleriyle geometrik çizgilere\ndayanan Arap yazısı. Arapça hat sanatında yaygın olarak kullanılan bir\nyazı türüdür. İslam hat sanatının en eski bilinen yazı türü olan kûfi,\nismini Kufe'den almıştır.\nDİVANÎ: Osmanlı idarî teşkilâtında özellikle resmî yazışmalarda\nkullanılmak üzere geliştirilen bir yazı çeşidi.\nRİKA ‘: hat sanatında boyutları belirlenmiş küçük kâğıt ve parşömen\nparçaları üzerine süratle yazılan yazının adı olmuştur.\nAKLÂM-ı SİTTE: İslâm hat sanatında, aynı yazının farklı tarz ve\nüslûpları mânasında “şeş kalem” diye de adlandırılan altı hat.\nOsmanlılar, yazı çeşidi olarak aklam-ı sitte (sülüs, nesih, tevki', rika',\nmuhakkak, reyhanî,) ile ma'kili, kûfîyi kullanmışlardır."
+    },
+    {
+      "id": "km-023",
+      "number": 23,
+      "topic": "İslam Sanatları",
+      "year": "2020 KPSS DKAB",
+      "stem": "7\nHat, Islam’in ilk yillarindan itibaren Kur'an-1 Kerim’e\ngösterilen saygi ve sevginin bir yansimasi olarak oldukga\ndönemsenmis ve zamanla mistakil bir sanat dalina\ndéniismiistir. Bu sai li kiltir ve\nmedeniyetlerin de et azi turd ortaya\ngikmistir.\nBuna gore aşağıdakilerden hangisi bu yazi tirleri\narasinda yer almaz?",
+      "options": {
+        "A": "Kufi",
+        "B": "Sulus",
+        "C": "Talik",
+        "D": "Nesih",
+        "E": "Murakka"
+      },
+      "correct": "E",
+      "analysis": "MURAKKA: Güzel yazı örneklerinin bir araya getirilmesiyle\nhazırlanan albüm.\nTALİK: Altı çeşit yazının dışında İran’da ortaya çıkan kadîm bir yazı\ntürü\nAKLÂM-ı SİTTE: İslâm hat sanatında, aynı yazının farklı tarz ve\nüslûpları mânasında “şeş kalem” diye de adlandırılan altı hat (sülüs,\nnesih, tevki', rika', muhakkak, reyhanî)\nKÛFÎ: Düzenli, köşeli, dik ve yatay harfleriyle geometrik çizgilere\ndayanan Arap yazısı. Arapça hat sanatında yaygın olarak kullanılan bir\nyazı türüdür. İslam hat sanatının en eski bilinen yazı türü olan kûfi,\nismini Kufe'den almıştır."
+    },
+    {
+      "id": "km-024",
+      "number": 24,
+      "topic": "İslam Sanatları",
+      "year": "2019 KPSS İHL",
+      "stem": "v os Vv\nWz\no ANS 6}\nWA OSY. we\nHat sanatinda;\ne yukarida bir érnegi gérillen,\ne cift ve karsilikli şekilde yazilmis olan,\ne genellikle dergah ve tekke duvarlarini sUsleyen,\ne Alib. Yahya Sufi ve Mehmet Sefik Bey gibi\nustalarca giizel Srnekleri verilen\nyazi bigimi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Kufi",
+        "B": "Musenna",
+        "C": "Siyakat",
+        "D": "Reyhani",
+        "E": "Rika"
+      },
+      "correct": "B",
+      "analysis": "MÜSENNÂ: Çift ve karşılıklı yazılmış aynalı yazı. Osmanlılar’da\nmüsennâ yazı tasavvuf ve tarikatlarda da rağbet görmüş, dergâh ve\ntekkelerde, ayrıca halk arasında çok sevilmiş, Mevlânâ adı Mevlevî\nsikkesi, Ali adı Bektaşî tâcı şeklinde yazılmıştır. Ali b. Yahyâ Sûfî’nin\nTopkapı Sarayı Bâb-ı Hümâyun’un Ayasofya Camii’ne bakan yüzüne\n883 (1478) tarihinde yazmış olduğu besmele ile Hicr sûresinin 45-48.\nâyetlerinin yer aldığı kitâbenin üst kısmındadır.\nSİYÂKAT: Osmanlı Devleti’nde idarî ve malî kayıtlarda kullanılmış\nbir yazı türü.\nREYHÂNÎ: Genellikle mushaf yazımında kullanılan, altı çeşit yazıdan\nbiri."
+    },
+    {
+      "id": "km-025",
+      "number": 25,
+      "topic": "İslam Sanatları",
+      "year": "",
+      "stem": "pa a A\nee a eo\nSiS ZARA S ey ce aS\nPek BES ES = = Vex SS) ae oe\nSee ESS =\\ . SEN fost: EN\neo Boa SS eS foe oe\nwe) Bean y Ss Babee: S)\nMo pe ee\n>: fe ee a\n<j a ea SES q SD\nRRS 5 up fn eo eS\nCoD BLS Seer aS\nBoho) SSS SS Pag 3\n25: Babee Ne OS OS <i Ge\n(al ee a eee I\n= BS ESE Osy Peg Seas a? BSN\n(aS pees ea St 8\na beep = eee\nPS Bish Soa ee A: eee\nWel wee. a\noh A ate eee eee 5 ae\npea i ewe oe. eae: Sey\n\nef A nee eee = pexecrees *)\n\nKeren GES Se Oe\nEmine Servet Hanim'in 1872 yilinda hUsnuhat sanatiyla\nyapmis oldugu bu levhada, Hz. Muhammediin fiziki ve\nablaki Szellikleri anlatiimaktadir.\n\nBu tir levhalara Islam sanatinda verilen isim\naşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Hise",
+        "B": "Serat",
+        "C": "Kors",
+        "D": "Tezhip",
+        "E": "Murakka"
+      },
+      "correct": "A",
+      "analysis": "HİLYE: Bilhassa Hz. Peygamber’in fizikî özellikleri, bunları anlatan\nedebî eserler ve aynı konuda hüsn-i hatla yazılmış levhalar için\nkullanılan terim.\nBERAT: Bir tayini, bir vazife veya muafiyetin verildiğini gösteren,\nüzerinde padişahın tuğrası bulunan belge.\nMURAKKA: Güzel yazı örneklerinin bir araya getirilmesiyle\nhazırlanan albüm.\nTEZHİP: Yazma kitap, levha ve murakka ‘ların bezenmesinde ezilmiş varak\naltın ve çeşitli renklerin kullanılmasıyla uygulanan süsleme sanatı.\nKATI ‘(KAT ‘): kâğıt veya deri üzerine çizilmiş yazı, motif yahut bir\nşekli oyup çıkararak bir başka kâğıt ya da deriye yapıştırmak suretiyle\ngerçekleştirilen bir sanatın adıdır. Bu şekilde yapılmış esere kātıa\n(mukatta ‘), sanatkârına kātı ve kattâ denir."
+    },
+    {
+      "id": "km-026",
+      "number": 26,
+      "topic": "İslam Sanatları",
+      "year": "",
+      "stem": "Islam'da putlara tapma yasak oldugu için putlastirmaya\ngétiirecek insan tasvirlerinin yapilmasi da uygun\ngériilmemistir. Bu nedenle Hz. Muhammed’in resminin\ncizilmesi de yasaklanmistir. Bundan dolay1\nMislimantlar, Hz. Muhammed'i görenlerin\nanlattiklarindan yola smarisanun fiziki ézelliklerini\nigeren eserler iiretmisle Bu eserlerden biri hUsniihat\nile yazilan genellikle dért halifenin isminin de yer aldigi\nlevha seklindeki siislemelerdir.\n\nBu siislemelere verilen isim aşağıdakilerden\nhangisidir?",
+      "options": {
+        "A": "Minacat",
+        "B": "Naat",
+        "C": "Hilye",
+        "D": "Kaside",
+        "E": "Meviit"
+      },
+      "correct": "C",
+      "analysis": "HİLYE: Bilhassa Hz. Peygamber’in fizikî özellikleri, bunları anlatan\nedebî eserler ve aynı konuda hüsn-i hatla yazılmış levhalar için\nkullanılan terim.\nMÜNÂCÂT: Klasik Şark edebiyatlarında konusu Allah’a yakarış olan\nmanzumelerle bunların bestelenmiş şekillerine verilen ad.\nNAAT: Hz. Peygamber için yazılan övgü şiiri.\nKASİDE: Arap, Fars ve Türk şiirinde en çok kullanılan eski ve uzun\nbir form.\nMEVLİD: Hz. Peygamber’in doğumu; doğum yıl dönümü vesilesiyle\nyapılan törenlere verilen isim; bu törenlerde okunmak üzere yazılmış\neserlerin ortak adı."
+    },
+    {
+      "id": "km-027",
+      "number": 27,
+      "topic": "İslam Sanatları",
+      "year": "2022 KPSS",
+      "stem": "DiIKAB\nHat sanatinda uzmanlasmak ve hattat unvaniyla\nbilinmek isteyen talebe, uzun ve yorucu bir siirece\ngirerdi. Hattatlik yolculugunda talebenin gegmesi\ngereken en önemii merhale kitaplara kendi ismini\nyazabilme yetkisine kavusmasiyd!. Yazdig! yazilarin\naltina imza hovebimestiagee ys: tarafindan icazet\nverilmesi, artik talebenin hattat olarak kabul edildigi\nanlamina gelmekteydi.\nTalebenin aldig: bu yetkiye verilen isim\nasa@idakilerden hangisidir?",
+      "options": {
+        "A": "istif",
+        "B": "Ketebe",
+        "C": "Murakka",
+        "D": "Meşk",
+        "E": "Karalama"
+      },
+      "correct": "B",
+      "analysis": "KETEBE: Bir hattatın yazdığı yazının altına koyduğu imza.\nİSTİF: Hat sanatında harf ve kelimelerin üst üste getirilerek âhenkli ve\ngöze hoş gelecek bir şekilde yerleştirilmesi.\nMURAKKA: Güzel yazı örneklerinin bir araya getirilmesiyle\nhazırlanan albüm.\nMEŞK: Hüsn-i hat, tezhip, musiki gibi sanatların eğitim ve\nöğretiminde takip edilen geleneksel usul\nÂHAR: Hat, tezhip ve minyatür sanatlarında kullanılan kâğıt üzerine\nsürülen koruyucu tabaka."
+    },
+    {
+      "id": "km-028",
+      "number": 28,
+      "topic": "İslam Sanatları",
+      "year": "",
+      "stem": "SORU 12- 2020 KPSS DKAB\n“Muslumanlaria Hristiyanlarin, Araplarla Avrupalilarin bir\ndinya içinde gittikce kaynastig1 su Zamanda Islam'in\nAvrupa’ya yaptig! tesiri incelemek son derece isabetli bir\ngalismadir. Orta Ga Hristiyan yazarlarinin zihinlerde\ntablosunu gizdikleri Islam’in, tamamen iftira mahsuld\noldugu ¢oktandir bilinmektedir. Gegen asir boyunca\narastirmacilarin yaptiklari tetkikler sayesinde Batililarin\ngézleri 6ninde daha objektif bir sekil belirmektedir.\nFakat biz Avrupalilari ete ham kaltGrGne olan\nborcumuzu gérmeye: . Gegmisten gelen\nmirasimiza Islam’in ya tesirin kiymet ve kadrini\nbazen kicgimstyor bazen de tamamen gérmezden\ngeliyoruz. Musitimantiarla daha iyi mUnasebetler\nkurabilmek için bor¢glarimizin tamamint itirafa mecburuz.\nOnu saklamak ve inkar etmek sahte bir gurur alametidir.”\nMontgomery Watt’in bu s6zlerinden asgaGidakilerin\nhangisi gikarilamaz?",
+      "options": {
+        "A": "Avrupalilarin islam’a yonelik onyargilarinin bulundugu",
+        "B": "Islam‘in, Avrupa koltdrandn olusumuna sagladigi katkinin gormezden gelindigi",
+        "C": "Kultarler arasi etkilesimin Islam‘a iliskin yerlesik kabulleri sorgulanir kildigi",
+        "D": "Ganumuzde yapilan galismalarin dogru degerlendirmeler için bir agama oldugu",
+        "E": "islam medeniyetinin olumsuz taninmasinda Maslumaniarin da etkisinin oldugu"
+      },
+      "correct": "E",
+      "analysis": "“Müslümanlarla Hristiyanların, Araplarla Avrupalıların bir dünya\niçinde gittikçe kaynaştığı şu zamanda İslam’ın Avrupa’ya yaptığı tesiri\nincelemek son derece isabetli bir çalışmadır. Orta Çağ Hristiyan\nyazarlarının zihinlerde tablosunu çizdikleri İslam’ın, tamamen\niftira mahsulü olduğu çoktandır bilinmektedir (1). Geçen asır\nboyunca araştırmacıların yaptıkları tetkikler sayesinde Batılıların\ngözleri önünde daha objektif bir şekil belirmektedir (2). Fakat biz\nAvrupalıların kör gözü, İslam kültürüne olan borcumuzu görmeye\nmanidir. Geçmişten gelen mirasımıza İslam’ın yaptığı tesirin\nkıymet ve kadrini bazen küçümsüyor bazen de tamamen\ngörmezden geliyoruz (3). Müslümanlarla daha iyi münasebetler\nkurabilmek için borçlarımızın tamamını itirafa mecburuz. Onu\nsaklamak ve inkâr etmek sahte bir gurur alametidir. (4)”\nA şıkkı-1 B şıkkı-2 C şıkkı-3 D şıkkı-4"
+    },
+    {
+      "id": "km-029",
+      "number": 29,
+      "topic": "İslam Sanatları",
+      "year": "",
+      "stem": "eU¥e2e KPSo VIRAD\npf) Cato Deo\nislam’da Allah’in kulli olan mahiyetinin higbir seyi\ndisarida birakmayacaGina inanildiçindan tevhit her tirla\ntemsilin 6tesindedir. Bununla birlikte MisiGman\nsanatgilar Yuce Yaratici’nin alemdeki varliçini sanat\neserlerine yansitmak istediklerinde ahenk unsurunu 6n\nplana gikarmislardir. Allah-alem arasindaki ahengi\nyansitan sisleme araglarindan biri de yukaridaki şekilde\ngGrilen ve girisik bezeme adi verilen motiftir. Girisik\nbezemenin tek bir noktadan baslayip sonsuz bir şekilde\nkendini tekrar ettikten sonra basladigi nokta ile\nbirlegsmesiyle Allah-alem iligkisinin bir temsili amaglanir.\nBéylece Allah’in olgu ve olaylarin altinda yatan birligi\n6ne gcikarilmaya galisilir.\nBu parçada aşağıdakilerden hangisi vurgulanmistir?",
+      "options": {
+        "A": "Alemdeki bitip tukenmez cesitliliçin altinda ilahi birlik fikrinin yattigi",
+        "B": "Islam sanatinin diger sanatlardan Usttn oldugu",
+        "C": "istam’da igkin bir yaratic! tasavvurunun 6ne giktig!",
+        "D": "Sanatin, Allah'in birliçini ortaya koymadaki en gigli argiman oldugu",
+        "E": "Her bir sanat dalinin igerisinden ¢iktig: kiltGrden unsurlar tagidigi"
+      },
+      "correct": "A",
+      "analysis": "Metindeki son cümle Allah’ın olgu ve olayların altında yatan birliği\nöne çıkarmaya çalışmıştır ifadesi A şıkkındaki Alemdeki bitip\ntükenmez çeşitliliğin altında ilahi birlik fikrinin yattığı ile paraleldir\nAlemin neresine bakarsan bak her kapı Allaha ulaştırır"
+    },
+    {
+      "id": "km-030",
+      "number": 30,
+      "topic": "İslam Sanatları",
+      "year": "2015 KPSS DKAB",
+      "stem": "Islam sanati, sadece Islam’dan séz eden sanat\nanlamina gelmemektedir; bunun yant sira variig!, Islam\ndisiincesi açısından canlandiran bir sanat metodudur.\nIslam sanatinin temel amaci, giizel ile gergek arasindaki\nahenk ve uyumu yakalayabilmektir. CGnki gizel;\nkainatta bir gergek, gergek ise giizelin dorugudur. iste\nIslam ile sanat arasindaki iligki bu dorukta aranmalidir.\nBuna gGre asaGidakilerden hangisi sé6ylenemez?",
+      "options": {
+        "A": "Sanatin Islami olmasi, konusu kadar isleviyle de iligkilidir.",
+        "B": "Varlik ile estetik birbirini tamamlayanjiki/ayrhakikattir.",
+        "C": "Islam sanati, Islam disiincesinin nihai yorumudur.",
+        "D": "Islam sanati, varig: Islam fikriyati ile ele alir.",
+        "E": "Islam sanati, gergegi giizelin Gzerinde tutar."
+      },
+      "correct": "E",
+      "analysis": "İslam sanatı sadece İslam’dan söz eden sanat anlamına\ngelmemektedir bunun yanı sıra varlığı islam düşüncesi açısından\ncanlandıran bir sanat metodudur (1). İslam sanatının temel amacı\ngüzel ile gerçek arasındaki ahenk ve uyumu yakalayabilmektir (4).\nÇünkü güzel kainatta bir gerçek ise güzelin doruğudur (2). İşte\nislam ile sanat arasındaki ilişki bu dorukta aranmalıdır (3).\nA şıkkı-1 B şıkkı-2 C şıkkı-3 D şıkkı-4"
+    },
+    {
+      "id": "km-031",
+      "number": 31,
+      "topic": "İslam Sanatları",
+      "year": "2015 KPSS DKAB",
+      "stem": "Hisn-i hattin, genellikle Islam dininin resim ve heykel\nyapimina mesafeli durmasi nedeniyle gelistigi\ndisitinilir. Bu diigiince yabana atilacak bir yaklagim\nolmamaklia birlikte gergegi bitiiniyle izah etmekten de\nuzaktir. Zira --—.\nBu parga asag@idakilerden hangisiyle devam\nedebilir?",
+      "options": {
+        "A": "yazma eserlerde cok sayida insan ve hayvan minyatireri de vardir",
+        "B": "Kur’an-1 Kerim ve hadis yazimi da hiisn-ii hatti gelistirmistir",
+        "C": "matbaanin gecikmesi el yazmalarina verilen}6Gnemle de yakindan iliskilidir",
+        "D": "yazinin, resmin yegane alternatifi oldugu sdylenebilir,",
+        "E": "soyutilugun estetik bir forma)dékiilmesi hiisn-i hatt: gelistirmistir"
+      },
+      "correct": "A",
+      "analysis": "Uzaktır demesinden dolayı minyatür sanatında insan ve hayvan figürleri vardır"
+    },
+    {
+      "id": "km-032",
+      "number": 32,
+      "topic": "İslam Sanatları",
+      "year": "2016 KPSS",
+      "stem": "Sanat, diger entelektiel ve kiltirel etkinlikler içinde her\nzaman önemini korumustur. Cinkii sanat, mananin\nforma dékilmesi ve soyut olanin g6riiniir kilinmas1\nbakimindan ¢gok 6énemii bir ifade tarzidir. Oyle ki dinin\nmuhataplarinin anlamakta gii¢lik ¢cektigi soyut bir\nhusus, sanat sayesinde bazen ¢gok daha somut ve\n¢arpici bir bigimde ifade edilebilmektedir.\nBu parçada aşağıdakilerden hangisi\nvurgulanmaktadir?",
+      "options": {
+        "A": "Sanat ile din arasindaki fark, s6ylemlerinde gizlidir.",
+        "B": "Sanatin degeri, ifade ettigi dint mananin biyuUklagi ile Slgilir.",
+        "C": "Garpici ifade tarzi, sanati din için vazgegilmez kilmaktadir.",
+        "D": "Dini hakikatlerin kesfedilmesi ancak sanatla mimkindir.",
+        "E": "Dinin sembolik anlatilarini sanat daha anlasilir kilar."
+      },
+      "correct": "E",
+      "analysis": "Soyut bir husus sanat sayesinde bazen daha somut ve çarpıcı bir\nbiçimde ifade edilir\nDinin sembolik anlatılarını sanat daha anlaşılır kılar"
+    },
+    {
+      "id": "km-033",
+      "number": 33,
+      "topic": "İslam Sanatları",
+      "year": "",
+      "stem": "Soru 17: 2016 KPSS\n\nMuzik, resim ve edebiyat gibi sanat dallarinin, farklt\n\nkdltdrel unsurlarla sirekli bir etkilegim igerisinde oldugu\n\ntartismasizdir. Bu durum belirli Sigide mimari için de\n\nge¢erli olmakla birlikte kultdrel etkinin mimariye\n\nyansimasi sinirlidir. Zira bir mekan yaratilirken Sncelikli\n\nolarak onun islevselligi dikkate alinir. Bundan dolayidir\n\nki mimaride hava, toprak ve malzeme gibi etkenler,\n\ngenellikle kulture! 6gelerden daha belirleyici\n\nOlabilmektedir.\n\nBu parçada inang ve miman iliskisiyle ilgili olarak\n\naşağıdakilerden hangisi vurgulanmaktadir?",
+      "options": {
+        "A": "Inang, mimari eserlerin ingasinda temel belirleyici unsurdur.",
+        "B": "Mekantarin yaratilmasinda kaltdrel unsurlarin etkisi biyaktar.",
+        "C": "Cografi gevrenin mimari yapilara etkisi sanildiçindan azdir.",
+        "D": "Mimaride kullanigliik ve imkanlar, inang ve kdltdre göre daha belirleyicidir.",
+        "E": "Mimaride kullanilan sislemeler sanatin evrenselliçini gösterir."
+      },
+      "correct": "D",
+      "analysis": "Mimaride hava, toprak ve malzeme gibi etkenler genellikle kültürel\nöğelerden daha belirleyici olabilmektedir ifadesi ile kültür ve inanca\ngöre daha belirleyicidir"
+    },
+    {
+      "id": "km-034",
+      "number": 34,
+      "topic": "İslam Sanatları",
+      "year": "",
+      "stem": "Soru 18: 2013 KPSS-DKAB\nAllah'in bitin eksikliklerden minezzeh olmasi ve higbir\nseye benzememesi, Islam sanatinda soyut bir anlayiçin\nolugmasina yol agmistir.\nBu durum, aşağıdakilerden hangisinde daha\nbelirgindir?",
+      "options": {
+        "A": "Sisleme motiflerinde",
+        "B": "Kubbe kullaniminda",
+        "C": "Mezar taslarinin bigiminde",
+        "D": "Minyatiir resimlerde",
+        "E": "Minare alemlerinde"
+      },
+      "correct": "A",
+      "analysis": "İslâm sanatının hem oluşum hem olgunluk döneminde şu hususlar ilham\nkaynağı olmuştur: 1. Allah’ın birliğini, O’nun zaman ve mekândan bağımsız\nolduğunu vurgulayan tevhid ve tenzih ilkesi; 2. Camide kılınan namaz; 3.\nCami mimarisi için bir ilk örnek teşkil eden Mescid-i Nebevî; 4. Bilgi ve irfan\naçısından en değerli kaynak olan Kur’an ve hadis.\nMinyatür sanatında perspektiften uzak durulmasının sebebi de tabiatı taklitten\nsıyrılma anlayışıdır. Dolayısıyla bilhassa bazı erken dönem eserlerinde\ngörülen canlı varlık tasvirlerinin birer istisna, ana akımı temsil etmekten uzak\ndenemeler biçiminde görülmesi gerekir.\n → İslâm dininin figürlü bezemeyi hoş karşılamaması dolayısıyla Türkler, Orta\nAsya’da geliştirdikleri, çoğunlukla remzî değer taşıyan hayvanî bezemelerden\nuzaklaşarak motiflerde üslûplaştırma yoluna gitmişlerdir. Bizans etkisindeki\nEmevîler’in aksine Abbâsîler döneminde yazı ve hendesenin yanında ileri\nderecede üslûplaştırılmış bitki motiflerinin yaygınlık kazandığı görülmektedir.\nİslâm ve Türk sanatı bundan sonra kendi yolunu üslûplaştırma yönünde çizmiş\nve günümüze kadar bu yolda ilerleyerek yazı ve hendesenin ön plana çıktığı,\nfigürsüz, ekseriyetle nebatî bezemelerden meydana gelen tezyinat\nanlayışını geliştirmiştir. Sonsuzluk ve tevhid fikri İslâm sanatının temel\nkarakteristiğini oluşturmaktadır."
+    },
+    {
+      "id": "km-035",
+      "number": 35,
+      "topic": "İslam Sanatları",
+      "year": "",
+      "stem": "Soru 19: 2017 KPSS\n\n“Insanlardan alirken dlcip tartklannda tam, onlara\nvermek icin digdp tarttiklarinda ise noksan yapan\nhilekarlara yaziklar olsun! Onlar diisinmezler mi ki,\nbiyuk bir giinde diriltilecekler! Oyle bir giin ki, insanlar «\ngiinde alemlerin Rabbinin huzurunda divan\nduracaklardir.” (Mutaffifin, 83:1-6)\nBu ayette vurgulanan ahlaki kavram aşağıdakilerder\nhangisidir?",
+      "options": {
+        "A": "Esitlik",
+        "B": "Dogruluk",
+        "C": "Itidal",
+        "D": "Kanaatkanik",
+        "E": "Misamaha"
+      },
+      "correct": "B",
+      "analysis": "“Ölçü ve tartıyı eksik yapanlar” anlamındaki mutaffifîn, mutaffif\nkelimesinin çoğuludur. 2-3. âyetlerdeki açıklamaya göre “alırken fazla\nfazla, verirken eksik ölçenler” mânasına gelir. Bu sebeple 1-3.\nâyetlerde bir taraftan eksik ölçüp tartanlar yaptıkları işin çirkinliğinden\ndolayı kınanırken diğer taraftan böylesine çirkin bir işe kalkışanların\nâhirette cezalandırılacağına dikkat çekilmektedir. Burada ölçü ve tartı\nörnek bir işlem olup daha genel olarak insanların, kendi haklarını\ngözettikleri kadar sorumluluklarını da özenle yerine getirmeleri\ngerektiği vurgulanmakta, hakka hukuka konu olan her işlemde\ndoğruluk ve adaleti titizlikle korumaları istenmektedir"
+    },
+    {
+      "id": "km-036",
+      "number": 36,
+      "topic": "İslam Sanatları",
+      "year": "",
+      "stem": "Soru 20: 2015 KPSS-DKAB\n\nCami ntsinde, cane kilinan yerin tek bir\nkubbeyle drtiilmesi aşağıdakilerden hangisiyle\niliskilendirilemez?",
+      "options": {
+        "A": "Toplu mekan anlayis1",
+        "B": "Mikemmeli yakalama arzusu",
+        "C": "Mimaride anitsallik arayist",
+        "D": "Tevhit fikrini yansitma disincesi",
+        "E": "Tevazu ve sadelik anlayis!"
+      },
+      "correct": "A",
+      "analysis": "Kubbe gibi mimari bir unsurun İslâm eserlerinde benimsenip\ngeliştirilmesi farklı bölgelerdeki yorumlarla değişik çehreler\ngöstermektedir. Kur’an’da cemaatle namaz kılınacak mekânın\nözellikleri tarif edilmediği gibi bu ibadetin şekli bakımından da\nkubbeli yapı şart tutulmamıştır; mescid ve cami kelimelerinin de\nkubbeli mimariyle kavram olarak herhangi bir ilgisi yoktur. Bu\nhususlar kubbenin İslâm doktrininin veya litürjisinin bir sonucu\nolamayacağını gösterir. Gerçi merkezî planlı camilerdeki tek kubbenin\ntevhid düşüncesiyle örtüşen bir sembolizme çok uygun düştüğü\nsöylenebilir; fakat böyle bir plan sadece Anadolu’da ve ancak XVI.\nyüzyılda şekillenmiştir. Yanlışlıkla Ömer Camii de denilen Kubbetü’s-\nsahre hariç tutulursa Hulefâ-yi Râşidîn ve Emevî dönemlerinden kalan\ncamilerin hiçbirinde kubbe mekâna hâkim bir eleman olarak\ngörünmez; çok sayıdaki destek sıralarıyla ayrılan nefler genellikle düz\ndam örtülüdür. Mescid-i Aksâ, Emeviyye Camii ve İbn Tolun\nCamii’nde ise mihrabın önündeki sütunlardan birkaçı kaldırılarak bu\nkesim birer kubbe ile vurgulanmıştır"
+    },
+    {
+      "id": "km-037",
+      "number": 37,
+      "topic": "İslam Sanatları",
+      "year": "",
+      "stem": "Soru 21: 2013 KPSS-DKAB\nYazma eserlerde, sayfalarin dagilmamast icin\neserin sirt kisminin érgii geklinde dikilmesi\naşağıdakilerden hangisiyle isimlendirilmektedir?",
+      "options": {
+        "A": "Siraze",
+        "B": "Mikleb",
+        "C": "Semse",
+        "D": "Filigran _",
+        "E": "Zincirek"
+      },
+      "correct": "A",
+      "analysis": "CİLTÇİLİK: İslâm kitap sanatlarının klasik çağını Osmanlılar’da\nyaşayan bir kolu.\nŞİRAZE: Ciltte asıl formaları birbirine bağlayacak olan, şirazedir.\nGörevi, kitap sayfalarının başlarını bir düzeyde tutmak ve formaların\nbirbirinden ayrılarak dağılmasına engel olmaktır (eski ciltlerin uzun\nsüre bozulmadan kalabilmesini, şiraze örgüleri sağlamıştır). Şiraze elle\nörülür.\nFİLİGRAN: Batı sanatında ince altın veya gümüş tellerle yapılmış her\ntür süs eşyasının genel tasarım özelliklerine benzer mimari bezeme\nögesidir."
+    },
+    {
+      "id": "km-038",
+      "number": 38,
+      "topic": "İslam Sanatları",
+      "year": "",
+      "stem": "Soru 22: 2016 KPSS-A\nAsaGidaki fotografta altin yaldizia yapilmis, içinii giines\nmotifi seklinde bir figar bulunmaktadir.\na\n*, ——————\n? P 3 ]\nany I}\nMee. é J\n- a {ole yet Nea gate\nee\nCiltgilik sanatindan bir Srnek olan bu figir\naşağıdakilerden hangisiyle adlandmilmaktadir?",
+      "options": {
+        "A": "Semse",
+        "B": "Mikleb",
+        "C": "Zencirek",
+        "D": "Sertab",
+        "E": "Késebent"
+      },
+      "correct": "A",
+      "analysis": "ŞEMSE: Adını deri üzerine yapılan şemse motifinden alır. Bu ciltler\nşemsenin bezenme tarzına göre çeşitli isimlerle anılır. Şemsten (güneş)\ngelen şemse cilt, tezhip, minyatür, çini, porselen, cam, halı, kumaş,\noymacılık, malakârî, edirnekârî gibi sanatlarda ve mimaride çokça\nkullanılan yuvarlak ve beyzî (elips) bir motiftir.\nZENCİREK: Levhaların, yazma kitapların sayfa kenarlarına yapılan,\niç içe geçmiş halkalar şeklindeki süsleme.\nSERTAB: kapakla mikleb arasında yazmanın açılan yüzünü kapatan\nbölümdür.\nKÖŞEBENT: Kapağın dört köşesine yapılan süslere 'köşebent' denir.\nMİKLEB: Eski kitapların, bilhassa Kur'ân-ı Kerim ciltlerinin sol\nkapağının kenarında bulunan ve okunmuş veya okunmakta olan yeri\nbelli etmek için sayfalar arasına sokulabilen küçük kapak."
+    },
+    {
+      "id": "km-039",
+      "number": 39,
+      "topic": "İslam Sanatları",
+      "year": "2023 KPSS İHL",
+      "stem": "Kur’an-i Kerim-sanat iliskisiyle ilgili,\n|. Cini sanati, ayetlerin mimari eserlere yansitilmasi\namaciyla gelistirilmistir.\nIl. Mushaflarin kapaklarini giizellestirme gabasi ebru\nsanatinin dogmasina’yesile olmustur.\nIll. Kur’an’1 giizel yazma arzusu, Arap yazisinin bir\nsanata déniismesinde etkili olmustur.\nIV. Tezhip sanati Kur'an'in ilk ve son sayfalarinin\nsiislemesinde siklikla kullanilmistir.\nyargilarindan hangileri dogrudur?",
+      "options": {
+        "A": "I ve II",
+        "B": "Ive Ill",
+        "C": "Ive Ill",
+        "D": "Ilve lv",
+        "E": "III ve IV"
+      },
+      "correct": "E",
+      "analysis": "→ Mushaf kapaklarını güzelleştirmek ve İlk ve son sayfaları\niçin TEZHİP sanatı ile olmuştur\n → Kuranı güzel yazma amacı ile HAT sanatı ile Arap yazısı\ngüzelleşmiştir"
+    },
+    {
+      "id": "km-040",
+      "number": 40,
+      "topic": "İslam Sanatları",
+      "year": "2023 KPSS DKAB",
+      "stem": "Minyatiir sanatinin 6zellikleriyle ilgili,\n|. Estetik görünimlerinin yani sira tarihi belge niteligi\ntasir. ;\nIl. Eserde anlatilan kontinundaha iyi anlasilmasina\nkatkida bulunur.\nIll. Islam medeniyetine 6zgii bir sanattir.\nyargilarindan hangileri dogrudur?",
+      "options": {
+        "A": "Yalniz|",
+        "B": "Yalnız IIl",
+        "C": "I ve II",
+        "D": "Ive Ill",
+        "E": "Ive Ill"
+      },
+      "correct": "C",
+      "analysis": "Minyatür çok ince işlenmiş, küçük boyutlu, kendine has\nboyama tekniği ve anlatım dili olan geleneksel bir resim\nsanatıdır. El yazması eserlerde konuya açıklık getirmek\namacıyla metni desteklemek için uygulanır. Bu sanatı yapan\nkişilere nakkaş denir.\n → Eski mısır, Uygurlar, Ortaçağ Avrupa’sında örnekleri\nmevcuttur"
+    },
+    {
+      "id": "km-041",
+      "number": 41,
+      "topic": "Dini Musiki",
+      "year": "",
+      "stem": "= 2020KPSSIHE\nDin? musiki alaninda arastirma yapmak Uzere Tahran’\ngiden Mehmet, orada belli bir arkadas gevresi edinir.\nOnlarin yardimiyla bölgede dizenlenen cesitli dini\ntéren ve merasimlere istirak eder. Bunlardan birinde\n“nevhahan\" adi verilen_sanatkarlar tarafindan irticali\nolarak okunan bir Ge manzumede,\nHz. Hiseyin’in Ustiin 6zellikleriyle onun ve\nyanindakilerin Kerbela'da sehit edilisinden duyulan\nUzuntiinin dile getirildiçini fark eder.\nMehmet'in dinledigi bu dini musiki gesidi\naşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Naat",
+        "B": "Miraciye",
+        "C": "Mersiye",
+        "D": "Kaside",
+        "E": "Nefes"
+      },
+      "correct": "C",
+      "analysis": "Nefes: Bektaşi Tekkeleri.\nNa’t: HZ. Peygamberin isim ve sıfatlarının, örnek ahlakının, üstün\nözelliklerinin, mucizelerinin konu olarak alınıp ondan şefaat\ndilediklerinin dile getirildiği manzumelerin, Türk musikisi makam ve\nusulleri çerçevesinde irticalen veya bestesi ile okunmasıdır.\nMünâcaat: Allah’a yakarış.\nKaside: Allah, peygamber ve diğer din büyüklerinden, İslam dinin\nibadet ahlak ve çeşitli yönleriyle tasavvufî meselelerinden söz eden\nbu arada bazı düşünce, fikir ve nasihatleri içeren dini-tasavvufî\nşiirlerin bir kişi tarafından, herhangi bir enstrümanın eşliği\nolmaksızın okunmasıdır.\nMersiye: Bir kimsenin ölümünden sonra onun iyiliklerini, üstün\nsıfatlarını ve ölümünden duyulan acıyı dile getirmek için yazılan\neserlerdir. Hz. Hüseyin ve Ehli Beyt mensuplarının Kerbelada şehit\nedilmeleri üzerine yazılmıştır."
+    },
+    {
+      "id": "km-042",
+      "number": 42,
+      "topic": "Dini Musiki",
+      "year": "2021 KPSS İHL",
+      "stem": "Kudiimiin rahmet U zevk ti safadir yé Rasdlallah!\nZuhdrun derd-i ussaka devadir ya Rasdlallah!\nNebi idin dahi Adem dururken ma u tin igre,\nImam-1 enbiya olsan revadir ya Rasalallah!\nKemél-i zimre-i kmmelSehiX'Harunla olmustur,\nViicidun mazhar-i tamm-1 Huda'dir ya Rasdlallah!\nAziz Mahmut Hidayi'ye ait bu dizeler, aşağıdaki\nedebi turlerden hangisine érnek olusturur?",
+      "options": {
+        "A": "Naat",
+        "B": "Sefaretname",
+        "C": "Hilye",
+        "D": "Gazavatname",
+        "E": "Miraciye"
+      },
+      "correct": "A",
+      "analysis": "Na’t: HZ. Peygamberin isim ve sıfatlarının, örnek ahlakının, üstün\nözelliklerinin, mucizelerinin konu olarak alınıp ondan şefaat\ndilediklerinin dile getirildiği manzumelerin, Türk musikisi makam ve\nusulleri çerçevesinde irticalen veya bestesi ile okunmasıdır.\nSEFÂRETNÂME: Yabancı ülkelere gönderilen elçilik heyeti\nraporları.\nGAZAVATNÂME: Özellikle Osmanlılar’da hıristiyan devletlere\nkarşı yapılan savaşları anlatan eserlerin genel adı.\nMİ ‘RÂCİYYE: İslâm edebiyat ve sanatlarında Hz. Peygamber’in\nmi ‘racını konu alan eserlerin genel adı.\nHİLYE: Bilhassa Hz. Peygamber’in fizikî özellikleri, bunları anlatan\nedebî eserler ve aynı konuda hüsn-i hatla yazılmış levhalar için\nkullanılan terim."
+    },
+    {
+      "id": "km-043",
+      "number": 43,
+      "topic": "Dini Musiki",
+      "year": "2020 DHBT",
+      "stem": "Tiirkiye’de vakit namazlarinda okunan ezanlar ve\nyaygin olarak icra eli akarara ilgili olarak\naşağıdaki eslestirmelerden hangisi yanlistir?",
+      "options": {
+        "A": "Sabah - saba",
+        "B": "Ole - ussak",
+        "C": "ikindi - rast",
+        "D": "Aksam - nihavent",
+        "E": "Yatsi - hicaz"
+      },
+      "correct": "D",
+      "analysis": "Sabah -Saba\nÖğle- Uşşak\nİkindi- Rast\nAkşam -Segah\nYatsı -Hicâz"
+    },
+    {
+      "id": "km-044",
+      "number": 44,
+      "topic": "Dini Musiki",
+      "year": "",
+      "stem": "—2014-KPSS DKAB\n\nBir tevhit ilan1 ve namaza cagn olan ezan,\n\nokunusundaki mizikalite ile de bash basina estetik bir\n\nolaydir. Dinimusikinin cami musikisi formlarindan biri\n\nolan ezan, namazvakitlerine göre segilmis bir makam\n\nanlayist içinde kendine has bir icra tarzi ve dslup\n\ngergevesinde okunur. Bu gergevede genellikle, sabah\n\nezant için saba, 5$le.ezan icin rastve hicaz, ikindi\n\nezannicin hicaz, ussakve bayati, aksam)ezani icin\n\nhicaz, rast ve segah, yats1 ezant icin de hicaz, ussak,\n\nneva ve rast makamlari tercih edilir.\n\nBu parçadan hareketle ezanta)ilgili olarak\n\naşağıdakilerin hangisi s6yilenemez?",
+      "options": {
+        "A": "Ne zaman okundugu nasil okundugunu belirlemektedir.",
+        "B": "Turk musikisinin geligim sirecine katkida bulunmustur.",
+        "C": "Ezan musikisinde dig dunya ile uyum gézetilmistir.",
+        "D": "Muhataplannin duygu ve duyarliliçina hitap etmektedir.",
+        "E": "Fark formlardaki okunugu kiltirel bir ihtiyacin sonucudur."
+      },
+      "correct": "E",
+      "analysis": "Bir tevhit ilanı ve namaza çağrı olan (D) ezan, okunuşundaki\nmüzikalite ile de başlı başına estetik bir olaydır (C). Dinî\nmusikinin cami musikisi formlarından biri olan ezan, namaz\nvakitlerine göre seçilmiş bir makam anlayışı içinde kendine has\nbir icra tarzı ve üslup çerçevesinde okunur (A). Bu çerçevede\ngenellikle, sabah ezanı için saba, öğle ezanı için rast ve hicaz,\nikindi ezanı için hicaz, uşşak ve bayati, akşam ezanı için hicaz,\nrast ve segâh, yatsı ezanı için de hicaz, uşşak, neva ve rast\nmakamları tercih edilir (B).\nA-Ne zaman okunduğu nasıl okunduğunu belirlemektedir.\nB-Türk musikisinin gelişim sürecine katkıda bulunmuştur.\nC-Ezan musikisinde dış dünya ile uyum gözetilmiştir.\nD-Muhataplarının duygu ve duyarlılığına hitap etmektedir.\nE-Farklı formlardaki okunuşu kültürel bir ihtiyacın sonucudur. XX"
+    },
+    {
+      "id": "km-045",
+      "number": 45,
+      "topic": "Dini Musiki",
+      "year": "KPSS",
+      "stem": "_DKAB.\n\nllimsiz siir, temeli olmayan bir/duvar gibidir, kaldi ki\ntemelsiz duvar da son derece degersizdir. Bu yuzden\nsiirimin ilimden ayri olmasint bir ihanet saydim ve ilimsiz\nsiirden nefret ettim.\n\nFuzuli’nin)bu sézlerinden aşağıdakilerin hangisine\nulasilamaz?",
+      "options": {
+        "A": "Bilgi, siiri derinlestirir ve zenginlestirir.",
+        "B": "Siir bir sezgi ve aydinlanma isidir.",
+        "C": "Siirin bir mantig: ve sistematigi vardir.",
+        "D": "Siirin degeri sadece edebi bigimiyle dlgiilemez.",
+        "E": "Bilgiye dayanmayan siir ruhsuz kalp gibidir."
+      },
+      "correct": "B",
+      "analysis": "İlimsiz şiir temelsiz duvar gibidir, temelsiz duvar da değersizdir\n(A). Kaldı ki temelsiz duvar son derece değersizdir (D). Bu\nyüzden şiirimin ilimden ayrı olmasını ihanet saydım ve ilimsiz\nşiirsen nefret ettim (E-C)\nB şıkkı şiir sezgi ve aydınlanma işidir metne tam olarak zıttır çünkü\nşiir bilgi işidir diyor şıkta ise şiir sezgi ve aydınlanma diyor."
+    },
+    {
+      "id": "km-046",
+      "number": 46,
+      "topic": "Dini Musiki",
+      "year": "",
+      "stem": "© 2023 KPSS THE\ninsanliga rahmet olarak génderilen Hz. Muhammed,\ntarih boyunca Miisliimanlar tarafindan drnek alinmis ve\nonu sevmek dini bir görev olarak kabul edilmistir.\nTirkler de Islam’! kabul ettikten sonra Hz. Muhammed’e\nyuirekten baglanmis ve onun sevgisini géniillerinde\nhissetmislerdir. Bu sevginin bir yansimasi olarak\nkiltiirimiizde Hz. Muhammed'i 6vme amaciyla bircok\nsiir kaleme alinmistir.\n\nBu siirlere verilen isim aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Hilye",
+        "B": "Naat",
+        "C": "Semail",
+        "D": "Gazavatname",
+        "E": "Makalat"
+      },
+      "correct": "B",
+      "analysis": "HİLYE: Bilhassa Hz. Peygamber’in fizikî özellikleri, bunları\nanlatan edebî eserler ve aynı konuda hüsn-i hatla yazılmış\nlevhalar için kullanılan terim.\nNA‘T: Hz. Peygamber için yazılan övgü şiiri.\nŞEMÂİL: Hz. Peygamber’in fizikî ve ahlâkî özelliklerini ifade\neden bir terim ve bu konuda yazılan eserlerin ortak adı.\nGAZAVÂTNÂME- GAZÂNÂME: Türk edebiyatında\nordunun akınlarını, savaşlarını, kahramanlıklarını ve\nzaferlerini, düz yazı ya da şiir biçiminde anlatan edebî tür.\nMAKĀLÂT: Mevlânâ Celâleddîn-i Rûmî’nin ilham kaynağı\nolan Şems-i Tebrîzî’nin (ö. 645/1247) konuşmalarından\nderlenen tasavvufî bir eser."
+    },
+    {
+      "id": "km-047",
+      "number": 47,
+      "topic": "Medeniyet Tarihi",
+      "year": "",
+      "stem": "en NE ninscosasccinsacaosaseaisacsuassstsssssousnistinsassdneiinsscns\nEmeviler döneminde yilksek deviet göreviilerinin ve\nnifuzlu kisilerin isledikleri suclara yahut onlaria ilgili\nsikayetlere bakan 6zel bir mahkeme bulunmaktaydi.\nOrnegin Omer b. Abdillaziz, kendisinden énceki\n\nEmevi hanedani mens: rinin ve valilerin beytilmal ve\nhalk aleyhine fo ala basinda\nbulundugu bu mahk ciligiyla yargilamis ve\nhukuka aykiri yollarla ilen mallari sahiplerine iade\netmistir.\n\nBu parçada s6zii edilen ist mahkemeye ne ad\nverilir?",
+      "options": {
+        "A": "Divand'l-Mezalim",
+        "B": "Divan-1 Ahkam-1 Adliyye",
+        "C": "Divan-1 Kebir",
+        "D": "Divan-1 Himayun",
+        "E": "Divani'l-Ceys"
+      },
+      "correct": "A",
+      "analysis": "DÎVÂN-ı MEZÂLİM: İslâm devletlerinde en yüksek idarî-adlî yargı\nve denetleme kurumu. Bu davaların sanıkları özellikle hânedan\nmensupları ve devlet görevlileri olduğundan Ömer b. Abdülazîz\nkimseye güvenmeyip mezâlim oturumlarını bizzat yönetmiştir. Emevî\nhânedanından kendisine intikal eden mirası meşrû olmadığı\ndüşüncesiyle hazineye ve hak sahiplerine iade etmiştir.\nDîvân-ı Ahkâm-ı Adliyye: Tanzimat döneminde Osmanlı Devleti'nin\ngünümüzün Yargıtay eşdeğeri olarak hizmet veren üst kuruludur.\nDÎVÂN-ı KEBÎR: Mevlânâ Celâleddin-i Rûmî’nin (ö. 672/1273)\ndivanı.\nDÎVÂN-ı HÜMÂYUN: Osmanlı devlet yönetiminde XV. yüzyıl\nortasından XVII. yüzyılın ilk yarısına kadar en önemli karar organı\nDivan-ül Ceyş veya Divan-ü Cünd: Askeri işlerle meşgul olan yapı.\nAbbasi devletinde yaşayanların ne zaman asker olacaklarını\nbelirleyerek diğer tahsilatlarla da ilgilenir."
+    },
+    {
+      "id": "km-048",
+      "number": 48,
+      "topic": "Medeniyet Tarihi",
+      "year": "2022 KPSS DİKAB",
+      "stem": "islam tarihinde deviet dizeninin saglikli islemesi icin\nbirtakim divanlar kurulmustur. Bunlar arasinda;\ne merkezden eyaletlere ve eyaletlerden merkeze\ngénderilen mektuplaria ilgilenen,\n¢ halifenin emir ve ilanlarini istinsah ederek\nmihirleyip arsivde saklayan,\ne devilet gelirlerinin topianiniass ve harcanmasini\ntakip eden,\ne askeri harcamalari kayit altina alan\ndivanlar bulunmaktadir.\nAsagidakilerden hangisi bu parçada tanimi verilen\ndivanlardan biri değildir?",
+      "options": {
+        "A": "Divan-1 Ahkam-1 Adliye",
+        "B": "Divan-i Cund",
+        "C": "Divan-i Harac",
+        "D": "Divan-i Hatem",
+        "E": "Divan-i Resail"
+      },
+      "correct": "A",
+      "analysis": "Divânü'l-hâtem: halifenin mektuplarının mühürlendiği bir kopyasının\nalıkonulduğu divândı.\nDivanür resail: Devletin iç ve dış yazışmaları ile ilgilenen dairedir.\nDivanü'l haraç: Devletin vergi işleri ile ilgilenen dairedir.\nDivan-ül Ceyş veya Divan-ü Cünd: Askeri işlerle meşgul olan yapı.\nAbbasi devletinde yaşayanların ne zaman asker olacaklarını\nbelirleyerek diğer tahsilatlarla da ilgilenir."
+    },
+    {
+      "id": "km-049",
+      "number": 49,
+      "topic": "Medeniyet Tarihi",
+      "year": "2022 KPSS DİKAB",
+      "stem": "Islam tarihinde yéneticilerin görevierini kolaylastirmak\namaciyla bazi teskilatlar kurulmustur. Bunlardan biri\nHz. Muhammed devrinden itibaren var olmus, Hisam b.\nAbdiilmelik döneminde de bagimsiz bir kurum haline\ngelmistir. En önemli görevi sehirlerde emniyet ve asayisi\nsaglamak, suglulart yakeGpa@bian bu teskilat ginimiiz\nemniyet teskilatinin görev tanimina yakin bir hizmeti\nyerine getirmistir.\nBu parçada bahsedilen teskilat aşağıdakilerden\nhangisidir?",
+      "options": {
+        "A": "Berid",
+        "B": "Surta",
+        "C": "Katiplik",
+        "D": "Haciplik",
+        "E": "Hisbe"
+      },
+      "correct": "B",
+      "analysis": "BERÎD: İslâm devletlerinde istihbarat ve posta teşkilâtına verilen ad.\nŞURTA: İslâm devletlerinde şehirlerde emniyet ve asayişi sağlamakla\ngörevli teşkilât.\nKÂTİP: Devlet dairelerinde çeşitli işlerin yerine getirilmesiyle\ngörevli memur.\nHÂCİB: Başlangıçta saray teşkilâtındaki mâbeyinci mânasında\nkullanılan, ancak daha sonra çeşitli bölgelerde farklı anlamlar kazanan\nbir terim"
+    },
+    {
+      "id": "km-050",
+      "number": 50,
+      "topic": "Medeniyet Tarihi",
+      "year": "",
+      "stem": "Soru 4: 2020 KPSS-İHL\nIslam devietlerinde;\ne varlik sebebi “Emir bil-maruf nehiy ani'l-mUnker\"\nilkesinin yer aldigi ayetler olan,\ngene! ahlak ile Zehy|koruma ve\ndenetleme gor ulunan,\ne cinayet davalart ile had cezasi gerektiren suclarda\nhUkUm yetkisi olmayan\nkurum aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Hicabe",
+        "B": "Hisbe",
+        "C": "Bend",
+        "D": "Rifade",
+        "E": "Sikaye"
+      },
+      "correct": "B",
+      "analysis": "HİSBE: İslâm devletlerinde genel ahlâkı, kamu düzenini korumak ve\ndenetlemekle görevli teşkilât. Muhtesip, emir bi’l-ma ‘rûf nehiy ani’l-\nmünker yükümlülüğünü yerine getiren herhangi bir müslümandan bazı\nnoktalarda ayrılmaktadır. Hisbe faaliyetleri, muhtesip için hukukî-\nresmî bir görevin icrası mahiyetinde ve dinen de farz-ı ayın niteliğinde\nbir sorumluluktur.\nHİCÂBE: Kâbe’nin bakımı, kapısının ve anahtarlarının muhafazası\ngörevi\nSİKĀYE: Mekke’de zemzemle ve su işleriyle ilgili görev\nRİFÂDE: Hac döneminde hacılara yemek dağıtma görevi"
+    },
+    {
+      "id": "km-051",
+      "number": 51,
+      "topic": "Medeniyet Tarihi",
+      "year": "2020 DHBT",
+      "stem": "islam'da genel ahlaki ve kamu dizenini koruma\nfaaliyetleri emir bi'l-maruf nehiy ani'l-minker prensibi\nigerisinde degerlendirilmistir. Bu kapsamda Hz.\nMuhammed döneminden itibaren genel olarak kamu\ndazenini ve toplum ahlakini korumak 6zel olarak ise\n¢arsi ve pazarin denetimini ve ticaretin gUvenliçini\nsaglamak amaciyla bazi ki: er \\6reviendirilmistir.\nSahabelerden Semra bist aK ve Sifa bint Abdullah\nbunlara drnek verilebilir. . Muhammed’in baslattig: bu\nuygulama, D6rt Halife ve sonrasinda da devam ettirilmis\nhatta bu uygulamay: sGrdirmek için bazi devletierde\nmdstakil kurumlar kurulmustur.\nBu parçada bahsedilen kurum asa@idakilerden\nhangisidir?",
+      "options": {
+        "A": "Mezalim",
+        "B": "Kadilkudathk",
+        "C": "Berid",
+        "D": "Hisbe",
+        "E": "Emiru'l-umerahk"
+      },
+      "correct": "D",
+      "analysis": "HİSBE: İslâm devletlerinde genel ahlâkı, kamu düzenini korumak ve\ndenetlemekle görevli teşkilât. Muhtesip, emir bi’l-ma ‘rûf nehiy ani’l-\nmünker yükümlülüğünü yerine getiren herhangi bir müslümandan bazı\nnoktalarda ayrılmaktadır.\nKĀDILKUDÂT: İslâm devletlerinde yargı sisteminin başında\nbulunan görevliye verilen unvan.\nEMÎRÜ’l-ÜMERÂ: Bazı İslâm devletlerinde çeşitli idarî yetkilere\nsahip kumandanlara verilen unvan"
+    },
+    {
+      "id": "km-052",
+      "number": 52,
+      "topic": "Medeniyet Tarihi",
+      "year": "",
+      "stem": "Soru6:2020KPSS-IHo\nIslam deviet goreviilerinden Hacib ile ilgili aşağıdaki\nbilgilerden hangisi yanlistir?",
+      "options": {
+        "A": "Sehirienn guvenliçinden sorumiu en ust yoneticidir.",
+        "B": "Halife ile halk arasindaki baglantiyi kuran goreviidir.",
+        "C": "Elcilerin halifeyle gorusmelerini ayariamistir",
+        "D": "Islam tanhinde ilk kez Emeviler Donemi'nde ihdas edilmistir.",
+        "E": "Bazi Islam devietiennde \"sahibu'l-bab” olarak isimlendinimistir."
+      },
+      "correct": "A",
+      "analysis": "Hâcibliğin Abbâsî hilâfetinde ve Endülüs Emevîleri’nde daha ilk\nzamanlardan başlayarak mevcut olduğu bilinmektedir. Halifelerin en\nmahrem sırlarına vâkıf olmaları hâciblere büyük bir nüfuz\nkazandırıyordu. Abbâsîler devrinde saraydaki en önemli iki görevli\nvezirle hâcibdi; ancak hâcib vezirden daha aşağı mevkide\nbulunuyordu. Hâcibin bir görevi de elçilerle ilgilenmekti. Elçilerin\ngeliş gidişlerinde hâcib onları karşılayıp uğurlar, dönüşlerine izin\nverilmesini sağlar ve hediyelerini temin ederdi. SÂHİBÜ’l-BÂB:\nFâtımî Devleti sarayında vezire vekâlet eden görevli ve protokol\nsorumlusu.\nŞURTA: İslâm devletlerinde şehirlerde emniyet ve asayişi sağlamakla\ngörevli teşkilât. (A ŞIKKI)"
+    },
+    {
+      "id": "km-053",
+      "number": 53,
+      "topic": "Medeniyet Tarihi",
+      "year": "",
+      "stem": "islam kurumlan tarihinde deviet gorevlisi ve yaptigi\ngorevle ilgili;\n|. surta - halkin emniyet ve givenliçini saglayan\nbirim, qgsy™\nIl. nakibilesraf - yén erin ve ailelerinin\nhizmetindeki caliganlardan olugan birim,\nIll. berid - posta ve haberlesme teskilati\neslestirmelerinden hangileri dogrudur?",
+      "options": {
+        "A": "Yalnizi",
+        "B": "Yalniz il",
+        "C": "Yalnız IIl",
+        "D": "I ve II",
+        "E": "I ve IIl"
+      },
+      "correct": "E",
+      "analysis": "ŞURTA: İslâm devletlerinde şehirlerde emniyet ve asayişi sağlamakla\ngörevli teşkilât\nBERÎD: İslâm devletlerinde istihbarat ve posta teşkilâtına verilen ad.\nNAKÎBÜLEŞRAF: Seyyid ve şeriflerle ilgili işlere bakan yetkili"
+    },
+    {
+      "id": "km-054",
+      "number": 54,
+      "topic": "Medeniyet Tarihi",
+      "year": "",
+      "stem": "+ 2021 KPSS İHL\n\nMusliman bilim adamlart gdkyUzline dikkat ceken\nayetler ve ibadet vakitlerini tespit etme ihtiyactyla, ilk\ndevirlerden itibaren gdkyliziinu incelemislerdir. Bu\nincelemeler sonucunda elde ettikleri astronomiyle ilgili\nsonuglari tablolar halinde kaydelmislerdi. Bu tablolarda\ngenellikle takvimler, trigonometrik gizelgeler, gok\ncisimlerinin hareketleri, cografi koordinatlar ve astrolojik\nhesaplar gibi bilgiler yer almistir.\n\nBu tablolara verilen isim aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Usturlab",
+        "B": "Zic",
+        "C": "Felekiyyat",
+        "D": "Menazir",
+        "E": "AhkamQ'n-ndcum"
+      },
+      "correct": "B",
+      "analysis": "USTURLAP: Temel işlevi yıldızların konumunu belirlemek olan çok amaçlı\nastronomi aleti.\nZÎC: İslâm bilimleri tarihi literatüründe astronomi cetvellerine verilen ad.\nZîc kelimesi, belirli sonuçların bir çizelge biçiminde verildiği astronomik\ntabloları ifade etmeye başlamıştır\nFELEKİYYÂT- İLM-i FELEK: İslâm bilim tarihinde astronomi\nkarşılığında kullanılan terim\nİLM-i MENÂZIR: Optik ilmi.\nİLM-i AHKÂM-ı NÜCÛM: Yıldızların insanları ve olayları etkilediği\ninancına dayanan sözde ilim dalı, astroloji, yıldız falcılığı, müneccimlik."
+    },
+    {
+      "id": "km-055",
+      "number": 55,
+      "topic": "Medeniyet Tarihi",
+      "year": "2022 KPSS İHL",
+      "stem": "Abbasilerde halife Mitevekkil'in 6ldiriilmesi halifeler ile\ndeviet erkani arasindaki iliskiler acgisindan bir déntim\nnoktasi olarak kabul edilebilir. Deviet adamlan\nkargisinda otorite kaybina ugrayan halifeler, iktidarlarint\nsaglamlastirma adina cesitli arayislara girmislerdir. Bu\nbaglamda halife Razi, ate orrier kendi lehine\ngalismaya tesvik etmek ve Kontrolii saglamak için mali,\nidari, siyasi vb. görevieri içinde barindirabilen yeni bir\nmakam ihdas etmistir.\nBu parçada bahsedilen makam aşağıdakilerden\nhangisidir?",
+      "options": {
+        "A": "Nakibo'l-Esraf",
+        "B": "Emird'l-Umera",
+        "C": "Sahiba’s-Surta",
+        "D": "Haciba'l-Hdccab",
+        "E": "Kadi'l-Kudat"
+      },
+      "correct": "B",
+      "analysis": "KĀDILKUDÂT: İslâm devletlerinde yargı sisteminin başında bulunan görevliye\nverilen unvan.\nEMÎRÜ’l-ÜMERÂ: Bazı İslâm devletlerinde çeşitli idarî yetkilere sahip\nkumandanlara verilen unvan. Abbâsîler döneminde Mütevekkil-Alellah’ın\nöldürülmesinden (232/847) sonra halifelerle Türk kumandanları arasındaki siyasî\nmücadele halifelerin otoritesinin zayıflamasına yol açtı. Bunun üzerine yönetime\nfiilen hâkim olan askerî liderlerin Irak’ta kontrolü ele geçirmeleriyle birlikte emîrü’l-\nümerâ tabiri daha yaygın olarak kullanılmaya başlandı.\nNAKÎBÜLEŞRAF: Seyyid ve şeriflerle ilgili işlere bakan yetkili\nSAHİBÜ’Ş ŞURTA: İslâm devletlerinde şehirlerde emniyet ve asayişi sağlamakla\ngörevli teşkilât başkanı\nHACİB: Fâtımîler'de başhâcibe sâhibü'l-bâb veya hâcibü'l-hüccâb, onun\nemrindekilere de hâcib denilirdi."
+    },
+    {
+      "id": "km-056",
+      "number": 56,
+      "topic": "Medeniyet Tarihi",
+      "year": "",
+      "stem": "4023 MBSTS\nIk dönem Turk islam eserleriyle ilgili;\n\n|. Kasgarlt Mahmud — Divand Lugati't- Turk,\n\nIl. Yusuf Has Hacib — Divan-i Hikmet,\n\nlll. Edib Ahmet Yoknesig ¥afedgu Bilig,\n\nIV. Ahmet Yesevi — Atabeti/'l-Hakayik\nseklinde verilen yazar-eser eslestirmelerinden\nhangileri dogrudur?",
+      "options": {
+        "A": "Yainiz!",
+        "B": "Ive lV",
+        "C": "Ive iit",
+        "D": "Ili ve lv",
+        "E": "|. lve lv on"
+      },
+      "correct": "A",
+      "analysis": "Dîvânu Lugâti't-Türk → Kaşgarlı Mahmud\nDivan-ı Hikmet → Ahmed Yesevî\nKutadgu Bilig → Yusuf Has Hacib\nAtabetü'l-Hakayık → Edib Ahmed bin Mahmud Yüknekî"
+    },
+    {
+      "id": "km-057",
+      "number": 57,
+      "topic": "Medeniyet Tarihi",
+      "year": "2023 KPSS DKAB",
+      "stem": "Cumhuriyet Donemi diisiinirlerinden;\n\ne Kur'an, fikih, kelam gibi Islami ilimlerin yaninda\nfelsefe ve tarih gibi alanlardaki galigmalariyla da\ntaninan,\n\n¢ [slam Mutefekkirleri ile Garp Mitefekkirleri\nArasinda Mukayesé VS Yeni ilm-i Kelam gibi\neserler yazan,\n\ne Osmanli'nin son ve Cumhuriyet'in ilk yillarinda\nbasta Dariilfiinun olmak iizere cesitli dini egitim\nkurumlarinda hocalik ve idarecilik yapan\n\nkisi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Ahmet Hamdi Akseki",
+        "B": "Izmirli ismail Hakki",
+        "C": "Babanzade Ahmed Naim",
+        "D": "Mehmet Semsettin Ginaltay",
+        "E": "Muhammed Hamdi Yazir"
+      },
+      "correct": "B",
+      "analysis": "İZMİRLİ, İsmail Hakkı (1869-1946): Osmanlılar ’ın son döneminde\nyetişen ve yeni ilm-i kelâm hareketini temsil eden âlim. İslâm\nMütefekkirleri ile Garp Mütefekkirleri Arasında Mukayese, Yeni İlmi\nkelam\nAKSEKİ, Ahmet Hamdi (1887-1951): Din âlimi, Türkiye\nCumhuriyeti’nin üçüncü Diyanet İşleri başkanı.\nBABANZÂDE AHMED NAİM (1872-1934): Müderris, mütercim,\nfikir adamı ve yazar.\nGÜNALTAY, Mehmet Şemsettin (1883-1961): İlim ve siyaset adamı,\nTürkiye Cumhuriyeti’nin on dördüncü başbakanı.\nELMALILI MUHAMMED HAMDİ (1878-1942): Hak Dini Kur’an\nDili adlı tefsiriyle tanınan son devir din âlimlerinden."
+    },
+    {
+      "id": "km-058",
+      "number": 58,
+      "topic": "Medeniyet Tarihi",
+      "year": "2023 KPSS DKAB",
+      "stem": "Tarihte yasamis Snemli sahislarin tanitildigi tabakat\ntiirli eserlerden, s6z kage Wesllorie ilgili aşağıdaki\nbilgilerden hangisine ulasilamaz?",
+      "options": {
+        "A": "Nesep ve aileleri",
+        "B": "Mezhepleri ve savunduklari gériisler",
+        "C": "Ders aldiklari hocalar",
+        "D": "Yazdiklari eserlerin yer aldigi kituphaneler",
+        "E": "Yasadiklari dönem ve bulunduklari cografya — 2asKPSSHL Hisbe Teskilati islam diinyasinda, Hz. Muhammed devrinden itibaren varlig! bilinen önemli bir kurumdur. Temellerinin Hz. Muhammed zamaninda onun Hz."
+      },
+      "correct": "D",
+      "analysis": "Şairleri yaşadıkları dönemlere, şiirlerinin kalitesine ve diğer\nözelliklerine göre gruplandırarak anlatan telif türü. Âlimlerin, hocaları\nile onlardan okudukları kitapların adını alfabetik olarak kaydettikleri\neserlerin ortak adı.\n → Nesep ve aile → Mezhep ve görüşler\n → Hocaları → Dönem ve coğrafya"
+    },
+    {
+      "id": "km-059",
+      "number": 59,
+      "topic": "Medeniyet Tarihi",
+      "year": "",
+      "stem": "Omer, Semra bt. Nuheyk ve Sifa bt. Abdullah’:\ngGéreviendirmesiyle atildigi kabul edilen bu kurum,\nHiilefa-yi Rasidin, Emeviler ve Abbasiler döneminde de\nvarliçini giglendirerek devam ettirmistir.\n\nBu kurumun temel g6revi aşağıdakilerden\nhangisidir?",
+      "options": {
+        "A": "Genel ahlaki, kamu diizenini korumak ve denetlemek",
+        "B": "istinbarat ve haberlesme faaliyetlerini yuritmek",
+        "C": "Zekat, dstir, harag ve cizye gibi vergileri toplamak",
+        "D": "islam'a davet mektuplarini ilet-mek",
+        "E": "YGneticilerin resmi gériigmelerini dizenlemek"
+      },
+      "correct": "A",
+      "analysis": "HİSBE: İslâm devletlerinde genel ahlâkı, kamu düzenini\nkorumak ve denetlemekle görevli teşkilât.\nBERÎD: İslâm devletlerinde istihbarat ve posta teşkilâtına\nverilen ad."
+    }
+  ]
+}
