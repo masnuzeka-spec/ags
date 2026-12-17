@@ -1,5 +1,5 @@
 {
-  "version": "1.14.0",
+  "version": "1.15.0",
   "updatedAt": "2026-12-17",
   "questionsPerTest": 20,
   "courses": [
@@ -152,6 +152,16 @@
       "questionCount": 1007,
       "accent": "#1E40AF",
       "shortTag": "Eğitim Bilimleri"
+    },
+    {
+      "id": "islam-hukuku",
+      "title": "İslam Hukuku",
+      "category": "alan",
+      "categoryLabel": "Alan Dersleri",
+      "file": "/data/islam-hukuku.json",
+      "questionCount": 154,
+      "accent": "#0F5132",
+      "shortTag": "İslam Hukuku"
     }
   ]
 }
