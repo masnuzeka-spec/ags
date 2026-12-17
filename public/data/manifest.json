@@ -1,5 +1,5 @@
 {
-  "version": "1.8.0",
+  "version": "1.9.0",
   "updatedAt": "2026-12-17",
   "questionsPerTest": 20,
   "courses": [
@@ -92,6 +92,16 @@
       "questionCount": 169,
       "accent": "#0F5132",
       "shortTag": "Hadis"
+    },
+    {
+      "id": "tefsir",
+      "title": "Tefsir",
+      "category": "alan",
+      "categoryLabel": "Alan Dersleri",
+      "file": "/data/tefsir.json",
+      "questionCount": 197,
+      "accent": "#0F5132",
+      "shortTag": "Tefsir"
     }
   ]
 }
