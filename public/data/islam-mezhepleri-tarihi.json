@@ -1,0 +1,2003 @@
+{
+  "id": "islam-mezhepleri-tarihi",
+  "title": "İslam Mezhepleri Tarihi",
+  "category": "alan",
+  "categoryLabel": "Alan Dersleri (DKAB / İHL)",
+  "description": "KPSS, DKAB, İHL, DHBT ve MBSTS çıkmış Cebriyye-Kaderiyye-Mürcie, Haricilik, Mutezile, Şia, Nusayrilik, Dürzilik, Yezidilik, Bahailik, Kadıyanilik ve Vehhabilik soruları ve konu analizleri.",
+  "questionCount": 125,
+  "questions": [
+    {
+      "id": "mt-001",
+      "number": 1,
+      "topic": "Cebriyye, Kaderiyye ve Mürcie",
+      "year": "2019-KPSS İHL",
+      "stem": "lik dönemlerden itibaren insanin filllerinde Ozglr olup\nolmadigi ve Allah’in insanin fiilleri Uzerindeki rold\ntartisitmistir. Mabed el-CUheni, Gaylan ed-Dimaski ve\nAmr b. Ubeyd gibi baz alimler insanin fiillerinde\ntamamen ézgur oldu gunyyecyap ip ett Kernden sorumlu\noldugunu savunmus: boyiede’ Altah'tn kotuldkleri\nyaratmaktan munezzeh oldugu dusuncesini 6ne\ncikarmistardir.\nBu kisilerin gorusleri aşağıdaki kavramlardan\nhangisiyle adlandirilmaktadir?",
+      "options": {
+        "A": "Murce",
+        "B": "Silat y,e",
+        "C": "Seeliyye",
+        "D": "Cesr,ye",
+        "E": "+.aden 9"
+      },
+      "correct": "E",
+      "analysis": "KADERİYYE: Sorumluluk doğuran fiillerin sadece insan iradesiyle\ngerçekleştiğini ileri süren itikadî mezhep. Ma ‘bed el-Cühenî ile Gaylân ed-\nDımaşkī’nin önderliğinde ortaya konan ve kötü fiillerin ilâhî kaderle değil\ninsanın hür iradesiyle gerçekleştiği esasına dayanan kaderî hareket bir\ntaraftan Emevî aleyhtarlığıyla ilgili siyasî, diğer taraftan insan\nsorumluluğuna vurgu yapan teolojik yönü dolayısıyla belli oranda yayılma\nimkânı bulmuş, bilhassa Suriye ve Basra’da önemli taraftar toplamıştır.\nKonunun aklî ve naklî bakımdan temellendirilmesinde bazı boşluklar\nbulunmakla birlikte I. (VII.) yüzyılın ortalarından III. (IX.) yüzyılın\nbaşlarına kadar geçen sürede birçok çevrede ilgi görmesi taşıdığı yalın fikir\nsebebiyle olmuştur."
+    },
+    {
+      "id": "mt-002",
+      "number": 2,
+      "topic": "Cebriyye, Kaderiyye ve Mürcie",
+      "year": "2022 KPSS",
+      "stem": "Emevi halifesi Yezid, kendisinin halife olmasina kars1\ncikanlara: “Boguna ¢aba harcamayin, Allah bizi istiyor.\nEger Allah bir isi beGenmezse onu deGistirir.\" seklinde\ncevap vermistir. Béylelikle de halifeliçinin mesruiyetiyle\nilgili elestirileri sonlandinmdkistémistir.\nBu parçada bahsedilenler aşağıdaki ekollerden\nhangisinin kaderle ilgili g6ruginiin temelini\nolusturmaktadir?",
+      "options": {
+        "A": "Cebriyye",
+        "B": "Mutezile",
+        "C": "Murcie",
+        "D": "Müşebbihe",
+        "E": "Esariyye"
+      },
+      "correct": "A",
+      "analysis": "CEBRİYYE: İnsanlara ait ihtiyarî fiillerin ilâhî irade ve kudretin zorlayıcı\ntesiriyle meydana geldiğini savunan grupların ortak adı\nBütün Kelâmcıların kabul ettiği bir tarifi bulunmamakla birlikte genellikle\n“insanların kendilerine has bir iradeye sahip olmadığını, zihnî ve amelî\nbütün fiillerinin ilâhî gücün zorlayıcı tesiriyle meydana geldiğini\nsavunanlar” diye tanımlanabilmektedir. Bununla beraber Mu‘tezile\nmensuplarıyla Ehl-i sünnet kelâmcılarının Cebriyye kavramına yükledikleri\nanlamlar önemli ölçüde birbirinden farklıdır. Mu‘tezile’ye göre Cebriyye,\nkullara ait bütün fiillerin önceden belirlenmiş bir plan (kader) dahilinde\ngerçekleştiğini ve bu tür fiillerin, kulun kısmî tesiri söz konusu olsa bile\nilâhî irade ve kudretten bağımsız olarak meydana gelmesinin mümkün\nolmadığını kabul eden grupların adıdır. Buna göre kadere inanan ve kullara\nait fiillerin Allah’ın yaratmasıyla oluştuğunu savunan bütün Sünnî ekoller\nCebriyye ’ye dahildir. Ehl-i sünnet kelâmcılarının çoğunluğuna göre ise\ninsanlara ait fiillerin, kendilerinin hiçbir etkisi olmaksızın yalnız ilâhî\nirade ve kudretin tesiriyle gerçekleştiğini ve insanların gerçek anlamda\nherhangi bir fiil sahibi olmadıklarını iddia edenlere Cebriyye denilir."
+    },
+    {
+      "id": "mt-003",
+      "number": 3,
+      "topic": "Cebriyye, Kaderiyye ve Mürcie",
+      "year": "2020 KPSS DİKAB",
+      "stem": "Islam tarihinde insanin iradesi ve bu iradenin ihtiyari\nfiillerdeki rol konusunda ¢esitli gérusler ortaya atilmistir.\nBu gérisler, sonraki dönemlerde cesitli kelam ekolleri\ntarafindan sahiplenilerek sistemlestirilmistir. Bu noktada\nbirbirine zit iki gérig 6n plana ¢ikmistir. Birinci gérlis,\nkulun fiillerinde hir bir:i xs yp fil Gerceklestirebliecek\nglice sahip olduguni arkén'ikinci gériiste ise ilahi\nirade merkeze alinm lun hem irade etme hem de\ngerceklestirme bakimindan fillerinde higbir tasarrufunun\ns6z konusu olmad1g ileri sUrulmustir.\nAsgoidakilerden hangisinde birbirine zit bu iki\ngorugu benimseyen kisiler sirasiyla verilmistir?",
+      "options": {
+        "A": "Hasan el-Basn - Cahiz",
+        "B": "Mabed el-Cuheni - Cehm b. Safvan",
+        "C": "Ebu Hanife - Cuveyni",
+        "D": "Bakillani - Necmeddin Omer en-Nesefi"
+      },
+      "correct": "B",
+      "analysis": "MA‘BED el-CÜHENÎ: Kaderiyye diye anılan hür irade düşüncesinin ilk\ntemsilcilerinden. İnsan fiilleri dâhil hemen her şeyin Tanrı tarafından\nbelirlendiği düşüncesine karşı çıktığı anlaşılmaktadır (KADERİYYE)\nCEHM b. SAFVÂN: İlk kelamcılardan, Cehmiyye fırkasının kurucusu.\nKâinatta yegâne “fâil” ve “mürîd” Allah’tır; insan da dahil olmak üzere\nbütün varlıklarda cereyan eden fiillerin yaratıcısı O’dur. Şu halde gerçek\nanlamda insana has bir irade hürriyetinden söz etmek mümkün değildir.\nCansız varlıklarda olduğu gibi insanın fiilleri de sadece mecazi mânada\nO’na nisbet edilebilir. İnsana irade ve istitâat adını taşıyan bir güç\nverilmişse de bu, iradesi dışında kendisine verilmiş olan fizyolojik vasıfları\ngibi zaruret kanunlarına tâbidir. (CEBRİYYE)\nHASAN-I BASRÎ, Mutezile kelamcısı, öğrencileriyle birlikte mücadele\nverip kullara ait ihtiyarî fiillerin ilâhî takdirin zorlayıcı tesiri altında\ngerçekleşmediğini savunmuştur.\nCÂHİZ: Arap edebiyatının en büyük nesir yazarlarından ve Mu ‘tezile\nkelamcılarından biri. Kulların fiilleri tabii yolla (bir nevi tevlîd) meydana\ngelir, bu hususta fiili yapmayı istemek dışında kulun bir fonksiyonu yoktur.\nFiilin meydana gelmesinde etkili olan güç (istitâat) fiilden önce mevcuttur."
+    },
+    {
+      "id": "mt-004",
+      "number": 4,
+      "topic": "Cebriyye, Kaderiyye ve Mürcie",
+      "year": "2022 KPSS",
+      "stem": ". Allah Kur'an‘da kendisini “evvel’ ve “ahir” olarak\nnitelemistir. Bu niteliklere sahip baska bir varliçin\nbulunmasi imkansizdir. Bu nedenle cennet ve\ncehennem hakkinda Kur'an‘da gecen ebedilik ifadesi\nmecazi anlamda yorumlanmalidir. Aksi takdirde Allah\ndisinda baska varliklar da wbedi olarak nitelendirilmis\nolur ki boyle bir kabul teviut ve tenzih diistincesine\naykiridir,\nBu gorusu savunan alim aşağıdakilerden\nhangisidir?",
+      "options": {
+        "A": "Fahreddin er-Razi",
+        "B": "Ebu Bekir el-Bakillant",
+        "C": "Cuveyni",
+        "D": "Cehm b Safvan",
+        "E": "Abdulkahir el-Bagdad:"
+      },
+      "correct": "D",
+      "analysis": "Cehm, akılla nassın çatışması halinde aklın esas alınması ve nassın buna\ngöre te’vil edilmesi gerektiğini savunan ilk kelâmcılardan biridir. Onun\ndüşüncesine göre Allah yaratıklara has hiçbir sıfatla nitelendirilemez ve\nmeselâ O’nun için “şey” denilemez. Allah’tan başka her şey hâdis (sonradan\nyaratılmış) olduğuna göre ezelde ilâhî ilim ve kudrete konu teşkil edecek bir\nobje mevcut değildi. Bu bakımdan Allah’ın ezelde âlim ve kadir olduğunu\nsöylemek mümkün değildir. Allah arş gibi belli bir yerde mekân tutmayan,\nsınırsız ve sonsuz bir varlıktır. O’na sübûtî ve haberî sıfatlar nisbet\nedilemez. Cehm, mutlak cebre kail olduğu için Cebriyye-i Hâlisa’nın da\nkurucusu kabul edilmiştir. Ayrıca Allah’ın âhirette görülmeyeceğini\nsöylemiş, kabir azabını, sırat ve mîzanı inkâr etmiş, cennet ve cehennemin\nbir süre devam ettikten sonra yok olacağını ileri sürmüştür. İman konusunda\nkalbin fonksiyonunu zihin içinde mütalaa ederek imanın bilgiden ibaret\nolduğunu savunmuştur."
+    },
+    {
+      "id": "mt-005",
+      "number": 5,
+      "topic": "Cebriyye, Kaderiyye ve Mürcie",
+      "year": "2018 DHBT",
+      "stem": "Hz. Osman'in sehit edilmesinden itibaren, Islam\ntoplumunda ortaya gikan ve aci sonuclar: olan\nCemel Vakas, Siffin Savasi ve bunlara katlantarin\ndurumu Muslimanlar arasinda tartisma konusu\nolmustur. Bu cercevede bazi alimler, toplumsal\nayngmalari énlemek amaciyla biyik giinah isleyenlerin\nAllah'in variçini ve bidiçini kalben tasdik ettikleri\nmuddetce dinyada mimin olarak kabul edileceklerini;\nahiretteki durumlarinin ise Allah’a birakiImasi gerektiçini\nsavunmuslardir. \\ V\\ \\\n{o™ VV ON\nBu alimler aşağıdaki yaklasimlardan hangisinin\nigerisinde degertendirilmektedir?,\n\\ me",
+      "options": {
+        "A": "Micessime \\",
+        "B": "Misebbihe >",
+        "C": "Cebriyye & 1 _ \\ ™ NG \\",
+        "D": "Kadoriyye",
+        "E": "Mircie mS"
+      },
+      "correct": "E",
+      "analysis": "MÜRCİE\n*İRCÂ: Ertelemek, ötelemek, tehir etmek, Allah’a havale etmek\n*ILIMLI İSLAM POLİTİKASI\n*SAMANİLER ve KARAHANLILAR döneminde ortaya çıktı\n*Ilımlı İslam politikasından dolayı Türkler islama girmiştir\nA) MÜRCİE/İRCA ADININ VERİLME NEDENLERİ\n1) MÜRTEKİB-i KEBÎRE konusunda hükmü ALLAH’A bıraktıkları\niçin\n2) Ameli imandan bir parça saymadıkları için\n3) HZ OSMAN, HZ ALİ, CEMEL VE SIFFİNE katılan ve HAKEM\nOlayına razı olanların durumu hakkında karar vermedikleri için\nB) MÜRCİE GÖRÜŞLERİ\n1) Türklerin ilk resmi mezhebidir\n2) Kafir için ibadet ve taat fayda vermediği gibi mümine de masiyet\nve günah zarar vermez (mümin günah işlese de dinden çıkmaz, kafir\nibadet etse de Müslüman olmaz)\n3) MÜRTEKİB-i KEBÎRE asla kafir değildir\n4) Amel imandan bir parça değildir\n5) İman; dil ile ikrar kalp ile tasdiktir\n6) Bütün insanlar doğuştan eşittir\n7) Fıkıhta HANEFİ mezhebine tabiidirler\n8) Amelleri asla inkâr etmezler\n9) FISK; haram olanı işlemek ve farzları terk etmektir\n10) Allah va ‘d inden dönmez ama vaîd inden dönüş olabilir\n11) İman ne artar ne eksilir\n12) İman konusunda istisnayı kabul etmezler"
+    },
+    {
+      "id": "mt-006",
+      "number": 6,
+      "topic": "Cebriyye, Kaderiyye ve Mürcie",
+      "year": "2020 KPSS DİKAB",
+      "stem": "Hz. Osman ’‘in halifeliçinin ikinci alti yilik kisminda bazt\nihtilaflar yaganmistir. Bu thtilaflar, Hz. Osman'in\nvefatindan sonra da devam etmis ve Muslumaniar\narasinda i¢ savasa sebep olmustur. Savasan tarafiarin\nMudslGman olmalari sebebiyle savaslara Katilanlarin\ndurumunun ne oclacagt hysyeunaioler arasinda\ntartigmalara neden olmudidrMurbid olarak isimlendirilen\nbir grup alim, onlarin bu dunyada mumin olarak kabul\nedilmesi ve obur dUnyadaki durumlarinin ise Allah‘a\nbirakilmasi gerektiçini savunmustur.\nMircie’nin bu gérugdniin amaci aşağıdakilerden\nhangisidir?",
+      "options": {
+        "A": "Muslavatociumdak ayipma ve tekir ola, tarinuin enune gag e+",
+        "B": "Hare tann Ermeviere kargibag atlikiat) syariacda haihin dasteain caAlaman",
+        "C": "Isiav tonraginda yagayan ga,rim us! mis-e Is ant seedrmex",
+        "D": "ivsive olayara “gi! Kur an‘dan hareke! e ¢écuT ler getrmek",
+        "E": "Tamdnigustarin fray youelrn ne bat etmesin sagama+"
+      },
+      "correct": "A",
+      "analysis": "MÜRCİE\n*İRCÂ: Ertelemek, ötelemek, tehir etmek, Allah’a havale etmek\n*ILIMLI İSLAM POLİTİKASI\nBu politika ile ayrışmayı engellemek istemiştir"
+    },
+    {
+      "id": "mt-007",
+      "number": 7,
+      "topic": "Cebriyye, Kaderiyye ve Mürcie",
+      "year": "2022 KPSS DİKAB",
+      "stem": "Siffin Savasi sonrasi vanian tahkim karart Hz. Ali'nin\nordusundaki bir grup tarafindan Kur'an’a muhalif bir\nuygulama olarak g6riilmiis ve savasin taraflari her ne\nkadar kalplerinde iman olsa da ameldeki yanlislari ve\neksiklikleri sebebiyle kiifre diismekle itham edilmistir.\nBu durum amelin kisiyi imandan ¢ikarip gikarmadigi ve\nbilyiik giinah isleyen kimsenin miimin olarak kabul edilip\nedilmeyece@i tartismalarini dogurmustur. Ozellikle\nEzarika grubunun Beith aGanhisiavenien miirted olarak\nkonumlandirmasi, mirtedlere uygulanan hikimleri\nonlara uygulamalarina yol agmistir. Bu asiri tutum ise\namelin imana karistirilmamasi ve kisilerin imani statilleri\nhakkinda kesin bir hikiimde bulunmaktan kaginilmasi\ngerektigi seklinde daha ihtiyatl bir disiincenin ortaya\ngikmasini saglamistir.\nBu disiince aşağıdaki kavramlardan hangisiyle\nifade edilir?",
+      "options": {
+        "A": "Irca",
+        "B": "Ihbat",
+        "C": "Ikrar",
+        "D": "Inzar",
+        "E": "lvaz"
+      },
+      "correct": "A",
+      "analysis": "*İRCÂ: Ertelemek, ötelemek, tehir etmek, Allah’a havale etmek\n*ILIMLI İSLAM POLİTİKASI\n*SAMANİLER ve KARAHANLILAR döneminde ortaya çıktı\n*Ilımlı İslam politikasından dolayı Türkler islama girmiştir\nA) MÜRCİE/İRCA ADININ VERİLME NEDENLERİ\n1) MÜRTEKİB-i KEBÎRE konusunda hükmü ALLAH’A bıraktıkları\niçin\n2) Ameli imandan bir parça saymadıkları için\n3) HZ OSMAN, HZ ALİ, CEMEL VE SIFFİNE katılan ve HAKEM\nOlayına razı olanların durumu hakkında karar vermedikleri için\nİHBÂT: İman esaslarına veya ilâhî emirlere aykırı hareket etmenin\nyapılan iyi amellerin sevabını yok etmesi anlamında bir Kur’an\nterimi.\nİNZÂR: İlâhî emirlere uymayanları kötü bir âkıbetin beklediğini\nhaber verip onları uyarma.\nİVAZ: İki tarafa borç yükleyen akidlerde karşılıklı bedellerden her\nbiri.\nİKRAR: Kendi aleyhine başkasına ait bir hakkı haber verme\nanlamında fıkıh terimi."
+    },
+    {
+      "id": "mt-008",
+      "number": 8,
+      "topic": "Cebriyye, Kaderiyye ve Mürcie",
+      "year": "2014 DHBT2",
+      "stem": "Islam digiincesinde ortaya gikan mezhepler, zihniyet\nyapilarina gore farklilik göstermistir.\nGelenekselci-muhafazakar yaklasimi savunantar\nbunlardan biridir. Bu yaklasima gore din, ilk Musliman\nnesillerin anlayiglarindan ve uygulamalarindan ibarettir.\nSonrakilerin vazifesi ise bu miras! oldugu gibi almak ve\nbunun diçina gikmamaktir.\nAşağıdakilerden hangisi bu yaklagim kapsaminda\ndegerlendirilemez?",
+      "options": {
+        "A": "Hanbelilik",
+        "B": "Vehhabilik",
+        "C": "Ashabu'l-hadis",
+        "D": "Hasviye",
+        "E": "Mircie"
+      },
+      "correct": "E",
+      "analysis": "HAŞVİYYE: Dinî konularda akıl yürütmeyi reddeden, nasların\nzâhirine bağlı kalmak suretiyle teşbih ve tecsîme kadar varan\ntelakkileri benimseyenlere verilen ad.\nASHÂBÜ’l-HADÎS-EHL-i HADÎS: Hadisçiler ve hadis taraftarları\nanlamında terim, II. (VIII.) yüzyıldan sonra ortaya çıkan ve daha çok\nhadise ağırlık veren Medine merkezli fıkıh ekolüne de ehl-i hadîs adı\nverilir\nVEHHABİLİK/VEHHABİYYE\n*MUHAMMED BİN ABDULVEHHAB a tabidirler\n*İtikadde SELEFİ amelde Hanbeli’dirler\n*Suudi Arabistan’ın bugün resmi mezhebidir\n*MUHAMMED BİN ABDULVEHHAB 1709-1791 yılları arasında\nyaşamıştır\n*MUHAMMED BİN ABDULVEHHAB’ın en büyük özlemi ve\nhedefi HZ MUHAMMED (SAV) ve selefi salihin dönemine\ndönmektir"
+    },
+    {
+      "id": "mt-009",
+      "number": 9,
+      "topic": "Haricilik",
+      "year": "2022 KPSS",
+      "stem": "Itikadi ve siyasi istam mezhepleri igerisinde;\n» *.Hikim ancak Allah’a ailtir...” (Enam, 6:57)\nayetini slogan hdline geliren,\ne Kureys’e mensubiyeti devict yineticiligi için gerckti\ngdrmeyen, “OSYIM\ne Hz. Ebu Bekir ile Hz. Omer'in halifelikterinin\ntamamint, Hz. Osman'in ise tik alts yillik hilafelini\ngecerli sayan\nmezhep asaqidakilerden hangisidir?",
+      "options": {
+        "A": "Zeydihk",
+        "B": "Hancilik",
+        "C": "Imamittk",
+        "D": "Murcie",
+        "E": "Durzilik"
+      },
+      "correct": "B",
+      "analysis": "HARİCİLİK\n*Hüküm ancak Allah’a aittir\n*Devlet başkanı (imamet) Kureyşli olması ve Hz. Ali soyundan\ngelmesi şartı yoktur\n*Hz Ebubekir ve Hz Ömer’in halifelik tamamı Hz Osman ilk 6 yıl\nkabul\n*ADİL, DÜRÜST, ALİM, ZAHİD bu sıfatlar mutlaka devlet\nbaşkanında olmalı\n*Bu özellikler yoksa toplum kendi kendisini idare eder\n*Halife mutlaka halka iyi muamelede bulunmalı\n*Halifenin durumu ve tavrı zamanla değişirse halifeye isyan vaciptir\n*Hür, köle, Arap, acem herkes halife olabilir\n*Harici olmayan Müslüman kişi Müslümanım dese bile kafirdir\n*Öldürülmesi ve mallarına el koymak caizdir\n*(ÖNEMLİ) HZ OSMAN, HZ ALİ, CEMEL VE SIFFİNE katılan ve\nHAKEM Olayına razı olanların hepsi KAFİR ve MEL'UN dur\n*Onların soyundan hiç kimse ile evlenilmez\n*(ÖNEMLİ) AMEL İMANDAN BİR PARÇADIR\n*Mümin büyük ve küçük günahlardan abid ve zahid bir kişiliktir"
+    },
+    {
+      "id": "mt-010",
+      "number": 10,
+      "topic": "Haricilik",
+      "year": "2020 KPSS İHL",
+      "stem": "Aşağıdakilerden hangisi Haricileri nitelemek icin\nkullanilan isimler arasinda yer almaz?",
+      "options": {
+        "A": "Warka",
+        "B": "Surat",
+        "C": "Haruriyye",
+        "D": "Muhakkime",
+        "E": "Nefsiy,e"
+      },
+      "correct": "E",
+      "analysis": "İslam dünyasında Hz. Ali zamanında türeyen bu grup,\nhariciyye, huruc eden, havaric, marika, şurat, muhakkime,\nharuriyye ve vehbiyye isimleriyle anılmıştır."
+    },
+    {
+      "id": "mt-011",
+      "number": 11,
+      "topic": "Haricilik",
+      "year": "2017 KPSS",
+      "stem": "Tarihsel sUre¢te yaganan ve toplumsal muhayyilede\nkalict izler brakan bazi olaylarin, mezheplerin dogusuna\ndogrudan tesir ettigi, hatta asirlar boyunca varliçini\nkoruyacak bir kimlik ingasinin temelini olugturdugu\ngérulmektedir. Kerbela olay! bu durumun en dikkat\nceken dmeklerinden biridir. Oyle ki bu olay hem Siiliçin\nolugumunu tetiklemig hem de zamanla $ii kimtiçin ana\nsabitelerinden biri haline getmistir.\nBuna göre, aşağıdaki eslestirmelerden hangisi\narasinda benzer bir iligkis6z konusudur?",
+      "options": {
+        "A": "Nehrevan Savas - Haricilik",
+        "B": "Abdullah b. Zibeyr Olay! - Murcie",
+        "C": "Cemai Vakasi - Ismaililik",
+        "D": "Harre Vakasi - Nusayrilik",
+        "E": "Zenc Isyant - Yezidilik"
+      },
+      "correct": "A",
+      "analysis": "NEHREVAN SAVAŞI\nHz. Ali ile Abdullah b. Vehb er-Râsibî liderliğindeki Hâricîler\narasında meydana gelen savaş (38/658). ABDULLAH b.\nVEHB er-RÂSİBÎ: Muhakkime Hâricîleri’nin ileri\ngelenlerinden biri. HÂRİCÎLER: Dinî ve siyasî konulardaki\naşırı görüşleri ve faaliyetleriyle tanınan fırka.\nHARRE SAVAŞI: Medineliler ile Emevî kuvvetleri arasında\nHarretüvâkım’da cereyan eden savaş (63/683).\nZenc İsyanı Abbasîlere karşı 869'dan 883'e kadar devam etmiş\nbir isyandır.\nAbdullah bin Zübeyr İsyanı; Yezid'e sadakat yemin\netmeyenlerin diğer bir başkanı olan Hz. Ebu Bekir'in torunu ve\nHz. Peygamber'in yakın sahabelerinden Zübeyr bin Avvam'ın\noğlu Abdullah bin Zübeyr'in çıkardığı isyandı"
+    },
+    {
+      "id": "mt-012",
+      "number": 12,
+      "topic": "Haricilik",
+      "year": "2021 KPSS",
+      "stem": "Istamiyet’i ilk kabul eden sahabelerden biri olan Habbab\nbd. Eret'in of!u Abdullah ve esi, yolculuk esnasinda bir\ngrup tarafindan alikonuldu. Ona, Hz. Ali hakkinda ne\ndiistndigi sorulunca Abdullah, bu sahabe hakkinda\nolumsuz bir ifade kullanmadi ve bu nedente dldirildé.\nGiinki) bu gruba göre Hz. AlBMtlah'in hiikmil disinda bir\nhakemin hikminii kabul ederek kifre girmis, onu hakh\ngören herkes de ayni sucu desteklemis oldugu icin\nOldiiriilmeliydi.\nBu grup agaqidaki ekollerden hangisine mensuptur?",
+      "options": {
+        "A": "Mutezile",
+        "B": "Sebsiyye",
+        "C": "Rafiziler",
+        "D": "Marcie",
+        "E": "Hariciler"
+      },
+      "correct": "E",
+      "analysis": "Habbâb’ın birkaç çocuğu olduğu rivayet edilmekle beraber oğlu\nAbdullah’tan başkasının adı bilinmemektedir. Abdullah,\nbabasının vefat ettiği yılın sonlarına doğru bir yolculuk\nsırasında karısıyla birlikte Hâricîler’in eline geçti. Hâricîler ona\nHulefâ-yi Râşidîn ve özellikle Hz. Ali ve hakem olayında küfre\ngirip girmediği hakkında ne düşündüğünü sordular. Abdullah’ın\nbu sahâbîleri övmesi üzerine kendisini ve hamile olan karısını\nöldürdüler (İSTİRAZ YÖNTEMİ)"
+    },
+    {
+      "id": "mt-013",
+      "number": 13,
+      "topic": "Haricilik",
+      "year": "2022 MBSTS",
+      "stem": "Hanciler arasinda en Sert fikidere sahip olan grup\nEzanika'dir, Nafib. Ezrak lidediçindeki bu grup sadece\ndiger Muslimanlarin değil Hariciler arasinda da kendilei\ngibi dugunmeyenicrin oldurulmesi gerektiçini\nsavunmustur. Bu amagla da insanlarin dusuncelernni\nogrenmeye calismistar ve “istiraz* adi verilen bir\nsorgulama metodu gelistirmisierdir. Sorgulama\nSirasinda cevap veren kiçinin Cevabinin dogru\nolmadiçini dusinurlerse bu kigiyi hatta ailesini hemen\noldirmuslerdir. Habbab b. Eret'in oglu Abdullah’) ve\nhamile karisint acimasizca 6ldurmeieri bu grubun en\nbilinen cinayetlennden biridir.\nBu parcgada bahsedilen sorgulamanin en onemii\nkonusu aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Hz Aise'nin Hz Alr'ye kars: gergeklesnrdigt mucadelenin hakiilig:",
+        "B": "Hz. Ebu Bokir ve Hz Omerin halifehginin gegeriihg:",
+        "C": "Emevilerin ikincs yonetcist Yezid in halifeliçinin mesnuyeti",
+        "D": "Hakom Olay: ile Hz Alvrin kufre ginp girmedig:",
+        "E": "Kur'an‘in mahluk olup olmadigi"
+      },
+      "correct": "D",
+      "analysis": "Habbâb’ın birkaç çocuğu olduğu rivayet edilmekle beraber oğlu Abdullah’tan\nbaşkasının adı bilinmemektedir. Abdullah, babasının vefat ettiği yılın\nsonlarına doğru bir yolculuk sırasında karısıyla birlikte Hâricîler’in eline\ngeçti. Hâricîler ona Hulefâ-yi Râşidîn ve özellikle Hz. Ali ve hakem\nolayında küfre girip girmediği hakkında ne düşündüğünü sordular.\nAbdullah’ın bu sahâbîleri övmesi üzerine kendisini ve hamile olan\nkarısını öldürdüler (İSTİRAZ YÖNTEMİ)\nEZARİKA/EZRAKİYYE (AŞIRI HARİCİLER)\n*Haricilerin 2. Koludur/fırkasıdır *NAFİ BİN EZRAK a müntesiptirler\n*İlk yayıldıkları yerler fars, yemen, umman ve Arabistan\n*Kendilerine tabii olmayan Müslümanlar müşriktir onların çocuk ve\nkadınlarını öldürmek mubahtır *Ezraki olmayan Müslüman çocukları\ncehennemliktir *Putperestlerin çocuklarının cehennemlik olup olmadığı\ntartışmalıdır *Ezraki olmayan Müslümanlar ile evlenilmez *Ezraki\nolmayanların kestikleri yenmez, cenazeleri yıkanmaz *Ezraki olmayan\nMüslümanların yaşadığı yer DARUL İSLAM değil DARÜL HARB dır\n*Halife’ye isyana katılmayan kafirdir\n*İMTİHAN farzdır (ezrakiliğe kabul şartı ezraki olmayan Müslümanı öldürme\nşartı vardır buna da imtihan denir) *RECM cezası diye bir ceza yoktur çünkü\nkuranda geçmez *KAZF sadece kadına uygulanır erkeğe uygulanmaz\n*Hırsızlıkta nisap miktarı olmaz her türlü hırsızlık aynıdır\n*(ÖNEMLİ) HZ OSMAN, HZ ALİ, CEMEL VE SIFFİNE katılan ve\nHAKEM Olayına razı olanların hepsi MÜŞRİKTİR *TAKİYYE caiz değildir\n*MÜRTEKİB-i KEBÎRE (büyük günah) hükmü kafirdir"
+    },
+    {
+      "id": "mt-014",
+      "number": 14,
+      "topic": "Haricilik",
+      "year": "2020 DHBT",
+      "stem": "Hanciler; hakem olayinda hakemlen, onlarin gorusierini\nkabul edenleri ve buyUk gUnah isleyenler kufur ile itham\netmislerdir. Ayrica zalim imama karst ayaklanmanin\ngerekliligi gibi konularda gorus birliçine varmislardir.\nNehrevan Savasi'ndan hicn 64 yilina kadar batunlogunu\nkoruyan bu mezhep daha “onraki sure¢te firkalara\nayritmistir. Bu firkalarin cogu insan fitratina aykirt agiri\ngorusleri nedeniyle tanh sahnesinden silinmig ancak\nmutedil goruslen sebebiyle bunlardan bin varliçini\ngunumluze kadar surdurmustur.\nBu firka aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "lbaziyye",
+        "B": "Ezanka",
+        "C": "Sufnyye",
+        "D": "Necdiyye",
+        "E": "Beyhesiyye"
+      },
+      "correct": "A",
+      "analysis": "İBAZİYYE/İBADİLİK (YAŞAYAN SON HARİCİ\nMEZHEBİ)\n*ABDULLAH BİN İBAZ/EBAZ taraftarlarıdırlar\n*Haricilerin bugün itibari ile yaşayan son fırkasıdır günümüz\nharicileri denir\n*Harici olmayan Müslümanlar ne müşrik ne de mümindir yani\nkafirdir\n*Küfür iman ile şirk arasındaki bir mertebedir\n*ALLAH ın ahirette çıplak gözle görünmesini (Ru’yetullah)\ninkar etmişlerdir\n*HALKUL KURAN mahluktur kuran yaratılmıştır\n*Halifenin Kureyş’ten olması şart değildir\n*MÜRTEBİ KEBİRE kafir değil MUVAHHİD ir\n*(ÖNEMLİ) HZ OSMAN, HZ ALİ, CEMEL VE SIFFİNE\nkatılan ve HAKEM Olayına razı olanların hepsi KAFİRDİR\n*İMAN; İKRAR, TASDİK VE AMELDİR\n*İbazi olmayanlar ile evlilik caizdir onlara mirasçı olunabilir\nşahitlikleri kabul edilebilir\n*mümin olmak sünnete uymaktır\n*İbâzıyye günümüzde başta Uman olmak üzere Hadramut,\nZengibar, Libya, Tunus, Cezayir ve Batı Sahra’nın çeşitli\nyerlerinde bulunmaktadır"
+    },
+    {
+      "id": "mt-015",
+      "number": 15,
+      "topic": "Haricilik",
+      "year": "2022 KPSS",
+      "stem": "Murtekib-i kebirenin durumu konusunda mezhepler\narasinda cesitli yorum farkliliklart buluamaktadir. Bu\nmezheplerden birine gore murtekib-i kebire mumin olma\nvasfini kaybetmistir. Fakat kalbinde Hz. Muhammed'e\nve getirdiklerine yonelik tasdiki bulundugu için musrik de\ndeğildir. Boyle bir kimse Allah'in kendisine bahsettigi\niman nimetinin krymetini t-iememis ve bu nimete\nnankérluik etmistir, yani kuir-1 nimet halindedir. Eger\ntovbe ettikten sonra olurse mumin, tovbe etmeden\noliirse kafir olarak ahirette hesaba cekilir.\nBu parçadaki gorusd savunan mezhep\naşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Ibaziyye",
+        "B": "Maturiciyye",
+        "C": "Murcie",
+        "D": "Esariyye",
+        "E": "Cehmyye"
+      },
+      "correct": "A",
+      "analysis": "İBAZİYYE/İBADİLİK (YAŞAYAN SON HARİCİ\nMEZHEBİ)\n*ABDULLAH BİN İBAZ/EBAZ taraftarlarıdırlar\n*Haricilerin bugün itibari ile yaşayan son fırkasıdır günümüz\nharicileri denir\n*Harici olmayan Müslümanlar ne müşrik ne de mümindir yani\nkafirdir\n*Küfür iman ile şirk arasındaki bir mertebedir\n*ALLAH ın ahirette çıplak gözle görünmesini (Ru’yetullah)\ninkar etmişlerdir\n*HALKUL KURAN mahluktur kuran yaratılmıştır\n*Halifenin Kureyş’ten olması şart değildir\n*MÜRTEBİ KEBİRE kafir değil MUVAHHİD (Allah'tan\nbaşka hiçbir ilah ve kanun koyucu tanımayan) ir\nKÜFRANI NİMAT"
+    },
+    {
+      "id": "mt-016",
+      "number": 16,
+      "topic": "Haricilik",
+      "year": "2019 KPSS İHL",
+      "stem": "Mezhepler ilk bakista ayni gorus0 savunan kisilerin\nolusturdugu yeknesak bir yap! olarak dusUnUlse de\nkendi icglerinde birbirinden farkli gGruslerin ortaya\ngikmasi ve alt gruplarin olusmasi da sik gérUlen bir\ndurumdur. Ornegin Haricilik temelde iman ile ameli bir\nolarak goren ve ameli yapmayan kiçinin kufre girdiçini\nsavunan bir mezheptir. Ancak HMaricilik igerisinde bUyUk\nguinah isleyen herkesin urges gerektiçini savunan\nve bu konuda en ufak bir tavizi bile hos gormeyen asiri\ngruplar bulundugu gibi, bu kisilerin dinden ¢tkmayip\nAllah'in kendisine verdigi nimetlere nankdorluk anlaminda\nbir kufur (kUfran-! nimet) igerisinde oldugunu söyleyen\ndaha tliml: baska gruplar da bulunmaktadir.\nAşağıdakilerin hangisi bu parçada bahsedilen\ngruptara sirasiyla Grnek olusturur?",
+      "options": {
+        "A": "lparyye- Sulry ye",
+        "B": "tlecedat- Urata",
+        "C": "Crarka- lrary,@",
+        "D": "Sute ya - Acarica",
+        "E": "Acar.de- iecedat"
+      },
+      "correct": "C",
+      "analysis": "İBAZİYYE/İBADİLİK (YAŞAYAN SON HARİCİ\nMEZHEBİ): MÜRTEBİ KEBİRE kafir değil MUVAHHİD\n(Allah'tan başka hiçbir ilah ve kanun koyucu tanımayan) ir\nKüfranı nimet\nEZARİKA/EZRAKİYYE (AŞIRI HARİCİLER):\nMÜRTEKİB-i KEBÎRE (büyük günah) hükmü kafirdir\nNECEDAT\n*HARİCLERİN başka bir fırkasıdır *NECDE BİN AMR EL\nHANEFİYYE müntesiptirler *Sözde ve fiilde takiyye caizdir\n*Hırsızlık, zina, içki içmek gibi günahları işleyenleri toplum\ndışına itilmesi (soyutlanması) caiz değildir *İnsanların şahsi\nsorumluklarını yerine getirmeleri halinde devlet diye bir\notoriteye gerek yoktur"
+    },
+    {
+      "id": "mt-017",
+      "number": 17,
+      "topic": "Haricilik",
+      "year": "2020 DHBT",
+      "stem": "Harici olarak nitelenen gruplarin hepsi iman ile ameli bir\nbitin olarak gérmekte ve bilyUk giinah isleyen kisiyi\nkafir olarak nitelemektedir. Bununla birlikte buyGk gdinah\nisleyen kisilere nasil davranilacagindan béyle yapan\nyéneticilere kargi alinacak tavra kadar birgok konuda\nHarici gruplar arasinda ian yasandigt\nbilinmektedir.\nAşağıdakilerden hangisi Hariciler arasinda\nihtilaflarin ortaya giktgi bu konulara Grnek\nverilebilir?",
+      "options": {
+        "A": "Kendilerine katimayan MislGmaniart 6ldGrmenin gerekliligi",
+        "B": "Imanin davranisa ddkilmesinin gerekip gerekmedigi",
+        "C": "Adil ve dlim olmayan bir yéneticinin görevine son verilebilecegi",
+        "D": "Hz. Ali ve Muaviye'nin tahkime gitmelerinin yanlighgi",
+        "E": "Hz. Ebu Bekir ve Hz. Omer'in halifeliklerinin mesruiyeti"
+      },
+      "correct": "A",
+      "analysis": "İBAZİYYE/İBADİLİK (YAŞAYAN SON HARİCİ\nMEZHEBİ)\n*Harici olmayan Müslümanlar ne müşrik ne de mümindir yani\nkafirdir *MÜRTEBİ KEBİRE kafir değil MUVAHHİD ir\n*İbazi olmayanlar ile evlilik caizdir onlara mirasçı olunabilir\nşahitlikleri kabul edilebilir\nEZARİKA/EZRAKİYYE (AŞIRI HARİCİLER)\n*Kendilerine tabii olmayan Müslümanlar müşriktir onların\nçocuk ve kadınlarını öldürmek mubahtır\n*Ezraki olmayan Müslüman çocukları cehennemliktir\n*Putperestlerin çocuklarının cehennemlik olup olmadığı\ntartışmalıdır\n*Ezraki olmayan Müslümanlar ile evlenilmez\n*Ezraki olmayanların kestikleri yenmez, cenazeleri yıkanmaz\n*Ezraki olmayan Müslümanların yaşadığı yer DARUL İSLAM\ndeğil DARÜL HARB dır\n*İMTİHAN farzdır (ezrakiliğe kabul şartı ezraki olmayan\nMüslümanı öldürme şartı vardır buna da imtihan denir)\n*MÜRTEKİB-i KEBÎRE (büyük günah) hükmü kafirdir"
+    },
+    {
+      "id": "mt-018",
+      "number": 18,
+      "topic": "Haricilik",
+      "year": "2016 DHBT 2 Ö.L",
+      "stem": "ariciler, hilafet konusunda kendilerine dzgGi bir\nlayiga sahiptir. Onlara gre halifelik adil, Alim ve\nhid olmasi kaydiyla hdr yahut kdle her MislGmanin\nkkidir. Aynca halife, MGéslGmanlar arasinda yapilan\nil bir segimle ig basina gelmigs olsa bile, dogru yoldan\nmast halinde azledilir.\nu parçadan Haricilerin hilafet anlayrstyla ilgili\nagidakilerden hangisi ¢ikaniamaz?",
+      "options": {
+        "A": "Ehliyet ve liyakat Sncelenir",
+        "B": "Takva, nesepten dnce gelir",
+        "C": "Halife, gura ile Glkeyi yonetmelidir",
+        "D": "Yénetici, tebaasina karsi sorumludur",
+        "E": "Genellikle secimle belirlenir"
+      },
+      "correct": "C",
+      "analysis": "*Devlet başkanı (imamet) Kureyşli olması ve Hz. Ali soyundan\ngelmesi şartı yoktur\n*ADİL, DÜRÜST, ALİM, ZAHİD bu sıfatlar mutlaka devlet\nbaşkanında olmalı\n*Bu özellikler yoksa toplum kendi kendisini idare eder\n*Halife mutlaka halka iyi muamelede bulunmalı\n*Halifenin durumu ve tavrı zamanla değişirse halifeye isyan\nvaciptir\n*Hür, köle, Arap, acem herkes halife olabilir"
+    },
+    {
+      "id": "mt-019",
+      "number": 19,
+      "topic": "Haricilik",
+      "year": "2018 DHBT 2 O. Ö",
+      "stem": "Hari ir mezhedii nin, nifusun\ngogunlugunu veya Olusturdugu yerer renkli\nolarak gösterilmighr.\non\nWe\nSZ OK ad\nBSA gD >; \"Ankara\n- - 9 Tahran",
+      "options": {
+        "A": "Kahire” NG » bees ; oN iL Ae \\) Yoguntuk —_—_—_—_P fa i= Bu mezhep aşağıdakilerden hangisidir? A) Ibadilik",
+        "B": "Zeydilik",
+        "C": "Ismaililik",
+        "D": "Vehhabilik",
+        "E": "imamilik"
+      },
+      "correct": "A",
+      "analysis": "İbâzıyye günümüzde başta Umman olmak üzere Hadramut,\nZengibar, Libya, Tunus, Cezayir ve Batı Sahra’nın çeşitli\nyerlerinde bulunmaktadır"
+    },
+    {
+      "id": "mt-020",
+      "number": 20,
+      "topic": "Haricilik",
+      "year": "2018 KPSS",
+      "stem": "Bir digs iliskiler uzmaninin, incelemelerde bulundugu\nUlke hakkinda;\ne Bir buguk milyonluk nifusunun % 40-45'i\nIbazilerden olusmaktadir.\n¢ Ibazi kabileler tarafindan Iyihdlan imamlar, dint ve\ndunyevi yetkile: iB dlarak faaliyet\nsuimengce\n© 1972'den beri Ulkey yéneten Kabus b. Said,\nIbazi bir aileye mensuptur.\nseklindeki bilgileri igeren bir rapor hazirladigi\ng6z 6niinde bulundurulursa bu uzmanin hangi\nUlkeye gittigi söylenebilir?",
+      "options": {
+        "A": "Uman",
+        "B": "Kuveyt",
+        "C": "Cezayr",
+        "D": "Tunus",
+        "E": "Bahreyn"
+      },
+      "correct": "A",
+      "analysis": "İbâzıyye günümüzde başta Umman olmak üzere Hadramut,\nZengibar, Libya, Tunus, Cezayir ve Batı Sahra’nın çeşitli\nyerlerinde bulunmaktadır"
+    },
+    {
+      "id": "mt-021",
+      "number": 21,
+      "topic": "Haricilik",
+      "year": "2018 DHBT 2 O. Ö",
+      "stem": "istam Mezhepleri Tarihi doktora 6grencisi,\n“Ginimiuz Ibazilerinde Sosyal Yasam” konulu bir tez\ngaligmasi yapmak istediçinde aşağıdaki tilkelerin\nhangisine gitmesi beklenmez?’> ~~",
+      "options": {
+        "A": "Umman",
+        "B": "Libya /",
+        "C": "Tunus-—-~ be NS",
+        "D": "Cezayir",
+        "E": "Afganistan” ‘, emia ;"
+      },
+      "correct": "E",
+      "analysis": "İbâzıyye günümüzde başta Umman olmak üzere Hadramut,\nZengibar, Libya, Tunus, Cezayir ve Batı Sahra’nın çeşitli\nyerlerinde bulunmaktadır"
+    },
+    {
+      "id": "mt-022",
+      "number": 22,
+      "topic": "Haricilik",
+      "year": "2023 MBSTS",
+      "stem": "Siffin Savasi'nda Hz. Ali’nin ordusundan bir grup,\n“Hoktm yalnizca Atlah’a aittir.” diyerek ayritmis ve bu\nyuzden Hariciler olarak isimlendirilmistir. Onlar, bedevi\nyasam tarzlarinin da etkisiyle kati bir din anlayisina\nsahip olmuslar ve kendilert gibi dusinmeyenlere karst\ndislayici bir tutum takinmuslardir. Nitekim biyuk gunah\nisleyen Muslimanin cehenneme gidecegini: islam'in\nemirlerini yerine getirmeycn kisinin islam dairesinden\ngikacagini ileri surmislerdir. Bu uzlasmaz tavidan\nsebebiyle cok fazla taraftar bulamamuslar ve kiiciik bir\ngrup disinda giintimiize kadar varhklarini\nsurdurememislerdir.\nBu parçadan hareketle Haricilerle ilgili aşağıdaki\nyargilarin hangisine ulasiiamaz?",
+      "options": {
+        "A": "Kendilerini tslam'in en dogru yorumu olarak gormuslera:r",
+        "B": "Ekolun olugumunda. içinde bulunduklari kultur etkilr olmugtur",
+        "C": "Kendilen gibi dusunmeyenien otehlestinmisierdir",
+        "D": "Yonetici belirfiemeyi Allah’a ortak kogma olarak degerlendimisterdir",
+        "E": "Ortaya gikigi siyast olmakla kirikte ekol. zamania itikad: bir gruba Conugmustur"
+      },
+      "correct": "D",
+      "analysis": "Sıffîn Savaşı'nda Hz. Ali'nin ordusundan bir grup, \"Hüküm\nyalnızca Allah'a aittir.\" diyerek ayrılmış ve bu yüzden Hariciler\nolarak isimlendirilmiştir. Onlar, bedevi yaşam tarzlarının da\netkisiyle katı bir din anlayışına sahip olmuşlar (B ŞIKKI) ve\nkendileri gibi düşünmeyenlere karşı dışlayıcı bir tutum\ntakınmışlardır (C ŞIKKI). Nitekim büyük günah işleyen\nMüslümanın cehenneme gideceğini; İslam'ın emirlerini\nyerine getirmeyen kişinin İslam dairesinden çıkacağını ileri\nsürmüşlerdir (A ŞIKKI). Bu uzlaşmaz tavırları sebebiyle\nçok fazla taraftar bulamamışlar ve küçük bir grup dışında\ngünümüze kadar varlıklarını sürdürememişlerdir (E\nŞIKKI).\nD ŞIKKINDA YÖNETİCİ BELİRLEME İÇİN HARİCİLER\nLİYAKATA ÖNEM VERİR"
+    },
+    {
+      "id": "mt-023",
+      "number": 23,
+      "topic": "Haricilik",
+      "year": "2023 MBSTS",
+      "stem": "Aşağıdakilerden hangisi Haricilerin Ezarika kolunun\ngoruslerinden biri değildir?",
+      "options": {
+        "A": "Ehil olan her Mus!uman halife olabil:r",
+        "B": "Sozde ve amelde takiye carzdir",
+        "C": "Amel imandan bir cuzdur",
+        "D": "Muslumanlardan kendilenne katilmayanlar musnktir",
+        "E": "Buyuk gunah is'eyip tovbe etmeyenter ebedi olarak cehennemde kalacaklardir"
+      },
+      "correct": "B",
+      "analysis": "EZARİKA/EZRAKİYYE (AŞIRI HARİCİLER)\n*Kendilerine tabii olmayan Müslümanlar müşriktir onların\nçocuk ve kadınlarını öldürmek mubahtır\n*Ezraki olmayan Müslüman çocukları cehennemliktir\n*Putperestlerin çocuklarının cehennemlik olup olmadığı\ntartışmalıdır\n*Ezraki olmayan Müslümanlar ile evlenilmez\n*Ezraki olmayanların kestikleri yenmez, cenazeleri yıkanmaz\n*Ezraki olmayan Müslümanların yaşadığı yer DARUL İSLAM\ndeğil DARÜL HARB dır\n*İMTİHAN farzdır (ezrakiliğe kabul şartı ezraki olmayan\nMüslümanı öldürme şartı vardır buna da imtihan denir)\n*MÜRTEKİB-i KEBÎRE (büyük günah) hükmü kafirdir\n → B ŞIKKI TAKİYYE ŞİA YA ÖZGÜ"
+    },
+    {
+      "id": "mt-024",
+      "number": 24,
+      "topic": "Haricilik",
+      "year": "2023 DİKAB",
+      "stem": "Haricilik içinde;\ne ismini kurucusundan alan,\ne Ehl-i Dave, el-Kaade, Vehbiyye, Ehl-i Istikame gibi\nisimlerle de anilan,\ne gutnimizde Kuzey Arrika ve Umman’da varliçint\nsurduren,\ne buyuk giinah isleyen kisiyi nimet kufriine dusmus\nmuvahhid olarak niteleyen\ngrup aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Ezarika",
+        "B": "Necdiye",
+        "C": "Ibaziye",
+        "D": "Sufnye",
+        "E": "Beyhesiye"
+      },
+      "correct": "C",
+      "analysis": "İBAZİYYE/İBADİLİK (YAŞAYAN SON HARİCİ\nMEZHEBİ)\n*ABDULLAH BİN İBAZ/EBAZ taraftarlarıdırlar\n*Haricilerin bugün itibari ile yaşayan son fırkasıdır günümüz\nharicileri denir\n*Harici olmayan Müslümanlar ne müşrik ne de mümindir yani\nkafirdir\n*Küfür iman ile şirk arasındaki bir mertebedir\n*ALLAH ın ahirette çıplak gözle görünmesini (Ru’yetullah)\ninkar etmişlerdir\n*HALKUL KURAN mahluktur kuran yaratılmıştır\n*Halifenin Kureyş’ten olması şart değildir\n*MÜRTEBİ KEBİRE kafir değil Küfran-ı nimat MUVAHHİD\nir\n*(ÖNEMLİ) HZ OSMAN, HZ ALİ, CEMEL VE SIFFİNE\nkatılan ve HAKEM Olayına razı olanların hepsi KAFİRDİR\n*İMAN; İKRAR, TASDİK VE AMELDİR\n*İbazi olmayanlar ile evlilik caizdir onlara mirasçı olunabilir\nşahitlikleri kabul edilebilir\n*mümin olmak sünnete uymaktır\n*İbâzıyye günümüzde başta Uman olmak üzere Hadramut,\nZengibar, Libya, Tunus, Cezayir ve Batı Sahra’nın çeşitli\nyerlerinde bulunmaktadır\n\nEZARİKA/EZRAKİYYE (AŞIRI HARİCİLER)\n*Haricilerin 2. Koludur/fırkasıdır\n*NAFİ BİN EZRAK a müntesiptirler\n*İlk yayıldıkları yerler fars, yemen, umman ve Arabistan\n*Kendilerine tabii olmayan Müslümanlar müşriktir onların\nçocuk ve kadınlarını öldürmek mubahtır\n*Ezraki olmayan Müslüman çocukları cehennemliktir\n*Putperestlerin çocuklarının cehennemlik olup olmadığı\ntartışmalıdır\n*Ezraki olmayan Müslümanlar ile evlenilmez\n*Ezraki olmayanların kestikleri yenmez, cenazeleri yıkanmaz\n*Ezraki olmayan Müslümanların yaşadığı yer DARUL İSLAM\ndeğil DARÜL HARB dır\n*Halife’ye isyana katılmayan kafirdir\n*İMTİHAN farzdır (ezrakiliğe kabul şartı ezraki olmayan\nMüslümanı öldürme şartı vardır buna da imtihan denir)\n*RECM cezası diye bir ceza yoktur çünkü kuranda geçmez\n*KAZF sadece kadına uygulanır erkeğe uygulanmaz\n*Hırsızlıkta nisap miktarı olmaz her türlü hırsızlık aynıdır\n*(ÖNEMLİ) HZ OSMAN, HZ ALİ, CEMEL VE SIFFİNE\nkatılan ve HAKEM Olayına razı olanların hepsi MÜŞRİKTİR\n*TAKİYYE caiz değildir\n*MÜRTEKİB-i KEBÎRE (büyük günah) hükmü kafirdir\nNECEDAT\n*HARİCLERİN başka bir fırkasıdır\n*NECDE BİN AMR EL HANEFİYYE müntesiptirler\n*Sözde ve fiilde takiyye caizdir\n*Hırsızlık, zina, içki içmek gibi günahları işleyenleri toplum\ndışına itilmesi (soyutlanması) caiz değildir\n*İnsanların şahsi sorumluklarını yerine getirmeleri halinde\ndevlet diye bir otoriteye gerek yoktur\nBEYHESİYYE\n*EBU BEYHES HEYSAM BİN CABİR müntesiptirler\n*İMAN; İLİM, İKRAR ve AMELDİR\n*KEBİRE (büyük günah) sahibi kimseler imam (devlet\nbaşkanı) ya da yardımcısı tarafından cezalandırılmadıkça veya\ngünahları sabit olamadığı sürece mümin veya kafir olarak\nadlandırılmaz\n*Ölmüş hayvan, kan, domuz eti ve ALLAH tan başkası adına\nkesilmiş hayvanların dışındaki hayvanlar helaldir"
+    },
+    {
+      "id": "mt-025",
+      "number": 25,
+      "topic": "Mutezile",
+      "year": "2015 KPSS",
+      "stem": "Mutezile'nin bes esasindan birisi olan adalet, ser ve\nzulGm gibi fiillerin Allah’a nispet edilemeyeceGini, kulun\niradi fiilllerinin Allah’in değil, insanin bir eyiemi ddugunu\nifade etmektedir. Buna gore Allah, insana eylem\ngerceklestimne gUcGnu Gnceden vermis olup kisi 6zgur\niradesini kullanmak suretiyle istediçini yapmaktadir.\nMutezile’nin bu anlayigsinin olugumunda\naşağıdakilerden hangisl etkili olmugstur?",
+      "options": {
+        "A": "Emevilerin uyguladig! politikalar",
+        "B": "Eski Iran gelenegi",
+        "C": "Felsefi metinler",
+        "D": "Imamet ve hilafet tartigmalart",
+        "E": "Ehlikitapla yaganan tartismalar"
+      },
+      "correct": "A",
+      "analysis": "Adl. Mutezile ’ye göre adl Allah’ın iyi (hasen) fiilleri işlemesi,\nkötü (kabih) fiillerin meydana gelmesinde etkisinin\nbulunmamasıdır. Ebû Ali el-Cübbâî adlin hasen olan her çeşit\nfiili kapsadığını söylerken Kādî Abdülcebbâr bu tanımın eksik\nolduğunu kaydeder ve adli “Allah’ın bütün fiillerinin güzel\noluşu, zulüm ve çirkin fiilleri asla yapmaması” şeklinde\ntanımlar. Emevi iktidarının olumsuz yaklaşımına tepki olarak\nçıkmıştır\n → Cebriyye mezhebinden olan Emevilere tepki olarak çıkan\nKaderiyye mezhebinin sistemleştirilmesi ile mutezile"
+    },
+    {
+      "id": "mt-026",
+      "number": 26,
+      "topic": "Mutezile",
+      "year": "2019 KPSS DİKAB",
+      "stem": "Emeviler, kendi iktidarlarint saGlam temellere oturtmak\nve toplumdaki muhalif hareketlerin direncini kirmak i¢in\nher seyi Allah’tn iradesiyle iliskilendirmek istiyoniard.\nllahi irade sonucu iktidara geldiklerini, toplumdaki\nbuhranlarin ve yénetimdeki olumsuzluklarin kendileriyle\nbir ilgisinin olmadiçini ve her seyin Allah'in takdiriyle\noldugunu ileri sOr0yorlard:. Emevi iktidarinin bu olumsuz\nyaklasimina ve insani Asi nyoisaymasins karst\n¢ikan baz1 4limler, i ri kendi elinde\noldugunu, insanin iyi 6tulugu tamamen kendi\niradesi ve gucUyle ger¢geklestirdiçini ileri surmUslerdir.\nBu Alimlerin gérasleri zamania sistemleserek Islam\nduUnyasinda akli merkeze alan bir mezhebin ortaya\n¢ikmasina vesile olmustur.\nBu parçada bahsedilen mezhep aşağıdakilerden\nhangisidir?",
+      "options": {
+        "A": "Haricilik",
+        "B": "Mürcie",
+        "C": "Cebriyye",
+        "D": "Maturidilik",
+        "E": "Mutezile"
+      },
+      "correct": "E",
+      "analysis": "Adl. Mutezile ’ye göre adl Allah’ın iyi (hasen) fiilleri işlemesi,\nkötü (kabih) fiillerin meydana gelmesinde etkisinin\nbulunmamasıdır. Ebû Ali el-Cübbâî adlin hasen olan her çeşit\nfiili kapsadığını söylerken Kādî Abdülcebbâr bu tanımın eksik\nolduğunu kaydeder ve adli “Allah’ın bütün fiillerinin güzel\noluşu, zulüm ve çirkin fiilleri asla yapmaması” şeklinde\ntanımlar. Emevi iktidarının olumsuz yaklaşımına tepki olarak\nçıkmıştır"
+    },
+    {
+      "id": "mt-027",
+      "number": 27,
+      "topic": "Mutezile",
+      "year": "2020 DHBT",
+      "stem": "Islam diisince tarihindeki siyasi itikadi pek cok\nmezhebin dogusunda sosyokiltirel ortam etkilidir.\nOrnegin Mutezile Mezhebi'nin tegekkiiliinde Islam\nsinirlari igerisinde yasayan,ve Islam’a karst saldirilarda\nbulunan farkli din ve meat Wideplarina cevap\nverme ihtiyacinin öneml rol olmustur.\nBuna gGre Miircie’nin dogusunda aşağıdakilerden\nhangisinin belirleyici etkisinden bahsedilemez?",
+      "options": {
+        "A": "Haricilerin dislayici zihniyeti",
+        "B": "Hristiyanlarin fikri saldirilari",
+        "C": "Emevilerin mevali politikasi",
+        "D": "Baydk ginah isleyenin durumu",
+        "E": "Maslimanlar arasi ig savaslar"
+      },
+      "correct": "B",
+      "analysis": "MUTEZİLE DOĞUŞUNA ETKİ EDEN FAKTÖRLER\n1)Murtekibu’l kebire sorunu Büyük günah işleyenin durumu\nHariciler: kafirdir der\nMürcie: mümindir der\nMutezile: fasıktır der\n2)Halkul kuran meselesi (kuranın yaratılıp yaratılmadığı)\n3)Tercüme faaliyetleri ve felsefeye ilgi\nMÜRCİE/İRCA ÇIKIŞ NEDENLERİ\n1) MÜRTEKİB-i KEBÎRE konusunda hükmü ALLAH’A\nbıraktıkları iç\n2) Ameli imandan bir parça saymadıkları iç\n3) HZ OSMAN, HZ ALİ, CEMEL VE SIFFİNE katılan ve\nHAKEM Olayına razı olanların durumu hakkında karar\nvermedikleri"
+    },
+    {
+      "id": "mt-028",
+      "number": 28,
+      "topic": "Mutezile",
+      "year": "2018 DHBT",
+      "stem": "Kelantdlminin SneRE ongdfindan olan;\n|. adalet, os ‘\n: Sy\nIl. imamet, © <a\nI. nubaygyt, RS\nIV. va ge vat\nie)\nhus@lar a hangileri Mutezile’nin temel esaslan\nasin r almaktadir?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "I ve IV e",
+        "D": "II ve III",
+        "E": "III ve IV"
+      },
+      "correct": "C",
+      "analysis": "USUL-İ HAMSE (5 temel ilke)\nTEVHİD: Allah’ın zatından başka kadim sıfatı yoktur.\nTeaddüd-i kudema\nADALET: Allah sadece iyi fiilleri yaratır, kullarının irade\nhürriyeti vardır.\nVAD VE VAİD: Amelleri iyi olanların ödüllendirilmesi, kötü\nolanların cezalandırılması (cennet ve cehennem)\nEL MENZİLE BEYNEL MENZİLETEYN: Büyük günah\nişleyen ne mümin ne kafirdir ikisinin arasında yani fasıktır\nEMİR bi’l-MA ‘RÛF NEHİY ani’l-MÜNKER: İyiliği\nemredip, kötülüğü sakındırmak zorunludur."
+    },
+    {
+      "id": "mt-029",
+      "number": 29,
+      "topic": "Mutezile",
+      "year": "2022 KPSS",
+      "stem": "Mutezile’nin aşağıdaki bes esasindan hangisi\nZeydilik’in temel inang esaslari arasinda yer almaz?",
+      "options": {
+        "A": "Adalet",
+        "B": "el-Menzile beyne l-menzileteyn",
+        "C": "Tevhid",
+        "D": "Emir brl-maruf nehiy ani'l-munker",
+        "E": "Va'd ve vaid"
+      },
+      "correct": "B",
+      "analysis": "Zeydiyye menzile beyne’l-menzileteyn ilkesi hariç Mu\n‘tezile’nin tevhid, adl, va ‘d ve vaîd, emir bi’l-ma ‘rûf nehiy\nani’l-münker esaslarını küçük farklılıklarla benimsemiştir.\nBüyük günah işleyenlerin âhiretteki durumu hakkında da Mu\n‘tezile düşüncesini kabul etmesine rağmen kebîre işleyenin\ndünyadaki vasfı konusunda ortak bir görüşe sahip değildir.\nOnlara göre büyük günah işleyen kimse şirk küfrü içinde değil\nnimet küfrü (küfrân-ı ni ‘met) içindedir. Zeydiyye diğer Şiî\nfırkaları gibi imâmeti de mezhep esasları arasında sayar.\nAllah’ın birliğini kabul etmek ilâhî zâtı her türlü yaratılmışlık\nözelliğinden tenzih etmek demektir. Allah’ın sıfatları zâtının\naynıdır. O zâtıyla âlim, kādir, semî ve basîrdir. O ne bu\ndünyada ne de âhirette görülebilir, çünkü göz âciz olup ancak\nsınırlı ve hacimli şeyleri algılayabilir; Allah ise\nsınırlandırılmaktan münezzehtir"
+    },
+    {
+      "id": "mt-030",
+      "number": 30,
+      "topic": "Mutezile",
+      "year": "2016 DHBT 2 O.Ö",
+      "stem": "Mutezile’ye göre Allah; her tadd kétd isten, maslahata\naykin davranmaktan ve insanlar: cirkin olan: yapmaya\ngagimaktan minezzehtir. O'nun botun fiillen gazeldir ve\nhikmete uygun olarak gerceklesir.\nMutezile'nin bu yaklagunt aşağıdaki prensiplerinden\nhanglisiyie Higkilidir?",
+      "options": {
+        "A": "Tevhid",
+        "B": "el-Menzile beyne'l-menzileteyn",
+        "C": "Va'd ve vaid",
+        "D": "Adalet",
+        "E": "Emr bi't-maruf neyh ani‘l-ninker"
+      },
+      "correct": "D",
+      "analysis": "USUL-İ HAMSE (5 temel ilke)\nTEVHİD: Allah’ın zatından başka kadim sıfatı yoktur.\nTeaddüd-i kudema\nADALET: Allah sadece iyi fiilleri yaratır, kullarının irade\nhürriyeti vardır.\nVAD VE VAİD: Amelleri iyi olanların ödüllendirilmesi, kötü\nolanların cezalandırılması (cennet ve cehennem)\nEL MENZİLE BEYNEL MENZİLETEYN: Büyük günah\nişleyen ne mümin ne kafirdir ikisinin arasında yani fasıktır\nEMİR bi’l-MA ‘RÛF NEHİY ani’l-MÜNKER: İyiliği\nemredip, kötülüğü sakındırmak zorunludur."
+    },
+    {
+      "id": "mt-031",
+      "number": 31,
+      "topic": "Mutezile",
+      "year": "DHBT",
+      "stem": "Mutlazili aime, insan içinen uygun dlani yarabnanin\nAllah gin coruntu akugunu; Allah in, insan gig\nyetimemeyocedgi bir suyk: sorumiu tutmayacagine:\nayn sekikde sarmlu almadigi bir filden ddayida anu\nhesaba cekmayecegini ied sinniksterdir.\nBu dits ince Mutezila'nin asagmdaki prensiplerinden\nhangisine dayanmaktadir?",
+      "options": {
+        "A": "Tevhid",
+        "B": "Vad ve vaid",
+        "C": "Adalet",
+        "D": "o-Mongzily beyna ane nciliteyn",
+        "E": "nu biianarnsf nehya anflandnkor"
+      },
+      "correct": "C",
+      "analysis": "USUL-İ HAMSE (5 temel ilke)\nTEVHİD: Allah’ın zatından başka kadim sıfatı yoktur.\nTeaddüd-i kudema\nADALET: Allah sadece iyi fiilleri yaratır, kullarının irade\nhürriyeti vardır.\nVAD VE VAİD: Amelleri iyi olanların ödüllendirilmesi, kötü\nolanların cezalandırılması (cennet ve cehennem)\nEL MENZİLE BEYNEL MENZİLETEYN: Büyük günah\nişleyen ne mümin ne kafirdir ikisinin arasında yani fasıktır\nEMİR bi’l-MA ‘RÛF NEHİY ani’l-MÜNKER: İyiliği\nemredip, kötülüğü sakındırmak zorunludur."
+    },
+    {
+      "id": "mt-032",
+      "number": 32,
+      "topic": "Mutezile",
+      "year": "2018 MBSTS",
+      "stem": "Mutezili bir alim olan Kadi Abdilcebbar; bitin ilahi\nfiilllerin hikmetli ve isabetli oldugunu söylemis, Allah'in\ncirkin ve kéti fiilleri yaratmaktan munezzeh oldugunu\nbelirtmistir. Bundan dolayi da Allah’in, musriklerin\ngocuklarini cehenneme atmayaragini ve insanlari gig\nyetiremeyecegi seylerle Sort fatmayacagini\nsavunmustur.\nKadi Abdulcebbar'in bu yaklasimt, mensubu\nbulundugu mezhebin asgagidaki ilkelerinden\nhangisine dayanmaktadir?",
+      "options": {
+        "A": "Adalet",
+        "B": "el-Menczite beyne |-menzileteyn",
+        "C": "Tevhid",
+        "D": "Vadve Vaid",
+        "E": "Emir br l-maruf nenry ani l-manker"
+      },
+      "correct": "A",
+      "analysis": "Adl. Mutezile ’ye göre adl Allah’ın iyi (hasen) fiilleri işlemesi,\nkötü (kabih) fiillerin meydana gelmesinde etkisinin\nbulunmamasıdır. Ebû Ali el-Cübbâî adlin hasen olan her çeşit\nfiili kapsadığını söylerken Kādî Abdülcebbâr bu tanımın\neksik olduğunu kaydeder ve adli “Allah’ın bütün fiillerinin\ngüzel oluşu, zulüm ve çirkin fiilleri asla yapmaması”\nşeklinde tanımlar. Emevi iktidarının olumsuz yaklaşımına\ntepki olarak çıkmıştır"
+    },
+    {
+      "id": "mt-033",
+      "number": 33,
+      "topic": "Mutezile",
+      "year": "2021 MBSTS",
+      "stem": "OgdncisGnin ise azaptan kurtulmaKia birlikte cennete\ngiremeyecegi geklinde cevap vermistir. Bunun dzerine\nEsari GgGncd kardesin “Rabbim! Bana émir verseydin\nde sana iman ve itaat ederek yagasaydim ve cennete\ngirseydim. Benim için en uygun olant yapman gerekirdi.”\ngeklinde bir itirazda hat eplust söylemistir. Cibbai\nbu itiraza Allah'in s6z k gocuk için en uygun olani\nyarattgini, zira yagadig! takdirde asi olup cehenneme\ngirecegini söyleyerek cevap vermistir. Ancak Esari, bu\ncevabin ise kafir olan kardese uygun diigmediçini ve bu\nkonuda ikna olmadiçini belirterek Mutezile’'den\naynimistir.\nBu parçadan hareketle Esari’nin aynlisinda\nMutezile’nin hangi ilkesiyle ilgili itirazinin etkili\noldugu söylenebilir?",
+      "options": {
+        "A": "Tevhid",
+        "B": "Adalet"
+      },
+      "correct": "B",
+      "analysis": "USUL-İ HAMSE (5 temel ilke)\nTEVHİD: Allah’ın zatından başka kadim sıfatı yoktur.\nTeaddüd-i kudema\nADALET: Allah sadece iyi fiilleri yaratır, kullarının irade\nhürriyeti vardır.\nVAD VE VAİD: Amelleri iyi olanların ödüllendirilmesi, kötü\nolanların cezalandırılması (cennet ve cehennem)\nEL MENZİLE BEYNEL MENZİLETEYN: Büyük günah\nişleyen ne mümin ne kafirdir ikisinin arasında yani fasıktır\nEMİR bi’l-MA ‘RÛF NEHİY ani’l-MÜNKER: İyiliği\nemredip, kötülüğü sakındırmak zorunludur."
+    },
+    {
+      "id": "mt-034",
+      "number": 34,
+      "topic": "Mutezile",
+      "year": "2022 KPSS",
+      "stem": "Mutezile ekoliinde;\n|. teaddiid-i kudema,\nIl. ciiz-i la yetecezza,\nIll, salah ve asian, ( OSYM\nIV. hdstin ve kubuh\nkavramlarindan hangileri dogrudan adalet prensibi\nkapsaminda yer alir?",
+      "options": {
+        "A": "!vell",
+        "B": "ve lll",
+        "C": "live lll",
+        "D": "IlvelV",
+        "E": "Illve lV"
+      },
+      "correct": "E",
+      "analysis": "Adl. Mutezile ‘ye göre adl Allah’ın iyi (hasen) fiilleri işlemesi,\nkötü (kabih) fiillerin meydana gelmesinde etkisinin\nbulunmamasıdır. Ebû Ali el-Cübbâî adlin hasen olan her çeşit\nfiili kapsadığını söylerken Kādî Abdülcebbâr bu tanımın eksik\nolduğunu kaydeder ve adli “Allah’ın bütün fiillerinin güzel\noluşu, zulüm ve çirkin fiilleri asla yapmaması” şeklinde\ntanımlar.\nHÜSÜN ve KUBUH: İyilikle kötülüğün mahiyetine ve ölçüsüne\nilişkin tartışmalara konu olan kelâm, ahlâk ve fıkıh usulü terimi.\n(ADL)\nASLAH: Mutezile’nin “vücûb alellah” temel görüşü içinde kabul\nettiği fikirlerden biri. Kullar hakkında en uygun, en faydalı, en iyi\nolan şey demektir. Hasen, lutuf, sevap ve hikmet kelimeleri mâna\nitibariyle aslahla benzerlik arzederse de farklı tarafları vardır. (ADL)\nTeaddüd-i kudema; kadimlerin birden çok olması, yani ezeli\nolanların birden fazla olması, yani birden çok ilahların varlığı\nanlamına gelir. Bu mesele nazari bir meseledir ve Ehl-i sünnet ve\nMu'tezile arasındaki bir problemdir. (TEVHİD)\nCüz-i la yetecezza: parçalanamayan parça\" olup, maddenin\nparçalanamayan en küçük yapı birimi karşılığı olarak günümüzdeki\n\"atom\" kavramını ifade eden, islam felsefesine ait bir terim"
+    },
+    {
+      "id": "mt-035",
+      "number": 35,
+      "topic": "Mutezile",
+      "year": "2021 KPSS",
+      "stem": "Allah, kullarina bir 5eyi yapip yapmama giicll vermistir.\nDolayisiyla insan hiirdur ve kendi fillinin yaraticistdir.\nEger insan herhangi bir seyi yapip yapmama hirriyetine\nsahip olmasaydi isledigi iyi ve KStU amellerden mukafat\nveya ceza gérmesi manasiz olurdu. Ayrica insanin fillleri\nezeli yazgi ile belirlenmig vasAfah insantan bu filleri\nyapmaya zorlamis olsaydi fillerinden dolay! insanin\ncezalandinimasi zulim olarak gérilirdi.\nBu parçada vurgulanan konu, Mutezile'’nin bes temel\nesastndan hangisi kapsaminda degeriendirilir?",
+      "options": {
+        "A": "Emir bit-maruf nohiy anil-minker",
+        "B": "Va'd va Vald",
+        "C": "Tevhid",
+        "D": "el-Menzile beyne'l-menziteteyn",
+        "E": "Acalet"
+      },
+      "correct": "E",
+      "analysis": "Adl. Mutezile ‘ye göre adl Allah’ın iyi (hasen) fiilleri işlemesi, kötü\n(kabih) fiillerin meydana gelmesinde etkisinin bulunmamasıdır. Ebû\nAli el-Cübbâî adlin hasen olan her çeşit fiili kapsadığını söylerken\nKādî Abdülcebbâr bu tanımın eksik olduğunu kaydeder ve adli\n“Allah’ın bütün fiillerinin güzel oluşu, zulüm ve çirkin fiilleri asla\nyapmaması” şeklinde tanımlar. Bunun anlamı Allah’ın her türlü kötü\nişten, sevap, fayda gibi şeyleri terk etmekten, maslahata aykırı ve\nçirkin yolla insanları kulluğa çağırmaktan münezzeh olması; bütün\nfiillerinin hikmet, adalet ve isabet niteliği taşıması demektir.\nDolayısıyla insanların işlediği kötü fiillerin Allah tarafından\nyaratılması câiz değildir. Allah insana eylem gerçekleştirme gücünü\nönceden vermiş olup kişi hürriyetini kullanarak istediğini yapar.\nEsasen irade hürriyeti bulunmayan bir insanın Allah tarafından\nsorumlu tutulması O’nun adalet ve hikmetiyle bağdaşmaz"
+    },
+    {
+      "id": "mt-036",
+      "number": 36,
+      "topic": "Mutezile",
+      "year": "2017 MBSTS",
+      "stem": "Allah’in zatindan bagimsiz olarak ezeli sifatlara sahip\noldugunu disUnmek, evrende birden fazla kadim\nvarliçin meveudiyetine ii mina geleceginden\ndogru değildir. (ea\nBu goris, Mutezile’nin temel ilkelerinden hangisiyle\nilgilidir?",
+      "options": {
+        "A": "Adalet",
+        "B": "Emr-i bi'l-maruf nehy-i ani'l-Munker",
+        "C": "Tevhid",
+        "D": "Va'd ve vaid",
+        "E": "el-Menzile beyne'l-menzileteyn"
+      },
+      "correct": "C",
+      "analysis": "Tevhid. “Allah’ın zâtında, sıfatlarında ve fiillerinde bir ve tek\nolduğunu kabul etme” anlamına gelen tevhid usûl-i hamsenin\ntemelini teşkil eder. Hayyât yeryüzünde tevhidi savunan\nyegâne mezhebin kendileri olduğunu söyler. Mutezile\nmensuplarının tevhid konusuna yaptıkları bu vurgu onların\nözellikle sıfatlarla ilgili duyarlılıklarından kaynaklanmaktadır.\nÇünkü onların döneminde İslâmî çevrede oluşan gruplardan\nSıfâtiyye, Allah’ın bağımsız kadîm mânalar olarak zâtî\nsıfatlara sahip olduğunu söylüyor, Haşviyye O’na makam,\ncismiyet gibi maddî mânalar nisbet ediyor, Bâtıniyye ise\nAllah’ın sonradan oluşmuş (hâdis) zâtî sıfatlara sahip\nbulunduğunu savunuyordu."
+    },
+    {
+      "id": "mt-037",
+      "number": 37,
+      "topic": "Mutezile",
+      "year": "2017 KPSS",
+      "stem": "Allah'in pek cok sifati vardir; ancak bu sifatlar O'nun\nZatindan ayn dustntiImemelidir. Aksi takdirde O'nun\nzatindan bagimsiz baska ezeff varliklar oldugu neticesi\n¢ikar ki bu, tevhide aykindir. Bu sebeple, Allah hakkinda\nkonusurken “Allah, kudret sahibidir.” denmemeli;\n“Kadirdir.* denmelidir.\nBu godrtislere sahip bir kimsenin asgagidaki dstnce\nekollerinden hangisine mensup olmasi beklenir?",
+      "options": {
+        "A": "Sifatiyye",
+        "B": "Matundilik",
+        "C": "Egarilik",
+        "D": "Mutezile",
+        "E": "Vehhabilik"
+      },
+      "correct": "D",
+      "analysis": "EŞARİ-VEHHABİYYE: Haberi sıfatları tevil etmez\nMUTEZİLE: Zatından ayrı sıfatları kabul etmez, tevil eder\nMATURİDİ: Haberi sıfatları tevil eder. Allah’ı zatından ayrı\nsıfatlarıda kabul eder"
+    },
+    {
+      "id": "mt-038",
+      "number": 38,
+      "topic": "Mutezile",
+      "year": "2018 MBSTS",
+      "stem": "Biyuk giinah isleyen bir MUsliimani;\ne tévbe etmesi durumunda fasik olarak niteleyen,\ne tévbe ederek Cimeg pana nua ahirette cennet\n1 . Me\nve cehennem arasim abit \\elae konumlandiran,\ne tovbe etmeden olmesi durumunda ise\nebedi cehennemlik olarak gören\nkelam ekoll’ aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Hancyye",
+        "B": "Mutezle",
+        "C": "Murcie",
+        "D": "Matundyye",
+        "E": "Esariyye"
+      },
+      "correct": "B",
+      "analysis": "MÜRCİE: MÜRTEKİB-i KEBÎRE konusunda hükmü\nALLAH’A bırakmışlar\nMUTEZİLE: EL MENZİLE BEYNEL MENZİLETEYN:\nBüyük günah işleyen ne mümin ne kafirdir ikisinin arasında\nyani fasıktır\nEZRAKİYYE (AŞIRI HARİCİLER): MÜRTEKİB-i\nKEBÎRE (büyük günah) hükmü kafirdir\nİBAZİYYE/İBADİLİK (YAŞAYAN SON HARİCİ\nMEZHEBİ): MÜRTEBİ KEBİRE kafir değil MUVAHHİD\nEŞ’ARİYYE: büyük günah işleyenin durumunu Allah’a\nbırakır\nMâtürîdiyye: büyük günah/kebîre işleyen ebedî olarak\ncehennemde kalmaz. Onun durumu Allah Teâlâ’ya bırakılmıştı"
+    },
+    {
+      "id": "mt-039",
+      "number": 39,
+      "topic": "Mutezile",
+      "year": "2022 KPSS DİKAB",
+      "stem": "Mutezile, bdyik giinah isleyenlerin Allah tarafindan\ncezalandirilmasinin vacip oldugunu ve cehenneme\ngirmis olanlarin ebediyen orada kalacagint iddia etmistir.\nBéylece onlar gUnahkarann sefaat yoluyla\ncehennemden azat olabileregive cennete girmeye hak\nkazanabilecegi seklindeki Ehlisunnet inancini\nreddetmistir.\nBu parcgada aciklanan géris Mutezile’nin aşağıdaki\nbes temel esasindan hangisinin yansimasidir?",
+      "options": {
+        "A": "Adalet",
+        "B": "Va'd ve vaid",
+        "C": "Emir bil maruf nehiy anil monker",
+        "D": "Tevhid",
+        "E": "el-Menzile beyne'l-menzileteyn"
+      },
+      "correct": "B",
+      "analysis": "Va ‘d ve Vaîd. Gelecekte bir kimseye bir faydanın\nulaştırılacağını veya ondan bir zararın giderileceğini bildiren\nhabere va ‘d, onun bir zarara uğrayacağını yahut bir faydadan\nmahrum bırakılacağını içeren habere de vaîd denilir. Allah’ın\nva ‘d ve vaîdinde durmaması, verdiği haberin vâkıaya uygun\nolmaması söz konusu değildir. Bu sebeple dünyada iyilik\nyapanları mükâfatlandırması, günah işleyenleri de\ncezalandırması zorunludur. Allah’ın emirlerine uyup işlediği\nbüyük günahlardan tövbe etmiş olarak ölenler âhirette\nmükâfatı hak eder, büyük günahlardan tövbe etmeden ölenler\nise cehennemde ebedî olarak kalır."
+    },
+    {
+      "id": "mt-040",
+      "number": 40,
+      "topic": "Mutezile",
+      "year": "2013-KPSS iptal soru",
+      "stem": "* Allah'in zatindan ayn sifatlan yoktur. »,\n« Kuran yaratlmistir. x _ NN\n¢¢ Allah'in ahirette gérilmesi imkansizdir.\nBu gérilslere sahip inang.ekolii, aşağıdakilerden —\nhangisidir? een",
+      "options": {
+        "A": "Haricilik",
+        "B": "Esgarilik ~_-",
+        "C": "Cebriyye",
+        "D": "Selefiyye “",
+        "E": "Mutezile"
+      },
+      "correct": "E",
+      "analysis": "MUTEZİLE GÖRÜŞLERİ\n*Allah’ın zatından ayrı sıfatları yoktur (örnek ilim sıfatı yok\nALLAH alimdir) manevi sıfatları kabul eder meani sıfatları\nkabul etmez alim: manevi, ilim: meani sıfattır.\n*Kuran yaratılmıştır mahluktur\n*RUYETULLAH insanın bu hali ile imkansızdır (Hz. Musa\nörneği)\n*Akıl nakilden üstündür\n*Husun ve Kubuh konusunda akıl esastır. Din ancak aklın\nkavradığı konuları izah eder.\n*Evliyanın kerameti diye bir şey yoktur\n*Mutezile için Şefaat için cennetteki şefaatin derecesini\nartması anlamında olduğunu kabul eder yani Şefaat mümin\niçin vardır.\n*Peygamberlik Allah tarafından insana verilen lütuftur\n*İnsan eşyadaki iyiliği ve güzelliği aklı ile çözebilir vahye\ngerek yoktur."
+    },
+    {
+      "id": "mt-041",
+      "number": 41,
+      "topic": "Mutezile",
+      "year": "2014 DHBT 2 O. Ö",
+      "stem": "e Allah’in, zatindan ayri sifatlari yoktur.\ne Kur’an’da bildirilen haberi sifatlar tevil edilmelidir.\ne Allah; va'dinden de vaidinden de dénmez.\ne Insan, kendi fillerinin yaraticisidir.\nBu Qoriisleri savunan itikadi mezhep\naşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Maturidilik",
+        "B": "Mutezile",
+        "C": "Esarilik",
+        "D": "Sia",
+        "E": "Hanbelilik"
+      },
+      "correct": "B",
+      "analysis": "MUTEZİLE GÖRÜŞLERİ\n*Allah’ın zatından ayrı sıfatları yoktur (örnek ilim sıfatı yok\nALLAH alimdir) manevi sıfatları kabul eder meani sıfatları\nkabul etmez alim: manevi, ilim: meani sıfattır.\n*Kuran yaratılmıştır mahluktur\n*RUYETULLAH insanın bu hali ile imkansızdır (Hz. Musa\nörneği)\n*Akıl nakilden üstündür *Husun ve Kubuh konusunda akıl\nesastır. Din ancak aklın kavradığı konuları izah eder.\n*Evliyanın kerameti diye bir şey yoktur\n*Mutezile için Şefaat için cennetteki şefaatin derecesini\nartması anlamında olduğunu kabul eder yani Şefaat mümin\niçin vardır. *Peygamberlik Allah tarafından insana verilen\nlütuftur *İnsan eşyadaki iyiliği ve güzelliği aklı ile çözebilir\nvahye gerek yoktur."
+    },
+    {
+      "id": "mt-042",
+      "number": 42,
+      "topic": "Mutezile",
+      "year": "2019 MBSTS",
+      "stem": "Mutezile'ye göre kotu filler Allah’'a nispet edilemez.\nInsan kendi fiillerinin yaraticis! olup sahip oldugu dézgur\niradesi sayesinde eylemlerini gergeklestirmektedir. Eger\nbuyuk gunahlardan birini islerse ne mumin ne de\nkafirdir, iman ile kGfur arasinda bir yerdedir. Tovbe\netmeden dlmesi halinde (ediglarak cehennemde\nkalacaktir. Bu dUnyada insana dugsen, iyiliçin hakim\nolmasi ve kotulagUn oitadan kalkmast için\ngabalamasidir. Allah insan1 iyi fiilleri sebebiyle cennetine\nkdtu fiilleri sebebiyle de cehennemine koyacaktir.\nBu parçada Mutezile'’nin bes esasitndan hangisine\ndeqginitmemistir?",
+      "options": {
+        "A": "Tested",
+        "B": "ror ti Grearatve qetiy anil rier er",
+        "C": "vadve vail",
+        "D": "ee tencce Bayne Eman ceta sn",
+        "E": "Auvet"
+      },
+      "correct": "A",
+      "analysis": "Mutezile ‘ye göre kötü fiiller Allah'a nispet edilemez.\nİnsan kendi fiillerinin yaratıcısı olup sahip olduğu özgür\niradesi sayesinde eylemlerini gerçekleştirmektedir(E).\nEğer büyük günahlardan birini işlerse ne mümin ne de\nkâfirdir; iman ile küfür arasında bir yerdedir. Tövbe\netmeden ölmesi halinde ebedi cehennemde\nkalacaktır(D). Bu dünyada insanlara düşen, iyiliğin\nhâkim olması ve kötülüğün ortadan kalkması için\nçabalamasıdır (B). Allah insanı iyi fiilleri sebebiyle\ncennetine kötü fiilleri sebebiyle de cehennemine\nkoyacaktır(C).\n → → ADALET(E)\nEL MENZİLE BEYNEL MENZİLETEYN(D)\nEMİR bi’l-MA ‘RÛF NEHİY ani’l-MÜNKER (B)\nVAD VE VAİD (C)"
+    },
+    {
+      "id": "mt-043",
+      "number": 43,
+      "topic": "Mutezile",
+      "year": "2017 MBSTS",
+      "stem": "Kelam dersinde “va'd ve vaid” konusunu anlatmak\nisteyen bir 6gretmen, Sgrencilerin dikkatlerini\ngekebilmek amaciyla dinyada iyilik veya k6ti|0k\nyapanlarin ahiretteki durumlarinin ne olacagint\nsormustur. Bu soru karsisinda iki farkli yaklagim ortaya\ngikmistir:\n-Birinci yaklagimda, Allah'in Kur'an’da iyi ig yapanlan\nmOkafatlandiracagi, két) js yapaniani ise\ncezalandiracagini OS de O'nun\nsézlinden asla dénmeyecegi savunulmustur.\n-lkinci yaklasimda ise, Allah‘a fiillerinde herhangi bir\nsinirlama getirilemeyecegi, dunyada nasil bir yasam\nsUrd0gine bakmaksizin insanlari mUkafatlandima ya\nda cezalandirma yetkisinin tumyle O'na ait oldugu ileri\nsUrulmUustir.\nBuiki yaklagimin sirastyla agaGidaki mezheplerin\ngoruslerinden hangisini yansittig: soylenebilir?",
+      "options": {
+        "A": "Matundilik - Esantik",
+        "B": "Maturidilik - Mutezile",
+        "C": "Mutezile - Esaniik",
+        "D": "Eşarilik - Mutezile",
+        "E": "Mutezile - Matundilik"
+      },
+      "correct": "C",
+      "analysis": "Mu’tezile’nin Va’d ve Vaîd Anlayışı: Va’d ve Vaîd, kelâm\nilmi açısından Mu’tezile ve Ehl-i Sünnet mensublarının\nüzerinde görüş ayrılığına düştükleri bir husustur. Zira\nMu’tezile’ye göre büyük günah işleyen, tevbe etmeden ölürse\nebedî olarak cehennemde kalacaktır. Ona şefaat bile\nyapılmayacaktır. Çünkü büyük günah ebedî olarak\ncehennemde kalmayı gerektirir\nEş’ariyye’nin Va’d ve Vaîd Görüşü: büyük günah ve şefaat\nkonularında Mu’tezile’ye muhaliftir. Hz. Allah’ın büyük günah\nişleyenlerin azab edileceğine dair ilâhi tehdid haberi (vaîd)\nmutlak olarak (istisnâsız) vârid olmuştur. Allah’ü Teâlâ’nın ne\nva’dinden (ödül) ne de vaîdinden (ceza) vazgeçmesi mümkün\ndeğildir\nMâtürîdî’ye göre, kâfir olan kimse ile büyük günah işleyen\nmü’minin eşit bir şekilde ebedî cehennemde bırakılması\nadaletsizliktir. Çünkü inkârın tam karşıtı iman, itaatsizliğin tam\nkarşıtı da itaattir. İman hayrı itaat hayrından daha büyüktür.\nİmanı olmayanı ebedî cehennem azabıyla cezalandırmak\nnormaldir. İmanı olduğu halde, bazı itaatsizlikleri yüzünden\nbüyük günah işleyen kimseye de aynı cezayı vermek adalet\ndeğil, aksine zulümdür."
+    },
+    {
+      "id": "mt-044",
+      "number": 44,
+      "topic": "Mutezile",
+      "year": "2022 MBSTS",
+      "stem": "Mutezile alimleri genellikle birbirinden farkh ve 6zgiin\nyaklasimlariyla taninmaktadirlar. Bununila birlikte s6z\ngelimi Vasil b, Ata, Nazzam, Ebu'l-Hiizeyl el-Allaf, Kadi\nAbdiilcebbar gibi isimler her ne kadar birbirlerinden\nfark yakiasimlariyla taninivor,olsa da Mutezili olarak\nanilmalarint saglayacak ortak ilkeler etrafinda\nbirlesmektedirler.\nAşağıdakilerden hangisi bu ortak ilkelerden biri\ndeqgildir?",
+      "options": {
+        "A": "Aralarinda fazilet fark! bulunan kigilerin imameti",
+        "B": "Allahon, kullari için en iyi olan yaratmast",
+        "C": "Olen kultun kendisine vaat edileni mutlaka almasi",
+        "D": "Buytik gunah isleyenin durumu",
+        "E": "lyiligi emredip kotulukten sakindirma gorevini yenine getinnek"
+      },
+      "correct": "A",
+      "analysis": "Mu'tezile, temelde imametin İslam toplumu açısından gerekli\nbir kurum olduğunu kabul ederek devlet başkanını tayin\ngörevinin ümmete ait olduğunu ileri sürerler. Onlara göre bu\ngörevi üstlenecek kişi adalet, doğruluk, bilgi, kitap ve sünneti\nbilerek onlarla hüküm verme gibi özelliklere sahip olmalıdır.\nTEVHİD: Allah’ın zatından başka kadim sıfatı yoktur. Teaddüd-i\nkudema\nADALET: Allah sadece iyi fiilleri yaratır, kullarının irade hürriyeti\nvardır.\nVAD VE VAİD: Amelleri iyi olanların ödüllendirilmesi, kötü\nolanların cezalandırılması (cennet ve cehennem)\nEL MENZİLE BEYNEL MENZİLETEYN: Büyük günah işleyen ne\nmümin ne kafirdir ikisinin arasında yani fasıktır\nEMİR bi’l-MA ‘RÛF NEHİY ani’l-MÜNKER: İyiliği emredip,\nkötülüğü sakındırmak zorunludur."
+    },
+    {
+      "id": "mt-045",
+      "number": 45,
+      "topic": "Mutezile",
+      "year": "2023 MBSTS",
+      "stem": "Her ne kadar fikir ve g6riisleri tartisilmis ve elestirilmis\nolsa bile ortaya cikan ekollerin islam diisiince\ngeleneginin gelismesine ve zenginlesmesine olumlu\nkatkilan olmustur. Bunlardai bir de Mutezile ekoliidiir.\nAşağıdakilerden hangisi bu ekoliin sagladigi olumiu\nkatkilardan biri değildir?",
+      "options": {
+        "A": "ltikadi meselelerde akli delillere yer vererek akla önemli bir mevki kazandirmistir",
+        "B": "Ozgir iradeye yaptig: vurguyla bireye ahlaki sorumluluk ydklemistir",
+        "C": "Kullanmig oldugu yöntemlerle dini ve felsefi disiincenin gelismesinde önemli bir rol oynamistr",
+        "D": "Benimsemigs oldugu rasyonel yaklagimla, Islam'da tabii bilimlerin gelismesine katki saglamistir",
+        "E": "Gérisleriyle yonetimi etkileyerek mihne dönemine zemin hazirlamistir"
+      },
+      "correct": "E",
+      "analysis": "Mihne: Abbasi Halifesi Memun'un Mutezile'nin Kur'an\nmahluktur öğretisini zorla benimsetmek amacıyla 833'te\nbaşlattığı ve bazı âlimlerin sorguya çekilerek eziyet edilip\nhapsedilmelerine ilişkin olaylara verilen ad.\nOLUMSUZ"
+    },
+    {
+      "id": "mt-046",
+      "number": 46,
+      "topic": "Mutezile",
+      "year": "2023 MBSTS",
+      "stem": "VIII. ylzyilin baslarinda bilyiik giinah isleyen kisinin\nimani durumu hakkinda Vasil b. Ata ve Amr b. Ubeyd\nfarkl bir g6ris ileri sirmiislerdir. Bu durum Mutezile adi\nverilen mezhebin ortaya ¢ikmasini beraberinde\ngetirmistir. Tarihsel sirec igerisinde sistemli bir ekol\nhaline gelen Mutezile, Abts döneminde bazi gériis\nfarkliiklarindan dolayt iki Kola ayrilmistir. S6z Konusu bu\nkollar, etkin olduklari sehre göre isimlendirilmistir.\nBu parçada bahsedilen sehirler aşağıdakilerin\nhangisinde birlikte verilmistir?",
+      "options": {
+        "A": "Medine - Mekke",
+        "B": "Basra - Horasan",
+        "C": "Basra - Bagdat",
+        "D": "Medine - Bagdat",
+        "E": "Horasan - Mekke"
+      },
+      "correct": "C",
+      "analysis": "BAĞDAT EKOLÜNÜN BİLİNEN TEMSİLCİLERİ\nBişr b. Mu'temir (ölüm: 825)\nSümame b. Eşras (ölüm: 828)\nAhmed b. Ebi Duad (ölüm: 854)\nEbü'l-Kasım el-Belhi el-Ka'bi (ölüm: 931)\nBASRA EKOLÜNÜN ÖNDE GELEN TEMSİLCİLERİ\nVasıl b. Ata (ölüm: 748)\nAmr b. Ubeyd (ölüm: 761)\nCahız (ölüm: 869)\nKadı Abdülcebbar (ölüm: 1025)\nZemahşeri (ölüm: 1143)"
+    },
+    {
+      "id": "mt-047",
+      "number": 47,
+      "topic": "Mutezile",
+      "year": "2023 DİKAB",
+      "stem": "Bir kisi Hasan Basri'nin meclisine gelerek ona bilyuk\nglinah isleyen kimsenin durumunu sormus, ayni\nmecliste bulunan 6grencisi Vasit b. Ata da hocasinin\ncevap vermesini beklemeden “Bilyiik giinah isleyen kisi\nne miimindir ne de kafirdir...” seklinde soruyu\ncevaplamistir. Bu olay Mutazila’nin ortaya cikis\nsebeplerinden biri olarak degerlendirilmis ve Vasil'iIn bu\ngoriistt Mutezile Mezhebinin bes temel esasindan birini\nolusturmustur.\nBu parçada bahsedilen Mutezile esasi\naşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Tevhid",
+        "B": "Adalet",
+        "C": "Va'd ve vaid",
+        "D": "Emir bil-maruf ve nehiy ani‘l-munker",
+        "E": "el-Menzile beyne l-menzileteyn"
+      },
+      "correct": "E",
+      "analysis": "*USUL-İ HAMSE (5 temel ilke)\nTEVHİD: Allah’ın zatından başka kadim sıfatı yoktur. Teaddüd-i\nkudema\nADALET: Allah sadece iyi fiilleri yaratır, kullarının irade hürriyeti\nvardır.\nVAD VE VAİD: Amelleri iyi olanların ödüllendirilmesi, kötü olanların\ncezalandırılması (cennet ve cehennem)\nEL MENZİLE BEYNEL MENZİLETEYN: Büyük günah işleyen ne mümin\nne kafirdir ikisinin arasında yani fasıktır\nEMİR bi’l-MA ‘RÛF NEHİY ani’l-MÜNKER: İyiliği emredip, kötülüğü\nsakındırmak zorunludur."
+    },
+    {
+      "id": "mt-048",
+      "number": 48,
+      "topic": "Mutezile",
+      "year": "2023 DİKAB",
+      "stem": "Mezhepler, savunduklari gériisler sebebiyle\nmensuplarinca veya muhaliflerince farkli isimlerle\nanilmistir. Ornegin Mutezile'ye;\ne kulun kendi fiillerini yaratmaya kadir oldugunu\nsavunmalani,\ne “Allah serri yaratmaz.” iddiasinda bulunmalari,\ne Allah’a zuliim ve hakehgin isnat edilemeyece@ini\nkabul etmeleri, 1\ne Allah'a bazi kadim sifatlari nispet etmekten !\nkaginmalari\nnedeniyle farkli isimler verilmistir.\nBu parçada Mutezile’ye verilen aşağıdaki isimlerden\nhangisinin gerekgesinden bahsedilmemistir?",
+      "options": {
+        "A": "Seneviye",
+        "B": "Kaderiye",
+        "C": "Adliye",
+        "D": "Vaidiye",
+        "E": "Muattila"
+      },
+      "correct": "D",
+      "analysis": "*Mutezile kelimesi ayrılanlar, uzaklaşanlar, bir köşeye\nçekilenler anlamına gelir\n*Kaderi inkâr edip kulun kendi fiillerini yaratmaya kadir\nolduğunu söyledikleri için=KADERİYYE\n*CEHM BİN SAFVAN dan etkilendikleri için= CEHMİYYE\n*Allah şerri yaratmaz dedikleri için= SENEVİYYE VE\nMECUSİYYE\n*Tövbe etmeden ölenler bağışlanmaz dedikleri\niçin=VAİDİYYE\n*Allah zülüm ve haksızlıkla inşat edilemeyeğini kabul ettikleri\niçin=ADLİYE\n*Allah’ın bazı kadim sıfatlarına nispet etmedikleri\niçin=MUATTILA olarak anılmışlardır."
+    },
+    {
+      "id": "mt-049",
+      "number": 49,
+      "topic": "Şia",
+      "year": "2016 DHBT 2 LİSANS",
+      "stem": "$ii mezhepler icgerisinde;\n* on iki imama inanmay: dinin rikni olarak goren,\n* tevhit ve adalet konularinda Mutezile’nin\ng6rislerini benimseyen,\n« imamin nas ve tayin ile belirlendiçini savunan,\n© giindmizde lran'in resmi mezhebi konumunda\nbulunan\nekol aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Imamilik",
+        "B": "Zeydilik",
+        "C": "Nusayrilik",
+        "D": "Caferilik",
+        "E": "Diirzilik"
+      },
+      "correct": "A",
+      "analysis": "İMAMİYYE (İSNA AŞERİYYE) – CAFERİLİK\n*İMAMİYYE =İTİKADİ CAFERİLİK=FIKHİ\n*Günümüz itibariyle İran’ın resmi mezhebidir\n*12 imam inancı vardır\n*Fıkıhta altıncı imam Cafer es-sadık görüşlerini esas alır\n*Cafer es-sadık imamı azama Ebu Hanife ve imam malik bin Enes’e\nGÖRÜŞLERİ\n1- Tevhid: Allah'ın varlığı ve birliği bütün İslâm alimlerinin üzerinde en çok durdukları bir\nkonudur. Bu cümleden olmak üzere Şîa alimleri de tevhid'e büyük önem vermişlerdir.\n2- Adalet: Şîa'nın inanç esasları bakımından özelliğini ortaya koyan hususlardan biri de adi\nanlayışlarıdır. Onlar bu konuda Mutezile ile aynı paraleldedirler.\n3- Nübüvvet (Peygamberlik): \"Peygamber hiçbir beşer tavassutu olmaksızın Allah\nTealâ'dan haber veren insandır\"\n4- İmâmet: \"İmamet, din ve dünya işleri ile ilgili olarak herhangi bir şahsın Hz.\nPeygamber'e niyabetle genel başkanlığıdır\"\n5- Meâd: Dönüş zamanı ve yeri demek olan meâd ile kastedilen ahiret inancıdır. Ahiret\nalemi ile ilgili olarak Şîa ile diğer mezhepler arasında ancak ayrıntıda bazı farklar vardır."
+    },
+    {
+      "id": "mt-050",
+      "number": 50,
+      "topic": "Şia",
+      "year": "2018 MBSTS",
+      "stem": "Kurtarici fikri ve karizmatik lider arayigsi, birgok toplumda\nkarsiligi bulunan beseri, sosyal, kilturel ve dini bir\nolgudur. Bu disiince, Is!am geleneginde kurtarict imam,\nmehdi ve mesih geklindel:- byrayh sallastiriimis ve baz\nmezheplerin temel kabulleri arasinda yer almistir.\nAşağıdaki mezheplerden hangisinde bu duglince\nmerkezi bir konumdadir?",
+      "options": {
+        "A": "Esariik",
+        "B": "Yehhabilik",
+        "C": "Isnaagerilik",
+        "D": "Yerid:hk",
+        "E": "Ibadiic"
+      },
+      "correct": "C",
+      "analysis": "Mehdî telakkisi III. (IX.) yüzyıldan itibaren İsnâaşeriyye arasında\nkökleşmiş ve bu fırkayı diğerlerinden ayıran önemli bir inanç esası haline\ngelmiştir. İsnâaşeriyye’nin benimsediği mehdî inancında, zuhur ettiği anda\nEhl-i beyt düşmanlarından intikam alma fikrinin yanı sıra gaybet\ndöneminde bulunduğu ve zuhur edeceği ana kadar taraftarlarına,\nmazlumlara, düşkünlere ve hastalara yardım ettiği telakkisi de büyük önem\ntaşır."
+    },
+    {
+      "id": "mt-051",
+      "number": 51,
+      "topic": "Şia",
+      "year": "2017 MBSTS",
+      "stem": "Sii ekoller igerisinde;\ne imam Cafer es-Sagy in. qgluna nisbet edilen,\nA . vay NS as\ne yedi devir anlayisinr oBnimseyen,\ne naslarin batini anlamlari oldugunu savunan\nmezhep aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Imamnik",
+        "B": "Durzitk",
+        "C": "sma tik",
+        "D": "Zeyd ik",
+        "E": "Musayrvik"
+      },
+      "correct": "C",
+      "analysis": "İSMÂİLİYYE: İsmâil b. Ca ‘fer es-Sâdık’a nisbet edilerek varlığını\ngünümüze kadar sürdüren aşırı Şiî mezhebi.\n → İsmâiliyye’deki zâhir ve bâtın ilişkisi zaman ve mekâna göre de farklılık\ngöstermiştir. Müeyyed-Fiddîn diye bilinen Hibetullah eş-Şîrâzî zâhir ve\nbâtının birlikte ele alınması gerektiğini, birini alıp diğerini almayanın\nİsmâilî olamayacağını belirtirken zâhirin tamamen terkedildiği, te’vilin sınır\nve kapsamının genişletildiği, bâtınî gerçeklere ulaşmak bahanesiyle aşırılığa\ngidildiği de çok defa görülmüştür. Meselâ namaz imama kalben yönelmek,\noruç davetin sırlarını ifşa etmemek, hac imamı ziyaret etmek şeklinde\nanlaşılmış ve uygulanmıştır.\n → Hamîdüddin el-Kirmânî’ye göre onlu hiyerarşi ile her kademede\nüstlenilen görev şöyledir:\n1. Nâtık. Vahyin sözlerini getirme (tenzil).\n2. Esas. Te’vil yetkisini kullanma.\n3. İmam. Ümmetin içinden gelip emir ve idare yetkisini elinde bulundurma.\n4. Hüccet. Hak ve bâtıl konularında hüküm verme.\n5. Bab (dâi’d-duât). Kesin hüküm verme.\n6. Dâî-i belâğ. Tebliğ ve uhrevî meseleleri belirleyip tarif etme.\n7. Dâî-i mutlak. Yüksek dereceli hudûdu ve bâtınî ibadeti tarif etme.\n8. Dâî-i mahdûd. Aşağı dereceli hudûdu ve ibadeti tarif etme.\n9. Me’zûn-i mutlak. Ahid ve mîsâk alma.\n10. Me’zûn-i mahdûd (mükâsir). Mezhebe ilgi duyanları celbetme.\n → DEVİR: İsmâiliyye’de insanlık tarihini oluşturduğu farzedilen yedili\nhiyerarşik silsilenin her bir dönemi için kullanılan terim. İsmâiliyye’ye göre\nnâtıklar ve esasları şöyledir: Âdem’in esası Şît, Nûh’un Sâm, İbrâhim’in\nİsmâil, Mûsâ’nın Hârûn ve Îsâ’nın Şem ‘ûn’dur. Hz. Muhammed’in esası\nise Ali ve daha sonra Hasan, Hüseyin, Zeynelâbidîn, Muhammed el-Bâkır,\nCa ‘fer es-Sâdık ve İsmâil b. Ca‘fer’dir."
+    },
+    {
+      "id": "mt-052",
+      "number": 52,
+      "topic": "Şia",
+      "year": "2020 MBSTS",
+      "stem": "itikadi Islam mezhepleni, naslari anlama ve yorumlama\naçısından zahiriler ve batiniler olmak Uzere ikiye ayrilir.\nBunlardan batiniler naslarin zahiri manalarini kabul\natmeyip gercek anlamiarinin ancak insandstu bir kigi\nveya sinif tarafindan bilineniletegini ileri sUrerler. Ayrica\ndini inang ve kabullerini bu yorumlara dayandirmak,\nnaslari kendi goruslenni destekleyecek şekilde\nyorumlamak da bu tur gruplarin belirgin ézelligidir.\nAşağıdakilerden hangisi bu gruplardan biridir?",
+      "options": {
+        "A": "Cehmiyye",
+        "B": "Ibazilik",
+        "C": "Selefiyye",
+        "D": "Ismailiyye",
+        "E": "Vehhabilik"
+      },
+      "correct": "D",
+      "analysis": "İsmâiliyye’deki zâhir ve bâtın ilişkisi zaman ve mekâna göre de farklılık\ngöstermiştir. Müeyyed-Fiddîn diye bilinen Hibetullah eş-Şîrâzî zâhir ve\nbâtının birlikte ele alınması gerektiğini, birini alıp diğerini almayanın\nİsmâilî olamayacağını belirtirken zâhirin tamamen terkedildiği, te’vilin sınır\nve kapsamının genişletildiği, bâtınî gerçeklere ulaşmak bahanesiyle aşırılığa\ngidildiği de çok defa görülmüştür. Meselâ namaz imama kalben yönelmek,\noruç davetin sırlarını ifşa etmemek, hac imamı ziyaret etmek şeklinde\nanlaşılmış ve uygulanmıştır."
+    },
+    {
+      "id": "mt-053",
+      "number": 53,
+      "topic": "Şia",
+      "year": "2018 MBSTS",
+      "stem": "Osmaniilar ve Safeviler arasinda yasanan siyasi\nmUucadele, zamanla fikri alana da tasinmigs ve het iki\ntarafta da dini igerikli reddiye metinlerinin yazilmasina\nyol agmistir, Osmanti tarafinda kaleme alinan reddiye\nmetinierinde, Safeviler genellikie “ilk halifenin Hz. Ali\nolmasi gerektiçini, sahlarinin gunahsiz bir lider\noldugunu, Kur'an’in gercek orumunu sadece onun\nyapabilecegini ve tum HC spartan ona biat etmesi\ngerektiçini ileri suren kimseler” olarak degerlendirilmisler\nve bundan hareketle tenk:t edilmislerdir.\nOsmanli alimlerinin reddiye metinlerine yansiyan bu\ntespitler dikkate alindiçinda, Safeviler'in aşağıdaki\nmezheplerden hangisiyle iliskilendirildigi\nsoylenebilir?",
+      "options": {
+        "A": "Ira’ e",
+        "B": "fers",
+        "C": "amare",
+        "D": "Dus",
+        "E": "ters +"
+      },
+      "correct": "C",
+      "analysis": "OSMANLI SAFEVİ İLİŞKİLERİ\nYavuz Sultan Selim dönemine ki en önemli olaylardan birisi Osmanlı Safevi\nilişkileridir. II. Bayezid döneminde Osmanlı İmparatorluğu ve Safevi\nilişkileri bozulmuştu. Safevi devleti Anadolu'da Şii faaliyetlerini\narttırdığından ötürü bu iki devlet arasında ilişkiler bozulmuştur.\nSafevîler, mücadele ederek İran'ı 1501'de bağımsız bir devlet olarak\nbirleştirmişler ve İslam tarihinde en önemli dönüm noktalarından birini\noluşturan, İsnâaşeriyye mezhebini İmparatorluğun resmî dini olarak\nbelirlemişlerdir."
+    },
+    {
+      "id": "mt-054",
+      "number": 54,
+      "topic": "Şia",
+      "year": "2020 DHBT",
+      "stem": "Nizari lsmaililerinden olan Hasan Sabbah'a gore dinin\nbatini yonu, her turlu sir ve hakikat boyutu ancak\nmasum imamdan elde edilebilir. Dolayistyla masum\nimamin bildirmesi diçinda “Ide edilen her tart bilgi,\nyanlis ve batil olma ihtimalini tagimaktadir.\nBu gériisteri sebebiyle Nizari ismaililerine verilen\nisim aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Talimiyye",
+        "B": "Zenadika",
+        "C": "Sebiyye",
+        "D": "Melahide",
+        "E": "Muattila"
+      },
+      "correct": "A",
+      "analysis": "TA ‘LÎMİYYE: Nasların, dolayısıyla dinî gerçeklerin sadece mâsum\nimamın öğretimiyle bilinebileceğini ileri süren İsmâiliyye’ye verilen\nadlardan biri.\nZENÂDIKA: Âlemin kadîm olduğunu ileri süren, Allah’ı yahut Allah’ın\nbirliğini ve âhireti inkâr ettiği halde inanmış gibi görünen kimseleri ifade\neden bir terim\nSEB ‘İYYE: Yedili devir inancını kabul eden eski İsmâilî doktrinini\nbenimseyenlere verilen isim\nMELÂHİDE: Dinden çıkma sonucunu doğuracak inanç ve görüşleri\nsavunma anlamında felsefe ve kelâm terimi.\nMUATTILA: Allah’ın zâtını sıfatlarından tecrit edenlere verilen isim."
+    },
+    {
+      "id": "mt-055",
+      "number": 55,
+      "topic": "Şia",
+      "year": "2019 KPSS İHL",
+      "stem": "Fatimi halifesi Mistansir-Billah’in 6lUmU sonrasinda iki\noglundan hangisinin halife olacagi konusunda Ismaili\ngelenekte bir fikir ayriligi yasanmis ve bunun\nneticesinde mezhep taraftarlari iki kola ayrilmistir. Bu\nkollardan biri, teamUller geregi bUyUk oglun halife olmasi\ngerektiçini ileri surm oglun halife olmasi\nUzerine Fatimi Seite syn llerleyen suregte\nise Hasan Sabbah'in | inde Horasan ve\nMaveralinnehir cografyasinda etkili olmus ve fedaiyyun\nadi altinda korku salmistir.\nBu parçada bahsedilen kola verilen isim\naşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Muastaliyye",
+        "B": "Nizanyye",
+        "C": "Durziyye",
+        "D": "Sebeiyye",
+        "E": "Keysaniyye"
+      },
+      "correct": "B",
+      "analysis": "MÜSTA ‘LİYYE: İsmâiliyye mezhebi bünyesinde 487 (1094) yılındaki bölünme\nsonrasında ortaya çıkan iki önemli fırkadan biri. Müsta ‘lî İsmâiliyye bünyesinde\nHâfıziyye (Mecîdiyye) ve Tayyibiyye olarak adlandırılan büyük bir bölünme\nmeydana geldi. Daha önceki imamın neslinden gelmemesine rağmen Hâfız’ın\niddiaları, Fâtımî Devleti’nin Eyyûbîler tarafından ortadan kaldırılmasına kadar\nMısır ve Suriye’de bulunan Müsta ‘lîler, Aden’de Zürey ‘îler ve San ‘a’da Hemdânî\nailesinin bir kısım mensupları tarafından benimsendi.\nNİZÂRİYYE: İsmâiliyye mezhebinin günümüze kadar gelen en önemli kolu.\nNizârî doktrini kuvvet, taktik ve hileyi şahsında toplamış bulunan Hasan Sabbâh’ın\ndaha Fâtımîler’le ilgisini kesmeden önce yeni bir devreye girmişti. Büyük ihtimalle\nHasan Sabbâh, Şîa’nın imama dayandırılan eski talim doktrinini cedel üslûbunda ve\nedebî şekilde yeniden formüle etmiştir\nKEYSÂNİYYE: Muhammed b. Hanefiyye’nin imam ve mehdî olduğunu iddia\neden ilk aşırı Şiî grupların ortak adı.\nDÜRZÎLİK: Fâtımî halifelerinden Hâkim-Biemrillâh döneminde (996-1021) Vezir\nHamza b. Ali tarafından kurulan aşırı bir fırka."
+    },
+    {
+      "id": "mt-056",
+      "number": 56,
+      "topic": "Şia",
+      "year": "2021 KPSS",
+      "stem": "Hasan ala Zikrihisselam, takipgilerint hicri 17 Ramazan\n559/8 Agustos 1164 tarihinde Alamut'ta toplayarak\nkendisini gizli imamin daisi ve hUcceti olarak takdim etti.\nBu toplanti vesilesiyle verdigi hutbede kiyametin\nkoptugunu, seriatin yukiimplakierinin kalktiçini, adina\nkonustugu gizli imamin ise kaimU'l-kiyamet oldugunu\niddia etti.\nBu Iddiay: benimseyen topluluk aşağıdakilerden\nhangisidir?",
+      "options": {
+        "A": "Mustalilik",
+        "B": "Kerram:lik",
+        "C": "Neccarilik",
+        "D": "Karmathk",
+        "E": "Nizaritik"
+      },
+      "correct": "E",
+      "analysis": "Nizâriyye geleneğine göre Hasan Sabbâh ile iki halefi imam olmayıp imamın\ntemsilcileriydi. Dördüncü Alamut hâkimi Hasan Alâ Zikrihisselâm, 17 Ramazan\n559 (8 Ağustos 1164) tarihinde kendisinin Nizâr’ın neslinden gelen imam\nolduğunu, kıyamet diye isimlendirdiği yeni bir devrin başladığını, mistik hayatla\nbağdaşmadığı gerekçesiyle Şiî fıkhını ilga ettiğini, mensuplarını namaz, oruç ve\ndiğer dinî vecîbelerden menedip içkiyi helâl kıldığını ilân etti. Hareketleri tepkiyle\nkarşılanan Hasan’ın 561’de (1166) öldürülmesinin ardından sırasıyla A ‘lâ\nMuhammed, Celâleddin Hasan, Alâeddin\nKERRÂMİYYE: Adını kurucusu Muhammed b. Kerrâm’dan almıştır.\n*Başlangıçta Mürcie’nin bir alt grubu olan bu hareketin önemli merkezlerinden\nNîşâbur yöresindeki mensupları Hanefî mezhebine bağlıydılar. Ardından Sind ve\nGur civarındaki Kerrâmîler farklı bazı fıkhî görüşler benimsemişlerdir. İslam’ın ilk\nzühd hareketidir. HANKAH ilk defa kerramilerin kurduğu zikir ve sohbet\nmeclisleridir. Gazneli döneminde Muhammed bin heysam ile Fahreddin Razi ilmi\ntartışmalar yapmıştır Razi sürekli galip gelince sürülmüştür\nNECCÂRİYYE: Hüseyin b. Muhammed en-Neccâr’ın (ö. 230/845 civarı) kurduğu\nkelâm ekolü.\nKARMATÎLER: Aşırı Şiî İsmâiliyye mezhebine mensup bir zümre."
+    },
+    {
+      "id": "mt-057",
+      "number": 57,
+      "topic": "Şia",
+      "year": "2017 MBSTS",
+      "stem": "ismaililik igerisinde;\n« Horasan’da Nizari gizgide dini-siyasi bir devlet\nkuran, Rey\ne kendine bagli bir fe tea ybu olusturarak ses\ngetirici eylemler organize eden,\ne Kur’an'in gergek yorumunun yalnizca masum bir\nimamin rehberliçinde 6grenilebilecegini ileri suren\nkisi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Haim bi-ermnitan",
+        "B": "Hamdan harmat",
+        "C": "Ubeydulian el-tlend:",
+        "D": "Hamza b Ali",
+        "E": "Hasan Sabban"
+      },
+      "correct": "E",
+      "analysis": "HASAN SABBÂH: İran’da Nizârî-İsmâilî Devleti’nin kurucusu (1090-1124).\nHasan Sabbâh, Müstansır-Billâh’tan sonra hilâfet makamına veliaht tayin ettiği\nNizâr’ın, vezir ve başkumandan Bedr el-Cemâlî ise küçük oğlu Ahmed el-Müsta\n‘lî’nin geçmesini istiyordu. Nizârî-İsmâilîler’in gayesi dinî olmaktan çok siyasî idi\nve kendi görüşlerini halka zorla benimseterek mevcut sosyal ve siyasal düzeni\nçökertmeyi hedefliyordu. Bu gayelerine ulaşmak için kurdukları teşkilât ve\neğittikleri fidâîlerden yararlanarak birçok din ve devlet adamını kendilerine has\nmetotlarla ortadan kaldırdılar. Bazı insanları da propaganda veya tehditle kendi\nmezheplerine çektiler.\nHAMDÂN KARMAT: Kûfe çevresinde yaşayan ve kendi adına nisbetle anılan\nKarmatîler’in lideri. KARMATÎLER: Aşırı Şiî İsmâiliyye mezhebine mensup bir\nzümre.\nUBEYDULLAH el-MEHDÎ: İlk zâhir İsmâilî imamı ve Fâtımîler’in kurucusu\n(909-934).\nHAMZA b. ALİ: Dürzîliğin kurucusu. DÜRZÎLİK: Fâtımî halifelerinden Hâkim-\nBiemrillâh döneminde (996-1021) Vezir Hamza b. Ali tarafından kurulan aşırı bir\nfırka.\nHÂKİM-BİEMRİLLÂH: Fâtımî halifesi (996-1021)."
+    },
+    {
+      "id": "mt-058",
+      "number": 58,
+      "topic": "Şia",
+      "year": "2021 MBSTS",
+      "stem": "$ii mezheplerden birine göre imam olacak kisinin ilim ve\ntakva sahibi olmasi gereKidir. Buradaki ilim, her insanin\n6grenmekle sahip olabilecegi kesbi bir ilme karsilik\ngelmektedir. Takva ise giinah islemekten sakinmak ve\nkargiligi sevap olan ore nine gaba göstermek\ndemektir. Buradan hare imamin masum\noldugundan s6z edilemez.\nBu parçada bahsedilen mezhep aşağıdakilerden\nhangisidir?",
+      "options": {
+        "A": "Imamilik",
+        "B": "Zeydilik",
+        "C": "Ismaililik",
+        "D": "Darzilik",
+        "E": "Nusayrilik"
+      },
+      "correct": "B",
+      "analysis": "ZEYDİYYE: II. (VIII.) yüzyılın ilk çeyreğinde Kufe’de ortaya çıkan, Irak,\nTaberistan ve özellikle Yemen’de varlığını sürdüren ılımlı bir Şiî fırkası.\nZeydiyye menzile beyne’l-menzileteyn ilkesi hariç Mutezile’nin tevhid, adl,\nva ‘d ve vaîd, emir bi’l-ma ‘rûf nehiy ani’l-münker esaslarını küçük\nfarklılıklarla benimsemiştir. Büyük günah işleyenlerin âhiretteki durumu\nhakkında da Mutezile düşüncesini kabul etmesine rağmen kebîre işleyenin\ndünyadaki vasfı konusunda ortak bir görüşe sahip değildir. Onlara göre\nbüyük günah işleyen kimse şirk küfrü içinde değil nimet küfrü (küfrân-ı ni\n‘met) içindedir. Zeydiyye diğer Şiî fırkaları gibi imâmeti de mezhep esasları\narasında sayar. Allah’ın birliğini kabul etmek ilâhî zâtı her türlü\nyaratılmışlık özelliğinden tenzih etmek demektir. Allah’ın sıfatları zâtının\naynıdır. O zâtıyla âlim, kādir, semî ve basîrdir. O ne bu dünyada ne de\nâhirette görülebilir, çünkü göz âciz olup ancak sınırlı ve hacimli şeyleri\nalgılayabilir; Allah ise sınırlandırılmaktan münezzehtir. İmâmet. Şiî\ngeleneği içinde yer almakla birlikte Zeydiyye İmâmet konusundaki\ngörüşüyle diğer Şiî fırkalarından ayrılmaktadır. İmâmet dinin ana\nprensiplerinden biri kabul edilir. İmam günahlardan korunmuş değildir ve\nismet sıfatı yoktur."
+    },
+    {
+      "id": "mt-059",
+      "number": 59,
+      "topic": "Şia",
+      "year": "2020 DHBT",
+      "stem": "Zeyd b. Ali’nin Emevi yonetimine karst baslattgn\nisyan hareketinin 6ncesinde taraftarlarindan\nbazilarinin kendisini terk etmelerine ve bu nedenle\nZeyd tarafindan rafizi olarak isimlendirilmeterine\nsebep olan konu aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Hz. Ali'nin tahkimi kabul ederek kufre ginp girmedigi",
+        "B": "Emevi tktdarina isyan etmenin gerekiligi",
+        "C": "Hz. Osman‘in uygulamalarinin dogrulugu",
+        "D": "BuyUk gunah isleyen kiçinin durumu",
+        "E": "Hz. Ebu Bekir ve Hz. Omer'in hilafeterinin mesruiyet"
+      },
+      "correct": "E",
+      "analysis": "Zeydî kelâmcıları Ali’nin imâmetini Kitap, Sünnet ve Ehl-i beyt’in icmâı ile\ndelillendirmektedir. Zeydîler en üstün ve en erdemli kişi varken daha az\nfaziletli kişinin imâmetini kabul ederler. Bu sebeple Zeydiye’ye göre Ebû\nBekir ile Ömer’in imametleri meşrudur"
+    },
+    {
+      "id": "mt-060",
+      "number": 60,
+      "topic": "Şia",
+      "year": "2019 KPSS DİKAB",
+      "stem": "Aşağıdakilerden hangisi $ii.mezheplerin imamet\nhususunda ittifak ettigi gorlislerden biri deqildir?",
+      "options": {
+        "A": "Imamet dnive siyasi yonetim: ayni anda igenr",
+        "B": "Islam toplumuny yonetmek uzere bir mamin varlig! gerekir",
+        "C": "Muaviye se yagadigi niafet mucads-esinde H= A’ hat lidir",
+        "D": "Hz Enu Benirve biz Omer in imamatien gecgersizdir",
+        "E": "tesru imama biat etmek tum Muslumantarin uzenne yukurlutustur"
+      },
+      "correct": "B",
+      "analysis": "Zeydiye’ye göre Ebû Bekir ile Ömer’in imametleri meşrudur\nİSNA AŞERİYYE Raşid halifeler yani Dört Halife içinde kabul gören ilk üç\nhalife olan Hz. Ebubekir, Hz. Ömer ve Hz. Osman'ın halifeliklerinin hak\nolmadığını ama bu yüzden de onların kafirlikle suçlanamayacaklarını kabul\nederler"
+    },
+    {
+      "id": "mt-061",
+      "number": 61,
+      "topic": "Şia",
+      "year": "2021 KPSS",
+      "stem": "Aşağıdakilerden Me ilk dort halifenin\nmesruiyeti hakkinda slamaagunce ekollerinin\ngériisii yanlis verilmistir?",
+      "options": {
+        "A": "Ismailiyye - Hz. Osman harig diger Og halifenin hilafeti mesrudur",
+        "B": "Zeydiyye — Hz. Ali en layik olmakla birlikte Hz. Ebu Bekir ve Hz. Omer’in halifeligi megrudur",
+        "C": "Hariciler — Hz. Ebubekir ve Hz. Omer'in halifeliklerinin tamami, Hz. Osman'tn ilk alti yili ve Hz. Ali'nin de tahkime kadar olan halifeligi megrudur",
+        "D": "Egariyye — Dort halifenin hilafeterinin tamami mesrudur",
+        "E": "Imamiyye — HOlefa4 Rasidin'den sadece Hz. Ali'nin hilafeti megrudur"
+      },
+      "correct": "A",
+      "analysis": "İsmailiyye — Hülefa-i Raşidin'den sadece Hz. Ali'nin hilafeti meşrudur..\nZeydiyye — Hz. Ali en layık olmakla birlikte Hz. Ebu Bekir ve Hz.\nÖmer'in halifeliği meşrudur.\nHariciler — Hz. Ebubekir ve Hz. Ömer'in halifeliklerinin tamamı, Hz.\nOsman'ın ilk altı yılı ve Hz. Ali'nin de tahkime kadar olan halifeliği\nmeşrudur.\nEşariyye — Dört halifenin hilafetlerinin tamamı meşrudur.\nİmamiyye — Hülefa-i Raşidin'den sadece Hz. Ali'nin hilafeti meşrudur."
+    },
+    {
+      "id": "mt-062",
+      "number": 62,
+      "topic": "Şia",
+      "year": "2021 KPSS",
+      "stem": "LL SAGER\nAdue\n} eo\nAPPA Xe\nuN\nNerd\nME DMs\nHantada bir mezhebin mensuplannin, nufusun\ngoguniuguny veya bir kismint olugtucdugy yerter renkll\nolarak Qosterimistir.\nBu haritada nufus yoguntugu verilen mezhep\naşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Zeydak",
+        "B": "Inmate",
+        "C": "Equa",
+        "D": "Ironic",
+        "E": "lbartik"
+      },
+      "correct": "D",
+      "analysis": "İMAMİYYE (İSNA AŞERİYYE) – CAFERİLİK\n*İMAMİYYE =İTİKADİ CAFERİLİK=FIKHİ\n*Günümüz itibariyle İran’ın resmi mezhebidir"
+    },
+    {
+      "id": "mt-063",
+      "number": 63,
+      "topic": "Şia",
+      "year": "KPSS",
+      "stem": "iigili konulan ele alir, Her ne kadar inang¢ ve itikal\nbirbirinden ayn alanlar olarak gdrilse de bazs itikadi\nmezheplere mensup coset bir ikhi mezhebe\nmensup olmakta, benzef $ekilde bazi fikhi mezheplerin\nmensuplan da goguntukla ayn itikadi mezhebi\nbenimsemektedir. Omegin itikatta Matiniditigi\nbenimseyenlerin birgogu fikthta Hanefi mezhebine;\nfikihta Hanefi olaniar da genellikic itikatta MatOridi\nmezhebine mensuptur.\nAşağıdaki mezhep ikililerinden hangisinde bu tUrden\nbir durum séz konusudur?",
+      "options": {
+        "A": "Imamiyye = Caferitik",
+        "B": "Mutezde = Mabkilik",
+        "C": "Haricdsk = Cafenik",
+        "D": "Imamiyye - Maliksik",
+        "E": "Haricdik = Gaflik"
+      },
+      "correct": "A",
+      "analysis": "İMAMİYYE (İSNA AŞERİYYE) – CAFERİLİK\n*İMAMİYYE =İTİKADİ CAFERİLİK=FIKHİ\n*Günümüz itibariyle İran’ın resmi mezhebidir"
+    },
+    {
+      "id": "mt-064",
+      "number": 64,
+      "topic": "Şia",
+      "year": "2021 KPSS",
+      "stem": "Gdnimuzde ezanin “eshedii enne aliyyen veliyyullah”\nifadesi eklenerek okundugu like aşağıdakilerden\nhangisidir?",
+      "options": {
+        "A": "tran",
+        "B": "Urdun",
+        "C": "Umman",
+        "D": "Katar",
+        "E": "Cezayir"
+      },
+      "correct": "A",
+      "analysis": "İMAMİYYE (İSNA AŞERİYYE) – CAFERİLİK\n*İMAMİYYE =İTİKADİ CAFERİLİK=FIKHİ\n*Günümüz itibariyle İran’ın resmi mezhebidir"
+    },
+    {
+      "id": "mt-065",
+      "number": 65,
+      "topic": "Şia",
+      "year": "2016 KPSS",
+      "stem": "Su iddiatara gory Hz Puygamber Veda Hacci donuso\nyoldayken “Ey Peygamber! Rabb.nden sana indsilent\ntebbg et, eger bunu yapmarsan O'nun exal:g.ni\nyapmamis olursun Allah seni insantardan korur *\n(Made, 5 67) ayeti nar our Oda, bunun Uzenne\nkhafleyy Gurdurur ve yuksekce bir yere Gikarak “Ey\nMusiagmantir ben kimin mevtasi sem Al de onun\nmeviasidir.” buyurur\nSillerin Hz. All'nin mametini temellendinnede\nkullandikian bu Iddla, agagidaWlerden hangislyle\nadlandiritmaktadir?",
+      "options": {
+        "A": "Garank",
+        "B": "Harre",
+        "C": "Gad.ra Hum",
+        "D": "Muroysi",
+        "E": "Kittas"
+      },
+      "correct": "C",
+      "analysis": "GARANİK: Putlara secde edilmesi olayı\nHARRE: Medineliler ile Emevi savaşı\nGADİR-İ HUM: Hz. peygamber sav Ben kimin mevlasıysam Ali de onun\nmevlası. Şia ya göre Hz. Ali’nin imametine delil\nMÜREYSİ: Beni müstalikler ile yapılan gazve\nKIRTAS: Hz. Muhammed'in ömrünün son günlerinde bir şeyler\nyazdırmasını istediği bir olayı ifade eder. Şia ya göre Hz. Ali’nin imametine\ndelil"
+    },
+    {
+      "id": "mt-066",
+      "number": 66,
+      "topic": "Şia",
+      "year": "2020 DHBT",
+      "stem": "Basta Imamiyye olmak iizere biitiin Sii mezheplerce;\n« Veda Hacci sonrasinda gerceklestigi kabul edilen,\ne Hz. Ali’nin, Hz. Muhammed tarafindan imam tayin\nedildiçine inanilan.\ne her yil zilhicce ayinin 18'inde cogkuyla kutlanan\nolay aşağıdakilerden hangisiyle isimlendirilir?",
+      "options": {
+        "A": "Beni Sakfa",
+        "B": "Gadi hum",
+        "C": "Mibrican",
+        "D": "Kirtas",
+        "E": "Nevruz"
+      },
+      "correct": "B",
+      "analysis": "Gadîr-i Hum olayı Ahmed b. Hanbel, Müslim, İbn Mâce ve Hâkim en-\nNîsâbûrî gibi Sünnî muhaddislerin naklettikleri hadislerde de geçmektedir.\nAhmed b. Hanbel’in naklettiği rivayete göre Hz. Peygamber bir sefer\nesnasında Gadîr-i Hum denilen yerde konaklamış, öğle namazını\nkıldırdıktan sonra Hz. Ali’nin elinden tutup, “Ben kimin mevlâsı isem Ali\nde onun mevlâsıdır. Allahım, ona dost olana sen de dost ol, ona düşman\nolana sen de düşman ol!” dedikten sonra Hz. Ömer Hz. Ali ile karşılaşmış\nve, “Ey Ali! Sen her müminin mevlâsı oldun” diyerek onu tebrik etmiştir\nMİHRİCAN: İran’ın sonbahar ekinoksu günlerinde kutlanan ikinci büyük\nbayramı.\nNEVRUZ: Bazı toplumlarda 21 Mart’ta kutlanan yılbaşı bayramı.\nSAKĪF (Benî Sakīf): Adnânîler’e mensup bir Arap kabilesi."
+    },
+    {
+      "id": "mt-067",
+      "number": 67,
+      "topic": "Şia",
+      "year": "2020 KPSS İHL",
+      "stem": "Hz. Muhammed döneminde ger¢eklesen;\n|. Reci,\nll. Gadir-i Hum,\nWI. tk, eG\nWV. Kirtas\nolaylarindan hangilerini Sia, Hz. Ali'nin imametini\ndelillondirmek amacryla kullanmaktadir?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "II ve IV",
+        "E": "I, II ve IV"
+      },
+      "correct": "D",
+      "analysis": "GARANİK: Putlara secde edilmesi olayı\nGADİR-İ HUM: Hz. peygamber sav Ben kimin mevlasıysam Ali de onun\nmevlası. Şia ya göre Hz. Ali’nin imametine delil\nKIRTAS: Hz. Muhammed'in ömrünün son günlerinde bir şeyler\nyazdırmasını istediği bir olayı ifade eder. Şia ya göre Hz. Ali’nin imametine\ndelil\nİFK HADİSESİ: Hz. Âişe’ye zina iftirası atılması olayı."
+    },
+    {
+      "id": "mt-068",
+      "number": 68,
+      "topic": "Şia",
+      "year": "2021 KPSS",
+      "stem": "Siilerin Hz. Ali'nin imameti hakkinda iferi sUrdilgi\ndeliller arasinda;\n1. Garanik, .\n1. Gadir-i Hum, OSYM\nIll. Kirtas,\nIV. Bi'r-1 Maune\nhadiselerinden hangileri yer almaktadir?",
+      "options": {
+        "A": "I ve II",
+        "B": "I ve II)",
+        "C": "Hive It",
+        "D": "Ilva IV",
+        "E": "Illve IV imamiyye'nin gériisleri arasinda"
+      },
+      "correct": "C",
+      "analysis": "GARANİK: Putlara secde edilmesi olayı\nGADİR-İ HUM: Hz. peygamber sav Ben kimin mevlasıysam Ali de onun\nmevlası. Şia ya göre Hz. Ali’nin imametine delil\nKIRTAS: Hz. Muhammed'in ömrünün son günlerinde bir şeyler\nyazdırmasını istediği bir olayı ifade eder. Şia ya göre Hz. Ali’nin imametine\ndelil\nBİ’RİMAÛNE: Yetmiş kadar sahâbînin şehit edildiği olay (Safer 4 /\nTemmuz 625) ve bu olayın geçtiği yer."
+    },
+    {
+      "id": "mt-069",
+      "number": 69,
+      "topic": "Şia",
+      "year": "2020 KPSS İHL",
+      "stem": "|. Beda telakkisi haktir.\nI. Imamtarin masumiyeti haktir\nII. Mefdulun imameti caizdir\nIV. Takiyye caizdir\nhususlarindan hangileri yer almaz?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnuz Il",
+        "C": "lve lV",
+        "D": "Ive III",
+        "E": "Ilve lV"
+      },
+      "correct": "B",
+      "analysis": "BEDA: Şîa fırkalarına göre Allah’ın ilim, irade ve tekvîn sıfatlarında\ndeğişmeler meydana gelebileceğini ifade eden kelâm terimi. Allah’ın\nilminde değişiklik yapması (imametim İsmail’den Musa’ya geçmesi)\nOlması gereken olayların gerçekleşmemesini Allah’a bağlama\nTAKIYYE: Kişinin canına veya malına yönelik bir tehlike karşısında\ninancını gizleyip gerektiğinde aksini söylemesi anlamında bir terim.\nİmamiyye caizdir der\n → 12 masum imam inancı vardır"
+    },
+    {
+      "id": "mt-070",
+      "number": 70,
+      "topic": "Şia",
+      "year": "2014 KPSS",
+      "stem": "Imamlyyo Siasain mamot konusunda kendlen gt\ndusunmeyuniorio iigkiys kosmelen, kendleri g-bt\ndugbnoniono do dostluk kurmatar’ anlamindan tomeol\npronsibl agagidaklordon hanglsidir?",
+      "options": {
+        "A": "Taktyyo - Azimot",
+        "B": "Beda — Recat",
+        "C": "Efdal — Motdul",
+        "D": "Tevet) — Tederst",
+        "E": "Gaybot-1 Sugra - Gaybet-1 Kubra"
+      },
+      "correct": "D",
+      "analysis": "REC ‘AT: Bazı Şiî gruplarına göre imamın ölümden veya gaybete girmesinden\nsonra zuhuru, İsnâaşeriyye Şîası’na göre ise kıyametin kopmasından önce\nimamların ve onlara zulmedenlerin yeniden dünyaya dönmesi anlamında bir terim.\nTEVELLÎ: Devlet başkanlığı, dolayısıyla siyasî hâkimiyet konusunda kendileri\ngibi düşünenlerle dostluk içinde bulunma anlamında İmâmiyye Şîası’nca\nbenimsenen bir esas.\nTEBERRÎ: İmâmiyye Şîası’nın devlet başkanlığı, dolayısıyla siyasî hâkimiyet\nkonusunda kendileri gibi düşünmeyenlerle ilişkiyi kesmesi anlamında bir terim.\nEFDAL-MEFDUL: Erdemli, çok faziletli ya da tercih edilen\nGAYBET: Özellikle İsnâaşeriyye inancında görülen, on ikinci imamın ölmeden\ninsanlar arasından ayrılıp gizlenmesi mânasında bir terim."
+    },
+    {
+      "id": "mt-071",
+      "number": 71,
+      "topic": "Şia",
+      "year": "2018 DHBT 2 LİSANS",
+      "stem": "Hz. Huseyin'in Kerbela'da katinin intkamint almak\nuzere Emeviere baskaidinin Buhtar es-Sekafi, ber\nsavas Oncesinde tarattadanaa Al’'ah'in kendéenn zafere\nLlageracaginn Byler we Gerechten de Savas CodiGgi gid\nneticelenir. Bir baska savas onces:nde de ayn! fadeien\ntekratlar, Fakat sonug söyledigt gibt Gergcklegmez\nTaraftarlarinin yagadigr Nayal kinkhg: kargisinda,\nAllah'in kend.sne zafer vadettgini ancak daha sonra\ndurumun farkh gercestesiçin beurtr. Bu gorusu ite\nAMMAN io km vo radesinde degiukhk meydana ged-gins\nma eder. Buna del dark olarak ise “Allah cied.gin\notadan kaidinr, di'ed.gim sad.t klar.” (Rad, 13:39)\nayctiniiten surer.\nBu parçada bahsedilen anlayis aşağıdaki\nkavramlardan hangislyle ifade edilir?",
+      "options": {
+        "A": "Beda",
+        "B": "Mead",
+        "C": "Taayye",
+        "D": "Tefviz",
+        "E": "Recat"
+      },
+      "correct": "A",
+      "analysis": "MEÂD: Dönüş, dönüş yeri anlamında özellikle kelâm ve felsefede kıyamet\niçin kullanılan bir terim.\nTAKIYYE: Kişinin canına veya malına yönelik bir tehlike karşısında\ninancını gizleyip gerektiğinde aksini söylemesi anlamında bir terim.\nBEDÂ: Şîa fırkalarına göre Allah’ın ilim, irade ve tekvîn sıfatlarında\ndeğişmeler meydana gelebileceğini ifade eden kelâm terimi. Muhtar es\nsekafi ve rad 39. Ayet\nREC ‘AT: Bazı Şiî gruplarına göre imamın ölümden veya gaybete\ngirmesinden sonra zuhuru, İsnâaşeriyye Şîası’na göre ise kıyametin\nkopmasından önce imamların ve onlara zulmedenlerin yeniden dünyaya\ndönmesi anlamında bir terim.\nTEFVÎZ: Kişinin kendine ait hukukî bir yetkiyi başkasının kullanmasına\nizin vermesi anlamında fıkıh terimi."
+    },
+    {
+      "id": "mt-072",
+      "number": 72,
+      "topic": "Şia",
+      "year": "2019 KPSS DİKAB",
+      "stem": "$ii firkalarina gre Allah’in belli bir şekilde\ngerceklesecegini haber verdigi bir olay, daha sonradan\nbaska şekilde vuku bulabilir. Bu ddsUncenin ortaya\ngikigstyla ilgili rivayet gu şekildedir: Muhtar es-Sekafi bir\nsavas oncesinde askerletine, Allah'in kendilerini zafere\nulastiracagint magoben. Bunun Ozerine\nAllah’in kendisine z: ir ettiçini ancak sonradan\nilminde degisiklik old: söyler. Bu gdrsdn0\ntemellendirmek i¢in de Kur'an'daki bazi ayetleri kullanir.\nBu parcgada bahsedilen diisiince, aşağıdakilerden\nhangisiyle isimlendirilir?",
+      "options": {
+        "A": "Recat",
+        "B": "Beda",
+        "C": "Innad",
+        "D": "Nesih",
+        "E": "Tedem -"
+      },
+      "correct": "B",
+      "analysis": "BEDÂ: Şîa fırkalarına göre Allah’ın ilim, irade ve tekvîn sıfatlarında\ndeğişmeler meydana gelebileceğini ifade eden kelâm terimi.\nİTTİHÂD: Allah’ın bir kısım varlıklara hulûl ederek onlarla birleşmesi.\nHULÛL: İlâhî zâtın veya sıfatların yaratıklardan birine veya tamamına\nintikal edip onlarla birleşmesi anlamında bir terim\nTEBEM: geri dönüş recat\nNESİH: Şer ‘î bir hükmün daha sonra gelen şer ‘î bir delille kaldırılması"
+    },
+    {
+      "id": "mt-073",
+      "number": 73,
+      "topic": "Şia",
+      "year": "KPSS",
+      "stem": "¢ Bazi $ii firkalarca benimsenen,\n« Allah'in ilim ve irade gibi sifatlarinda degisme\nolabilecegini wine Sov\nAllah’a bilgisizlik iklik nispet edildigi\ngerekcesiyle Sinniler tarafindan elestirilen\ngoris aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Takiyye",
+        "B": "Beda",
+        "C": "Recat",
+        "D": "Efdaliyyet",
+        "E": "Gaybet"
+      },
+      "correct": "B",
+      "analysis": "TAKIYYE: Kişinin canına veya malına yönelik bir tehlike karşısında\ninancını gizleyip gerektiğinde aksini söylemesi anlamında bir terim.\nBEDÂ: Şîa fırkalarına göre Allah’ın ilim, irade ve tekvîn sıfatlarında\ndeğişmeler meydana gelebileceğini ifade eden kelâm terimi.\nREC ‘AT: Bazı Şiî gruplarına göre imamın ölümden veya gaybete\ngirmesinden sonra zuhuru, İsnâaşeriyye Şîası’na göre ise kıyametin\nkopmasından önce imamların ve onlara zulmedenlerin yeniden dünyaya\ndönmesi anlamında bir terim.\nGAYBET: Özellikle İsnâaşeriyye inancında görülen, on ikinci imamın ölmeden\ninsanlar arasından ayrılıp gizlenmesi mânasında bir terim.\nEFDALİYYET-TAFDÎL: İnsan-melek, peygamberler, sahâbe ve diğer\ninsanlar arasında üstünlük açısından tercih yapmayı ifade eden bir terim"
+    },
+    {
+      "id": "mt-074",
+      "number": 74,
+      "topic": "Şia",
+      "year": "2019 KPSS İHL",
+      "stem": "Hz. Osman döneminde Misliman oldugunu söyleyen\nAbdullah b. Sebe, bir mUddet sonra sapkin fikirlerini\nMasldmanlar arasinda yaymaya ¢aligmistir. Ona nispet\nedilen fikirlerden biri de Hz. Muhammed'in veya\nHz. Ali'nin dunyaya ee: Bu\ndUsUnceden etkilen: limler, Hz. Ali’nin veya\non ikinci imamin Kr n Once dinyaya tekrar\ndénUp dunyada iyiligi hakim kilacagint ileri sUrmUslerdir.\nBu parçada bahsedilen inang aşağıdaki\nkavramlardan hangisiyle ifade edilmektedir?",
+      "options": {
+        "A": "Recat",
+        "B": "Beda",
+        "C": "Takiyye",
+        "D": "Tevell:",
+        "E": "Gayoet"
+      },
+      "correct": "A",
+      "analysis": "BEDÂ: Şîa fırkalarına göre Allah’ın ilim, irade ve tekvîn sıfatlarında\ndeğişmeler meydana gelebileceğini ifade eden kelâm terimi.\nTEVELLÎ: Devlet başkanlığı, dolayısıyla siyasî hâkimiyet konusunda kendileri\ngibi düşünenlerle dostluk içinde bulunma anlamında İmâmiyye Şîası’nca\nbenimsenen bir esas."
+    },
+    {
+      "id": "mt-075",
+      "number": 75,
+      "topic": "Şia",
+      "year": "2024 MBSTS",
+      "stem": "Cafer-i Sadik kendisinden sonra imam otarak oGlu\nismail’i tayin etmis fakat kendisi hayatlayken Ismail vefat\netmistir. Bunun Uzerine o, Allah’in daha énce haber\nverdigi seyden sarftnazar ettiçini söyleyerek diger oglu\nMusa Kazim'in imamete gecmesinin de ilahi kaynakit\noldugunu iddia etmistir.\nBu parçada s6zii edilen durum asgag@idaki\nkavramiardan hangisiyle ifade edilir?",
+      "options": {
+        "A": "Tevelli",
+        "B": "Tebera",
+        "C": "Recat",
+        "D": "Takiye",
+        "E": "Beda"
+      },
+      "correct": "E",
+      "analysis": "TAKIYYE: Kişinin canına veya malına yönelik bir tehlike karşısında\ninancını gizleyip gerektiğinde aksini söylemesi anlamında bir terim.\nBEDÂ: Şîa fırkalarına göre Allah’ın ilim, irade ve tekvîn sıfatlarında\ndeğişmeler meydana gelebileceğini ifade eden kelâm terimi.\nREC ‘AT: Bazı Şiî gruplarına göre imamın ölümden veya gaybete\ngirmesinden sonra zuhuru, İsnâaşeriyye Şîası’na göre ise kıyametin\nkopmasından önce imamların ve onlara zulmedenlerin yeniden dünyaya\ndönmesi anlamında bir terim.\nTEVELLÎ: Devlet başkanlığı, dolayısıyla siyasî hâkimiyet konusunda kendileri\ngibi düşünenlerle dostluk içinde bulunma anlamında İmâmiyye Şîası’nca\nbenimsenen bir esas.\nTEBERRÎ: İmâmiyye Şîası’nın devlet başkanlığı, dolayısıyla siyasî hâkimiyet\nkonusunda kendileri gibi düşünmeyenlerle ilişkiyi kesmesi anlamında bir terim"
+    },
+    {
+      "id": "mt-076",
+      "number": 76,
+      "topic": "Şia",
+      "year": "2020 KPSS DİKAB",
+      "stem": "Ismaililer benimsedikleri gérisler veya tabi olduklar!\nkisiler U2erinden birgok farkll kavramla adlandirilmistir.\nBu kawramlar bazen mezhep_mensupiarinin bir kismi için\nkullanilirken bazen de taf danin/qielemek uzere\nkullanimistir.\nAşağıdakilerden hangisi bu kavramlar arasinda\ngosterilemez?",
+      "options": {
+        "A": "Talim yye",
+        "B": "Sediyje",
+        "C": "Bain ye",
+        "D": "harmatyye",
+        "E": "Teccaryje"
+      },
+      "correct": "E",
+      "analysis": "TA ‘LÎMİYYE: Nasların, dolayısıyla dinî gerçeklerin sadece mâsum imamın\nöğretimiyle bilinebileceğini ileri süren İsmâiliyye’ye verilen adlardan biri.\nSEB ‘İYYE: Yedili devir inancını kabul eden eski İsmâilî doktrinini\nbenimseyenlere verilen isim.\nBÂTINİYYE: Nasların zâhirî mânalarını kabul etmeyen, gerçek anlamları ancak\nTanrı ile ilişki kurabilen “mâsum imam”ın bilebileceği temel görüşünü savunan\naşırı fırkalar.\nKARMATÎLER: Aşırı Şiî İsmâiliyye mezhebine mensup bir zümre.\nNECCÂRİYYE: Hüseyin b. Muhammed en-Neccâr’ın (ö. 230/845 civarı) kurduğu\nkelâm ekolü."
+    },
+    {
+      "id": "mt-077",
+      "number": 77,
+      "topic": "Şia",
+      "year": "2023 MBSTS",
+      "stem": "islam toplumunu yonetecek kisinin (imamin) nasil\nsecilecegi ve hangi 6zeliikiere sahip olmasi gerektigi\nMuslumanilar arasinda uzun sure tartisilmistir, Bu\nkonuda bazi mezhepler imamin Kureys kabilesine veya\nKureys'in bie koluna mensup olmast gerektiçini\nsavunmustur.\nBuna gore;\n(. Haricilik,\nUl. (mamitik,\nUl. Zeydiyye\nmezheplerinden hangilerinin bu grupta yer aldrqi\nsoylenebilir?",
+      "options": {
+        "A": "Yalnizl",
+        "B": "Yalnız Il",
+        "C": "I ve II",
+        "D": "I ve IIl",
+        "E": "tN ve it"
+      },
+      "correct": "E",
+      "analysis": "Şîa’nın İmâmiyye ve Zeydiyye gibi fırkaları, imâmet konusuna genel\nyaklaşımda ve özellikle imamın kimliği konusunda birleşmekle birlikte\nayrıntıda bazı farklı fikirleri de savunmuşlardır (Ehl-i sünnet ve\nİmâmiyye’nin görüşleri için aş.bk.). Emir bi’l-ma‘rûf nehiy ani’l-münker\nanlayışı dolayısıyla kardeşi Muhammed el-Bâkır’dan ayrılan Zeyd b. Ali’ye\nnisbetle kurulan Şiî Zeydiyye fırkasına göre, imam olacak kimsenin\nzalimlere karşı çıkması ve imâmetini ilân etmesi gereklidir. Ahlâksızlık ve\nzulüm karşısında susan ve cihaddan uzaklaşan kimse imam sayılmaz.\nZeydiyye, Hâricîler dışında iyiliği emretme, kötülükten sakındırma\nkonusunda en çok şiddet gösteren fırkadır. Zeydiyye’ye göre zulmü ortadan\nkaldırmak, mazluma yardım etmek, cezaî müeyyideleri uygulamak ve\nkamuya ait diğer görevleri yerine getirmek için imama ihtiyaç olduğu gibi\nimâmeti tesis etmek de müslümanlar üzerine vâciptir."
+    },
+    {
+      "id": "mt-078",
+      "number": 78,
+      "topic": "Şia",
+      "year": "2023 İHL",
+      "stem": "aKPSSL\nismailiye'nin imametle ilgili g6rusleri arasinda,\n|. imamlarin masumiyeti yoktur.\nll. Her devrin bir natik va bir samit peygamber veya\nimam: vardir.\nIll. Hakikat ancak imamin 6gretmesiyle bilinebilir.\nyargilarindan hangileri bulunmaktadir?",
+      "options": {
+        "A": "Yalniz ll",
+        "B": "ve ll",
+        "C": "Ive tl",
+        "D": "ive ltl",
+        "E": "1 I ve IIl"
+      },
+      "correct": "D",
+      "analysis": "İSMÂİLİYYE: İsmâil b. Ca‘fer es-Sâdık’a nisbet edilerek varlığını\ngünümüze kadar sürdüren aşırı Şiî mezhebi.\nİsmailiyye mezhebi, İmamet konusunda benimsenen gaye ile diğer Şii\nmezheplerden ayrılır. İlk dönem İsmailiyye mezhebinde imamet konusunda\nbenimsenen düşünce, Muhammed b. İsmail'in gizlenmiş oğlu imam ve\nmehdî tekrar ederken nâtık olarak görev Yapacağı ve imamların karşıladığı\nyedi ile sınırlandırılması, hakikati sadece imam öğretirse bilinir\nşeklindeki ilk doktrindir. Fâtımî davetinin ortaya çıkmasıyla bu düşünce\nzaruri olarak ıslah edilmiştir. İsmailiyye mezhebi, pek çok meselede\nİmâmiyye fıkhına yakın olsa da, müt'a nikâhını kabul etmemek, vârislerin\nizni olmadan bir başka vârise yapılan vasiyeti hükümsüz sayma gibi\nhükümlerden ondan ayrılmaktadır. Alamut'un düşüşünden sonraki dönemde\nNizârî imamları ve mensupları sûfî hayat tarzını benimsemiş ve dış\ngörünüşleriyle de buna uymuşlardır. İsmâilî keşif de sûfîlere has olan\nmanzum metinler halinde ifade edilmiştir. İleriki tarihlerde de Nizâriyye ile\nilgili bazı eserler kaleme alınmış, İsnâaşeriyye Şîası'nın hakimi olduğu\nİran'da Nizârî imamlarının serbest hareketine çekmek için genişletilmiştir.\nBugün yaklaşık yirmi iki ülkede geniş dağınık halde bulunan İsmailiyye\nmezhebi mensupları, özellikle Afrika, Hindistan ve Pakistan'da\nyoğunlaşmışlardır"
+    },
+    {
+      "id": "mt-079",
+      "number": 79,
+      "topic": "Nusayrilik",
+      "year": "2020 KPSS",
+      "stem": "Nusayrilerle ilgili,\n|. Hizir inanci oldukga gO¢lador.\nIl. Mezhebe giris rite} dj amgalig! messesesi\nOzerinden “—_ A\nIl. Din? hiyerarsi b' geyhlik, nakiplik ve neciplikten\nolusur.\nbilgilerinden hangileri dogrudur?",
+      "options": {
+        "A": "Yolnc",
+        "B": "Yolnc lt",
+        "C": "ivell",
+        "D": "II ve III",
+        "E": "tive!"
+      },
+      "correct": "E",
+      "analysis": "NUSAYRÎLİK: *Mezhebi sistemleştiren HÜSEYİN b. HAMDÂN el-\nHASÎBÎ *Aşırı Şii bir mezheptir Hz. Ali tanrıdır ve sadece o'na ibadet\nedilir görüşü vardır *Hz. Ali görünüş itibariyle imamdır ama esasta\ntanrıdır. * 5 masum vardır; Hz. Muhammed, Hz. Fatma, Hz. Hasan, Hz.\nHüseyin ve Hz. Muhsin * cami ve cami kavramı yoktur * namaz dua ve\nniyaz anlamına gelir * şarap tanrılığın sembolüdür * zekât şeyhe verilen\nparadır *hac kutsal yerleri ziyaret etmektir. Başta Hızır Türbesi olmak\nüzere yirmiye yakın ziyaret yeri vardır\nDinî Hiyerarşi ve Fırkaya Giriş. Nusayrîlik’te dinî hiyerarşi büyük\nşeyhlik, şeyhlik, nakiblik ve neciblikten oluşur. Soyu, ilmi, yaşayışı ve\ndiğer üstünlükleriyle temayüz eden büyük şeyh geniş bir otoriteye sahip\nolup Hz. Ali’nin yeryüzündeki gölgesi diye kabul edilir, atalarının melek\nolduğuna inanılır. Şeyhlik babadan oğula intikal eder. Mahallinde yapılan\nalan çalışmalarında Kilâzîler’de en azından bazı bölgelerde fırkaya giriş\nmerasiminin tek celseli bir törenle gerçekleştirildiği ifade edilmiştir. Giriş\nmerasiminden sonra genç “din amcası” nın yanına gönderilir. Burada\nbaşta Kitâbü’l-Mecmûʿun ezberlenmesi olmak üzere diğer duaları öğrenir."
+    },
+    {
+      "id": "mt-080",
+      "number": 80,
+      "topic": "Nusayrilik",
+      "year": "2017 MBSTS",
+      "stem": "“Ben sehadet ederim ki Ali b. Ebi Talib’'den baska ilah,\névulmUs Muhammed’ igap, kendisine\nyénelinen Selman cirabeaerblila bab yoktur.”\ndiyen birisinin asag zheplerden hangisine\nmensup oldugu söylenebilir?",
+      "options": {
+        "A": "Yezidilik",
+        "B": "Darzilik",
+        "C": "Nusayniik",
+        "D": "Imamilik",
+        "E": "Zeydilik"
+      },
+      "correct": "C",
+      "analysis": "Nusayrîliğe Girişte Şehadet Kelimesi\nNusayrîlik'e girişte şehadet kelimesi; “Ben Nusayrî dininden, Cündübî\nitikâdından, Cünbülânî tarikatından, Hasîbî mezhebinden, Cillî\ngörüşünden, Meymûnî fıkhından olduğuma şehâdet ederim.” Aynı sûrede\ngeçen “Ben şehâdet ederim ki Ali bin Ebû Tâlib’den başka ilâh,\nMuhammed Mahmûd’dan başka hicâb, Selmân-ı Fârisî’den başka bab\nyoktur.” şeklinde söz söylenerek yerine getirilir. Böylelikle kişi\nNusayrîlik'e girmiş olur. Ardından da törene geçilir."
+    },
+    {
+      "id": "mt-081",
+      "number": 81,
+      "topic": "Nusayrilik",
+      "year": "2018 DHBT 2 Ö. L",
+      "stem": "Nusayriler'in “Ben sehadet ederim ki Ali b. Ebu Talip\ndisinda ilah, --- disinda hicab, ---- diçinda bab yoktur.”\ngeklindeki, sehadetlerinde hicab ve bab olarak\nbelirtilen kisiler aşağıdakilerin hangisinde dogru\nsiralanmigtir?\nHicab Bab",
+      "options": {
+        "A": "Hz. Hasan Selman-1 Farisi",
+        "B": "Hz. Muhammed Selman-i Farisi",
+        "C": "Hz. Hasan Hz. Huseyin",
+        "D": "Hz. Huseyin Hz. Fatima",
+        "E": "Hz. Muhammed Hz. Fatma"
+      },
+      "correct": "B",
+      "analysis": "Nusayrîliğe Girişte Şehadet Kelimesi\nNusayrîlik'e girişte şehadet kelimesi; “Ben Nusayrî dininden, Cündübî\nitikâdından, Cünbülânî tarikatından, Hasîbî mezhebinden, Cillî\ngörüşünden, Meymûnî fıkhından olduğuma şehâdet ederim.” Aynı sûrede\ngeçen “Ben şehâdet ederim ki Ali bin Ebû Tâlib’den başka ilâh,\nMuhammed Mahmûd’dan başka hicâb, Selmân-ı Fârisî’den başka bab\nyoktur.” şeklinde söz söylenerek yerine getirilir. Böylelikle kişi\nNusayrîlik'e girmiş olur. Ardından da törene geçilir."
+    },
+    {
+      "id": "mt-082",
+      "number": 82,
+      "topic": "Nusayrilik",
+      "year": "2019 KPSS DİKAB",
+      "stem": "Tanri'nin lahuti ve nasuti seklinde iki yond\nbulunmaktadir. Lahuti agidan, agkin ve ickindir;\nkullarinin idrakinin de Gesindedir. Kullannin kendisini\nbilip tantyabiimesi için bazi donemlerde nasut bir kaliba\ngirmistir. Adem, Nuh, b, Musa, Suleyman ve Isa\ndönemlerinde sirasi ‘NYisut, Yusa, Asef ve\nPetrus geklinde tec: ir. O, son olarak Hz.\nMuhammed donemin ye tecelli etmistir. Bu\nnedenle Ali zahirde imam, batinda ilahtir.\nTann anlayisi hakkindaki bu gorisler asagdaki\nmezheplerden hangisine aittir?",
+      "options": {
+        "A": "Nusayrilik",
+        "B": "Kadıyanilik",
+        "C": "Yezidilik",
+        "D": "Dürzilik",
+        "E": "Zeydilik"
+      },
+      "correct": "A",
+      "analysis": "NUSAYRİ “Yedi devir” Âdem → Hâbil, Nûh → Şît, Ya ‘kūb → Yûsuf,\nMûsâ → Yûşa, Süleyman → Âsaf, Îsâ → Bâtıra (Petrus ve Hz.\nMuhammed → Ali\nDönemleri olup bu devirlerde sırasıyla ve isimleriyle hulûl vuku\nbulmuştur\nNASUTİ: maddi yön LAHUTİ: ilahi yön"
+    },
+    {
+      "id": "mt-083",
+      "number": 83,
+      "topic": "Nusayrilik",
+      "year": "KPSS",
+      "stem": "Isledigi konuyla ilgili mezheplerin kutsal metinlerinden\n6rnekler paylasan bir 6gretim esi, dersinde 6rnek\nolarak su ciimleyi nakletmistir: “Ey Ali b. Ebi Talib! Ey\narzu edenin sevip ches ase Hnivet ezeli olan, ey\nbitin yaratilmislarin asl n bizim gizli ilahimiz, agik\nimamimizsin.”\nBu ciimle aşağıdaki metinlerden hangisine aittir?",
+      "options": {
+        "A": "Mushaf-1 Res",
+        "B": "Kitabu'l-Akdes",
+        "C": "Kitabu'l-Mecmu",
+        "D": "Resaild’l-Hikme",
+        "E": "Kitab-1 Cilve"
+      },
+      "correct": "C",
+      "analysis": "Yezidilerin iki kutsal kitabı: 1. Mushaf Reş 2. Kitâbü'l-Cilve\nEl-Akdes: bahailik'in en önemli kutsal kitabı.\nResâliü'l-Hikme: Dürzîler tarafından kutsal kabul edilen risalelerin bir\naraya getirildiği mecmuaya verilen isimdir\nKİTÂBÜ’l-MECMÛ: Hüseyin b. Hamdân el-Hasîbî’ye izâfe edilen ve\nNusayrîliğin kutsal metni kabul edilen eser."
+    },
+    {
+      "id": "mt-084",
+      "number": 84,
+      "topic": "Nusayrilik",
+      "year": "KPSS",
+      "stem": "Bazi mezheplerin gorislerinin sistemlegmesi kurucu\nkabul edilen kisilerden ziyade takipgileri tarafindan\ngergeklestirilmistir. Omegin Zeyd b. Ali kurucu isim\nkabul edilmekle birlikte Zevsiliin gorslerini sistematize\neden kisi Kasim b. Ibrahim er-Ressi olmustur.\nBu tirden bir sistemlestirmeyi Nusayrilik'te\ngerceklestiren kisi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Hamza b. Ali",
+        "B": "Adib. Mosafir",
+        "C": "Hamdan Karmat",
+        "D": "Negtekin ed-Derez",
+        "E": "Hoseyin b. Hamdan el-Hasibi"
+      },
+      "correct": "E",
+      "analysis": "NUSAYRÎLİK\n*Suriye alevisi, Hıristiyan alevisi, Hatay alevisi ve fellahlar ismi ile alınır\n*Türkiye'de daha çok Hatay Samandağ ve Dörtyol ilçeleri bu işin\nmerkezidir\n*Mezhep Muhammed b. Nusayr tarafından kurulmuştur.\n*Mezhebi sistemleştiren HÜSEYİN b. HAMDÂN el-HASÎBÎ"
+    },
+    {
+      "id": "mt-085",
+      "number": 85,
+      "topic": "Nusayrilik",
+      "year": "2014 DHBT 2 Ö. L",
+      "stem": "Nusayrilikte; erkek gocuk, ergenlik yasina geldiçinde\nbabast tarafindan mezhebin sirlan ile erkanlannt\nSgretmesi ve mezhebe girisine aracilik etmesi icin bir\ndin biyOgGne gdtirildr. Bu kimse, beliri bir sire gocuga\nrehberlik ederek onu iyice tanir ve sanki aralannda kan\nbag! varmis¢gasina onun manevi babas! olur.\nBu uygulama aşağıdakilerden hangisiyle\nisimlendirilmektedir?",
+      "options": {
+        "A": "Dedelik",
+        "B": "Musahiplik",
+        "C": "Amcalik",
+        "D": "Ahilik",
+        "E": "Ocaklik"
+      },
+      "correct": "C",
+      "analysis": "Mahallinde yapılan alan çalışmalarında Kilâzîler’de en azından bazı\nbölgelerde fırkaya giriş merasiminin tek celseli bir törenle\ngerçekleştirildiği ifade edilmiştir. Giriş merasiminden sonra genç “din\namcası” nın yanına gönderilir. Burada başta Kitâbü’l-Mecmûʿun\nezberlenmesi olmak üzere diğer duaları öğrenir."
+    },
+    {
+      "id": "mt-086",
+      "number": 86,
+      "topic": "Nusayrilik",
+      "year": "2013 KPSS",
+      "stem": "Kapali toplum yapisina sahip mezheplerde dini yasam,\nbdydk bir gizlilik prensibi igerisinde ydratdlmekte ve\ntemel inan¢ esaslari, mezhep mensubu olmayanlardan\ngizlenmektedir. Oyle ki mezhebin sirlannin ifga edilmesi\nveya layik olmayamkimselere verilmesi emanete ihanet\nolarak kabul edilmektedir.\nAsgsa@idakilerden hangisi, bu parçada belirtilen\nézellikte bir mezheptir?",
+      "options": {
+        "A": "Kadiyanilik (Ahmedilik)",
+        "B": "Bahailik",
+        "C": "Vehhabilik",
+        "D": "Nusayrilik",
+        "E": "Zeydilik"
+      },
+      "correct": "D",
+      "analysis": "Nusayrîlik gizliliği benimseyen bir fırka olduğundan bütün öğretiler sır\nkonumunda olup bunları başkalarına bildirmek ağır suçtur."
+    },
+    {
+      "id": "mt-087",
+      "number": 87,
+      "topic": "Nusayrilik",
+      "year": "2018 DHBT 2 LİSANS",
+      "stem": "Islam mezhepleri tarihi dersigQisn g! lisans\nbitirme teziyle ilgili arastirmg ak tizere hocasi\ntarafindan Hatay Samanta, esi tavsiye edilen\nbir ilahiyat Grencisnl a idaki mezheplerden\nhangisini arastirci 6 lebilir?",
+      "options": {
+        "A": "Imamilik",
+        "B": "Kadıyanilik",
+        "C": "Ibazilik <",
+        "D": "Nusayrilik",
+        "E": "Zeydilik"
+      },
+      "correct": "D",
+      "analysis": "NUSAYRÎLİK\n*Suriye alevisi, Hıristiyan alevisi, Hatay alevisi ve fellahlar ismi ile alınır\n*Türkiye'de daha çok Hatay Samandağ ve Dörtyol ilçeleri bu işin\nmerkezidir\n*Mezhep Muhammed b. Nusayr tarafından kurulmuştur.\n*Mezhebi sistemleştiren HÜSEYİN b. HAMDÂN el-HASÎBÎ"
+    },
+    {
+      "id": "mt-088",
+      "number": 88,
+      "topic": "Nusayrilik",
+      "year": "2023 İHL",
+      "stem": "Uluhiyet anlayisi dini geleneklerin ayirt edici\n6zelliklerinden biridir. Farkli dint gruplar arasinda yaygin\nolan uluhiyet tasawurlarindan biri de tiglii uluhiyet\nanlayisidir. En bariz 6megini Hristiyanlikta gérdiigimiiz\nbu anlayista genellikle tanrisal cevhere sahip tig varlik\narasinda hiyerarsi bulunur. llahi 6ze sahip varliklarin biri\nmerkezde olup ilk yaratic: kabul edilir, digerleri ise\nondan ¢ikar ve yiicelik olarak aralarinda fark bulunur.\nGenellikle s6z konusu ilahi varliklarin biri dinyayla daha\nfazla i¢ igedir ve diinyadaki olaylara daha fazla\nmiidahildir.\nAşağıdaki ekollerden hangisi bu parçada bahsedilen\ntirden bir uluhiyet anlayisina sahiptir?",
+      "options": {
+        "A": "Nusayrilik",
+        "B": "Ibazilik",
+        "C": "Bahailik",
+        "D": "Kadiyanilik",
+        "E": "Durzilik"
+      },
+      "correct": "A",
+      "analysis": "NUSAYRİLİK : Muhammed b. Nusayr -Kitab el-mecmu *AMS (ayn,\nmim, sin) *7 Devir görüşü\n*ALİ İLAH, MUHAMMED HİCAB, SELMANI FARİSİ BAB\n*Lahuti: Tanrının akşın ve içkin yönü\n*Nasuti: Kullarının onu tanıyıp bilmesi için tanrının bazı dönemlerde\ngirdiği kalıp\n*Hz. Ali zatında imam batında ilahtır\n*Melekler parlak ipekten yapılmış yeşil elbise giyer\n*Hz. Hasan ve Hüseyin melektir\n*5 EYTAM (yetim) melek *TENASÜH inancı vardır\n*HULUL inancı vardır *İbadetler tevil edilmiştir\n*Şarabın kutsanması üzüm suyunu kutsal kabul ederler NAKFİ adı verilen\niçecek içerler\n*HIZIR kültü vardır ölümsüz güç *Evlilik kendi içlerinde\n*Kadınlar asla mümin olamaz ancak tenasüh ile Nusayri erkek olarak\ngelince mümin olurlar *DİN AMCASI kavramı vardır\n*Günümüzde Suriye, Hatay, Adana, mersin ve Lübnan’ın kuzey\nkesimlerinde bulunurlar"
+    },
+    {
+      "id": "mt-089",
+      "number": 89,
+      "topic": "Nusayrilik",
+      "year": "2024 MBSTS",
+      "stem": "Nusayriliçin gdruglerinin olugsmasinda;\nIl. agin Sii firkalarin uluhiyet ve peygamberlik\nanlay!$i, ao.\nIl. Haricilerin baslattig: Gini Ve siyasi tartismalar,\nII. Imamiye’nin mehditik inanisi\netkenlerinden hangilerinin beiirleyici oldugu\nsoylenebilir?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnız Il",
+        "C": "tvell",
+        "D": "[ve ll!",
+        "E": "Ive lil"
+      },
+      "correct": "D",
+      "analysis": "NUSAYRİLİK\nKURUCU ANAHTAR KAVRAM\nKİTAP\nMuhammed *AMS (ayn, mim, sin)\nb. *ALİ İLAH, MUHAMMED HİCAB, SELMANI\nNusayr FARİSİ BAB\n*7 Devir görüşü\n*Lahuti: Tanrının akşın ve içkin yönü *Nasuti: Kullarının\nKitab el-\nonu tanıyıp bilmesi için tanrının bazı dönemlerde girdiği\nmecmu\nkalıp\n*Hz. Ali zatında imam batında ilahtır\n*Melekler parlak ipekten yapılmış yeşil elbise giyer\n*Hz. Hasan ve Hüseyin melektir\n*5 EYTAM (yetim) melek\n*TENASÜH inancı vardır\n*HULUL inancı vardır\n*Şarabın kutsanması üzüm suyunu kutsal kabul ederler\nNAKFİ adı verilen içecek içerler\n*İbadetler tevil edilmiştir\n*HIZIR kültü vardır ölümsüz güç\n*Evlilik kendi içlerinde\n*Kadınlar asla mümin olamaz ancak tenasüh ile Nusayri\nerkek olarak gelince mümin olurlar\n*Aşırı Şii fırkalarının ulûhiyyet ve peygamberlik anlayışı\n*DİN AMCASI kavramı vardır\n*Mehdilik anlayışı\n*Günümüzde Suriye, Hatay, Adana, mersin ve Lübnan’ın\nkuzey kesimlerinde bulunurlar"
+    },
+    {
+      "id": "mt-090",
+      "number": 90,
+      "topic": "Dürzilik",
+      "year": "2016 DHBT 2 Ö. L",
+      "stem": "$ii gruplar igerisinde;\n© Fatimi veziri Hamza b. Ali tarafindan kurutmug\nolan,\n* mezhebin sidannin ifsa edilmesini en buytik\ngiinahlardan gören,\n* mezhep dis evilikleri kadina da erkege de\nyasaklayan,\n* miintesiplerini dine bagliik derecelerine gore\nukkal ve cubhal olarak iki gruba ayiran\nmezhep aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Nusayalik",
+        "B": "Imamilik",
+        "C": "Yezidilik",
+        "D": "Diirzilik",
+        "E": "Zeydilik"
+      },
+      "correct": "D",
+      "analysis": "DÜRZÎLİK: Fâtımî halifelerinden Hâkim-Biemrillâh döneminde\n(996-1021) Vezir Hamza b. Ali tarafından kurulan aşırı bir fırka.\nEsasları. Dürzîlik konusunda eser yazan müellifler, mezhebin iman\nve amelle ilgili esaslarını genel olarak dört ana bölüme ayırırlar. a)\nHâkim-Biemrillâh’ın ilâh olduğuna inanmak. b) Eşyanın ilk illeti,\nyaratılışın aslı olan “emr”i yani Hamza b. Ali’yi bilmek. c)\nHamza’nın yardımcıları olan hudûd veya vezirleri tanımak. d) Yedi\nesası (hisâl veya vesâyâ) bilmek ve gereğini yerine getirmek\nDürzî cemaati, dinî konuları bilen “ukkāl” ve bilmeyen “cühhâl”\nolmak üzere iki kısma ayrılır. Mezhebin prensiplerine sıkı sıkıya\nbağlı olan, sigara, içki ve benzeri şeylerden kaçınan, yiyecek ve\ngiyecekler konusunda zühd ve takvâya uyan, birçok fazileti şahsında\ntoplayan aydın zümre ukkāl grubunu oluşturur. Mezhep dışı evlilik\nyasaktır. Mezhep sırları ifşa büyük günahtır."
+    },
+    {
+      "id": "mt-091",
+      "number": 91,
+      "topic": "Dürzilik",
+      "year": "2021 KPSS",
+      "stem": "EQitim amach Amerika’ya giden Aydin, orada\nLiibnan'dan gelmis, Hamza isminde biriyle tanisir.\nHamza'ya Libnan‘daki dini gruplar hakkinda soru sorar.\nO, kendilerinin bu ulkede 150-200 bin civarinda bir\nnéfuslan oldugunu, diger MUslumantardan ve din\nmensuplarindan aynstiklarint söyler. Ayrica Hamza,\nAllah’in binliçinin onlar için Gok önemli oldugunu ancak\nAllah yiceliçinden dolay: kelimelere\ndikillemeyeceGinden bazi‘aisilere hulul veya tecelli\nederek insanlara yaklastiçini savunur. Hakim\nbi-Emnillah'in Tann’nin tecelli ettigi kisilerden bin\noldugunu ve onun dini hikimieri belirleyebilecegini ileri\nsurer.\nBu parçadan hareketle Hamza’nin aşağıdaki\nmezheplerden hangisine mensup oldugu\nsöylenebilir?",
+      "options": {
+        "A": "Yezidilik",
+        "B": "Nusayrilik",
+        "C": "Dorzilik",
+        "D": "Ismailifix",
+        "E": "Zayditik"
+      },
+      "correct": "C",
+      "analysis": "DÜRZÎLİK: Fâtımî halifelerinden Hâkim-Biemrillâh döneminde\n(996-1021) Vezir Hamza b. Ali tarafından kurulan aşırı bir fırka."
+    },
+    {
+      "id": "mt-092",
+      "number": 92,
+      "topic": "Dürzilik",
+      "year": "2014 KPSS",
+      "stem": "Ddrzilere gore d1Gm, sadece insanin bedeni icin s6z\nkonusudur. Buna kargsin insanin ruhu higbir zaman\ndlmez; bir bedeni terk ettiçinde hemen yeni bir beden\nedinir. Ancak ruhun, insan diçindaki varliklann bedenine\ngecmesi kesinlikle séz konusu değildir. Bu gegis, ayni\ncinsler arasinda gerceklesir. Erkek ruhu erkek bedenine,\nkadin ruhu ise kadin bedenine ge¢er.\nBu parçada anlatilan Doral Inanci, aşağıdakilerden |\nhangislyle adlandiniir?",
+      "options": {
+        "A": "Takammus",
+        "B": "Tenasoh :",
+        "C": "Reenkarnasyon",
+        "D": "Karma :",
+        "E": "Tahawol"
+      },
+      "correct": "A",
+      "analysis": "Dürzîler, bu tenâsüh inancı için “gömlek değiştirme” anlamına gelen\ntekammus terimini benimserler. Kutsal risâlelerde tekammusun insan\nruhları için dâimî bir ameliye olduğu belirtilir. Bu anlayışa bağlı\nolarak her türlü belâ ve musibet ancak insanların gömleği\ndurumundaki cesedi etkiler. Dürzî akîdesini kabul edenler ve\ngeçmişte hakikate yönelenler daima doğarlar. Tekammus ruhun\ndeğişimi olmayıp yükselmek için çeşitli hallere intikalidir.\nTENASÜH: Ruh göçü\nREANKARNASYON: Yeniden doğuş (tekamül)\nTAHAVVÜL: Halden hale geçmek\nKARMA: Sebeb-sonuç ilişkisi"
+    },
+    {
+      "id": "mt-093",
+      "number": 93,
+      "topic": "Dürzilik",
+      "year": "2016 DHBT 2 O. Ö",
+      "stem": "Dirzi inancina göre, insanlann ruhlari bir defada ve\nsinirlt olarak yaratilmistir. Bu nedenle ruhlarin sayilari\nartmaz veya eksilmez. Insan éliince ruhu derhal baska\nbir bedene geger. Dirziler buna “gémlek degistirme”\nadini verirler.\nBu inang Diirzilerde aşağıdaki kavramlardan\nhangisiyle ifade edilir?",
+      "options": {
+        "A": "Tekammus",
+        "B": "Suddér",
+        "C": "Micteba",
+        "D": "Tecelli",
+        "E": "Rec’at °"
+      },
+      "correct": "A",
+      "analysis": "Dürzîler, bu tenâsüh inancı için “gömlek değiştirme” anlamına gelen\ntekammus terimini benimserler. Kutsal risâlelerde tekammusun insan\nruhları için dâimî bir ameliye olduğu belirtilir. Bu anlayışa bağlı\nolarak her türlü belâ ve musibet ancak insanların gömleği\ndurumundaki cesedi etkiler. Dürzî akîdesini kabul edenler ve\ngeçmişte hakikate yönelenler daima doğarlar. Tekammus ruhun\ndeğişimi olmayıp yükselmek için çeşitli hallere intikalidir.\nTECELLÎ: Hakk’ın varlığının çeşitli mertebelerde zuhur etmesi,\nsâlikin keşf yoluyla bu zuhuru idrak etmesi anlamında tasavvuf\nterimi\nEl-MÜCTEBÂ: es-SÜNEN Nesâî’nin Kütüb-i Sitte’ye dahil olan\neser\nREC ‘AT: Bazı Şiî gruplarına göre imamın ölümden veya gaybete\ngirmesinden sonra zuhuru, İsnâaşeriyye Şîası’na göre ise kıyametin\nkopmasından önce imamların ve onlara zulmedenlerin yeniden\ndünyaya dönmesi anlamında bir terim.\nSUDÛR: Varlığın mutlak birden çıkıp bir sıra düzeni içinde evreni\noluşturması anlamında felsefe terimi."
+    },
+    {
+      "id": "mt-094",
+      "number": 94,
+      "topic": "Dürzilik",
+      "year": "2021 MBSTS",
+      "stem": "insanlarin ruhlari kutsaldir; bir defada ve sinirli sayida\nyaratilmistir. Bu nedenle bir insan vefat ettiçinde\nyalnizca bedeni ol, ruhu yagamaya devam eder.\nRuhun yasamas! ise igus isan bedeninde yeniden\nhayat bulmasi seklinde Gr. hayvan veya\nbitkilere gegmesi s6z konusu değildir.\nBu parçadaki goriislere sahip birisinin aşağıdaki\nmezheplerden hangisine mensup olmasi beklenir?",
+      "options": {
+        "A": "Durzilik",
+        "B": "Nusayrilik",
+        "D": "Bahailik",
+        "E": "Kadiyanilik"
+      },
+      "correct": "A",
+      "analysis": "Dürzîler, bu tenâsüh inancı için “gömlek değiştirme” anlamına gelen\ntekammus terimini benimserler. Kutsal risâlelerde tekammusun insan\nruhları için dâimî bir ameliye olduğu belirtilir. Bu anlayışa bağlı\nolarak her türlü belâ ve musibet ancak insanların gömleği\ndurumundaki cesedi etkiler. Dürzî akîdesini kabul edenler ve\ngeçmişte hakikate yönelenler daima doğarlar. Tekammus ruhun\ndeğişimi olmayıp yükselmek için çeşitli hallere intikalidir."
+    },
+    {
+      "id": "mt-095",
+      "number": 95,
+      "topic": "Dürzilik",
+      "year": "2018 KPSS",
+      "stem": "Bir mezhepler tarihi 6gretmeni, 6grencilerini derse\nhazirlamak amaciyla tahtaya bir 6rumcek agi kavram\nharitasi gizer. Ortada ici bos birakilan yuvarlaktan, oklar\ngikarir ve her birinin uc “killi akil, kulli nefis, kelime,\nsabik ve tali” oe at Raha sonra da\ndgrencilere yuvarlag yazilmasi gereken ifadenin\nne oldugunu sorar.\nBuna gore 6grencilerin vermesi gereken dogru\ncevap aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Enfer",
+        "B": "Eyam",
+        "C": "Hudud",
+        "D": "Hicab",
+        "E": "Emr"
+      },
+      "correct": "C",
+      "analysis": "→ Hamza b. Ali, Dürzîlik sisteminde Hâkim’den sonra en önemli\nunsur olan “emr” makamındadır.\n → Dürzîlik’te üçüncü esas “hudûd”u bilmektir. Hudûd Dürzîler’e\ngöre Hâkim veya Hamza tarafından görevlendirilen peygamber\nderecesinde kimselerdir. Bazan “vüzerâ” diye de anılan yüksek\ndereceli hudûddan başka dâî, me’zûn, mükâsir gibi aşağı dereceli\nhudûd da bulunmaktadır. Hamza b. Ali hudûd kavramını\nİsmâiliyye’den almakla birlikte ruhanî ve cismanî şeklindeki taksimi\nterketmiştir.\n → Allah’ın herhangi bir cisme girdiğini (hulûl) kabul eden Dürzîler,\nO’nun bir örtü (hicab) ve beşerî (nâsûtî) sûret edindiğini, yazıdaki\nmâna gibi insanlara karşı perdelendiğini ileri sürerler.\n → ENFER: Yezidilik'te Tanrı, dünyanın sadece yaratıcısıdır ancak\nsürdürücüsü değildir. Tanrısal iradenin vücut bulması için Melek\nTavus bir nevi aracılık rolü üslenmiştir. \"Melek Tavus\" olarak\nadlandırılır ve bir tavus kuşu ile simgelenir.\nEYTAM: YETİM"
+    },
+    {
+      "id": "mt-096",
+      "number": 96,
+      "topic": "Dürzilik",
+      "year": "2023 DİKAB",
+      "stem": "Beyrut’a giden bir turist izlenimlerini su şekilde\naktarmaktadir: Cok kimlikli ve gok kiiltUrli: bu sehri\ndolasirken zaman zaman bazi yerlerde asilt; yesil,\nkirmizi, sari, mavi ve beyaz olmak tizere bes renkten\nolusan bayraklar g6rdiim. Sordugumda bu bes rengin\ndini bir grubu temsil ettigi ve onlarin inanglarinda önemli\nbir konuma sahip olan pegcauca karsilik geldigi\ncevabini aldim. Bu hududilarin sirasiyla killi akil, killi\nnefs, kelime, sabik ve tali olarak isimlendirildiçini; bu\nbilgilerin, mezhebin sistemlegsmesinde önemli rolii olan\nHamza b. Ali’nin risalelerinde yer aldiçini 6grendim.\nBu parçada bahsedilen dini grup aşağıdakilerden\nhangisidir?",
+      "options": {
+        "A": "Durzilik",
+        "B": "Nusayrilik",
+        "C": "Yezidilik",
+        "D": "Bahailik",
+        "E": "Kadiyanilik"
+      },
+      "correct": "A",
+      "analysis": "KADIYANİLİK: Mirza Gulâm Ahmed\n* Mirza Gulâm Ahmed sırasıyla\nmüceddid → mesîh/mehdi → peygamber (Hatemül\nevliya) → Avatar iddiasında bulunmuştur\n*2 kola ayrılmıştır Mirza Gulâm Ahmed nebi diyenler\nKADIYAN sadece müceddid mesîh ve mehdi diyen\nLAHOR kolu\n*Hıristiyan ve islam için mehdi mesîh Hinduizm için\nVişnu’nun avatarıyım demiştir\n*Oluşumunda MEHDİLİK iddiası vardır\n*HULUL inancı vardır\n\nDÜRZİLİK\nHakim Biemrillâh -Hamza b. Ali\nResâliü’l-Hikme- El hikmetüş-şerife\n*İnançlarını kendilerinden olmayanlardan gizlerdir mezhebin ifşası\nbüyük günahtır\n*Toplum UKKAL (alimler) ve CUHHAL (cahiller) olarak ikiye\nayrılır cuhhallar risaleleri okuyamaz\n*Kadın ve erkek eşittir *Mezhep dışı evlilik yasak\n*Hakim Biemrillâh tanrıdır inancı var\n*Eşyanın ilk illeti yaratılışın aslı EMR yani Hamza b. ALİ\n*Hududu bilmek *HULUL inancı vardır\n*5 HUDUD, 7 ESAS (TAVSİYE) *TEKAMMUS inancı vardır\n*Gümümüzde Lübnan, Suriye, Filistin ve Ürdün’de yaklaşık 450 bin\nİsrail’de 30 müntesibi vardır\nNUSAYRİLİK : Muhammed b. Nusayr -Kitab el-mecmu *AMS\n(ayn, mim, sin) *7 Devir görüşü\n*ALİ İLAH, MUHAMMED HİCAB, SELMANI FARİSİ BAB\n*Lahuti: Tanrının akşın ve içkin yönü\n*Nasuti: Kullarının onu tanıyıp bilmesi için tanrının bazı dönemlerde\ngirdiği kalıp\n*Hz. Ali zatında imam batında ilahtır *Melekler parlak ipekten\nyapılmış yeşil elbise giyer *Hz. Hasan ve Hüseyin melektir\n*5 EYTAM (yetim) melek *TENASÜH inancı vardır\n*HULUL inancı vardır *İbadetler tevil edilmiştir\nBAHAİLİK: Mirza Ali Muhammed (Babilik)\nMirza Hüseyin Ali (Bahailik)- Kitâbü’l Akdes Kitâbü’l\nikan\n*Keşfiyye batıni hareket → Babalik → Bahailik\n*Mirza Ali Muhammed kuranı kerimi el beyan kitabı\nneshettiği iddiasında bulunmuştur\n*Sembolü 9 köşeli yıldızdır *Kurucusu BAHAULLAH\nadını kullanır\n*Mezhebi akım değil DİN olarak anılır\n*Hz. Muhammed’in son peygamber olduğunu\nreddederler\n*Cennet ve cehennem semboldür\n*HULUL inancı vardır *Tasavvuf temellidir\n*19 sayısı önemlidir 19 ay, gün, bab\n*2-21 Mart 19 gün oruç\n*Boşanma caiz olsa da hoş görülmez evlilik zorunludur\ncezası vardır\n*Günümüzde Abd, İsrail, Irak, Suriye, Avrupa’da 2-5\nmilyon müntesibi vardır\n*Oluşumunda MEHDİLİK iddiası vardır\n*Merkezleri İsrail Hayfa EVRENSEL ADALET EVİ\n\n*Şarabın kutsanması üzüm suyunu kutsal kabul ederler NAKFİ adı\nverilen içecek içerler *HIZIR kültü vardır ölümsüz güç *Evlilik kendi\niçlerinde\n*Kadınlar asla mümin olamaz ancak tenasüh ile Nusayri erkek olarak\ngelince mümin olurlar *DİN AMCASI kavramı vardır\n*Günümüzde Suriye, Hatay, Adana, mersin ve Lübnan’ın kuzey\nkesimlerinde bulunurlar\nYEZİDİLİK: Mushafı Reş (kara kitap) Kitâbü’l cilve (vahiy kitabı)\n* Şeyh Adi b. Müsafir tarafından kurulan ADEVİYYE tarikatının\ndevamıdır\n*Zerdüştlük, Maniheizm, Yahudilik, Hristiyanlık, İslam ve\ntasavvuftan etkilenmiştir\n*Melek tanrı görüşü vardır TAVUS KUŞU\n*Tanrı HUDA yer yüzündeki temsilcisi tavus kuşu melek\n*7 melek azazil, derdail, İsrafil, mikail, Cebrail, Samuel, nurael\n*Adem yarılırken melek tavus kuşu Huda’ya bağlılığından secde\netmeyi reddetmiştir melek asi durumuna düşmüş melek buna çok\nüzülünce tanrı onu yeryüzündeki temsilcisi yapmış\n*Bıyık kesmek günah, mavi elbise yasak, balık, fasulye, marul ve\nhoroz eti haram\n*TENASÜH inancı vardır\n*Tasavvuf temellidir\n*Her yezidinin bir şeyhi, piri ve ahiret kardeşi vardır\n*Günümüzde Mardin, Siirt, Batman, Urfa, Diyarbakır, Gürcistan,\nErmenistan ve ırakta müntesipleri bulunur\n*Kuzey ırak LALEŞ kenti dini merkezdir"
+    },
+    {
+      "id": "mt-097",
+      "number": 97,
+      "topic": "Yezidilik",
+      "year": "2016 DHBT 2 LİSANS",
+      "stem": "Islam mezhepleri igerisinde;\n« Adeviyye tarikatina dayanan,\ne Kuzey Irak’ta bulunan Lales’i dint merkez olarak\ngören,\n« = Mushaf-: Res'i kutsal metin olarak kabul eden\nekol aşağıdakiterden hangisidir?",
+      "options": {
+        "A": "Bahailik",
+        "B": "Kadiyanilik",
+        "C": "Yezidilik",
+        "D": "Diirzilik",
+        "E": "Nusayrilik"
+      },
+      "correct": "E",
+      "analysis": "YEZÎDİYYE: Daha çok Türkiye, Irak ve İran’da görülen senkretik bir\ninanç sistemi ve bu inanca mensup topluluklara verilen ad.\nYezidilerin iki kutsal kitabı\n1. Mushaf Reş: 15. yüzyılda yazıldığı ortaya atılmış olan ve Yezidilerin\nmitolojisini anlatan bir eser. Ayrıca kitabın sonunda Ezidilerin yapmalarının\nyasak olduğu şeyler bildirilir.\n2. Kitâbü'l-Cilve: Daha geniş bir zaman diliminde Yezidileri bilgilendiren\nyazılmış bir kitaptır. Bu kitapta, bu kitabın sadece Yezidiler tarafından\nokunması gerektiği ve yabancıların eline geçmemesi söylenir. Beş\nbölümden oluşur"
+    },
+    {
+      "id": "mt-098",
+      "number": 98,
+      "topic": "Yezidilik",
+      "year": "2019 KPSS İHL",
+      "stem": "Islam mezhepleri igerisinde;\ne Adib. Musafir tarafindan kurulan Adeviyye\ntarikatindan tre’\ne Kitabul-Cilve wend YA isimli kitaplart\nkutsal kabul e\n¢ tenasth inancint benimseyen\nekol aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Zeydilik",
+        "B": "Vehhabilik",
+        "C": "Darziik",
+        "D": "Yezidk",
+        "E": "Kedryentx"
+      },
+      "correct": "D",
+      "analysis": "ADEVİYYE: Adî b. Müsâfir’e nisbet edilen bir tarikat.\nAdî b. Müsâfir’in vefat ettiği 557 (1162) yılından itibaren Musul ve\ncivarında birkaç asır varlığını sürdüren bu tarikat, daha sonra şeyhe hürmet\nve tâzimde ileri gidip onu ilâhlaştırma noktasına kadar götüren bazı müfrit\ntaraftarları vasıtasıyla Yezîdîliğe dönüştürülmüştür.\nYezîdî inancının merkezinde Tanrı ile O'nun yarattığı yedi melek ve bu\nmelekleri idare eden Melek Tâvus bulunmaktadır. Tanrı inancı açık biçimde\nortaya konulmamakla beraber Yezîdîler bin bir ismi arasında en sevileni\nHudâ olan, yedi kat göğü ve yeri yaratan, mutlak kādir bir tanrının varlığına\ninanmaktadır."
+    },
+    {
+      "id": "mt-099",
+      "number": 99,
+      "topic": "Yezidilik",
+      "year": "2023 İHL",
+      "stem": "\" 2osKPSSIML\nislam cografyasinda;\ne kutsal kitaplar! arasinda Kitabu'l-Cilve bulunan,\ne kendilerini Hz. Adem'in oglu Sahid b. Cara\ndayandiran,\ne hac ibadetlerini Lales'te yerine getiren,\ne marul, balik, fasulye gibi yiyeceklerin tiketilmesini\nyasak sayan\ndini grup aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Yezidilik",
+        "B": "Durzilik",
+        "C": "Zeydilik",
+        "D": "Mircie",
+        "E": "Talimiye"
+      },
+      "correct": "A",
+      "analysis": "YEZİDİLİK: Mushafı Reş (kara kitap) Kitâbü’l cilve (vahiy kitabı)\n* Şeyh Adi b. Müsafir tarafından kurulan ADEVİYYE tarikatının devamıdır\n*Zerdüştlük, Maniheizm, Yahudilik, Hristiyanlık, İslam ve tasavvuftan etkilenmiştir\n*Melek tanrı görüşü vardır TAVUS KUŞU *Tanrı HUDA yer yüzündeki temsilcisi\ntavus kuşu melek *7 melek azazil, derdail, İsrafil, mikail, Cebrail, Samuel, nurael\n*Adem yarılırken melek tavus kuşu Huda’ya bağlılığından secde etmeyi reddetmiştir\nmelek asi durumuna düşmüş melek buna çok üzülünce tanrı onu yeryüzündeki\ntemsilcisi yapmış\n*Bıyık kesmek günah, mavi elbise yasak, balık, fasulye, marul ve horoz eti haram\n*TENASÜH inancı vardır *Tasavvuf temellidir *Her yezidinin bir şeyhi, piri ve\nahiret kardeşi vardır *Günümüzde Mardin, Siirt, Batman, Urfa, Diyarbakır,\nGürcistan, Ermenistan ve ırakta müntesipleri bulunur *Kuzey ırak LALEŞ kenti dini\nmerkezdir"
+    },
+    {
+      "id": "mt-100",
+      "number": 100,
+      "topic": "Bahailik",
+      "year": "2020 KPSS DİKAB",
+      "stem": "Islam diinyasinda ortaya cikan;\n« Mirza HOseyin Ali tarafindan kurulan,\n« kutsal kitaplari e/-Akdes'in, kendisinden once gelen\ntOm kutsal kitaplan neshettiçini One siren,\n* nmamazi, sabah OO y@asan} samimi bir kalple\nAllah’: anmakt: in ibarerg oren, orucu ise 2-21 Mart\ntarihlerinde on dokuz gOGn olarak tutan,\n¢ kiyametin kopmasi s6z konusu olmayacag1 icin\ncennet ve cehennemin birer sembol oldugunu\nsavunan\ndini grup aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Yezidilik",
+        "B": "Bahailik",
+        "C": "Kadıyanilik",
+        "D": "İsmaililik",
+        "E": "Zeydilik"
+      },
+      "correct": "B",
+      "analysis": "BAHÂÎLİK: İran’da Mirza Hüseyin Ali (ö. 1309/1892) tarafından kurulan\nve görüşleri itibariyle İslâm kültürüne dayanmakla beraber İslâm dairesinden\nçıkmış bulunan bir mezhep.\n → El-Akdes: bahailik'in en önemli kutsal kitabı. Dinin kurucusu bahaullah\ntarafından kaleme alınmıştır. Arapça el-kitab el-akdes adıyla, Arapça\nyazılmıştır. Yine de çoğunlukla Farsça ismi olan kitab-ı akdes kullanılır.\nBazen sadece \"akdes\" veya \"akdes kitabı\" olarak da anılır. Akdes kelimesinin\nanlamı \"en kutsal, en mübarek\"tir.\n → Bahâîler’e göre namaz, ferdî olarak sabah öğle ve akşam samimi bir kalple\nAllah’ı anmaktır Namaz büyük, orta ve küçük olmak üzere üç çeşittir. Oruç,\non dokuzuncu ay olan a ‘lâ ayında (2-21 Mart) on dokuz gün olarak tutulur.\nHac yalnız erkeklere ve malî durumu müsait olanlara farzdır ve hac ya Bâb\nMirza’nın Şîraz’daki evine yahut Bahâullah’ın Bağdat’ta ikamet ettiği eve\nyapılır. Belli zamanı ve merasimi yoktur. Zekât vergi olarak alınır. Bâb’a\ngöre malların beşte birinden alınan zekât Bahâîlik’te de aynı olmakla beraber\nayrıca gelirin % 19’undan ibaret “hakku’llah” denilen bir vergi vardır. Her\nsabah ve akşam, yorgunluk vermeyecek miktarda Bahâullah’a ait dua ve\nsözlerden okumak her Bahâî için vâciptir.\n → Bahâîler’e göre, Allah’ın “hâlik” sıfatının mevcut olmayacağı bir an\ndüşünülemeyeceğinden dünya da hâlik sıfatı gibi ebedîdir. Bu bakımdan\ndünyanın son bulması, kıyametin kopması söz konusu değildir. Ölen herkesin\nkıyameti ölümüyle birlikte kopar. Onlara göre cennet, cehennem sadece birer\nsemboldür. Cennet Tanrı’ya yolculuğu, cehennem de yokluğa gitmeyi ifade\neder."
+    },
+    {
+      "id": "mt-101",
+      "number": 101,
+      "topic": "Bahailik",
+      "year": "2020 MBSTS",
+      "stem": "Birgok dini ve mezhebi ekolde mehdi telakkisi bulunur.\nOyle ki Islam cografyasinda ortaya ¢ikan ekollerden\nbazilarinin liderleri kendilerini, “Once mehdiye agilan\nkap1, daha sonra ise mehdinin bizzat kendisi” olarak\ntakdim etmislerdir. Ha iderler söylemlerini daha\nileri bir noktaya tesyerdaone dint Caaeee\nuzaklasip yeni bir dini hareket olarak ortaya\ngikmislardir.\nBu parçada bahsedilen durum aşağıdaki ekollerden\nhanglsinde belirgindir?",
+      "options": {
+        "A": "Nusayniik",
+        "B": "Zeydilik",
+        "C": "Vehhabilik",
+        "D": "Bahailik",
+        "E": "Ibazitk"
+      },
+      "correct": "D",
+      "analysis": "BAHAİLİK mehdi anlayışı, Esasen o, önce gaybet-i kübrâ döneminde\nkapatılmış olan mehdîye açılan kapı (bab) olduğu iddiasında bulunmuştu.\nBab, gelmesi beklenen, gelişi yakın olan ve Allah’ın ortaya çıkaracağı (men\nyuzhiruhu’llah) daha önemli birinin habercisi demekti. Aslında bu beklenen\nsadece mehdî değil aynı zamanda yeni bir peygamberdir. Mirza Ali\nMuhammed bu iddiasının sonucu olarak Kur’ân-ı Kerîm’in neshedildiğini,\ndolayısıyla İslâm şeriatının emir ve yasaklarının kaldırıldığını ve el-Beyân ile\nyeni hükümlerin getirildiğini ileri sürmüştür."
+    },
+    {
+      "id": "mt-102",
+      "number": 102,
+      "topic": "Bahailik",
+      "year": "2022 DHBT",
+      "stem": "ezhepler igerisinde;\n* Sii gelenek içinde X!X. asirda ortaya gikan,\n« kendilerini bagimsiz hie din olarak degerendiren,\ne eski Yunan ve Ismaili-Batini soytemlere dayanan,\n* Seyhilik tarikatiyla iliskisi bulunan\nekol aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Diirzilik",
+        "B": "Kadiyanilik",
+        "C": "Nusayrilik",
+        "D": "Yezidilik",
+        "E": "Bahailik"
+      },
+      "correct": "E",
+      "analysis": "BAHÂÎLİK: İran’da Mirza Hüseyin Ali (ö. 1309/1892) tarafından kurulan\nve görüşleri itibariyle İslâm kültürüne dayanmakla beraber İslâm dairesinden\nçıkmış bulunan bir mezhep.\nKendisine inanıp bağlananlar tarafından Nokta-i Ûlâ veya Hazret-i A ‘lâ\nunvanlarıyla anılan Mirza Ali Muhammed’in önce bab, sonra da mehdî\nolduğu şeklindeki iddiaları, bizzat kendisinin mukaddes kitabı olarak takdim\nettiği el-Beyân adlı eserinde son derece ileriye götürülmüştür\n → Mirza Ali Muhammed 23 Mayıs 1844 tarihinde, önce kendisinin beklenen\nmehdîye açılan bab, hemen arkasından, aynı senenin sonbaharında hac için\ngittiği Mekke’de veya Maskat’ta sadece bab değil bizzat “beklenen mehdî”\n(el-mehdiyyü’l-muntazar) olduğunu ilân etti. Onun bu iddiası ilk anda\nŞeyhîler’den on sekiz kişi tarafından kabul edilmiş ve bunlara, ebced\nhesabından hareketle, “hurûfâtü’l-hay” (8 + 10 = يح) denilmiştir."
+    },
+    {
+      "id": "mt-103",
+      "number": 103,
+      "topic": "Kadıyanilik",
+      "year": "2017 MBSTS",
+      "stem": "Gagdas Islam akimlarindan;\ne Hindistan’da o .\ne silahla cihat fi w Alt)\ne vahyin kesilme: avunan\nmezhep aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Babilik",
+        "B": "Vehhabilik",
+        "C": "Ibazilik",
+        "D": "Kadtyanilik",
+        "E": "Yezidilik"
+      },
+      "correct": "D",
+      "analysis": "KĀDİYÂNÎLİK: Mirza Gulâm Ahmed Kādiyânî (ö. 1908) tarafından kurulan\ndinî hareket. Gulâm Ahmed, Hindistan’da Pencap eyaletinin Gurdâspûr\nbölgesinde küçük bir kasaba olan Kādiyân’da kendi ifadesiyle 1839 yılında\ndünyaya geldi. Oğlu Mirza Beşîrüddin Mahmud Ahmed ve diğer bazı\nKādiyânîler’ce 1835’ten başlamak üzere çeşitli tarihler zikredilmişse de\nağırlıklı olarak kabul gören doğum tarihi 1839’dur.\n → Mevlevî Abdülkerîm onun için “nebî” ve “resul” sıfatlarını kullandı (1901).\nBağlılarından bazılarının itirazına rağmen Gulâm Ahmed, karşı çıkmadığı bu\nsıfatla ilgili olarak çok farklı yorumlarda bulunup kendisinin “yeni bir kitap\ngetiren kişi” anlamında bir peygamber olmadığını, nübüvvetinin “Allah’ın has\nve seçilmiş bir kulu” mânasında değerlendirilmesi gerektiğini, bu noktada\nnebîliğinin velâyet nuruna sahip bulunması sebebiyle mecazi anlamda zıllî\n(gölge) ve burûzî (yeniden belirme) biçiminde anlaşılabileceğini, ayrıca Allah\ntarafından kendisine haberler ilham edilmesi açısından “muhaddes” olduğunu\nifade etti. Gulâm Ahmed biraz daha ileri giderek 1891 yılında, aldığı vahiy ve\nilhamlara göre Îsâ b. Meryem’in diğer nebîler gibi tabii bir ölümle öldüğünü,\nAllah’ın kendisini hıristiyanların ve müslümanların beklediği mesîh ve mehdî\nolarak gönderdiğini söyledi."
+    },
+    {
+      "id": "mt-104",
+      "number": 104,
+      "topic": "Kadıyanilik",
+      "year": "2018 MBSTS",
+      "stem": "islam mezhepleri igerisinde;\ne gériislerini, liderlerinin mUceddid ve peygamber\noldugu iddiasi Gzer* MI\ne kalemle cihad 1 n,\n© ginimuzde in le ve Hint alt kitasinda\nfaaliyetlerini surdiren\nmezhep aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Babilik",
+        "B": "Nizarilik",
+        "C": "Kadiyanilik",
+        "D": "Yezidilik",
+        "E": "Nusayrilik"
+      },
+      "correct": "C",
+      "analysis": "→ Gulâm Ahmed’in sadece müceddid yahut mesîh ve mehdî olduğunu ileri\nsürdü. Gulâm Ahmed 2 Kasım 1904 tarihinde Siyâlkût’ta, kendisinin\nmüslüman ve hıristiyanlar için mehdî ve mesîh olduğu gibi Hindular için de\nVedalar döneminde tanrı Vişnu’nun iki şahsiyetinden biri ve insanın tanrıyı\ntanımanın aracı olan Krişna-Avatar olduğunu ilân etti.\n → Günümüzde Pakistan dahil 2 milyon dolayında bir nüfusa sahip bulunan\nKādiyânîler faaliyetlerinin ağırlığını Avrupa, Asya, Pasifik, Amerika ve kısmen\nAfrika misyonlarına kaydırmışlardır. Kādiyânîler’in her iki kolunun başlıca\ngelir kaynakları Kādiyân ve Lahor’a beytülmâl hissesi olarak gönderilmesi\ngereken zekâttır\n → Gulâm Ahmed, İngiliz hükümetini överek silâhla cihad fikrine karşı çıktı"
+    },
+    {
+      "id": "mt-105",
+      "number": 105,
+      "topic": "Kadıyanilik",
+      "year": "2020 KPSS DİKAB",
+      "stem": "Ahmediyye'ye mensup olanlar Mirza Gulam Ahmed'in\nbeklenmedik vefati sonrasinda Hakim Nureddin’e tabi\nolmuslardir. Nureddin sonrasi slrecte ise kimin halife\nolacag! konusunda ihtilaf ikmig ve iki ana kola\nayrilma gergeklesmi: Pokey tad Mirza Gulam\nAhmed’in nebi oldug Un reddederek onun bir\nmiceddid oldugunu savunan gruptur.\nBu parçada bahsedilen grup, aşağıdaki sehirlerden\nhangisine nispetle isimlendirilmistir?",
+      "options": {
+        "A": "Lahor",
+        "B": "Haydarabad",
+        "C": "Karagi",
+        "D": "Delhi",
+        "E": "Kadiyan"
+      },
+      "correct": "A",
+      "analysis": "Lahor Ahmedîleri Gulâm Ahmed’in peygamberliğinden söz etmemekte, onu\nsadece bir müceddid ve zaman zaman “mesîh-i mev ‘ûd” olarak nitelemekte,\nkendilerini de İslâmiyet’in savunucuları ve yayılması için çalışan kimseler\nolarak göstermektedirler."
+    },
+    {
+      "id": "mt-106",
+      "number": 106,
+      "topic": "Kadıyanilik",
+      "year": "2022 MBSTS",
+      "stem": "Hint alt kitasinda Mislimaniarin sosyal ve siyasi agidan\nbuhran içinde bulunduklari bir dönemde, énce hicri 14.\nydzyilin muceddidi oldugu iddiasinda bulundu. Bu\niddiasint, kendisinin Masliimaniarin bekledigi mehdi,\nHristiyanlarin bekledigi mesih ve Hindularin bekledigi\navatar oldugunu söyleyerek daha da genisietti\nBu parçada bahsedilen kisi aşağıdakilerden\nhangisidir?",
+      "options": {
+        "A": "Mirza Ali Muhammed",
+        "B": "Hakim Nureddin",
+        "C": "Mirza Gutam Ahmed",
+        "D": "Mirza Besiruddin Mahmud",
+        "E": "Meviana Muhammed Ah"
+      },
+      "correct": "C",
+      "analysis": "Gulâm Ahmed’in sadece müceddid yahut mesîh ve mehdî olduğunu ileri sürdü.\nGulâm Ahmed 2 Kasım 1904 tarihinde Siyâlkût’ta, kendisinin müslüman ve\nhıristiyanlar için mehdî ve mesîh olduğu gibi Hindular için de Vedalar\ndöneminde tanrı Vişnu’nun iki şahsiyetinden biri ve insanın tanrıyı tanımanın\naracı olan Krişna-Avatar olduğunu ilân etti."
+    },
+    {
+      "id": "mt-107",
+      "number": 107,
+      "topic": "Kadıyanilik",
+      "year": "2020 KPSS İHL",
+      "stem": "dini fikirlerinin olusmasinda;\n|. Hinduizm,\nI, Taoizm, OSYM\nlll. Hristiyanlik,\nIV. Yahudilik\ndinlerinden hangilerinin dogrudan etkili oldugu\nsöylenebilir?",
+      "options": {
+        "A": "Ivell",
+        "B": "Ive lil",
+        "C": "tive iv",
+        "D": "I tlvelv",
+        "E": "Ui. iilve tv"
+      },
+      "correct": "B",
+      "analysis": "Gulâm Ahmed 2 Kasım 1904 tarihinde Siyâlkût’ta, kendisinin müslüman ve\nhıristiyanlar için mehdî ve mesîh olduğu gibi Hindular için de Vedalar\ndöneminde tanrı Vişnu’nun iki şahsiyetinden biri ve insanın tanrıyı tanımanın\naracı olan Krişna-Avatar olduğunu ilân etti."
+    },
+    {
+      "id": "mt-108",
+      "number": 108,
+      "topic": "Vehhabilik",
+      "year": "2016 DHBT 2 OÖ",
+      "stem": "Islam mezhepleri igerisinde;\n¢ “ameli imandan bir ciiz g6rerek ibadet etmeyenleri\n. tekfir.eden,\ne> Kuran ve siinnette bulunmayan her seye bidat\ndiyerek kargi gikan,\ne Suudi Arabistan’in resmi mezhebi konumunda\nbulunan\nekol aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Kadiyanilik",
+        "B": "Bahailik",
+        "C": "Vehhabilik",
+        "D": "Nusayrilik",
+        "E": "Yezidilik"
+      },
+      "correct": "C",
+      "analysis": "VEHHABİLİK/VEHHABİYYE\n*MUHAMMED BİN ABDULVEHHAB a tabidirler *İtikadde SELEFİ\namelde Hanbeli’dirler *Suudi Arabistan’ın bugün resmi mezhebidir\n*MUHAMMED BİN ABDULVEHHAB’ın en büyük özlemi ve hedefi HZ\nMUHAMMED (SAV) ve selefi salihin dönemine dönmektir\n → Vehhâbîler, Kur’ân ve Sünnet dışındaki her şeyi bid’at kabul ettikleri için,\nbid’atlara kapılmış olanlarla savaşmanın “Kur’ân’ın bir emri” olduğu\ninancını taşırlar. Bunun doğal neticesi olarak da bid’atçı zannettikleri\nMüslümanlara kılıç kullanmaktan çekinmemişlerdir. En şiddetli düşmanlığı\nda Ehl-i Beyte karşı göstermişlerdir.\n → Amel [ibadet], imanın parçasıdır, azalır çoğalır. Bir farzı yapmayan, mesela\nfarz olduğuna inandığı halde, tembellikle namaz kılmayan kâfir olur. Bu\nöldürülür, malları vehhabilere taksim edilir."
+    },
+    {
+      "id": "mt-109",
+      "number": 109,
+      "topic": "Vehhabilik",
+      "year": "2016 KPSS",
+      "stem": "Insanlar arasindaki tutum, duygu, davranig ve disiince\nfarkliligi, içinde yasadiklari toplumsal yapiyla birlesince\nonlann dini hayatlarinin farkli bigimlenmesine neden\nolabilmektedir. Ornegin hizli toplumsal degigim, asabiyet\nve kati dindarliçin bir araya geldigi tepkisel-kabilevi yapi\nfarkli bir din anlayiçinin ortaya gikmasina yol agabilir.\nAşağıdaki mezheplerin hangisinde bu tirden bir\nyaklagim belirgindir?",
+      "options": {
+        "A": "Vehhabilik",
+        "B": "Darzilik",
+        "C": "Bahailik",
+        "D": "Yezidilik",
+        "E": "Ahmedilik"
+      },
+      "correct": "A",
+      "analysis": "İslâm tarihi boyunca benzeri pek çok fikir ortaya çıkmasına rağmen\nVehhâbîlik kadar kolay yayılan ve siyasal boyut kazanan başka bir fikir\nhareketi görülmemiştir. Bunda şüphesiz Vehhâbîliğin bedevî hayat anlayışı ile\nuyumu, o dönemde özellikle Necid bölgesinde bedevîler arasında cehaletin,\nbid‘at ve hurafelerin iyice yaygınlaşmış olması, bölgenin Osmanlı Devleti\ntarafından kontrolünde zorluklar ve aksamalar, hareketin başlangıçtan beri\nsiyasal ve ekonomik hedeflerle birlikte tabana kolayca yayılması, çeşitli iç ve\ndış sorunlara odaklanan Osmanlı devlet adamları ve âlimlerinin hareketin\nderinlik ve gücünü farketmekte gecikmesi başta olmak üzere birçok etken\nvardır."
+    },
+    {
+      "id": "mt-110",
+      "number": 110,
+      "topic": "Vehhabilik",
+      "year": "2019 KPSS DİKAB",
+      "stem": "Kitap fuarini ziyaret eden ilahiyat fakUltesi 6grencisi\nZeynep, eline aldigi bir eserin arka kapak yazisinda su\nbilgilerin yer aldiçini grr: “Tevhid inanci, sadece\nAllah’ in bir ve tek olugunu kabul etmek ve bunu dil ile\nsöylemek ile gergeklegmis olmaz; Rab olusunda, ilah\nolusunda, zat ve sifatlarinda Allah’! birlemek ve buna\nuygun davranislar sergilemek gerekir. Hayatinin her\nsafhasinda buna 6z = ir/Kimse, gercek\nmuvahhid olma vasfi ir. Allah’a yakiniasmak icin\nbaska seyleri vesile ir kimsenin ise mUsrikten\nhigbir farkt yoktur.” Okuduklarini, Islam mezhepleri tarihi\ndersinde égrendikleri ile degerlendiren Zeynep, bu\nbilgilerin bir mezhebin disUncelerini yansittiçini fark\neder.\nBu parçada bahsedilen mezhep aşağıdakilerden\nhangisidir?.",
+      "options": {
+        "A": "Eşarilik",
+        "B": "Maturidilik",
+        "C": "Mürcie",
+        "D": "Vehhabilik",
+        "E": "Kadıyanilik"
+      },
+      "correct": "D",
+      "analysis": "Âlemin yaratılışı ve idare edilişi gibi vasıfların sadece Allah’a ait\nbulunduğunu ifade eden “tevhîd-i rubûbiyyet”, ibadet ve dua edilecek,\nkendisinden korkulacak ve rahmetine ümit bağlanacak yegâne merciin Allah\nolduğunu belirten “tevhîd-i ulûhiyyet” tevhid inancının eksiksiz uygulanışı\niçin gereken unsurlardır. Üçüncü bir unsur olan “tevhîd-i esmâ ve sıfât” ile\nalâkalı ilâhî sıfatlar ve müteşâbihat konularında Ehl-i hadîs ekolünün bilinen\ntercihlerini takip eden İbn Abdülvehhâb ağırlıklı biçimde ulûhiyyet tevhidi\nüzerinde durmuş, bununla ilgili olarak şefaatin sadece Allah’ın izniyle\nâhirette gerçekleşeceğini, Hz. Peygamber dahil hiç kimsenin doğrudan şefaat\nyetkisine sahip bulunmadığını söylemiştir."
+    },
+    {
+      "id": "mt-111",
+      "number": 111,
+      "topic": "Vehhabilik",
+      "year": "2015 KPSS",
+      "stem": "Vehhabiliçin kurucusu Muhammed b. Abdilvehhab'a\ngore iman ve amel bir bittinddr. Bu yizden imanin\nameller vasitasiyla hayata yansimasi ve her tirla\nbidatten arindirilmasi gerekir. Vehhabiler bu ilkeyi\ntoplumsal yagama da tasimislar; tirbe ve mezar ziyareti,\nnazarlik ve muska takma, resim ve heykel yapma gibi\nuygulamalara kars! cikmislardir.\nBu tutum, aşağıdaki prensiplerden hangisiyle\ndogrudan iliskilidir?",
+      "options": {
+        "A": "Mead",
+        "B": "Tevhid",
+        "C": "lim",
+        "D": "Takva",
+        "E": "Tasdik"
+      },
+      "correct": "B",
+      "analysis": "Kelime-i şehâdetle ifade edilen tevhid inancı Muhammed b. Abdülvehhâb’a\ngöre mutlaka amellerle hayata yansımalıdır. İman ile amel bir bütündür. Şirke\nyol açan amellerden sakınmayıp tevhidi yaşamayanlar, bid‘atlardan\nkaçınmayanlar gerçek mümin sayılmaz"
+    },
+    {
+      "id": "mt-112",
+      "number": 112,
+      "topic": "Vehhabilik",
+      "year": "2020 KPSS DİKAB",
+      "stem": "Vehhabilik, Muhammed b. Abdilvehhab tarafindan Arap\nYarimadasi'nda ertaya gikan dini ve siyasi bir harekettir.\nOsmanhi yénetimine isyan etmeleri, amelleri imanin ve\ntevhidin bir pargast saya uyttk giinah isleyenleri\ntekfir etmeteri ve siddete by ae sebebiyle cagdas\nharicilik olarak da isimlendirilmisterdir.\nAşağıdakilerden hangisinin bu hareketin ortaya\ngikmasinda etkili oldugu soylenemez?",
+      "options": {
+        "A": "Osmanli'y: pargalamak isteyen yabanci desteg!",
+        "B": "Gedew xadilecilk kulturu",
+        "C": "Sufi'ere tepk: oiarak geligan kati nasgink",
+        "D": "Hocd bolgosndex: yonetim zafyet!",
+        "E": "Hanbeli din a'gisin onadan kaldirma istegi"
+      },
+      "correct": "E",
+      "analysis": "VEHHABİLİK/VEHHABİYYE\n*MUHAMMED BİN ABDULVEHHAB a tabidirler\n*İtikadde SELEFİ amelde Hanbeli’dirler\n*Suudi Arabistan’ın bugün resmi mezhebidir\n*Osmanlının son döneminde yaşamış ve vehhabilik ortaya çıkmıştır\n*Ancak Osmanlıdan çok İngilizlerin ajanı olmuşturlar\n*Bedevi arap kültürü hakimdir\n*Vehhâbîler, Kur’ân ve Sünnet dışındaki her şeyi bid’at kabul ettikleri için,\nbid’atlara kapılmış olanlarla savaşmanın “Kur’ân’ın bir emri” olduğu\ninancını taşırlar."
+    },
+    {
+      "id": "mt-113",
+      "number": 113,
+      "topic": "Vehhabilik",
+      "year": "2020 DHBT",
+      "stem": "Maslimanlarin siyasi olarak gig kaybettigi dönemlerde\nagin gérusler daha fazla taraftar bulabilmektedir.\nOrnegin Osmanli Devieti'nin zayiflamasi ve merkezi\notoritenin etkisinin azalmasiyla birlikte, Hicaz'da Ibn\nTeymiyye ve Ibn Kayyim el-Cevziyye gibi alimlerin\ngérislerinden de etkilenen bir disGnce akimi ortaya\ngikmistir. Bu akim, oes ve siyasi-itikadi\nbir mezhebe dénismis! evhit dasincesini merkeze\nalan bu mezhep, kabirler için mezar tas! yapilmasini\nbidat olarak gérmiis ve bu tir yapilarin yikilmasi\ngerektiçini savunmustur.\nBu parçada Gzellikleri verilen mezhep\naşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Vehhabilik",
+        "B": "Ibazilik",
+        "C": "Kadıyanilik"
+      },
+      "correct": "A",
+      "analysis": "VEHHABİLİK/VEHHABİYYE\n*MUHAMMED BİN ABDULVEHHAB a tabidirler\n*İtikadde SELEFİ amelde Hanbeli’dirler\n*Suudi Arabistan’ın bugün resmi mezhebidir\n*Osmanlının son döneminde yaşamış ve vehhabilik ortaya çıkmıştır\n*Ancak Osmanlıdan çok İngilizlerin ajanı olmuşturlar"
+    },
+    {
+      "id": "mt-114",
+      "number": 114,
+      "topic": "Vehhabilik",
+      "year": "2019 MBSTS",
+      "stem": "Koken arayisi, neredeyse bUtUn dini-toplumsal\nhareketlerde gérilen bir olgudur ve temelinde gegmis\nUzerinden mesruiyet kazanabilme amaci yatmaktadir.\nBu ylzden sonradan y $olmalarina ragmen,\npek cok mezhep bir ope via gegmise\ndayandirmaya galls u durum, Vehhabilik için de\ngegerlidir.Onlar kendilerini tarihsel sUregte yagamis bazi\nisimler Uzerinden temellendirmeye ¢galigmisiardir.\nAşağıdakilerden hangisi bu isimlerden biridir?",
+      "options": {
+        "A": "Fahreddin Razi",
+        "B": "Kadi Abdulcebbar",
+        "C": "Ebu'+Muin en-Nesefi",
+        "D": "Cüveyni",
+        "E": "lon Teymiyye"
+      },
+      "correct": "E",
+      "analysis": "VEHHABİLİK/VEHHABİYYE\n*MUHAMMED BİN ABDULVEHHAB a tabidirler\n*İtikadde SELEFİ amelde Hanbeli’dirler\n*Suudi Arabistan’ın bugün resmi mezhebidir\n*AHMED BİN HANBEL ve İBN TEMİYYE’nin görüşlerini ıslah etmektir"
+    },
+    {
+      "id": "mt-115",
+      "number": 115,
+      "topic": "Vehhabilik",
+      "year": "2019 KPSS İHL",
+      "stem": ") ost. 6 -\nJ OWL (Bee,\noe: fy S\\ =\n7 Sry) Tahran\ni Kahire® Q NSS\nAFRIKA \\ Ai \\ ¢\n. OSYW/___¥\n) iy Yogunluk\n4 y z _\n( Az (CIE Gok\nHaritada bir mezhebin mensuplarinin, nUfusun\ngogunlugunu veya önemli bir kismint olusturdugu\nyerler renkli olarak gösterilmistir.\nBuna gGére haritada gösterilen mezhep\naşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Ibazilik",
+        "B": "Imamilik",
+        "C": "Vehhabilik",
+        "D": "Esaniik",
+        "E": "Bahailik"
+      },
+      "correct": "C",
+      "analysis": "VEHHABİLİK/VEHHABİYYE\n*MUHAMMED BİN ABDULVEHHAB a tabidirler\n*İtikadde SELEFİ amelde Hanbeli’dirler"
+    },
+    {
+      "id": "mt-116",
+      "number": 116,
+      "topic": "Vehhabilik",
+      "year": "2014 DHBT 2 Ö.L",
+      "stem": "Siyasi iktidar micadelelerinin sosyal bunalimlara yo!\nagtig! toplumlarda, mevcut meseleleri g6zecek beser\nUstU 6zelliklere sahip bir kurtarici beklentisi yaygindir.\nBazt mezheplerin ortaya gikiçinin temelini olusturan bu\nbeklenti, Islam kultiriinde mehdi veya mehdilik\nkavramiariyla ifade edilmistir.\nAgAşağıdakilerden hangisinin olugumunda bu\nGiigtince belirleyici değildir?",
+      "options": {
+        "A": "Babilik",
+        "B": "Kadiyanilik",
+        "C": "Sia",
+        "D": "Bahailik",
+        "E": "Vehhabilik"
+      },
+      "correct": "E",
+      "analysis": "→ Babilik, Kādiyânîlik, Şia, Bahailik: MEHDİ anlayışı vardır\n → VEHHABİLİK: Mehdi anlayışı yoktur"
+    },
+    {
+      "id": "mt-117",
+      "number": 117,
+      "topic": "İslam Mezhepleri (Genel)",
+      "year": "2019 MBSTS",
+      "stem": "Dini akimlar ve temel gor‘isleriyle ilgili aşağıdaki\neslestirmelerden hangisi yanlistir?",
+      "options": {
+        "A": "Mure Guyue quia gleeregn anette SUS UNUN Aa Nad a ad eS",
+        "B": "anc ch + Liygkutsuh Omasre gydag ROT Le na 9 ab ele pan saeuqa ast",
+        "C": "ter d + He Mumarmed detsena Hs Actin naftanven sauces",
+        "D": "Con yy o- losgma flere A an targtendad VAIN MS TAOS UNA Ge eI eS",
+        "E": "Ze,d + - Olga cared rietiiun caretadcas qarug asi"
+      },
+      "correct": "C",
+      "analysis": "Yezîdiyye’ye dair ilk araştırmalarda bu grup, Mazdeizm ve Maniheizm\ngibi Doğu’nun eski kültürlerinin bir devamı gibi görülmüş, inandıkları\nmelekler pagan kültürünün tanrıları olarak kabul edilmiştir."
+    },
+    {
+      "id": "mt-118",
+      "number": 118,
+      "topic": "İslam Mezhepleri (Genel)",
+      "year": "2022 MBSTS",
+      "stem": "“Hulul\" kavrami ilahi zatin veya Sifatlarin yaratiklardan\nbirine veya tamamina intikal edip onlarla birlegmesi\nantamina gelir. Bu inancin Islam dusince geleneginde\n6zellikle Sti firkalarda yansimalan olmnustur.\nBuna gore wont\n}. Zeydilik,\n{k. Durilik,\n(1. Nusayrilik\nekollerinden hangilerinde bu inancin izlerine\nrastianir?",
+      "options": {
+        "A": "Yalnız I",
+        "B": "Yalnz il",
+        "C": "i vet!",
+        "D": "Ive tl",
+        "E": "Ive i"
+      },
+      "correct": "E",
+      "analysis": "HULÛL: İlâhî zâtın veya sıfatların yaratıklardan birine veya tamamına\nintikal edip onlarla birleşmesi anlamında bir terim\nDÜRZİLİK: Hâkim-Biemrillâh, Ulûhiyyet ve Yaratılış. Dürzîler’in ilâh\nolduğuna inandıkları Hâkim-Biemrillâh,\nNUSAYRİ: Başta hulûl anlayışı olmak üzere İbnü’n-Nusayr hakkında\nverilen bilgiler Kitâbü’l-Mecmûʿun ilk bölümündeki bilgilerle (M.\nAhmed el-Hatîb, s. 400-401) örtüşmektedir. Onun ölümünden sonra\nfırkanın başına Muhammed b. Cündeb (ö. III. yüzyılın son çeyreği),\nonun ardından Ebû Muhammed Abdullah b. Muhammed el-Cenân el-\nCünbülânî geçmiştir. Cünbülânî, Irâk-ı Acem’in Cünbülâ şehrinde\nyaşadığı için Cünbülâniyye adıyla anılan bir tarikat kurmuş, böylece\nfırkaya tasavvufî bir boyut kazandırmıştır"
+    },
+    {
+      "id": "mt-119",
+      "number": 119,
+      "topic": "İslam Mezhepleri (Genel)",
+      "year": "KPSS",
+      "stem": "Ahzab Suresi 40. ayette gegen *...(O) Allah’in elcisi ve\nnebilerin hatemidir...” ifadesi Mislimaniar tarafindan\nHz. Muhammed’in son peygamber oldugunu gösteren\nbir delil olarak ele alinmistir. Ancak “hatem” kelimesinin\nsézlikte yUzik, mihir, sis gibi anlamlara gelmesinden\nhareketle Islam diinyasinda farkli yorumlara basvurarak\nAllah'tan vahiy alma sirecinin Hz. Muhammed ile son\nbulmadiçini söyleyen bazigeuplar da ortaya gikmistir.\nBuna gore;\n1. Ibazilik,\nIl, Kadiyanilik,\nMl, Zeydilik\ngruplanndan hangilerinin bu gériigU savundugu\nsöylenebilir?",
+      "options": {
+        "A": "Yalnuzt",
+        "B": "Yalniz it",
+        "C": "I ve III",
+        "D": "Ive",
+        "E": "I, II ve III"
+      },
+      "correct": "B",
+      "analysis": "KADIYINALİK: Gulâm Ahmed biraz daha ileri giderek 1891 yılında,\naldığı vahiy ve ilhamlara göre Îsâ b. Meryem’in diğer nebîler gibi tabii\nbir ölümle öldüğünü, Allah’ın kendisini hıristiyanların ve müslümanların\nbeklediği mesîh ve mehdî olarak gönderdiğini söyledi."
+    },
+    {
+      "id": "mt-120",
+      "number": 120,
+      "topic": "İslam Mezhepleri (Genel)",
+      "year": "2022 KPSS DİKAB",
+      "stem": "Klasik kelam kitaplarinda nuibuwetin imkani konusu\nele alinirken peygamberligi aklen imkansiz gdren ve\nHint dinterinden etkilenerek gdruslerini sekillendiren bir\nfirkadan bahsedilir. Bu firkaya gore peygamberter\nya aklin gerektireceg: seyler: getirecektir ki zaten akil\nbuniart gerektirdiçine gore peygambere gerek yoktur\nya da akla aykint Seyler (-trecektir ki bu da akil, Allah’sn\nsarsilmaz bir delili oldugutta gdre reddedilmek\nzorundadir. Her halukarda peygamberlik gereksiz veya\nantamsiz olacaktir\nParçada bahsedilen bu firka aşağıdakilerden\nhangisidir?",
+      "options": {
+        "A": "Berahime",
+        "B": "Cehmiyye",
+        "C": "Sabuhx",
+        "D": "Zeydiyye",
+        "E": "Nusaynhik"
+      },
+      "correct": "A",
+      "analysis": "BERÂHİME- BRAHMANİZM: Hindistan’da kutsal metin kabul\nedilen Vedalar’ın yorumu mahiyetindeki Brahmanalar’da yer alan ve\nkast sisteminin en üst tabakasını oluşturan Brahmanlar’ca temsil edilen\ndinî yapı."
+    },
+    {
+      "id": "mt-121",
+      "number": 121,
+      "topic": "İslam Mezhepleri (Genel)",
+      "year": "2014 DHBT 2",
+      "stem": "Bir mezhebin kendisini tanimlamak için kullandigi\nkavramlana, diger mezheplerin onu tanimlamak için\nkullandig) kavramlar farkli olabilmektedir. IIkinde\ngenellikle yuceltici ve mesrulagtirici, ikincisinde ise\nkigumseyici ve diglaytci kavramlar tercih edilmistir.\nAşağıdaki kavram ikililerinden hangisinde bu tirden\nbir durum s6z konusu değildir?",
+      "options": {
+        "A": "Ashabu'l-hadis — Hagviye",
+        "B": "Ehlu's-surat — Havaric",
+        "C": "Imamiye - Rafiza",
+        "D": "Mircie — Sikkak",
+        "E": "Ismailiye — Fatimiye"
+      },
+      "correct": "E",
+      "analysis": "→ HAŞVİYYE: Dinî konularda akıl yürütmeyi reddeden, nasların zâhirine\nbağlı kalmak suretiyle teşbih ve tecsîme kadar varan telakkileri benimseyenlere\nverilen ad.\n → Hâricîler hakkında kullanılmış diğer bir isim de “dinden çıkmış” anlamında\nmârikadır. Kendileri ise Havâric ismini, “kâfirlerin arasından çıkarak Allah’a\nve peygamberine hicret edenler” (krş. en-Nisâ 4/100), “kâfirlerle her türlü bağı\nkoparanlar” anlamında kullanırlar. Hâricîler’in beğendikleri ve kendilerini ifade\niçin kullandıkları başka bir isim de “Allah yolunda savaşıp O’nun rızâsı için\ncanlarını ve mallarını satan ve Allah’ın da bunları cennete karşılık satın aldığı\nkimseler” anlamındaki (krş. et-Tevbe 9/111) şurâttır.\n → RÂFİZÎLER: Başlangıçta Zeyd b. Ali’den ayrılan ilk İmâmîler’e, daha sonra\nbütün Şiî fırkaları ile Şiî unsurları taşıyan bazı bâtınî gruplarına verilen isim.\n → MÜRCİE Böyle bir tavrı ilk defa, Hz. Osman’ın öldürülmesinden sonra\nMedine’ye dönen ve şüpheciler (şükkâk) olarak anılan gazilerin ortaya\nkoyduğu görülür. Bunların kanaatine göre ayrılığa düşen grupların hepsi\ngüvenilen ve doğruluğu kabul edilen kimselerdir.\nFÂTIMÎLER: 909-1171 yılları arasında Kuzey Afrika, Mısır ve Suriye’de\nhüküm süren bir Şiî devleti. İfrîkıye’de ortaya çıkan Fâtımî Devleti’nin esası\nİsmâilîlik hareketine dayanır."
+    },
+    {
+      "id": "mt-122",
+      "number": 122,
+      "topic": "İslam Mezhepleri (Genel)",
+      "year": "2023 MBSTS",
+      "stem": ". Dint gruptar ve kutsal kabul ettikleri kitaplarla ilgili\nolarak;\nI. Yezidilik — Kitabu't-Cilve,\nI. Nusayrilik - Kitabiii-akdes.\nWM. Durzilik — Resaiii}-Hikme,\nIV. Kadiyanilik - Kitabiil- Beyan\neslestirmeterinden hangileri yanlistir?",
+      "options": {
+        "A": "Ive tl",
+        "B": "ive ill",
+        "C": "I ve IIl",
+        "D": "Illve Iv",
+        "E": "Ive lv"
+      },
+      "correct": "E",
+      "analysis": "YEZİDİ → KİTABÜL CİLVE VE MUSHAFI REŞ\nKADIYANİLİK → -KERAMETU 'S – SADIKIN VE HAMAMETU\n'L - BUŞRA\nDÜRZİKLİK → RESÂLİÜ'L-HİKME\nNUSAYRİ → KİTÂB EL-MECMÛ\nBAHAİLİK/BABAİLİK → KİTAB-I AKDES/KİTABÜL BEYAN"
+    },
+    {
+      "id": "mt-123",
+      "number": 123,
+      "topic": "İslam Mezhepleri (Genel)",
+      "year": "2023 DİKAB",
+      "stem": "istam mezhepleri icerisinde yer alan;\nIl. Murcie,\nIl. Matiridiye,\nHl. Mutezile\nekollerinden hangileri ameli, imanin varlik garti\nolarak gormeyip kisilerin btiyukk giinah tslemek\nsuretiyle mimin olma vasfini yitirmeyecegini\nsavunmaktadir?",
+      "options": {
+        "A": "Yalniz]",
+        "B": "Yalnız Il",
+        "C": "I ve II",
+        "D": "ve lil",
+        "E": "live lll"
+      },
+      "correct": "C",
+      "analysis": "MÜRTEKEB-İ KEBİRE\nMÜRCİE AHİRİETE BIRAK\nMUTEZİLE FASIK\nHARİCİ KAFİRDİR\nMATURİDİ KAFİR DEĞİL\nEŞARİ KAFİR DEĞİL"
+    },
+    {
+      "id": "mt-124",
+      "number": 124,
+      "topic": "İslam Mezhepleri (Genel)",
+      "year": "2023 İHL",
+      "stem": "islam diigdince tarihinde yer alan baz ekollerin bilinen\nbir kurucusu yoktur. Bu ekoller, sistematik bir mezhep\ngorunuminden ziyade belli bir gériistin merkeze alindigi\ndisiince gruplan olma 6zelliçini tasir. Bu nitetiklerinden\ndolay! da s6z konusu ekoller bir kisi veya grubun\ntakipcilerini değil belirli bir garusi: benimseyenleri ifade\neder.\nAsaQ@idakilerden hangisi bu parçada bahsediten\nekollere Ornek verilebilir?",
+      "options": {
+        "A": "Durzitik",
+        "B": "Musebbihe",
+        "C": "Bahailik",
+        "D": "Kadiyanilik",
+        "E": "Mutezile"
+      },
+      "correct": "B",
+      "analysis": "MÜŞEBBİHE: Allah’ı yaratıklara veya yaratıkları Allah’a benzetme\nsonucunu doğuran inançları benimsemiş gruplara verilen ad.\nMezhepler tarihi literatüründe Müşebbihe’nin Hişâmiyye, Mukātiliyye,\nİbn Ebü’l-Azâfir’e nisbet edilen Azâfire, Cevâlîkıyye, Cevâribiyye,\nİbrâhimiyye, Beyâniyye, Hubbiyye, Mugīriyye, Mübeyyiza,\nMinhâliyye, Zürâriyye, Yûnusiyye, İbnü’ş-Şelmegānî veya\nMuhammed b. Ali eş-Şelmegānî’ye nisbetle anılan Şelmegāniyye,\nKerrâmiyye gibi fırkalardan oluştuğu belirtilir. Bunların birçoğu\nGāliyye içinde yer alan gruplardır\nMÜCESSİME: Allah’ı cisim olarak düşünenleri veya O’na cismanî\nözellikler nisbet edenleri ifade eden bir terim. Bir kısmı ehl-i hadîs\niçinden çıkan ve Mücessime temsilcileri olarak da sayılan bu gruba\nmensup Mudar b. Muhammed el-Kûfî, Kehmes b. Hasan el-Basrî,\nAhmed b. Atâ el-Hüceymî, Allah ile karşılaşıp tokalaşmanın mümkün\nolduğunu, ileri derecede ihlâs ve riyâzet sayesinde müslümanların\ndünyada ve âhirette O’nunla kucaklaşabileceklerini iddia etmişlerdir"
+    },
+    {
+      "id": "mt-125",
+      "number": 125,
+      "topic": "İslam Mezhepleri (Genel)",
+      "year": "2024 MBSTS",
+      "stem": "Yuce Tanr mutlak birdir; idrakin Stesinde askin bir\nvaritktir, O, iradesi ve mesieti yoluyla Kaf ve Nun\nharfterinden olusan kin! (of!) emriyle bir nur yaratmistir.\nIkinci kiin emriyle ilk (sabik) kozmik ilke olan Kini\nmeydana gelmistir. Yine Tanri'nin emriyle Kani, ikinci\nkozmik ilke (tal?) konumundaki Kader'i yaratmistir. Kani\ndisil ilkeyi temsil ederken Kader-eril ilkeyi temsil etmistir.\nIkisi birlikte, Yedi Yuce Harti (el-Hurdfu'l-Ulviyye)\nolusturmuslardir. Bu yedi harf cismani 4alemde yedi\nNattk Peygamber ve onlarin seriatlarina denk\ngelmektedir.\nBu parçada anlatilan yaratilig nazariyesi,\naşağıdakilerden hangisiyle iligkilendirilebilir?",
+      "options": {
+        "A": "Ismaililik",
+        "B": "tmamilik",
+        "C": "Zeydilik",
+        "D": "Kadiyanilik",
+        "E": "Yezidilik"
+      },
+      "correct": "A",
+      "analysis": "BATINİYYE-İSMAİLİYYE\n*İsmâil b. Ca ‘fer es-Sâdık’a nisbet edilerek varlığını günümüze kadar\nsürdüren aşırı Şiî mezhebi.\n*Fatımiler öncesi İsmâilî kozmolojisine ait olup sonraki kaynaklara\niyice aksetmeyen İsmâilî mitolojik düşüncesine göre Allah’ın “kâf” ve\n“nûn”dan teşekkül eden bir “kün” (ol!) emri vardır.\n*Te’vil ilkesi çerçevesinde kün lafzının müennesi ve bu emrin sonucu\nyan yana getirildiği zaman “kûnî” ve “kader”den oluşmak üzere iki\norijinal prensip ortaya çıkar. Kûnî müennes, kader ise müzekker\nunsurlardır.\n*“el-Hurûfü’l-ulyâ” diye bilinen bu prensibin harfleri yedi büyük\npeygamberi ve onlara vahyedilen mesajları temsil etmektedir.\n*Bu iki prensipten fizikî alanda bulunan insanlarla ruhî âlem arasında\naracılık yapan ve Cebrâil, Mîkâil ve İsrâfil’le aynı olan üç büyük tabiat\nüstü güç “ced, feth, hayal” ortaya çıkmıştır.\n*Yedi imam kabul ettikleri için SEBEİYYE\n*Caferi Sadık’ın oğlu İsmail’i tanıdıkları için İSMAİLİYYE\n*Haram olan şeyleri helal saydıkları için HÜRREMİYYE\n*Hayatta her şeyin imamın talimatı ile olduğunu kabul ettikleri için\nTALİMİYYE\n*Kuranın her zahirinin batını olduğunu savundukları için BATINİYYE\n*Afyon kullandıkları için HAŞHAŞİ\n*Müslümanlara eşek dediği için MUHAMMIRA\n*Kurucusu Muhammed bin Hüseyin’dir\n*Diğer ileri gelenleri Handan karmat, Babek Hürrem ve Hasan sabbah\n*Handan karmat ve Babek Hürrem İran asıllı Mecusilerdir\n*Hasan sabbah Bahreyn’de ortaya çıkmış zamanla Mekke ve\nMedine’yi tahrip etmiştir\n*Hasan sabbah zemzem kuyusunu insan ölüleri ile doldurmuştur\n*UBEYDULLAH el-MEHDÎ tarafından kurulan Fatımi devleti batıni\ndevlettir\n*İsmail bin Cafer bunlara göre mehdidir\n*7 sayısı önemlidir (7 gün, 7 kıta, 7 gök, 7 deniz, 7 iklim V.B.)\n*Şeriatı insanlara anlatan 7 kişidir\nHZ ÂDEM, HZ NUH, HZ İBRAHİM, HZ MUSA, HZ İSA, HZ\nMUHAMMED VE\nMUHAMMED EL MEHDİ"
+    }
+  ]
+}

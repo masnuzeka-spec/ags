@@ -1,5 +1,5 @@
 {
-  "version": "1.12.0",
+  "version": "1.13.0",
   "updatedAt": "2026-12-17",
   "questionsPerTest": 20,
   "courses": [
@@ -132,6 +132,16 @@
       "questionCount": 81,
       "accent": "#0F5132",
       "shortTag": "Dinler Tarihi"
+    },
+    {
+      "id": "islam-mezhepleri-tarihi",
+      "title": "İslam Mezhepleri Tarihi",
+      "category": "alan",
+      "categoryLabel": "Alan Dersleri",
+      "file": "/data/islam-mezhepleri-tarihi.json",
+      "questionCount": 125,
+      "accent": "#0F5132",
+      "shortTag": "Mezhepler"
     }
   ]
 }
