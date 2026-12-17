@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-12-17",
+  "questionsPerTest": 20,
+  "courses": [
+    {
+      "id": "islam-felsefesi",
+      "title": "İslam Felsefesi",
+      "category": "alan",
+      "categoryLabel": "Alan Dersleri",
+      "file": "/data/islam-felsefesi.json",
+      "questionCount": 39,
+      "accent": "#0F5132",
+      "shortTag": "Felsefe"
+    }
+  ]
+}

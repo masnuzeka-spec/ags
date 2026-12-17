@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/((?!data/|assets/|icon\\.svg|manifest\\.webmanifest).*)",
+      "destination": "/index.html"
+    }
+  ]
+}

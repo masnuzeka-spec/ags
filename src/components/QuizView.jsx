@@ -1,0 +1,350 @@
+import React, { useState } from 'react'
+import {
+  ArrowLeft,
+  BookOpenText,
+  Check,
+  ChevronLeft,
+  ChevronRight,
+  Flag,
+  LayoutGrid,
+  Star,
+  Type,
+  X,
+} from 'lucide-react'
+
+const FONT_CLASSES = {
+  sm: { stem: 'text-[15px] leading-relaxed', opt: 'text-sm' },
+  md: { stem: 'text-[17px] leading-relaxed', opt: 'text-[15px]' },
+  lg: { stem: 'text-[19px] leading-relaxed', opt: 'text-base' },
+}
+
+export default function QuizView({
+  title,
+  subtitle,
+  questions,
+  answers,
+  currentIndex,
+  mode,
+  favorites,
+  fontSize,
+  onSelectAnswer,
+  onChangeIndex,
+  onChangeMode,
+  onToggleFavorite,
+  onCycleFontSize,
+  onFinish,
+  onBack,
+}) {
+  const [showMap, setShowMap] = useState(false)
+  const [showAnalysis, setShowAnalysis] = useState(true)
+
+  const q = questions[currentIndex]
+  if (!q) return null
+
+  const picked = answers[q.id]
+  const isStudyRevealed = mode === 'study' && Boolean(picked)
+  const isFav = Boolean(favorites[q.id])
+  const fClass = FONT_CLASSES[fontSize] || FONT_CLASSES.md
+  const optionEntries = Object.entries(q.options || {})
+  const answeredCount = questions.filter((item) => answers[item.id]).length
+
+  return (
+    <div className="flex min-h-screen flex-col pb-24">
+      {/* Sticky Top Bar */}
+      <header className="sticky top-0 z-20 border-b border-zinc-200/80 bg-paper/95 backdrop-blur-md dark:border-slate-800 dark:bg-slate-950/95">
+        <div className="mx-auto flex max-w-2xl items-center justify-between gap-2 px-4 py-3">
+          <div className="flex min-w-0 items-center gap-2.5">
+            <button
+              type="button"
+              onClick={onBack}
+              className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-zinc-200 bg-white text-zinc-700 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200"
+            >
+              <ArrowLeft className="h-4 w-4" />
+            </button>
+            <div className="min-w-0">
+              <div className="truncate text-sm font-bold text-ink dark:text-white">
+                {title}
+              </div>
+              <div className="truncate text-xs text-zinc-500 dark:text-slate-400">
+                {subtitle} · {currentIndex + 1} / {questions.length}
+              </div>
+            </div>
+          </div>
+
+          <div className="flex shrink-0 items-center gap-1.5">
+            <button
+              type="button"
+              onClick={() => onChangeMode(mode === 'study' ? 'exam' : 'study')}
+              className={`rounded-lg px-2.5 py-1.5 text-xs font-semibold transition-colors duration-150 ease-brisk ${
+                mode === 'study'
+                  ? 'bg-emerald-100 text-emerald-900 dark:bg-emerald-950 dark:text-emerald-300'
+                  : 'bg-amber-100 text-amber-900 dark:bg-amber-950 dark:text-amber-300'
+              }`}
+              title="Çalışma modu anında doğru/yanlış ve analiz gösterir; Deneme modu test sonunda gösterir."
+            >
+              {mode === 'study' ? 'Çalışma' : 'Deneme'}
+            </button>
+
+            <button
+              type="button"
+              onClick={onCycleFontSize}
+              title="Yazı Boyutu"
+              className="flex h-8 w-8 items-center justify-center rounded-lg border border-zinc-200 bg-white text-zinc-600 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300"
+            >
+              <Type className="h-4 w-4" />
+            </button>
+
+            <button
+              type="button"
+              onClick={() => onToggleFavorite(q)}
+              title={isFav ? 'Favorilerden Çıkar' : 'Favorilere Ekle'}
+              className={`flex h-8 w-8 items-center justify-center rounded-lg border transition-colors duration-150 ease-brisk ${
+                isFav
+                  ? 'border-amber-300 bg-amber-50 text-amber-500 dark:border-amber-800 dark:bg-amber-950/60'
+                  : 'border-zinc-200 bg-white text-zinc-400 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-400'
+              }`}
+            >
+              <Star className={`h-4 w-4 ${isFav ? 'fill-current' : ''}`} />
+            </button>
+          </div>
+        </div>
+
+        {/* Progress hairline */}
+        <div className="h-1 w-full bg-zinc-200/70 dark:bg-slate-800">
+          <div
+            className="h-full bg-emeraldBrand-600 transition-[width] duration-200 ease-brisk dark:bg-emerald-500"
+            style={{ width: `${((currentIndex + 1) / questions.length) * 100}%` }}
+          />
+        </div>
+      </header>
+
+      {/* Main Question Area */}
+      <main className="mx-auto w-full max-w-2xl flex-1 space-y-4 px-4 pt-5">
+        {/* Topic & Year pill */}
+        <div className="flex flex-wrap items-center gap-2 text-xs">
+          <span className="rounded-lg bg-zinc-200/80 px-2.5 py-1 font-semibold text-zinc-700 dark:bg-slate-800 dark:text-slate-300">
+            Soru {currentIndex + 1}
+          </span>
+          {q.topic && (
+            <span className="rounded-lg bg-emerald-50 px-2.5 py-1 font-medium text-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300">
+              {q.topic}
+            </span>
+          )}
+          {q.year && (
+            <span className="rounded-lg border border-zinc-200 bg-white px-2.5 py-1 font-medium text-zinc-600 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-400">
+              {q.year}
+            </span>
+          )}
+        </div>
+
+        {/* Question Stem */}
+        <article className="rounded-2xl border border-zinc-200/90 bg-white p-5 shadow-[0_1px_2px_rgba(0,0,0,0.03)] dark:border-slate-800 dark:bg-slate-900">
+          <div
+            className={`whitespace-pre-line font-serif text-ink dark:text-slate-100 ${fClass.stem}`}
+          >
+            {q.stem}
+          </div>
+        </article>
+
+        {/* Options */}
+        <div className="space-y-2.5">
+          {optionEntries.map(([letter, text]) => {
+            const isSelected = picked === letter
+            const isCorrectOpt = q.correct === letter
+
+            let cardStyle =
+              'border-zinc-200/90 bg-white text-ink hover:border-zinc-300 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-100 dark:hover:border-slate-700'
+            let badgeStyle =
+              'bg-zinc-100 text-zinc-700 dark:bg-slate-800 dark:text-slate-300'
+
+            if (isStudyRevealed) {
+              if (isCorrectOpt) {
+                cardStyle =
+                  'border-emerald-500 bg-emerald-50/90 text-emerald-950 dark:border-emerald-500/80 dark:bg-emerald-950/50 dark:text-emerald-100'
+                badgeStyle = 'bg-emerald-600 text-white'
+              } else if (isSelected && !isCorrectOpt) {
+                cardStyle =
+                  'border-rose-500 bg-rose-50/90 text-rose-950 dark:border-rose-500/80 dark:bg-rose-950/50 dark:text-rose-100'
+                badgeStyle = 'bg-rose-600 text-white'
+              } else {
+                cardStyle =
+                  'border-zinc-200/60 bg-white/60 text-zinc-500 dark:border-slate-800/60 dark:bg-slate-900/50 dark:text-slate-400'
+              }
+            } else if (isSelected) {
+              cardStyle =
+                'border-emeraldBrand-600 bg-emerald-50/70 text-emerald-950 dark:border-emerald-500 dark:bg-emerald-950/40 dark:text-emerald-100'
+              badgeStyle = 'bg-emeraldBrand-600 text-white dark:bg-emerald-500'
+            }
+
+            return (
+              <button
+                key={letter}
+                type="button"
+                onClick={() => onSelectAnswer(q, letter)}
+                className={`flex min-h-[54px] w-full items-start gap-3 rounded-2xl border p-3.5 text-left transition-colors duration-150 ease-brisk active:scale-[0.995] ${cardStyle}`}
+              >
+                <span
+                  className={`mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-lg text-xs font-extrabold ${badgeStyle}`}
+                >
+                  {isStudyRevealed && isCorrectOpt ? (
+                    <Check className="h-4 w-4" />
+                  ) : isStudyRevealed && isSelected && !isCorrectOpt ? (
+                    <X className="h-4 w-4" />
+                  ) : (
+                    letter
+                  )}
+                </span>
+                <span className={`flex-1 leading-snug ${fClass.opt}`}>{text}</span>
+              </button>
+            )
+          })}
+        </div>
+
+        {/* Analysis Box (Study Mode after answering) */}
+        {isStudyRevealed && q.analysis && (
+          <section className="rounded-2xl border border-amber-200/90 bg-amber-50/70 p-4 dark:border-amber-900/50 dark:bg-amber-950/30">
+            <button
+              type="button"
+              onClick={() => setShowAnalysis((v) => !v)}
+              className="flex w-full items-center justify-between text-left"
+            >
+              <span className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-amber-800 dark:text-amber-300">
+                <BookOpenText className="h-4 w-4" />
+                Çözüm ve Konu Analizi (Doğru: {q.correct})
+              </span>
+              <span className="text-xs font-semibold text-amber-700 dark:text-amber-400">
+                {showAnalysis ? 'Gizle' : 'Göster'}
+              </span>
+            </button>
+            {showAnalysis && (
+              <div className="mt-3 whitespace-pre-line text-sm leading-relaxed text-zinc-800 dark:text-slate-200">
+                {q.analysis}
+              </div>
+            )}
+          </section>
+        )}
+      </main>
+
+      {/* Fixed Bottom Navigation */}
+      <footer className="fixed inset-x-0 bottom-0 z-20 border-t border-zinc-200/90 bg-paper/95 backdrop-blur-md dark:border-slate-800 dark:bg-slate-950/95">
+        <div className="mx-auto flex max-w-2xl items-center justify-between gap-2 px-4 py-3">
+          <button
+            type="button"
+            disabled={currentIndex === 0}
+            onClick={() => onChangeIndex(currentIndex - 1)}
+            className="flex h-11 items-center gap-1.5 rounded-xl border border-zinc-200 bg-white px-3.5 text-sm font-semibold text-zinc-700 transition-colors duration-150 ease-brisk hover:bg-zinc-50 disabled:opacity-40 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200"
+          >
+            <ChevronLeft className="h-4 w-4" />
+            Önceki
+          </button>
+
+          <button
+            type="button"
+            onClick={() => setShowMap(true)}
+            className="flex h-11 items-center gap-1.5 rounded-xl border border-zinc-200 bg-white px-3.5 text-sm font-semibold text-zinc-700 transition-colors duration-150 ease-brisk hover:bg-zinc-50 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200"
+          >
+            <LayoutGrid className="h-4 w-4" />
+            <span>
+              {answeredCount}/{questions.length}
+            </span>
+          </button>
+
+          {currentIndex < questions.length - 1 ? (
+            <button
+              type="button"
+              onClick={() => onChangeIndex(currentIndex + 1)}
+              className="flex h-11 items-center gap-1.5 rounded-xl bg-emeraldBrand-600 px-4 text-sm font-semibold text-white transition-colors duration-150 ease-brisk hover:bg-emeraldBrand-700"
+            >
+              Sonraki
+              <ChevronRight className="h-4 w-4" />
+            </button>
+          ) : (
+            <button
+              type="button"
+              onClick={onFinish}
+              className="flex h-11 items-center gap-1.5 rounded-xl bg-emeraldBrand-600 px-4 text-sm font-semibold text-white transition-colors duration-150 ease-brisk hover:bg-emeraldBrand-700"
+            >
+              <Flag className="h-4 w-4" />
+              Testi Bitir
+            </button>
+          )}
+        </div>
+      </footer>
+
+      {/* Question Map Drawer */}
+      {showMap && (
+        <div
+          className="fixed inset-0 z-40 flex items-end justify-center bg-black/40 p-0 sm:items-center sm:p-4"
+          onClick={() => setShowMap(false)}
+        >
+          <div
+            className="w-full max-w-md rounded-t-3xl bg-white p-5 shadow-xl dark:bg-slate-900 sm:rounded-3xl"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div className="mb-4 flex items-center justify-between">
+              <h3 className="text-base font-bold text-ink dark:text-white">
+                Soru Haritası
+              </h3>
+              <button
+                type="button"
+                onClick={() => setShowMap(false)}
+                className="flex h-8 w-8 items-center justify-center rounded-lg bg-zinc-100 text-zinc-600 dark:bg-slate-800 dark:text-slate-300"
+              >
+                <X className="h-4 w-4" />
+              </button>
+            </div>
+
+            <div className="grid grid-cols-5 gap-2">
+              {questions.map((item, idx) => {
+                const ans = answers[item.id]
+                const isCurrent = idx === currentIndex
+                let cls =
+                  'border-zinc-200 bg-zinc-50 text-zinc-700 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300'
+                if (ans) {
+                  if (mode === 'study') {
+                    cls =
+                      ans === item.correct
+                        ? 'border-emerald-500 bg-emerald-100 text-emerald-900 dark:bg-emerald-950 dark:text-emerald-200'
+                        : 'border-rose-500 bg-rose-100 text-rose-900 dark:bg-rose-950 dark:text-rose-200'
+                  } else {
+                    cls =
+                      'border-emeraldBrand-600 bg-emerald-50 text-emerald-900 dark:bg-emerald-950 dark:text-emerald-200'
+                  }
+                }
+                if (isCurrent) {
+                  cls += ' ring-2 ring-emeraldBrand-600 ring-offset-1 dark:ring-emerald-400 dark:ring-offset-slate-900'
+                }
+
+                return (
+                  <button
+                    key={item.id}
+                    type="button"
+                    onClick={() => {
+                      onChangeIndex(idx)
+                      setShowMap(false)
+                    }}
+                    className={`flex h-11 items-center justify-center rounded-xl border text-sm font-bold ${cls}`}
+                  >
+                    {idx + 1}
+                  </button>
+                )
+              })}
+            </div>
+
+            <button
+              type="button"
+              onClick={() => {
+                setShowMap(false)
+                onFinish()
+              }}
+              className="mt-5 flex w-full items-center justify-center gap-2 rounded-xl bg-emeraldBrand-600 py-3 text-sm font-semibold text-white hover:bg-emeraldBrand-700"
+            >
+              <Flag className="h-4 w-4" />
+              Testi Bitir ve Sonucu Gör
+            </button>
+          </div>
+        </div>
+      )}
+    </div>
+  )
+}
