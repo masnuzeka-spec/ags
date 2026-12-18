@@ -1,6 +1,6 @@
 {
-  "version": "2.1.0",
-  "updatedAt": "2026-12-17",
+  "version": "2.2.0",
+  "updatedAt": "2026-12-18",
   "questionsPerTest": 20,
   "courses": [
     {
@@ -256,7 +256,21 @@
       "shortTag": "DGS",
       "group": "ags-genel",
       "groupLabel": "AGS Genel & Eğitim"
+    },
+    {
+      "id": "tarih",
+      "title": "Tarih",
+      "shortTag": "Tarih",
+      "category": "ags",
+      "categoryLabel": "AGS Genel",
+      "accent": "#B45309",
+      "description": "KPSS, MEB AGS, EKYS, EKPSS, TYT, AYT ve MSÜ çıkmış Tarih soruları (16 ünite, 1.317 metin tabanlı soru).",
+      "questionCount": 1317,
+      "testSize": 20,
+      "file": "/data/tarih.json",
+      "group": "ags-genel",
+      "groupLabel": "AGS Genel & Eğitim"
     }
   ],
-  "totalQuestions": 5753
+  "totalQuestions": 7070
 }
