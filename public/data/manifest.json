@@ -1,5 +1,5 @@
 {
-  "version": "2.0.0",
+  "version": "2.1.0",
   "updatedAt": "2026-12-17",
   "questionsPerTest": 20,
   "courses": [
@@ -220,6 +220,43 @@
       "file": "/data/cografya.json",
       "group": "ags-genel",
       "groupLabel": "AGS Genel & Eğitim"
+    },
+    {
+      "id": "paragraf-kpss",
+      "title": "Paragraf · KPSS",
+      "category": "ags",
+      "categoryLabel": "AGS Genel",
+      "file": "/data/paragraf-kpss.json",
+      "questionCount": 403,
+      "accent": "#1D4ED8",
+      "shortTag": "KPSS",
+      "group": "ags-genel",
+      "groupLabel": "AGS Genel & Eğitim"
+    },
+    {
+      "id": "paragraf-ales",
+      "title": "Paragraf · ALES",
+      "category": "ags",
+      "categoryLabel": "AGS Genel",
+      "file": "/data/paragraf-ales.json",
+      "questionCount": 1299,
+      "accent": "#0369A1",
+      "shortTag": "ALES",
+      "group": "ags-genel",
+      "groupLabel": "AGS Genel & Eğitim"
+    },
+    {
+      "id": "paragraf-dgs",
+      "title": "Paragraf · DGS",
+      "category": "ags",
+      "categoryLabel": "AGS Genel",
+      "file": "/data/paragraf-dgs.json",
+      "questionCount": 551,
+      "accent": "#0F766E",
+      "shortTag": "DGS",
+      "group": "ags-genel",
+      "groupLabel": "AGS Genel & Eğitim"
     }
-  ]
+  ],
+  "totalQuestions": 5753
 }
