@@ -1,22 +1,24 @@
-import React, { useMemo, useState } from 'react'
+import React, { useEffect, useMemo, useState } from 'react'
 import {
   ArrowLeft,
   CheckCircle2,
   Clock,
   Image as ImageIcon,
+  MoreVertical,
   Play,
   RotateCcw,
   Trash2,
 } from 'lucide-react'
 import {
+  computeCourseProgress,
   computeSessionStats,
   getTestKey,
   splitIntoTests,
 } from '../utils/storage'
+import ConfirmModal from './ConfirmModal'
 
 function extractUnitLabel(topic) {
   if (!topic) return ''
-  // e.g. "3. Ünite · Doğal Afetler" -> "3. Ünite" or clean short topic
   const parts = topic.split('·').map((s) => s.trim()).filter(Boolean)
   return parts[0] || topic.trim()
 }
@@ -26,7 +28,6 @@ function summarizeTestTopics(questions) {
   for (const q of questions) {
     const t = (q.topic || '').trim()
     if (!t) continue
-    // Prefer subtopic if format is "X. Ünite · Alt Konu"
     const parts = t.split('·').map((s) => s.trim()).filter(Boolean)
     const label = parts.length > 1 ? parts[1] : parts[0]
     if (label && !seen.includes(label)) {
@@ -44,9 +45,20 @@ export default function CourseView({
   onBack,
   onStartTest,
   onResetTest,
+  onResetCourse,
   onStartCourseWrongs,
 }) {
   const [unitFilter, setUnitFilter] = useState('all')
+  const [menuOpen, setMenuOpen] = useState(false)
+  const [resetTestTarget, setResetTestTarget] = useState(null)
+  const [confirmResetCourse, setConfirmResetCourse] = useState(false)
+
+  useEffect(() => {
+    if (!menuOpen) return
+    const close = () => setMenuOpen(false)
+    window.addEventListener('click', close)
+    return () => window.removeEventListener('click', close)
+  }, [menuOpen])
 
   const tests = useMemo(() => {
     return splitIntoTests(courseData.questions, perTest).map((t) => {
@@ -63,7 +75,17 @@ export default function CourseView({
     })
   }, [courseData.questions, perTest])
 
-  // Build unit filter chips if there are multiple distinct units and 4+ tests
+  const courseProg = useMemo(
+    () =>
+      computeCourseProgress(
+        courseData.id,
+        courseData.questionCount,
+        appState.sessions,
+        perTest
+      ),
+    [courseData.id, courseData.questionCount, appState.sessions, perTest]
+  )
+
   const unitOptions = useMemo(() => {
     if (tests.length < 4) return []
     const seen = []
@@ -86,30 +108,60 @@ export default function CourseView({
     return tests.filter((t) => t.units.includes(unitFilter))
   }, [tests, unitFilter, courseData.id, appState.sessions])
 
-  // Count wrong questions belonging to this course
   const courseWrongItems = Object.values(appState.wrongPool || {}).filter(
     (item) => item.courseId === courseData.id
   )
 
   return (
-    <div className="min-h-screen pb-14">
-      <header className="sticky top-0 z-20 border-b border-zinc-200/80 bg-paper/90 backdrop-blur-md dark:border-slate-800 dark:bg-slate-950/90">
-        <div className="mx-auto flex max-w-2xl items-center gap-3 px-4 py-3.5">
-          <button
-            type="button"
-            onClick={onBack}
-            className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-zinc-200 bg-white text-zinc-700 transition-colors duration-150 ease-brisk hover:bg-zinc-50 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200"
-          >
-            <ArrowLeft className="h-4 w-4" />
-          </button>
-          <div className="min-w-0">
-            <h1 className="truncate text-base font-bold text-ink dark:text-white">
-              {courseData.title}
-            </h1>
-            <p className="text-xs text-zinc-500 dark:text-slate-400">
-              {courseData.questionCount} çıkmış soru · {tests.length} test
-            </p>
+    <div className="min-h-screen pb-24">
+      <header className="sticky top-0 z-20 border-b border-zinc-200/80 bg-paper/95 backdrop-blur-md dark:border-slate-800 dark:bg-slate-950/95">
+        <div className="mx-auto flex max-w-2xl items-center justify-between gap-3 px-4 py-3.5">
+          <div className="flex min-w-0 items-center gap-3">
+            <button
+              type="button"
+              onClick={onBack}
+              aria-label="Geri dön"
+              className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-zinc-200 bg-white text-zinc-700 transition-colors duration-150 ease-brisk hover:bg-zinc-50 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200"
+            >
+              <ArrowLeft className="h-4 w-4" />
+            </button>
+            <div className="min-w-0">
+              <h1 className="truncate text-base font-bold text-ink dark:text-white">
+                {courseData.title}
+              </h1>
+              <p className="text-xs text-zinc-500 dark:text-slate-400">
+                {courseData.questionCount} çıkmış soru · {tests.length} test
+              </p>
+            </div>
           </div>
+
+          {courseProg.answered > 0 && (
+            <div className="relative shrink-0" onClick={(e) => e.stopPropagation()}>
+              <button
+                type="button"
+                aria-label="Ders seçenekleri"
+                onClick={() => setMenuOpen((v) => !v)}
+                className="flex h-9 w-9 items-center justify-center rounded-xl border border-zinc-200 bg-white text-zinc-600 transition-colors duration-150 ease-brisk hover:bg-zinc-50 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300"
+              >
+                <MoreVertical className="h-4 w-4" />
+              </button>
+              {menuOpen && (
+                <div className="absolute right-0 top-11 z-30 w-44 rounded-xl border border-zinc-200 bg-white p-1 shadow-lg dark:border-slate-700 dark:bg-slate-900">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setMenuOpen(false)
+                      setConfirmResetCourse(true)
+                    }}
+                    className="flex w-full items-center gap-2 rounded-lg px-3 py-2 text-left text-xs font-semibold text-rose-600 hover:bg-rose-50 dark:text-rose-400 dark:hover:bg-rose-950/50"
+                  >
+                    <RotateCcw className="h-3.5 w-3.5" />
+                    Bu dersi sıfırla
+                  </button>
+                </div>
+              )}
+            </div>
+          )}
         </div>
       </header>
 
@@ -137,7 +189,6 @@ export default function CourseView({
           </button>
         )}
 
-        {/* Unit / Status filter pills for multi-test courses */}
         {tests.length >= 4 && (
           <div className="flex gap-1.5 overflow-x-auto pb-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
             <button
@@ -242,7 +293,7 @@ export default function CourseView({
                     {session && (
                       <button
                         type="button"
-                        onClick={() => onResetTest(key)}
+                        onClick={() => setResetTestTarget({ key, title: test.title })}
                         title="Testi Sıfırla"
                         className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg text-zinc-400 transition-colors duration-150 ease-brisk hover:bg-zinc-100 hover:text-rose-600 dark:hover:bg-slate-800 dark:hover:text-rose-400"
                       >
@@ -251,7 +302,6 @@ export default function CourseView({
                     )}
                   </div>
 
-                  {/* Progress bar */}
                   <div className="mt-3 h-1.5 w-full overflow-hidden rounded-full bg-zinc-100 dark:bg-slate-800">
                     <div
                       className={`h-full rounded-full transition-[width] duration-200 ease-brisk ${
@@ -285,6 +335,30 @@ export default function CourseView({
           )}
         </div>
       </main>
+
+      <ConfirmModal
+        open={Boolean(resetTestTarget)}
+        title={`${resetTestTarget?.title || 'Testi'} sıfırla`}
+        description="Bu testteki tüm cevapların silinecek ve baştan başlayabileceksin. Emin misin?"
+        confirmLabel="Evet, Sıfırla"
+        onClose={() => setResetTestTarget(null)}
+        onConfirm={() => {
+          if (resetTestTarget) onResetTest(resetTestTarget.key)
+          setResetTestTarget(null)
+        }}
+      />
+
+      <ConfirmModal
+        open={confirmResetCourse}
+        title={`${courseData.title} dersini sıfırla`}
+        description="Bu dersteki tüm test ilerlemen ve bu derse ait yanlış kayıtları temizlenecek. Favorilerin korunur."
+        confirmLabel="Dersi Sıfırla"
+        onClose={() => setConfirmResetCourse(false)}
+        onConfirm={() => {
+          onResetCourse(courseData.id)
+          setConfirmResetCourse(false)
+        }}
+      />
     </div>
   )
 }

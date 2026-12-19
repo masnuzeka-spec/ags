@@ -7,6 +7,7 @@ import {
   XCircle,
 } from 'lucide-react'
 import { computeSessionStats } from '../utils/storage'
+import ConfirmModal from './ConfirmModal'
 
 export default function ResultView({
   title,
@@ -18,6 +19,7 @@ export default function ResultView({
   onRetryWrongs,
 }) {
   const [filter, setFilter] = useState('all')
+  const [confirmRetry, setConfirmRetry] = useState(false)
   const stats = computeSessionStats(questions, answers)
   const wrongQuestions = questions.filter(
     (q) => answers[q.id] && answers[q.id] !== q.correct
@@ -31,13 +33,14 @@ export default function ResultView({
   })
 
   return (
-    <div className="min-h-screen pb-14">
-      <header className="sticky top-0 z-20 border-b border-zinc-200/80 bg-paper/90 backdrop-blur-md dark:border-slate-800 dark:bg-slate-950/90">
+    <div className="min-h-screen pb-24">
+      <header className="sticky top-0 z-20 border-b border-zinc-200/80 bg-paper/95 backdrop-blur-md dark:border-slate-800 dark:bg-slate-950/95">
         <div className="mx-auto flex max-w-2xl items-center gap-3 px-4 py-3.5">
           <button
             type="button"
             onClick={onBack}
-            className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-zinc-200 bg-white text-zinc-700 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200"
+            aria-label="Geri dön"
+            className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-zinc-200 bg-white text-zinc-700 transition-colors duration-150 ease-brisk hover:bg-zinc-50 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200"
           >
             <ArrowLeft className="h-4 w-4" />
           </button>
@@ -94,10 +97,10 @@ export default function ResultView({
             )}
             <button
               type="button"
-              onClick={onRetryAll}
+              onClick={() => setConfirmRetry(true)}
               className="flex flex-1 items-center justify-center gap-2 rounded-xl bg-white/15 px-4 py-2.5 text-sm font-semibold text-white hover:bg-white/25"
             >
-              Testi Baştan Çöz
+              Testi Sıfırla ve Baştan Çöz
             </button>
           </div>
         </section>
@@ -142,7 +145,7 @@ export default function ResultView({
               >
                 <div className="mb-2 flex items-center justify-between gap-2 text-xs">
                   <span className="font-bold text-zinc-600 dark:text-slate-300">
-                    {q.topic} · {q.year}
+                    {q.topic} {q.year ? `· ${q.year}` : ''}
                   </span>
                   {isBlank ? (
                     <span className="inline-flex items-center gap-1 font-semibold text-zinc-500">
@@ -159,7 +162,7 @@ export default function ResultView({
                   )}
                 </div>
 
-                <p className="whitespace-pre-line font-serif text-sm leading-relaxed text-ink dark:text-slate-100">
+                <p className="whitespace-pre-line text-justify hyphens-auto font-serif text-sm leading-relaxed text-ink dark:text-slate-100">
                   {q.stem}
                 </p>
 
@@ -172,7 +175,7 @@ export default function ResultView({
                     <summary className="cursor-pointer font-semibold text-amber-900 dark:text-amber-300">
                       Çözüm ve Konu Analizini Gör
                     </summary>
-                    <p className="mt-2 whitespace-pre-line leading-relaxed text-zinc-700 dark:text-slate-300">
+                    <p className="mt-2 whitespace-pre-line text-justify hyphens-auto leading-relaxed text-zinc-700 dark:text-slate-300">
                       {q.analysis}
                     </p>
                   </details>
@@ -182,6 +185,19 @@ export default function ResultView({
           })}
         </div>
       </main>
+
+      <ConfirmModal
+        open={confirmRetry}
+        title="Testi baştan çöz"
+        description="Bu testteki mevcut cevapların sıfırlanacak ve 1. sorudan yeniden başlayacaksın. Devam etmek istiyor musun?"
+        confirmLabel="Sıfırla ve Başla"
+        danger={false}
+        onClose={() => setConfirmRetry(false)}
+        onConfirm={() => {
+          setConfirmRetry(false)
+          onRetryAll()
+        }}
+      />
     </div>
   )
 }
