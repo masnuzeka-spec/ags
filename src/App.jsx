@@ -1,11 +1,17 @@
 import React, { useEffect, useState } from 'react'
 import HomeView from './components/HomeView'
+import CategoriesView from './components/CategoriesView'
+import ReviewView from './components/ReviewView'
+import StatsSettingsView from './components/StatsSettingsView'
 import CourseView from './components/CourseView'
 import QuizView from './components/QuizView'
 import ResultView from './components/ResultView'
+import BottomNav from './components/BottomNav'
 import {
   getTestKey,
   loadState,
+  resetAllInState,
+  resetCourseInState,
   saveState,
   splitIntoTests,
 } from './utils/storage'
@@ -17,8 +23,13 @@ export default function App() {
 
   const [appState, setAppState] = useState(() => loadState())
 
-  // Navigation views: 'home' | 'course' | 'quiz' | 'result'
-  const [view, setView] = useState('home')
+  // Main bottom-nav tabs: 'home' | 'categories' | 'review' | 'stats'
+  const [activeTab, setActiveTab] = useState('home')
+  const [categoriesGroup, setCategoriesGroup] = useState('all')
+  const [reviewSubTab, setReviewSubTab] = useState('wrong')
+
+  // Sub-views over tabs: 'tab' | 'course' | 'quiz' | 'result'
+  const [view, setView] = useState('tab')
   const [activeCourseData, setActiveCourseData] = useState(null)
 
   // Active quiz descriptor
@@ -42,6 +53,33 @@ export default function App() {
   useEffect(() => {
     saveState(appState)
   }, [appState])
+
+  // Browser / Android hardware back button support
+  useEffect(() => {
+    const handlePopState = () => {
+      setView((current) => {
+        if (current === 'quiz' || current === 'result') {
+          return activeQuiz?.type === 'test' && activeCourseData ? 'course' : 'tab'
+        }
+        if (current === 'course') {
+          return 'tab'
+        }
+        return 'tab'
+      })
+    }
+    window.addEventListener('popstate', handlePopState)
+    return () => window.removeEventListener('popstate', handlePopState)
+  }, [activeQuiz, activeCourseData])
+
+  const pushSubView = (nextView) => {
+    try {
+      window.history.pushState({ view: nextView }, '')
+    } catch {
+      // Ignore in restricted contexts
+    }
+    setView(nextView)
+    window.scrollTo({ top: 0, behavior: 'instant' })
+  }
 
   // Load manifest on boot
   useEffect(() => {
@@ -76,9 +114,29 @@ export default function App() {
     }
   }
 
+  const handleSelectTab = (tabKey) => {
+    setActiveTab(tabKey)
+    setView('tab')
+    window.scrollTo({ top: 0, behavior: 'instant' })
+  }
+
+  const handleOpenCategory = (groupKey) => {
+    setCategoriesGroup(groupKey || 'all')
+    setActiveTab('categories')
+    setView('tab')
+    window.scrollTo({ top: 0, behavior: 'instant' })
+  }
+
+  const handleOpenReview = (subTab = 'wrong') => {
+    setReviewSubTab(subTab)
+    setActiveTab('review')
+    setView('tab')
+    window.scrollTo({ top: 0, behavior: 'instant' })
+  }
+
   const handleSelectCourse = async (courseMeta) => {
     const data = await fetchCourseData(courseMeta)
-    if (data) setView('course')
+    if (data) pushSubView('course')
   }
 
   const handleStartTest = (test, courseOverride = null) => {
@@ -98,7 +156,7 @@ export default function App() {
     })
 
     if (existing?.completed) {
-      setView('result')
+      pushSubView('result')
       return
     }
 
@@ -139,7 +197,7 @@ export default function App() {
         },
       }))
     }
-    setView('quiz')
+    pushSubView('quiz')
   }
 
   const handleResumeLast = async () => {
@@ -169,7 +227,7 @@ export default function App() {
       subtitle,
       questions: items.map((it) => it.question || it),
     })
-    setView('quiz')
+    pushSubView('quiz')
   }
 
   const handleSelectAnswer = (q, letter) => {
@@ -212,7 +270,6 @@ export default function App() {
       })
     } else {
       setAdHocAnswers((prev) => ({ ...prev, [q.id]: letter }))
-      // In wrong pool repeat: if user answers correctly, remove from wrongPool!
       setAppState((prev) => {
         const nextWrongPool = { ...prev.wrongPool }
         if (isCorrect && nextWrongPool[q.id]) {
@@ -292,6 +349,7 @@ export default function App() {
       }))
     }
     setView('result')
+    window.scrollTo({ top: 0, behavior: 'instant' })
   }
 
   const handleResetTest = (testKey) => {
@@ -307,6 +365,22 @@ export default function App() {
         lastActive: clearLast ? null : prev.lastActive,
       }
     })
+  }
+
+  const handleResetCourse = (courseId) => {
+    setAppState((prev) => resetCourseInState(prev, courseId))
+  }
+
+  const handleResetAll = ({ keepFavorites = false } = {}) => {
+    setAppState((prev) => resetAllInState(prev, { keepFavorites }))
+  }
+
+  const handleClearWrongPool = () => {
+    setAppState((prev) => ({ ...prev, wrongPool: {} }))
+  }
+
+  const handleClearFavorites = () => {
+    setAppState((prev) => ({ ...prev, favorites: {} }))
   }
 
   const handleToggleFavorite = (q) => {
@@ -326,6 +400,13 @@ export default function App() {
     })
   }
 
+  const handleSetFontSize = (size) => {
+    setAppState((prev) => ({
+      ...prev,
+      settings: { ...prev.settings, fontSize: size },
+    }))
+  }
+
   const handleCycleFontSize = () => {
     const order = ['sm', 'md', 'lg']
     setAppState((prev) => {
@@ -334,6 +415,15 @@ export default function App() {
       return { ...prev, settings: { ...prev.settings, fontSize: next } }
     })
   }
+
+  const handleToggleDark = () => {
+    setAppState((prev) => ({
+      ...prev,
+      settings: { ...prev.settings, darkMode: !prev.settings.darkMode },
+    }))
+  }
+
+  const wrongCount = Object.keys(appState.wrongPool || {}).length
 
   if (loading && !manifest) {
     return (
@@ -358,27 +448,7 @@ export default function App() {
     )
   }
 
-  if (view === 'course' && activeCourseData) {
-    return (
-      <CourseView
-        courseData={activeCourseData}
-        perTest={manifest?.questionsPerTest || 20}
-        appState={appState}
-        onBack={() => setView('home')}
-        onStartTest={(test) => handleStartTest(test)}
-        onResetTest={handleResetTest}
-        onStartCourseWrongs={(items) =>
-          handleStartPoolQuiz(
-            'wrong',
-            `${activeCourseData.title} · Yanlış Tekrarı`,
-            `${items.length} yanlış soru`,
-            items
-          )
-        }
-      />
-    )
-  }
-
+  // Focused Quiz View (hides BottomNav so question action bar takes over)
   if (view === 'quiz' && activeQuiz) {
     const sess =
       activeQuiz.type === 'test' ? appState.sessions[activeQuiz.testKey] : null
@@ -403,23 +473,45 @@ export default function App() {
         onToggleFavorite={handleToggleFavorite}
         onCycleFontSize={handleCycleFontSize}
         onFinish={handleFinishQuiz}
-        onBack={() => setView(activeQuiz.type === 'test' ? 'course' : 'home')}
+        onBack={() => setView(activeQuiz.type === 'test' && activeCourseData ? 'course' : 'tab')}
       />
     )
   }
 
-  if (view === 'result' && activeQuiz) {
+  let content = null
+
+  if (view === 'course' && activeCourseData) {
+    content = (
+      <CourseView
+        courseData={activeCourseData}
+        perTest={manifest?.questionsPerTest || 20}
+        appState={appState}
+        onBack={() => setView('tab')}
+        onStartTest={(test) => handleStartTest(test)}
+        onResetTest={handleResetTest}
+        onResetCourse={handleResetCourse}
+        onStartCourseWrongs={(items) =>
+          handleStartPoolQuiz(
+            'wrong',
+            `${activeCourseData.title} · Yanlış Tekrarı`,
+            `${items.length} yanlış soru`,
+            items
+          )
+        }
+      />
+    )
+  } else if (view === 'result' && activeQuiz) {
     const sess =
       activeQuiz.type === 'test' ? appState.sessions[activeQuiz.testKey] : null
     const answers = activeQuiz.type === 'test' ? sess?.answers || {} : adHocAnswers
 
-    return (
+    content = (
       <ResultView
         title={activeQuiz.title}
         subtitle={activeQuiz.subtitle}
         questions={activeQuiz.questions}
         answers={answers}
-        onBack={() => setView(activeQuiz.type === 'test' ? 'course' : 'home')}
+        onBack={() => setView(activeQuiz.type === 'test' && activeCourseData ? 'course' : 'tab')}
         onRetryAll={() => {
           if (activeQuiz.type === 'test') {
             handleResetTest(activeQuiz.testKey)
@@ -456,39 +548,63 @@ export default function App() {
         }
       />
     )
+  } else if (activeTab === 'categories') {
+    content = (
+      <CategoriesView
+        manifest={manifest}
+        appState={appState}
+        initialGroup={categoriesGroup}
+        onChangeGroup={setCategoriesGroup}
+        onSelectCourse={handleSelectCourse}
+        onResetCourse={handleResetCourse}
+      />
+    )
+  } else if (activeTab === 'review') {
+    content = (
+      <ReviewView
+        key={reviewSubTab}
+        appState={appState}
+        initialSubTab={reviewSubTab}
+        onStartPoolQuiz={handleStartPoolQuiz}
+        onClearWrongPool={handleClearWrongPool}
+        onClearFavorites={handleClearFavorites}
+      />
+    )
+  } else if (activeTab === 'stats') {
+    content = (
+      <StatsSettingsView
+        manifest={manifest}
+        appState={appState}
+        onSelectCourse={handleSelectCourse}
+        onToggleDark={handleToggleDark}
+        onSetFontSize={handleSetFontSize}
+        onImportState={(imported) => setAppState(imported)}
+        onResetAll={handleResetAll}
+      />
+    )
+  } else {
+    content = (
+      <HomeView
+        manifest={manifest}
+        appState={appState}
+        onSelectCourse={handleSelectCourse}
+        onResumeLast={handleResumeLast}
+        onOpenCategory={handleOpenCategory}
+        onOpenReview={handleOpenReview}
+        onOpenStats={() => handleSelectTab('stats')}
+        onToggleDark={handleToggleDark}
+      />
+    )
   }
 
   return (
-    <HomeView
-      manifest={manifest}
-      appState={appState}
-      onSelectCourse={handleSelectCourse}
-      onResumeLast={handleResumeLast}
-      onStartWrongPool={() => {
-        const items = Object.values(appState.wrongPool || {})
-        handleStartPoolQuiz(
-          'wrong',
-          'Yanlışlarım Tekrar Testi',
-          `${items.length} soru · Doğru çözülen havuzdan düşer`,
-          items
-        )
-      }}
-      onStartFavorites={() => {
-        const items = Object.values(appState.favorites || {})
-        handleStartPoolQuiz(
-          'favorite',
-          'Favori Sorularım',
-          `${items.length} kayıtlı soru`,
-          items
-        )
-      }}
-      onToggleDark={() =>
-        setAppState((prev) => ({
-          ...prev,
-          settings: { ...prev.settings, darkMode: !prev.settings.darkMode },
-        }))
-      }
-      onImportState={(imported) => setAppState(imported)}
-    />
+    <>
+      {content}
+      <BottomNav
+        activeTab={activeTab}
+        onSelectTab={handleSelectTab}
+        wrongCount={wrongCount}
+      />
+    </>
   )
 }
