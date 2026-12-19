@@ -13,7 +13,7 @@
       "year": "2020 DHBT 1",
       "stem": "Vahiy kelimesi sözlükte gizli ve süratli bir şekilde bildirmek, ilham etmek, telkin etmek, emretmek gibi anlamlara gelmektedir. Ancak dinî terminolojide özel bir anlam ifade ederek \"Allah'ın insanlara ulaştırmak istediği ilahi emir, yasak ve haberlerin tamamını vasıtalı ya da vasıtasız olarak, gizli ve süratli bir şekilde peygamberlerine iletmesi\" şeklinde tanımlanır.\nBuna göre aşağıdaki ayetlerin hangisinde vahiy kelimesi dini terminolojideki anlamıyla kullanılmıştır?",
       "options": {
-        "A": "\"Hani Rabbin meleklere, 'Ben sizinle beraberim. Iman edenlere sebat verin. Ben kâfirlerin kalplerine korku salacağım...' diye vahyediyordu.\" (Enfal, 8:12)",
+        "A": "\"Hani Rabbin meleklere, 'Ben sizinle beraberim. İman edenlere sebat verin. Ben kâfirlerin kalplerine korku salacağım...' diye vahyediyordu.\" (Enfal, 8:12)",
         "B": "\"Musa'nın annesine, 'Onu emzir, başına bir şey gelmesinden korktuğun zaman onu denize (Nil'e) bırak, korkma, üzülme. Çünkü biz onu sana döndüreceğiz ve onu peygamberlerden kılacağız.' Diye vahyettik.\" (Kasas, 28:7)",
         "C": "\"Böylece onları, iki günde (iki evrede) yedi gök olarak yarattı ve her göğe kendi görevini vahyetti...\" (Fussilet, 41:12)",
         "D": "\"Onları bizim emrimizle doğru yolu gösteren önderler yaptık ve kendilerine hayırlar işlemeyi, namazı dosdoğru kılmayı, zekâtı vermeyi vahyettik...\" (Enbiya, 21:73)",
@@ -27,7 +27,7 @@
       "number": 2,
       "topic": "Kur'an'ın Nüzulü ve Metinleşme Tarihi · Vahiy",
       "year": "2014 KPSS-DKAB",
-      "stem": "Ulumu'l-Kuran'a dair kaynaklarda Kur'an ayetlerinin Hz. Muhammed'e vahyediliş zamanı veya mekânı dikkate alınarak bazı ayetler farklı kavramlarla nitelendirilmiştir.\nBuna göre, aşağıdaki kavramlardan hangisi yukarıda belirtilen konu ile ilgili kavramlar arasında yer almaz?",
+      "stem": "Ulumu'l-Kuran'a dair kaynaklarda Kur'an ayetlerinin Hz. Muhammed'\n• vahyediliş zamanı veya mekânı dikkate alınarak bazı ayetler farklı kavramlarla nitelendirilmiştir.\nBuna göre, aşağıdaki kavramlardan hangisi yukarıda belirtilen konu ile ilgili kavramlar arasında yer almaz?",
       "options": {
         "A": "Hadari",
         "B": "Leyli",
@@ -43,13 +43,13 @@
       "number": 3,
       "topic": "Kur'an'ın Nüzulü ve Metinleşme Tarihi · Vahiy",
       "year": "2022 DHBT",
-      "stem": "Hz. Muhammed'e muhtelif zaman ve mekânlarda vahiy geldiği bilinmektedir. Vahiyler; Hz. Muhammed'in mukim olduğu ve sefere çıktığı zamanlarda, gece ve gündüz vaktinde, yaz ve kış mevsiminde, Hicret'ten önce ve sonra gelenler şeklinde tasnif edilmiştir.\nBu parçada aşağıdaki terim ikililerinin hangisinden söz edilmemiştir?",
+      "stem": "Hz. Muhammed'\n• muhtelif zaman ve mekânlarda vahiy geldiği bilinmektedir. Vahiyler; Hz. Muhammed'in mukim olduğu ve sefere çıktığı zamanlarda, gece ve gündüz vaktinde, yaz ve kış mevsiminde, Hicret'ten önce ve sonra gelenler şeklinde tasnif edilmiştir.\nBu parçada aşağıdaki terim ikililerinin hangisinden söz edilmemiştir?",
       "options": {
-        "A": "Hadariseferi",
-        "B": "Ardisemai",
-        "C": "Neharileyli",
-        "D": "Sayfi -şitai",
-        "E": "Mekki- Medeni"
+        "A": "Hadari – Seferi",
+        "B": "Ardi – Semai",
+        "C": "Nehari – Leyli",
+        "D": "Sayfi – Şitai",
+        "E": "Mekki – Medeni"
       },
       "correct": "B",
       "analysis": ""
@@ -78,10 +78,10 @@
       "stem": "Kur'an-ı Kerim'de, meydana gelecek bütün varlık ve olayların, gökte ve yerde küçük büyük ne varsa hepsinin insanların ecelleri ile fertlerin ve milletlerin başına gelecek musibetlerin tamamının, Allah'ın ilminde yer aldığı ve bunların kaydedildiği anlatılır. Fakat bu kayıt işlemi ve kaydın yapıldığı yerin mahiyeti bilinmediği için hakkında bilgi verilmeden bu durum belirli kavramlarla ifade edilir. Aşağıdakilerden hangisi bu hususla ilgili kavramlardan biri değildir?",
       "options": {
         "A": "Kelimullah",
-        "B": "Levhi mahfuz",
-        "C": "Kitabı meknun",
-        "D": "Ümmü'lkitab",
-        "E": "Kitabı mūbin"
+        "B": "Levh-i Mahfuz",
+        "C": "Kitab-ı Meknun",
+        "D": "Ümmü'l-Kitab",
+        "E": "Kitab-ı Mübin"
       },
       "correct": "A",
       "analysis": ""
@@ -123,7 +123,7 @@
       "number": 8,
       "topic": "Kur'an'ın Nüzulü ve Metinleşme Tarihi · Kur'an İsimleri ve Tarihi",
       "year": "2023 MBSTS",
-      "stem": "Kur'an-1 Kerim'de bazt hikimler bir anda deGil agama asama gelmistir. Ome@in faiz, tek bir seferde deGil, e “insanlamn mailan içinde artsin diye faizle her ne verirseniz, Allah katinda artmaz. Ama Allah'in hosnutlugunu isteyerek her ne zekat verirseniz; iste bunu yapanlar sevaplarini kat kat arttiranlardir.” (Rum, 30:39)\n* “Ey iman edenler! Kat kat arttiriİlmis olarak faiz yemeyin. Allah’a ko nekien sakinin ki kurtulusa eresiniz.” (Al-i Imran, 3:130) e “Faiz yiyenler, ancak seytanin carptig: kimsenin kalktig! gibi kalkariar. Bu, onlarin ‘Alisveris de faiz gibidir.’ demelerinden dolayidir...” (Bakara, 2:275) ayetlerinin nizuli ile tedrici olarak yasaklanmistir.\nAsaQidaki yasaklardan hangisinde benzer bir durumun oldugu séylenebilir?",
+      "stem": "Kur'an-ı Kerim'de bazt hükümler bir anda değil agama aşama gelmiştir. Ömeğin faiz, tek bir seferde değil,\n• “insanlamn mailan içinde artsin diye faizle her ne verirseniz, Allah katında artmaz. Ama Allah'in hosnutluğunu isteyerek her ne zekât verirseniz; işte bunu yapanlar sevaplarini kat kat arttiranlardir.” (Rum, 30:39)\n* “Ey iman edenleri Kat kat arttiriİlmis olarak faiz yemeyin. Allah’a karşı gelmekten sakının ki kurtuluşa eresiniz.” (Al-i İmran, 3:130)\n• “Faiz yiyenler, ancak seytanin carptig: kimsenin kalktığı gibi kalkariar. Bu, onların ‘Alışveriş de faiz gibidir.’ demelerinden dolayidir...” (Bakara, 2:275) ayetlerinin nizuli ile tedrici olarak yasaklanmıştır.\nAşağıdaki yasaklardan hangisinde benzer bir durumun olduğu söylenebilir?",
       "options": {
         "A": "Domuz eti",
         "B": "Kumar",
@@ -139,12 +139,12 @@
       "number": 9,
       "topic": "Kur'an'ın Nüzulü ve Metinleşme Tarihi · Kur'an İsimleri ve Tarihi",
       "year": "2023 MBSTS",
-      "stem": "“...Onu, insanlara agir agir okuyasin diye ayirdik ve azar azar indirdik.” (isra, 17:105-106) ile “...Biz onu parca parca indirdik.” (Furkan, 25:32) ayetlerinde Kur'an'in bir defada de@il de belirli aie ve karsilasilan durumlara binaen indiri nlatilmaktadir.\nBu parçada anlatilan durum aşağıdaki kavramlardan hangisiyle ifade edilmektedir?",
+      "stem": "“...Onu, insanlara ağır ağır okuyasin diye ayirdik ve azar azar indirdik.” (isra, 17:105-106) ile “...Biz onu parça parça indirdik.” (Furkan, 25:32) ayetlerinde Kur'an'in bir defada değil de belirli aralıklarla ve karşılaşılan durumlara binaen indirildiği anlatılmaktadır.\nBu parçada anlatılan durum aşağıdaki kavramlardan hangisiyle ifade edilmektedir?",
       "options": {
         "A": "Tesbitü'l-Kur'an",
         "B": "İ'cazü'l-Kur'an",
         "C": "Tencimü'l-Kur'an",
-        "D": "Levhi mahfuz",
+        "D": "Levh-i Mahfuz",
         "E": "İstinsahü'l-Kur'an"
       },
       "correct": "C",
@@ -171,7 +171,7 @@
       "number": 11,
       "topic": "Kur'an'ın Nüzulü ve Metinleşme Tarihi · Kur'an'ın Mushaf Hâline Getirilmesi",
       "year": "2021 KPSS",
-      "stem": "Hz. Muhammed'in vefatından kısa bir süre sonra yapılan Yemame Savaşı'nda birçok kurra hafızın şehit olması üzerine Hz. Ömer, Hz. Ebu Bekir'e kişilerin elinde bulunan Kur'an nüshalarının bir araya getirilmesini teklif etmiştir. Ancak Hz. Ebu Bekir önceleri bu işe sıcak bakmamış ve bu konuda tereddüt etmiştir. Hz. Ebu Bekir'in bu tereddüdünün gerekçesi aşağıdakilerden hangisidir?",
+      "stem": "Hz. Muhammed'in vefatından kısa bir süre sonra yapılan Yemame Savaşı'nda birçok kurra hafızın şehit olması üzerine Hz. Ömer, Hz. Ebu Bekir'\n• kişilerin elinde bulunan Kur'an nüshalarının bir araya getirilmesini teklif etmiştir. Ancak Hz. Ebu Bekir önceleri bu işe sıcak bakmamış ve bu konuda tereddüt etmiştir. Hz. Ebu Bekir'in bu tereddüdünün gerekçesi aşağıdakilerden hangisidir?",
       "options": {
         "A": "Sözlü olarak aktarılmasını daha faziletli görmesi",
         "B": "Bazı kurra sahabelerin bu faaliyete karşı çıkması",
@@ -203,13 +203,13 @@
       "number": 13,
       "topic": "Kur'an'ın Nüzulü ve Metinleşme Tarihi · Kur'an İçeriği ve Tartışmalar",
       "year": "2022 MBSTS",
-      "stem": "Kur'an'daki ayetlerin sayısı konusunda farklı görüşler bulunmaktadır. İbn Abbas 6216, Basralılar 6204. Medineliler 6219, Şamlılar 6226, Küfeliler de 6236 ayet bulunduğunu kabul etmişlerdir. Buna göre\nI. bazı ayetlerin sonlarının nerede bittiği,\nII. Besmelenin ayet olarak kabul edilmesi,\nIII. huruf-i mukattaanın müstakil bir ayet olması,\nIV. bazı ayetlerdeki hükümlerin neshedilmesi Tartışmalarından hangileri bu farklılaşmanın sebepleri arasındadır?",
+      "stem": "Kur'an'daki ayetlerin sayısı konusunda farklı görüşler bulunmaktadır. İbn Abbas 6216, Basralılar 6204, Medineliler 6219, Şamlılar 6226, Küfeliler de 6236 ayet bulunduğunu kabul etmişlerdir. Buna göre\nI. bazı ayetlerin sonlarının nerede bittiği,\nII. Besmelenin ayet olarak kabul edilmesi,\nIII. huruf-i mukattaanın müstakil bir ayet olması,\nIV. bazı ayetlerdeki hükümlerin neshedilmesi Tartışmalarından hangileri bu farklılaşmanın sebepleri arasındadır?",
       "options": {
         "A": "I ve III",
         "B": "I ve IV",
         "C": "II ve III",
         "D": "I, II ve III",
-        "E": "II. III ve IV"
+        "E": "II III ve IV"
       },
       "correct": "D",
       "analysis": "• Bazı ayetlerin sonlarının nerede bittiği, Besmelenin ayet olarak kabul edilmesi, huruf-i mukattaanın müstakil bir ayet olması,"
@@ -251,7 +251,7 @@
       "number": 16,
       "topic": "Kur'an'ın Nüzulü ve Metinleşme Tarihi · Kur'an İçeriği ve Tartışmalar",
       "year": "2018 DHBT-1",
-      "stem": "Kur'an- Kerim'in iç düzeni ile ilgili olarak;\nI. ayetlerin tertibi,\nII. surelerin mushaftaki sırası,\nIII. surelerin isimleri Hususlarından hangilerinin tevkifi olduğunda âlimler arasında ittifak vardır?",
+      "stem": "Kur'an-ı Kerim'in iç düzeni ile ilgili olarak;\nI. ayetlerin tertibi,\nII. surelerin mushaftaki sırası,\nIII. surelerin isimleri Hususlarından hangilerinin tevkifi olduğunda âlimler arasında ittifak vardır?",
       "options": {
         "A": "Yalnız I",
         "B": "Yalnız II",
@@ -282,14 +282,14 @@
       "id": "tf-018",
       "number": 18,
       "topic": "Kur'an'ın Nüzulü ve Metinleşme Tarihi · Kur'an'ın Çoğaltılması",
-      "year": "2023 MBSTS",
-      "stem": "©2023 KPSS DKAB Hz. Muhammed’in vefatindan sonraki dönemde ayetlerin farkli sekillerde okunmasi 6zellikle Medine disindaki Miislimanilar arasinda kiraat ihtilaflarina sebep olmustur. Bunun ser oo eer bir komisyon kurarak belirli ilkeler ger sinde Kur'an’in cogaltilmasini istemistir. Asa@idakilerden hangisi bu ilkelerden biridir?",
+      "year": "2023 KPSS DKAB",
+      "stem": "Hz. Muhammed’in vefatından sonraki dönemde ayetlerin farklı şekillerde okunması özellikle Medine dışındaki Müslimanilar arasında kıraat ihtilaflarina sebep olmuştur. Bunun üzerine Hz. Osman bir komisyon kurarak belirli ilkeler çerçevesinde Kur'an’in cogaltilmasini istemiştir. Aşağıdakilerden hangisi bu ilkelerden biridir?",
       "options": {
-        "A": "Sure tertibinde Hz. Ali mushafinin esas alinmast",
-        "B": "Yazim ihtilafinda Kureys lehgesinin belirleyici olmasi",
-        "C": "Ozel mushafiardaki agiklama notlarinin dikkate alinmasi",
+        "A": "Süre tertibinde Hz. Ali mushafinin esas alinmast",
+        "B": "Yazım ihtilafinda Kureyş lehgesinin belirleyici olması",
+        "C": "Özel mushafiardaki açıklama notlarinin dikkate alınması",
         "D": "Tilaveti mensuh ayetlerin mushafa dahil edilmesi",
-        "E": "Cogaltmada Zeyd b. Sabit'in 6zel mushafina muracaat edilmesi"
+        "E": "Cogaltmada Zeyd b. Sabit'in özel mushafina müracaat edilmesi"
       },
       "correct": "B",
       "analysis": "KURANIN İSTİNSAHI ÇOĞALTILMASI -HZ OSMAN DÖNEMİ 5 yıl sürdü -En önemli etken kıraat farklılıkları -Tek ortak harf üzerine 6 harf terk sadece Kureyş lehçesi -7 MUSHAF (MEKKE, KUFE, BASRA, ŞAM, YEMEN, BAHREYN, MEDİNE (imam mushafı))"
@@ -301,11 +301,11 @@
       "year": "2022 KPSS-İHL",
       "stem": "Kur'an-ı Kerim mushaf hâline getirildiğinde ayetler harekesiz, durak işaretleri belirtilmeden ve yazılışları benzer olan harfler noktasız yazıya geçirilmiştir. Ancak sonrasında ana dili Arapça olmayan Müslümanların Kur'an'ı yanlış okumalarını da etkisiyle bu tür işaretlerin konulmasına ihtiyaç duyulmuştur.\nBu parçada bahsedilen faaliyetlerin kronolojik sırası aşağıdakilerin hangisinde verilmiştir?",
       "options": {
-        "A": "Harekelemenoktalamadurak işaretlen",
-        "B": "Noktalamadurak işaretleriharekeleme",
-        "C": "Durak işaretleri – harekelemenoktalama",
-        "D": "Harekelemedurak işaretlerinoktalama",
-        "E": "Noktalamaharekelemedurak işaretleri"
+        "A": "Harekeleme – Noktalama – Durak işaretleri",
+        "B": "Noktalama – Durak işaretleri – Harekeleme",
+        "C": "Durak işaretleri – Harekeleme – Noktalama",
+        "D": "Harekeleme – Durak işaretleri – Noktalama",
+        "E": "Noktalama – Harekeleme – Durak işaretleri"
       },
       "correct": "A",
       "analysis": "• *69/688 de Ebü’l-Esved ed-Düeli renkli bir mürekkeble harflerin üstüne, altına, önüne birer nokta koydu. Üstteki a, alttaki i, yandaki u sesini veriyordu. Tenvin içinde iki nokta kullanıldı. *Esved'in öğrencisi Nasr ibnu Asım (89/708) de harfleri harekeledi. Kimi tarihçiler bunu yapanın Basralı Yahya ibnu Ma'mer (129/746) olduğunu söylerler. *Kur'an imlasında son düzenleme Halil ibnu Ahmed (175/791) tarafından gerçekleştirildi. Hemze, şedde, sila, revm, işmam belirlendi. Bu hareket başlangıçta bir muhalefetle karşılaştı ise de sonunda genel kabul görmüştür. *Secâvendler, Türkçedeki noktalama işaretlerine benzer.\nOkunan yerin manâsı göz önüne alınarak konulmuşlardır. Bu işaretleri ilk defa Muhammed b. Tayfur es-Secâvendi (öl: 560/1165) koymuştur *Kronolojik sırası Harekeleme - noktalama- durak işaretleri Haccac b. Yusuf: Zalim lakabıyla meşhur Emevî valisi."
@@ -334,7 +334,7 @@
       "stem": "\"Ey iman edenler! Belli bir süre için birbirinize borçlandığınız zaman bunu yazın. Aranızda bir yazıcı adaletle yazsın. Yazıcı, Allah'ın kendisine öğrettiği şekilde yazmaktan kaçınmasın, (her şeyi olduğu gibi dosdoğru) yazsın. Üzerinde hak olan (borçlu) da yazdırsın ve Rabbi olan Allah'tan korkup sakınsın da borçtan hiçbir şeyi eksik etmesin (hepsini tam yazdırsın) ...\" (Bakara, 2:282) Bu ayet, tefsir ilminde aşağıdakilerden hangisiyle isimlendirilmektedir?",
       "options": {
         "A": "Mudarebe",
-        "B": "Mūdayene",
+        "B": "Müdayene",
         "C": "Müşareke",
         "D": "Murabaha",
         "E": "Mübahele"
@@ -347,7 +347,7 @@
       "number": 22,
       "topic": "Kur'an'ın Nüzulü ve Metinleşme Tarihi · Özel Ayet İsimleri",
       "year": "2020 MBSTS",
-      "stem": "\"Ey Peygamber! Eşlerinin rızasını arayarak, Allah'ın sana helal kıldığı şeyin için kendine haram ediyorsun?\nAllah çok bağışlayandır, çok merhamet edendir.\" (66:1) Bu ayet, tefsir ilminde aşağıdakilerden hangisiyle isimlendirilmektedir?",
+      "stem": "\"Ey Peygamber! Eşlerinin rızasını arayarak, Allah'ın sana helal kıldığı şeyi niçin kendine haram ediyorsun?\nAllah çok bağışlayandır, çok merhamet edendir.\" (66:1) Bu ayet, tefsir ilminde aşağıdakilerden hangisiyle isimlendirilmektedir?",
       "options": {
         "A": "Mübahele",
         "B": "Mülaane",
@@ -381,7 +381,7 @@
       "year": "2021 MBSTS",
       "stem": "Aşağıdakilerden hangisi Surelere, ayet sayıları dikkate alınarak verilen isimlerden biri değildir?",
       "options": {
-        "A": "Sebu'ttival",
+        "A": "Sebu't-Tıval",
         "B": "Havamim",
         "C": "Mesani",
         "D": "Miun",
@@ -507,7 +507,7 @@
       "number": 32,
       "topic": "Tefsir Tarihi · Hz. Muhammed'in Tefsir Vesileleri",
       "year": "2022 MBSTS",
-      "stem": "Kur’an-ı Kerim’deki bazı lafızlardan ne kastedildiği tam olarak anlaşılamayabilir. Bu durum bu tür lafızların birden çok manaya işaret etmesi, az kullanılması veya bilinen manası dışındabaşkabir anlamda kullanılması gibi sebeplerden kaynaklanmaktadır. Bu tür lafızlar genellikle başka ayetlerde veya hadislerde yer alan açıklamalarla anlaşılır hale gelmekte ya da müfessirlerin yorumuna ihtiyaç duymaktadır.\nBu parçada bahsedilen husus aşağıdaki Kur’an ilimlerinden hangisi kapsamında değerlendirilir?",
+      "stem": "Kur’an-ı Kerim’deki bazı lafızlardan ne kastedildiği tam olarak anlaşılamayabilir. Bu durum bu tür lafızların birden çok manaya işaret etmesi, az kullanılması veya bilinen manası dışında başka bir anlamda kullanılması gibi sebeplerden kaynaklanmaktadır. Bu tür lafızlar genellikle başka ayetlerde veya hadislerde yer alan açıklamalarla anlaşılır hale gelmekte ya da müfessirlerin yorumuna ihtiyaç duymaktadır.\nBu parçada bahsedilen husus aşağıdaki Kur’an ilimlerinden hangisi kapsamında değerlendirilir?",
       "options": {
         "A": "Üslubu’l-Kur’an",
         "B": "Nasih ve mensuh",
@@ -619,7 +619,7 @@
       "number": 39,
       "topic": "Tefsir Tarihi · Sahabe Dönemi Tefsir",
       "year": "2020 MBSTS",
-      "stem": "Kur’an’ı anlamada önde gelen sahabelerden;\n• Kur’an’ın tevili hususunda Hz. Muhammed’in duasına mahzar olan,\n• “Tercümanü’l-Kur’an” olarak anılan,\n• Mücahid ve İkrime gibi önemli talebeler yetiştiren Müfessir aşağıdakilerden hangisidir?",
+      "stem": "Kur’an’ı anlamada önde gelen sahabelerden;\n• Kur’an’ın tevili hususunda Hz. Muhammed’in duasına mazhar olan,\n• “Tercümanü’l-Kur’an” olarak anılan,\n• Mücahid ve İkrime gibi önemli talebeler yetiştiren Müfessir aşağıdakilerden hangisidir?",
       "options": {
         "A": "Abdullah b. Zübeyr",
         "B": "Abdullah b. Abbas",
@@ -639,7 +639,7 @@
       "options": {
         "A": "Baştan sona bütün Kur’an ayetleri tefsir edilmeye başlanmıştır.",
         "B": "Tefsirde ihtilaflar çoğalmaya başlamıştır.",
-        "C": "Tefsirde dirayetrivayet ayrımı belirginleşmiştir.",
+        "C": "Tefsirde dirayet-rivayet ayrımı belirginleşmiştir.",
         "D": "İsrailiyat türü bilgilerin tefsire girişi çoğalmıştır.",
         "E": "Mezhebi görüş farklılıklarının temelini oluşturacak fikri tartışmalar başlamıştır."
       },
@@ -699,12 +699,12 @@
       "number": 44,
       "topic": "Tefsir Tarihi · Tefsir Ekolleri",
       "year": "2023 MBSTS",
-      "stem": "Hz. Muhammed’in vefatindan sonra tefsir ¢alismalart belirli bölgelerde yogunlasmistir. Bu bölgelerin basindz Mekke, Medine ve Kufe (Irak) sehirleri bulunmaktadir. Bu sehirlerde bazi sahabelestafsirn gelismesine Snciliik etmistir. Bu sahabeler aşağıdakilerin hangisinde sirasiyla verİlmistir? :",
+      "stem": "Hz. Muhammed’in vefatından sonra tefsir çalismalart belirli bölgelerde yoğunlaşmıştır. Bu bölgelerin basindz Mekke, Medine ve Kufe (Irak) şehirleri bulunmaktadır. Bu şehirlerde bazı sahabeler tefsirin gelişmesine Sncilük etmiştir. Bu sahabeler aşağıdakilerin hangisinde sırasıyla verilmiştir?:",
       "options": {
-        "A": "Abdullah b. Abbas - Ubey b. Kab — Abdullah b. Mesud",
-        "B": "İkrime - Abdullah b. Abbas - Ubey b. Kab",
-        "C": "Abdullah b. Mesud — Mücahid - Ubey b. Kab",
-        "D": "Abdullah b, Abbas ~ Mücahid — İkrime",
+        "A": "Abdullah b. Abbas - Übey b. Kab — Abdullah b. Mesud",
+        "B": "İkrime - Abdullah b. Abbas - Übey b. Kab",
+        "C": "Abdullah b. Mesud — Mücahid - Übey b. Kab",
+        "D": "Abdullah b, Abbas – Mücahid — İkrime",
         "E": "Abdullah b. Mesud — İkrime — Mücahid"
       },
       "correct": "A",
@@ -715,9 +715,9 @@
       "number": 45,
       "topic": "Tefsir Tarihi · Tefsir Ekolleri",
       "year": "2023 KPSS İHL",
-      "stem": "Sahabeler arasinda; e Kur’an hafizlarinin önde gelenlerinden olup miisriklere karsi Kur'an’! aciktan ilk okuyan, e fikih ve liigat ilimlerinde calismalar yapmakla birlikte daha cok kiraat ve tefsir İlminde 6n plana gikan, e Hz. Osman döneminde Kufe'de Kur'an 6greticiligi yaparak Irak tefsir ekoliiniin temelini atan, e Hasan Basri ve Katade gibi pek ¢ok 6grenci yetistiren kisi aşağıdakilerden hangisidir?",
+      "stem": "Sahabeler arasında;\n• Kur’an hafizlarinin önde gelenlerinden olup müşriklere karşı Kur'an’! açıktan ilk okuyan,\n• fıkıh ve lügat ilimlerinde çalışmalar yapmakla birlikte daha çok kıraat ve tefsir İlminde ön plana gikan,\n• Hz. Osman döneminde Kufe'de Kur'an 6greticiliği yaparak Irak tefsir ekolünün temelini atan,\n• Hasan Basri ve Katade gibi pek çok öğrenci yetistiren kişi aşağıdakilerden hangisidir?",
       "options": {
-        "A": "Ubey b. Kab",
+        "A": "Übey b. Kab",
         "B": "Abdullah b. Abbas",
         "C": "Abdullah b. Mesud",
         "D": "Abdullah b. Zübeyr",
@@ -827,7 +827,7 @@
       "number": 52,
       "topic": "Tefsir Çeşitleri ve Ekolleri · Dirayet Tefsiri",
       "year": "2014 DHBT-2 Ö.L",
-      "stem": "Sahabe herhangi bir meseleyle karşılaştığında Hz. Muhammed’e başvurarak çözüme kavuşturabiliyordu. Ancak İslam coğrafyasının genişlemesiyle birlikte yeni hadiselerin, felsefi fikirlerin ve mezheplerin ortaya çıkması ayetlerin yorumlanmasını gerektirmiştir. Böylelikle Kur’an yorumunda rivayet kaynakları yanında rey ve içtihada da yer verilmiştir.\nBu parçada aşağıdakilerden hangisi anlatılmaktadır?",
+      "stem": "Sahabe herhangi bir meseleyle karşılaştığında Hz. Muhammed’\n• başvurarak çözüme kavuşturabiliyordu. Ancak İslam coğrafyasının genişlemesiyle birlikte yeni hadiselerin, felsefi fikirlerin ve mezheplerin ortaya çıkması ayetlerin yorumlanmasını gerektirmiştir. Böylelikle Kur’an yorumunda rivayet kaynakları yanında rey ve içtihada da yer verilmiştir.\nBu parçada aşağıdakilerden hangisi anlatılmaktadır?",
       "options": {
         "A": "İlhâdi tefsir",
         "B": "Dirayet tefsiri",
@@ -848,7 +848,8 @@
         "A": "Dirayet",
         "B": "İçtimai",
         "C": "İşari",
-        "D": "Rivayet"
+        "D": "Rivayet",
+        "E": "İlmi"
       },
       "correct": "D",
       "analysis": "• RİVAYET TEFSİRİ Kur’an-ı Kerim'in ayetlerini yine Kur'an'ın başka ayetleriyle ya da Peygamberimizin hadisleri ve sahabenin sözleriyle açıklayan tefsire rivayet tefsiri denir.\nEn sağlam ve güvenilir bir tefsir türü olan rivayet tefsiri, temelde Kur'an'a ve sünnete dayandığından, bu tefsirlerde müelliflerin, yani tefsiri yapan kimselerin görüşleri fazla yer almaz. Tefsirlerde, Peygamberimize ve sahabîlere ait oldukları bildirilen rivayetlerin sahih olmasına dikkat etmek gerekir. Çünkü az sayıda da olsa bazı rivayet tefsirlerinde bu hususta titiz davranılmadığından, uydurma sözlere ve israiliyat denilen bazı asılsız haberlere rastlanabilmektedir. Rivayet tefsirinin özellikleri Kur'an'ın Kur'an'la Tefsiri: Kur’an-ı Kerim'in bazı ayetleri başka ayetlerle açıklanır. Buna, Kur'an'ın Kur'an'la tefsiri denir ve tefsirde en sağlam yol da bu metodu takip etmektir Kur'an'ın Sünnetle Tefsiri: Kur'an-ı Kerim'i insanlar içinde en iyi ve en doğru anlayan, hiç şüphesiz Peygamber Efendimizdir. O, peygamberlik görevinin gereği olarak Allah Teâlâ'nın kelamını insanlara tebliğ edip öğretmiş, açıklamış ve içindeki ilahî hükümleri de hayatında uygulamıştır. Bu bakımdan Peygamberimizin hadisleri Kur’an-ı Kerim'in tefsirinde ikinci kaynak olmuştur. Kur'an'ın, Sahabe Sözleriyle Tefsiri: Sahabîler, Kur'an-ı Kerim'i öğrenmek ve en iyi şekilde anlamak için büyük gayret göstermişler, Peygamber Efendimizden de bu konuda bilgiler almışlardır. Bu gayretleri sonucunda, Kur'an'ı iyi ve doğru olarak öğrenip anlayan sahabîlerin, Kur'an'ın anlaşılmasında ve yayılmasında büyük emekleri geçmiştir. Sahabîlerin Kur’an-ı Kerim'i açıklayıcı mahiyetteki sözleri, bu ilahî kelamın tefsiriyle ilgili eserlerde yer almıştır.\n• En meşhur rivayet tefsirleri Muhammed b. Cerir et-Taberi: Camiu’l-Beyan an-Te’vil-Kur'an,\nİbni Kesir: Tefsirü’l-Kur’ani’l-Azîm, Celâluddîn es-Suyutî: ed-Dürrü’l-Mensûr fi Tefsri’l-Me’sûr, Ebû’l-Leys es-Semerkandî: Bahru’l-Ulûm, Ebu Muhammed el-Huseyn el-Begavî: Maâlimu’t-Tenzîl"
@@ -889,12 +890,12 @@
       "id": "tf-056",
       "number": 56,
       "topic": "Tefsir Çeşitleri ve Ekolleri · Rivayet Tefsiri",
-      "year": "2023 MBSTS",
-      "stem": "— 2023KPSSDKAB |. Uydurma rivayetlere yer verilmesi ll. Israiliyata sik basvurulmasi Ill. Cahiliye siirinden yaradanilmasi Verilenlerden hangileri rivayet tefsirine yoneltilen elestiriler arasinda yer alir?",
+      "year": "2023 KPSS DKAB",
+      "stem": "Uydurma rivayetlere yer verilmesi II. İsrailiyata sik başvurulması III. Cahiliye siirinden yararlanılması Verilenlerden hangileri rivayet tefsirine yoneltilen eleştiriler arasında yer alır?",
       "options": {
         "A": "Yalnız I",
         "B": "Yalnız II",
-        "C": "Yalnız IIl",
+        "C": "Yalnız IIL",
         "D": "I ve II",
         "E": "II ve III"
       },
@@ -906,7 +907,7 @@
       "number": 57,
       "topic": "Tefsir Çeşitleri ve Ekolleri · Lügavi Tefsir",
       "year": "2016 KPSS DKAB",
-      "stem": "Hz. Muhammed’e atfedilen “Kur’an’ı kendi görüşüyle tefsir eden kimse cehennemdeki yerine hazırlansın.” Sözünü delil olarak kullanan bir kişinin aşağıdaki tefsir türlerinden hangisini eleştirmesi beklenemez?",
+      "stem": "Hz. Muhammed’\n• atfedilen “Kur’an’ı kendi görüşüyle tefsir eden kimse cehennemdeki yerine hazırlansın.” Sözünü delil olarak kullanan bir kişinin aşağıdaki tefsir türlerinden hangisini eleştirmesi beklenemez?",
       "options": {
         "A": "Mezhebi",
         "B": "Lügavi",
@@ -938,7 +939,7 @@
       "number": 59,
       "topic": "Tefsir Çeşitleri ve Ekolleri · Lügavi Tefsir",
       "year": "2023 KPSS İHL",
-      "stem": "isiam'in yayilmasi ve Arap olmayan unsurlarin Islam'a girmesiyle bir taraftan Kur'an'in indigi dönemdeki dil safiyetini kaybetmeye baslamis, diger taraftan Arapgay! anlayanlarin orani azalmistir. Bunun yaninda ¢esitli disiincelerle ortaya ¢ikan gruplarin Kur’an’! serbest şekilde yorumlama arzulari devreye girmistir. Bu durum Kur'an lafizlarinin deter nbysal inceliklerini 6ne gikararak anlam kaymalarini ve yanlis yorumlamalan engelleyecek tefsir eserlerinin yazilmasina ortam hazirlamistir.\nBu parçada bahsedilen durum aşağıdaki tefsir cesitlerinden hangisinin önemli hale gelmesini saGlamistir?",
+      "stem": "islam'in yayılması ve Arap olmayan unsurların İslam'a girmesiyle bir taraftan Kur'an'in indiği dönemdeki dil safiyetini kaybetmeye başlamış, diğer taraftan Arapgayı anlayanlarin oranı azalmıştır. Bunun yanında çeşitli disiincelerle ortaya çikan grupların Kur’an’! serbest şekilde yorumlama arzulari devreye girmiştir. Bu durum Kur'an lafizlarinin dil ve üslup inceliklerini öne çıkararak anlam kaymalarini ve yanlış yorumlamalan engelleyecek tefsir eserlerinin yazılmasına ortam hazırlamıştır.\nBu parçada bahsedilen durum aşağıdaki tefsir cesitlerinden hangisinin önemli hale gelmesini sağlamıştır?",
       "options": {
         "A": "Lügavi",
         "B": "Mezhebi",
@@ -972,7 +973,7 @@
       "year": "2020 KPSS-İHL",
       "stem": "İslam dünyasının XIX. yüzyıldan itibaren yaşadığı süreç ve geçirdiği değişimler, tefsirde gerek şekilsel gerekse muhteva bakımından önemli değişiklikler meydana getirmiştir. Bu dönem tefsirinde dikkat çeken hususlardan biri, Müslümanların sorunlarının büyük oranda Kur'an'dan uzaklaşmayla ilgili olduğunun düşünülmesidir. Bu düşünceden hareketle toplumsal sorunlara Kur'an merkezli bir çözümün önerildiği tefsirler kaleme alınmıştır. Aşağıdakilerden hangisi bu parçada bahsedilen tefsirlere örnektir?",
       "options": {
-        "A": "ibn Kesir’in Tefsirü'l-Kur'ani'l-Azim'i",
+        "A": "İbn Kesir’in Tefsirü'l-Kur'ani'l-Azim'i",
         "B": "Reşid Rıza'nın Tefsirü'l-Menar'ı",
         "C": "Taberi'nin Camiu'l-Beyan'ı",
         "D": "Ebu's-Suud'un İrşadü'l-Akli's-Selim'i",
@@ -990,7 +991,9 @@
       "options": {
         "A": "İşari",
         "B": "Lugavi",
-        "C": "İçtimai"
+        "C": "İçtimai",
+        "D": "İlmi",
+        "E": "Mezhebi"
       },
       "correct": "C",
       "analysis": ""
@@ -1096,7 +1099,7 @@
       "number": 69,
       "topic": "Tefsir Çeşitleri ve Ekolleri · İşari Tefsir",
       "year": "2019 MBSTS",
-      "stem": "Bazı müfessirler, Kur'an-ı Kerim'i tefsir ederken ayetleri lafzın ötesine geçerek yorumlamayı tercih etmişlerdir. Mukattaa harflerinden Elif’in Allah'ın eşyayı dilediği gibi telif etmesine, Lâm'ın O'nun ezelî lütfuna ve mim ‘in de O'nun aşkın oluşuna işaret ettiğininin ileri sürülmesi buna örnek verilebilir. Buna karşın Zerkeşi, bu tür yorumların tefsir olarak değil Kur’an tilaveti esnasında bu kişilerin hissettikleri duygu ve anlamlar olarak değerlendirilmesi gerektiğini savunmuştur.\nBu parçada tartışılan tefsir türü aşağıdakilerden hangisidir?",
+      "stem": "Bazı müfessirler, Kur'an-ı Kerim'i tefsir ederken ayetleri lafzın ötesine geçerek yorumlamayı tercih etmişlerdir. Mukattaa harflerinden Elif’in Allah'ın eşyayı dilediği gibi telif etmesine, Lâm'ın O'nun ezelî lütfuna ve Mim'in de O'nun aşkın oluşuna işaret ettiğinin ileri sürülmesi buna örnek verilebilir. Buna karşın Zerkeşi, bu tür yorumların tefsir olarak değil Kur’an tilaveti esnasında bu kişilerin hissettikleri duygu ve anlamlar olarak değerlendirilmesi gerektiğini savunmuştur.\nBu parçada tartışılan tefsir türü aşağıdakilerden hangisidir?",
       "options": {
         "A": "Mezhebi",
         "B": "İçtimai",
@@ -1112,10 +1115,10 @@
       "number": 70,
       "topic": "Tefsir Çeşitleri ve Ekolleri · İşari Tefsir",
       "year": "2023 KPSS İHL",
-      "stem": "Kur'an tefsiriyle alakali 6ne gikan kavramlardan biri tevildir. Bu kavram genel olarak farkli anlamlara gelme ihtimali olan ayetleri zahirinden koparmadan yorumlamak seklinde tanimlanmaktadir. Kaynaklarda tevilin kendine 6zgii farkli turlerinin bulundugu da ifade edilmektedir. Ornegin bazi-4yetlerle alakali sufilerin kesif ve ilham yoluyla ulastiklari bilgi, bir tevil tir olarak kabul edilmektedir.\nBu parçada bahsedilen tevil tiirli aşağıdakilerden hangisi kapsaminda degerlendirilmektedir?",
+      "stem": "Kur'an tefsiriyle alakalı öne gikan kavramlardan biri tevildir. Bu kavram genel olarak farklı anlamlara gelme ihtimali olan ayetleri zahirinden koparmadan yorumlamak şeklinde tanımlanmaktadır. Kaynaklarda tevilin kendine 6zgü farklı türlerinin bulunduğu da ifade edilmektedir. Örneğin bazı-4yetlerle alakalı sufilerin keşif ve ilham yoluyla ulaştıkları bilgi, bir tevil tir olarak kabul edilmektedir.\nBu parçada bahsedilen tevil türli aşağıdakilerden hangisi kapsamında değerlendirilmektedir?",
       "options": {
         "A": "İrfani",
-        "B": "Beyani",
+        "B": "Beyanı",
         "C": "Burhani",
         "D": "Lügavi",
         "E": "İçtimai"
@@ -1128,7 +1131,7 @@
       "number": 71,
       "topic": "Tefsir Çeşitleri ve Ekolleri · İşari Tefsir",
       "year": "2024 MBSTS",
-      "stem": "Alimler genel olarak igari tefsirin kabul sartlart arasinda; |. yapilan yorumun ayetin zahiriyle uyumlu olmasi, Il. Kur’an yorumunun véet hilindeyken yapilmasi, Ill. tim mutasawiflarin ayni yoruma ulasmasi,\nIV. ulasilan sonucu destekleyen bir nassin bulunmasi hususlarindan hangilerini gerekli gormiislerdir?",
+      "stem": "Âlimler genel olarak işari tefsirin kabul sartlart arasında; I. yapılan yorumun ayetin zahiriyle uyumlu olması, II. Kur’an yorumunun vecd hâlindeyken yapılması, III. tim mutasavvıfların aynı yoruma ulaşması,\nIV. ulaşılan sonucu destekleyen bir nassın bulunması hususlarından hangilerini gerekli gormüslerdir?",
       "options": {
         "A": "I ve II",
         "B": "I ve IV",
@@ -1176,7 +1179,7 @@
       "number": 74,
       "topic": "Tefsir Çeşitleri ve Ekolleri · Mezhebi Tefsir",
       "year": "2022 DHBT",
-      "stem": "Bir tefsir eserinde bazı ayetlerle ilgili;\n• Allah'ın zatından ayrı hiçbir ezeli sıfatın bulunmadığı,\n• Kur'an'ın mahluk olduğu,\n• istitaatin fiilden önce Rülda mevcut olduğu şeklinde yorumlar bulunmaktadır.\nBu eser aşağıdaki tefsir türlerinden hangisi kapsamında değerlendirilir?",
+      "stem": "Bir tefsir eserinde bazı ayetlerle ilgili;\n• Allah'ın zatından ayrı hiçbir ezeli sıfatın bulunmadığı,\n• Kur'an'ın mahluk olduğu,\n• istitaatin fiilden önce kulda mevcut olduğu şeklinde yorumlar bulunmaktadır.\nBu eser aşağıdaki tefsir türlerinden hangisi kapsamında değerlendirilir?",
       "options": {
         "A": "Fıkhi",
         "B": "Dil bilimsel",
@@ -1192,13 +1195,13 @@
       "number": 75,
       "topic": "Tefsir Çeşitleri ve Ekolleri · Mezhebi Tefsir",
       "year": "2023 KPSS İHL",
-      "stem": "Her insan gibi miifessirlerin de kendilerine ait bir bakis acisi vardir. Dolayisiyla Kur'an’! tefsir ederken bundan bagimsiz olmalart her zaman miimkiin de@ildir. Onlar farkinda olmadan kendi grubunun gé6riisiinti Gne gikarmak, insanlar dogru yola iletmek, Kur'an'in modern bilimlerle ve gagdas gelismelerle uyumlu oldugunu göstermek gibi seboplergoxsien baglamindan kopararak yorumlayabilir. Bundan kaginmak icin yapilmasi gereken, Kur'an'! kendi biitiinliigii içinde, nazil oldugu ortami ve bu ortama sahit olan kisilerin verdigi bilgileri merkeze alarak tefsir etmektir. Bu goriisleri savunan bir kisinin tefsirde aşağıdaki ilkelerden hangisini savunmasi beklenmez?",
+      "stem": "Her insan gibi müfessirlerin de kendilerine ait bir bakış açısı vardır. Dolayısıyla Kur'an’! tefsir ederken bundan bağımsız olmalart her zaman mümkün değildir. Onlar farkında olmadan kendi grubunun gööriisiinti Gne çıkarmak, insanlar doğru yola iletmek, Kur'an'in modern bilimlerle ve çağdaş gelişmelerle uyumlu olduğunu göstermek gibi sebeplerle ayetleri baglamindan kopararak yorumlayabilir. Bundan kaçınmak için yapılması gereken, Kur'an'! kendi bütünlüğü içinde, nazil olduğu ortamı ve bu ortama şahit olan kişilerin verdiği bilgileri merkeze alarak tefsir etmektir. Bu görüşleri savunan bir kişinin tefsirde aşağıdaki ilkelerden hangisini savunması beklenmez?",
       "options": {
         "A": "Kur'an'in, Kur’an'la tefsirine itibar etmek",
         "B": "Mezhebi ve İlmi tefsir metotiarini Gncelemek",
         "C": "Sahabe agiklamalarini dikkate almak",
         "D": "Hadislere basvurmak",
-        "E": "Sebebi nüzul bilgisinden yarartanmak"
+        "E": "Sebebi nüzul bilgisinden yararlanmak"
       },
       "correct": "B",
       "analysis": "MEZHEBİ-KELAMİ: *Kendi mezhep görüşünü esas alır *Şia, mutezile, harici ekol. Olduğu için bu görüşleri savunan kişi ile ters düşer"
@@ -1256,7 +1259,7 @@
       "number": 79,
       "topic": "Tefsir Çeşitleri ve Ekolleri · Mevzui (Konulu) Tefsir",
       "year": "2022 KPSS",
-      "stem": "Okuduğu Kur'an mealinde şefaat konusunun çeşitli ayetlerde geçtiğini fark eden Arif, tefsir öğretmenine şefaatin Kur’an’da ne şekilde ele alındığına dair bilgi sahibi olmak istediğini söyler ve kendisine, bu konuyu bütüncül ve sistematik olarak ele alan bir eser tavsiye etmesini ister.\nBuna göre öğretmenin Arif'e aşağıdaki tefsir türlerinden hangisini öncelikli olarak tavsiye etmesi beklenir?",
+      "stem": "Okuduğu Kur'an mealinde şefaat konusunun çeşitli ayetlerde geçtiğini fark eden Arif, tefsir öğretmenine şefaatin Kur’an’da ne şekilde ele alındığına dair bilgi sahibi olmak istediğini söyler ve kendisine, bu konuyu bütüncül ve sistematik olarak ele alan bir eser tavsiye etmesini ister.\nBuna göre öğretmenin Arif'\n• aşağıdaki tefsir türlerinden hangisini öncelikli olarak tavsiye etmesi beklenir?",
       "options": {
         "A": "Mezhebi",
         "B": "İçtimai",
@@ -1276,7 +1279,7 @@
       "options": {
         "A": "Kummi'nin Tefsirü'l-Kummi'si",
         "B": "Tusi'nin Tefsirü't-Tibyan'ı",
-        "C": "Tabersi'nin Mecmau'l-Beyan fi Tefsini'l-Kur'an'ı",
+        "C": "Tabersi'nin Mecmau'l-Beyan fi Tefsiri'l-Kur'an'ı",
         "D": "Tabatabai'nin el-Mizan fi Tefsiri'l-Kur'an'ı",
         "E": "Beyzavi'nin Envarü't-Tenzil ve Esrarü't-Tevil'i"
       },
@@ -1320,10 +1323,10 @@
       "number": 83,
       "topic": "Tefsir Çeşitleri ve Ekolleri · Karma Sorular",
       "year": "2024 MBSTS",
-      "stem": "Cagdas dönemde Misliimantlarin yasadig) İlmi ve siyasi sorunlar, birgok Misliiman 4lİlmi diçindirmistir. Bu Alimler 6ncelikle Kur’an'a basvurmus ve ondan hareketle toplumsal sorunlara ¢éziim bulmaya galigmislardir. Bu gabalar sonucunda modem dönemde igtimai, İlmi, mevzui gibi jetsuntirier! ortaya cikmistir. Bu turlerin kendilerine has y6ntem ve yaklasimlari olmakla birlikte genellikle benzer baz: kabul ve ilkelere sahip olduklar séylenebilir. AsaGidakilerden hangisi bu kabul ve ilkeler arasinda sayilamaz?",
+      "stem": "Çağdaş dönemde Mislümantlarin yasadig) İlmi ve siyasi sorunlar, birçok Mislüman 4lİlmi düşündürmüştür. Bu Âlimler öncelikle Kur’an'a basvurmus ve ondan hareketle toplumsal sorunlara çözüm bulmaya galigmislardir. Bu gabalar sonucunda modern dönemde içtimai, İlmi, mevzui gibi tefsir türleri ortaya çıkmıştır. Bu türlerin kendilerine has yöntem ve yaklaşımları olmakla birlikte genellikle benzer baz: kabul ve ilkelere sahip olduklar söylenebilir. Aşağıdakilerden hangisi bu kabul ve ilkeler arasında sayilamaz?",
       "options": {
-        "A": "Kur'an’: nazil oldugu ortam: dikkate alarak ¢6zGmlemek",
-        "B": "Kur'an'in batini yondnd éne gikartmak",
+        "A": "Kur'an’: nazil olduğu ortam: dikkate alarak çözGmlemek",
+        "B": "Kur'an'in batini yondnd öne gikartmak",
         "C": "Mezhebi kaygilardan uzak durmak",
         "D": "Dilsel ve edebi tahlilleri ikinci plana itmek",
         "E": "Kur'an‘in hidayet yonind vurgulamak"
@@ -1342,7 +1345,7 @@
         "B": "Beyzavi- Envaru't-Tenzil",
         "C": "Nesefî- Medariku't-Tenzil",
         "D": "Maturidi- Te'vilat",
-        "E": "Süyutied-Dürru'l-Mensur"
+        "E": "Süyuti – ed-Dürrü'l-Mensur"
       },
       "correct": "E",
       "analysis": ""
@@ -1400,7 +1403,7 @@
       "number": 88,
       "topic": "Tefsir Çeşitleri ve Ekolleri · Tefsir Eserleri ve Müellifler",
       "year": "2020 KPSS-DKAB",
-      "stem": "Kelam ve fıkıh yönüyle bilinen Beyzavi asıl şöhretini Envarü't-Tenzil ve Esrarü'tTevil adlı tefsir eserine borçludur. Bu tefsirini yazarken pek çok kaynaktan yararlanmakla birlikte özellikle Kur'an'ın icazını, lafız ve terkiplerin edebî tahlilini, lugat ve belâgat kaidelerini öne çıkarma gibi hususlarda kendisinden önce yaşamış bir müfessirin eserinden oldukça etkilenmiştir. Öyle ki Beyzavi'nin tefsiri, bu eserin özeti olarak görülmüştür.\nBuna göre Beyzavi'nin etkilendiği bu eser aşağıdakilerden hangisidir?",
+      "stem": "Kelam ve fıkıh yönüyle bilinen Beyzavi asıl şöhretini Envarü't-Tenzil ve Esrarü't-Tevil adlı tefsir eserine borçludur. Bu tefsirini yazarken pek çok kaynaktan yararlanmakla birlikte özellikle Kur'an'ın icazını, lafız ve terkiplerin edebî tahlilini, lugat ve belâgat kaidelerini öne çıkarma gibi hususlarda kendisinden önce yaşamış bir müfessirin eserinden oldukça etkilenmiştir. Öyle ki Beyzavi'nin tefsiri, bu eserin özeti olarak görülmüştür.\nBuna göre Beyzavi'nin etkilendiği bu eser aşağıdakilerden hangisidir?",
       "options": {
         "A": "Zemahşeri'nin el-Keşşafı",
         "B": "Ebussuud'un İrşadü’l-Akli's-Selim'i",
@@ -1418,7 +1421,7 @@
       "year": "2020 KPSS-DKAB",
       "stem": "Dirayet tefsirinin önde gelen temsilcilerinden;\n• ayetleri çeşitli ilimlerle ilişkilendirerek açıklayan,\n• kelam ve tefsir başta olmak üzere farklı alanlarda eserler yazan,\n• Mefatihu’l-Gayb adlı eseri ile meşhur olan Müfessir aşağıdakilerden hangisidir?",
       "options": {
-        "A": "Ebu’l-Berekat en-Nefesi",
+        "A": "Ebü'l-Berekât en-Nesefî",
         "B": "Fahreddin Razi",
         "C": "İbn Kesir",
         "D": "Mukatil b. Süleyman",
@@ -1448,13 +1451,13 @@
       "number": 91,
       "topic": "Tefsir Çeşitleri ve Ekolleri · Tefsir Eserleri ve Müellifler",
       "year": "2022 KPSS",
-      "stem": "\"Biyografi kitapları kıraat, hadis, tarih gibi ilimlerde otorite kabul edildiğimi ve fıkıhta müçtehit seviyesinde olduğumu yazmaktadır. Tarihu'l-Ümem ve'l-Muluk adlı tarih kitabımın yanı sıra oldukça hacimli bir tefsir kitabım vardır. Camiul Beyan adlı bu eserimde tefsirini yaptığım ayetle ilgi sahabe ve tabiundan gelen rivayetleri senedlerini belirtmek suretiyle naklettikten sonra 'Bu görüşler içerisinde doğruya en yakın olan şudur...' diye söze girer ve ayetin tefsiriyle ilgili kendi tercihimi beliririm.\" Canlandırma yapılarak görüşlerinden bahsedilen müfessir aşağıdakilerden hangisidir?",
+      "stem": "\"Biyografi kitapları kıraat, hadis, tarih gibi ilimlerde otorite kabul edildiğimi ve fıkıhta müçtehit seviyesinde olduğumu yazmaktadır. Tarihu'l-Ümem ve'l-Muluk adlı tarih kitabımın yanı sıra oldukça hacimli bir tefsir kitabım vardır. Camiul Beyan adlı bu eserimde tefsirini yaptığım ayetle ilgi sahabe ve tabiundan gelen rivayetleri senedlerini belirtmek suretiyle naklettikten sonra 'Bu görüşler içerisinde doğruya en yakın olan şudur...' diye söze girer ve ayetin tefsiriyle ilgili kendi tercihimi belirtirim.\" Canlandırma yapılarak görüşlerinden bahsedilen müfessir aşağıdakilerden hangisidir?",
       "options": {
         "A": "Mukatil",
         "B": "İbn Kesir",
         "C": "Taberi",
         "D": "Maturidi",
-        "E": "Ibn Ebi Hatim"
+        "E": "İbn Ebi Hatim"
       },
       "correct": "C",
       "analysis": ""
@@ -1485,7 +1488,7 @@
         "A": "Elmalılı Hamdi Yazır",
         "B": "Ebu's-Suud Efendi",
         "C": "Mehmed Vehbi Efendi",
-        "D": "Ismail Hakkı Bursevi",
+        "D": "İsmail Hakkı Bursevi",
         "E": "Ömer Nasuhi Bilmen"
       },
       "correct": "B",
@@ -1512,7 +1515,7 @@
       "number": 95,
       "topic": "Tefsir Çeşitleri ve Ekolleri · Tefsir Eserleri ve Müellifler",
       "year": "2023 MBSTS",
-      "stem": "Tefsir eserieri ve miellifleriyle ilgili; |. Irsad0'l-Akli's-Selim — Ebussuud Efendi, Il. ed-Dérri'l-Mensur = Siyuti,\nI. Hak Dini Kuran Dill Muhammed Hamidullah eslestirmelerinden hangileri dogru bir şekilde verİlmistir?",
+      "stem": "Tefsir eserleri ve miellifleriyle ilgili; I. Irşadu'l-Akli's-Selim — Ebussuud Efendi, II. ed-Dürrü'l-Mansur – Süyuti,\nI. Hak Dini Kur'an Dili – Muhammed Hamidullah eşleştirmelerinden hangileri doğru bir şekilde verilmiştir?",
       "options": {
         "A": "Yalnız I",
         "B": "Yalnız III",
@@ -1528,11 +1531,11 @@
       "number": 96,
       "topic": "Tefsir Çeşitleri ve Ekolleri · Tefsir Eserleri ve Müellifler",
       "year": "2023 MBSTS",
-      "stem": "Taberi'nin Camiu'l-Beyan adli eseriyle ilgili olarak; |. Kiraat farkhliklarina yer vermistir. ll. Israiliyattan uzak d ur. Il. Arap siirinden ps sa\nIV. Fikhi tahlillerde bulunmustur. yargilarindan hangileri dogrudur?",
+      "stem": "Taberî'nin Camiu'l-Beyan adlı eseriyle ilgili olarak; I. Kıraat farkhliklarina yer vermiştir. II. Israiliyattan uzak durmuştur. II. Arap şiirinden yararlanmıştır.\nIV. Fıkh-ı tahlillerde bulunmuştur. yargılarından hangileri doğrudur?",
       "options": {
         "A": "I ve II",
-        "B": "I ve IIl",
-        "C": "I, II ve IV",
+        "B": "I ve III",
+        "C": "I, III ve IV",
         "D": "I, II ve IV",
         "E": "I ve IV"
       },
@@ -1544,13 +1547,13 @@
       "number": 97,
       "topic": "Tefsir Çeşitleri ve Ekolleri · Tefsir Eserleri ve Müellifler",
       "year": "2023 MBSTS",
-      "stem": "Tefsir edebiyati icerisinde; e akli degerlendirmelere siklikla yer verilen, e midellifinin mezhebi rusierini yansitan, lugavi yénii giicld olan?’ e Beyzavi'nin Envari't-Tenzil adli eserinde kendisinden cok¢a istifade edilen eser aşağıdakilerden hangisidir?",
+      "stem": "Tefsir edebiyatı içerisinde;\n• akli değerlendirmelere sıklıkla yer verilen,\n• midellifinin mezhebi görüşlerini yansıtan, lugavi yönü gücld olan?’\n• Beyzavi'nin Envari't-Tenzil adlı eserinde kendisinden çokça istifade edilen eser aşağıdakilerden hangisidir?",
       "options": {
         "A": "Tabersi'nin Mecmau'l-Beyan'ı",
         "B": "Zemahşeri'nin el-Keşşaf'ı",
         "C": "Ebu Hayyan'ın el-Bahrü'l-Muhit'i",
-        "D": "Fahreddin Razi'nin Mefatihu'l-Gayb'ı",
-        "E": "Nesefi'nin Medarikü't-Tenzil'i"
+        "D": "Fahreddin Râzî'nin Mefatihu'l-Gayb'ı",
+        "E": "Nesefî'nin Medarikü't-Tenzil'i"
       },
       "correct": "B",
       "analysis": ""
@@ -1560,12 +1563,12 @@
       "number": 98,
       "topic": "Tefsir Çeşitleri ve Ekolleri · Tefsir Eserleri ve Müellifler",
       "year": "2023 KPSS DKAB",
-      "stem": "Siraz bas kadiligi görevinde bulundum. Tefsir alaninda XIll. yazyilda yazdigim eserde ayetleri agiklarken itikadi konularda Ehlisiinnet'in, fikhi konularda Safii’nin gGriislerini benimserim. En cok yararlandigim tefsirlerin basinda el-Kegssaf gelmekle birlikte ondaki Mutezili fikirlere katiImam. Hatta bu yéniiyle onu gogu kez elestiririm. Ara sira Israiliyata yer verdigim ve surelerin faziletine dair mevzu rivayetleri naklettigim için elestirilirim. Osmanli medreselerinde okutulan tefsirim hakkinda birgok serh ve hasiye yazİlmistir. Kendisini bu şekilde anlatan mifessir ve tefsiri aşağıdakilerden hangisidir?",
+      "stem": "Siraz baş kadiliği görevinde bulundum. Tefsir alanında Xııı. yazyilda yazdigim eserde ayetleri agiklarken itikadi konularda Ehlisiinnet'in, fıkhi konularda Şafü’nin gGrüslerini benimserim. En çok yararlandigim tefsirlerin başında el-Keşşaf gelmekle birlikte ondaki Mutezili fikirlere katiImam. Hatta bu yönüyle onu çoğu kez elestiririm. Ara sira İsrailiyata yer verdiğim ve surelerin faziletine dair mevzu rivayetleri naklettigim için elestirilirim. Osmanlı medreselerinde okutulan tefsirim hakkında birçok şerh ve hasiye yazılmıştır. Kendisini bu şekilde anlatan mifessir ve tefsiri aşağıdakilerden hangisidir?",
       "options": {
         "A": "Ebu Hayyan el-Endelüsi — el-Bahrü'l-Muhit",
-        "B": "Ebu'l-Berekat en-Nesefi — Medarikü't-Tenzil",
+        "B": "Ebu'l-Berekat en-Nesefî — Medarikü't-Tenzil",
         "C": "Beyzavi — Envarü't-Tenzil ve Esrarü't-Tevil",
-        "D": "Fahreddin Razi — Mefatihu’l-Gayb",
+        "D": "Fahreddin Râzî — Mefatihu’l-Gayb",
         "E": "İbn Kesir — Tefsirü'l-Kur'ani'l-Azim"
       },
       "correct": "C",
@@ -1576,7 +1579,7 @@
       "number": 99,
       "topic": "Tefsir Çeşitleri ve Ekolleri · Tefsir Eserleri ve Müellifler",
       "year": "2024 MBSTS",
-      "stem": "Ebi'l-Leys es-Semerkandi, Tefsird!-Kuranil-Azim adlt eserinde; e ayetlerdeki kelimelerin kinaye ve mecaz yénlerine isaret etmis, « Hz. Muhammed, sahabe, tabiun ve daha sonrakilerin tefsire dair rivayetlerini aktarmis, « yeri geldikce i aide zikretmis, « kendi mesrebini te e yansitarak ziht ve zikir kavramlarini agiklarken bazi ariflerin sézlerini nakletmis, e uyguladigi yöntemden hareketle kendi akli muhakemesini ve bilgisini tefsire hakim kİlmistir.\nBuna göre Semerkandi’nin tefsirinin hangi yoniine igaret edilmemistir?",
+      "stem": "Ebi'l-Leys es-Semerkandi, Tefsirü'l-Kur'ani'l-Azim adlt eserinde;\n• ayetlerdeki kelimelerin kinaye ve mecaz yönlerine işaret etmiş, « Hz. Muhammed, sahabe, tabiun ve daha sonrakilerin tefsire dair rivayetlerini aktarmis, « yeri geldikçe kıraat farklılıklarını zikretmis, « kendi meşrebini tefsire yansitarak ziht ve zikir kavramlarını agiklarken bazı ariflerin sözlerini nakletmiş,\n• uyguladığı yöntemden hareketle kendi akli muhakemesini ve bilgisini tefsire hâkim kılmıştır.\nBuna göre Semerkandi’nin tefsirinin hangi yönüne igaret edilmemiştir?",
       "options": {
         "A": "Rivayet",
         "B": "Lügavi",
@@ -1592,13 +1595,13 @@
       "number": 100,
       "topic": "Tefsir Çeşitleri ve Ekolleri · Tefsir Eserleri ve Müellifler",
       "year": "2024 MBSTS",
-      "stem": "Tefsir alaninda doktora yapan bir arastirmaci, Kadi Abdilcebbar’a ait Mitesabihi'l-Kuran adli eseri incelemis ve bu tefsirde éne a bazi hususlan not almistir. re M Asagidakilerden hangisi bu arastirmacinin not aldigi hususlar arasinda gösterilemez?",
+      "stem": "Tefsir alanında doktora yapan bir araştırmacı, Kadi Abdülcebbar’a ait Müteşabihü'l-Kur'an adlı eseri incelemiş ve bu tefsirde öne çıkan bazı hususlan not almıştır.\nAşağıdakilerden hangisi bu araştırmacının not aldığı hususlar arasında gösterilemez?",
       "options": {
-        "A": "Inang konulan dzerinde yogunlasilmasi",
+        "A": "İnanç konulan dzerinde yogunlasilmasi",
         "B": "Rivayetlere ihtiyath yaklasilmasi",
-        "C": "Miatesabihlerin yorumlanmasindan kaginilmasi",
-        "D": "Akilci bir anlayiçin benimsenmesi",
-        "E": "Kur'an': Kuran'la agikiama yöntemine basvurulmas!"
+        "C": "Müteşabihlerin yorumlanmasindan kaginilmasi",
+        "D": "Akılcı bir anlayışın benimsenmesi",
+        "E": "Kur'an': Kuran'la agikiama yöntemine başvurulması"
       },
       "correct": "C",
       "analysis": "MÜTEŞÂBİHÜ’l-KUR’ÂN: Kādî Abdülcebbâr’ın (ö. 415/1025) müteşâbih kabul ettiği bazı Kur’an âyetlerini inceleyip yorumladığı eseri. Kur’an’ın muhkem âyetlerini müteşâbihlerinden ayırmak ve bunların doğru şekilde anlaşılmasını sağlamak amacıyla kaleme aldığını belirtmekle beraber adıyla ilgili herhangi bir beyanda bulunmamaktadır. Müellif cebir taraftarlarının ileri sürdükleri görüşlere mesnet olmak üzere tutundukları âyetlerin zâhirî mânalarının kendilerini desteklemediği şeklinde kitabının ilk sayfalarında verdiği hükmü yeterince açıkladığını ve bu husustaki izahlarının tefsire dair eserlere dayandığını belirtir. Daha sonra on altı mesele halinde ilcâ (icbâr), teklif, lutuf, mefsedet, tevfik, hızlân, dua gibi konularda Mu‘tezile’nin görüşlerini özetler ve bunların kitabın anlaşılabilmesi için gerekli olduğunu söyler. Böylece eser müteşâbih âyetlerin zikredildiği ve te’villerinin yapıldığı 905 mesele ile tamamlanır. Kādî Abdülcebbâr zâhirî mânaları tevhid ve adalet ilkelerine uygun düşen âyetleri muhkem, bunlara aykırı görünenleri müteşâbih kabul eder. Müteşâbih âyetleri mushaf tertibi içinde ele alarak kendi mezhebinin prensipleri istikametinde değerlendirir, düşüncelerine aykırı bulduğu görüşlere cevap vermek üzere değişik yöntemlerle te’viller yapar. Bu yöntemlerden biri Kur’an’ı Kur’an’la yorumlamaktır. Tevhid ve adlin gerekliliği çerçevesinde Kur’an’ın delil oluşu aklî bir bilgiye dayanması ile mümkündür. Aksi takdirde bir kısır döngü oluşur. İkinci yöntem müteşâbihlerin aklî delillere başvurularak açıklanması şeklidir. İslâm âlimlerinin Kur’an’da anlamsız herhangi bir şey bulunmadığı, onda mevcut her âyetin mutlaka bir mânaya delâlet ettiği, muhkemi veya müteşâbihiyle birlikte bütün âyetlerin aklî delile uygun biçimde anlaşılması gerektiği konusundaki görüş birliğine dikkat çekerek ilâhî hitaptaki kasd ve muradın bilinmesinde aklın rolüne büyük önem atfeder. İlâhî hitabın bu yolla anlaşılması sırasında ileri sürülebilecek “keyfî tutum” eleştirilerine karşı “dil dışı karîneler” olarak vasıflandırdığı Hz. Peygamber’in açıklamaları ve ulemânın icmâı gibi hususları dile getirir."
@@ -1627,7 +1630,7 @@
       "stem": "Kutsal metinler, kendine özgü anlatım tarzıyla muhatapta bir bilinç farklılaşması oluşturmaya çalışır. Bu açıdan Kur'an'a göz atıldığında inançsızlık hakkındaki ifadeler, cennet ve cehennem tasvirleri gibi bazı anlatıların son derece canlı olduğu gözlemlenir.\nBu parçada bahsedilen hususu inceleyen Kur'an ilmi aşağıdakilerden hangisidir?",
       "options": {
         "A": "Aksamü'l-Kur'an",
-        "B": "Fevatihü'ssüver",
+        "B": "Fevatihü's-süver",
         "C": "Münasebatü'l-Kur'an",
         "D": "Tekrarü'l-Kur'an",
         "E": "Üslubü'l-Kur'an"
@@ -1768,7 +1771,7 @@
       "number": 111,
       "topic": "Kur'an İlimleri · Mübhematü'l-Kur'an",
       "year": "2023 KPSS DKAB",
-      "stem": "“Alt istiine gelmis bir sehre ugrayan kimseyi (g6rmedin mi)? O ‘Allah, buray! dlİlmiinden sonra nasil diriltecek (acaba)?’ demisti. Bunun iizerine, Allah onu éldiiriip ylizyil 6li birakti, sonra diriltti ve ona sordu: ‘Ne kadar (61) kaldin?’ O, ‘Bir giin veya bir giinden daha az kaldim.' diye cevap verdi,./’{Bakara, 2:259) ayetinde sehre ugrayan kisinin isml agikga séylenmemis, yerine zamir kullanİlmistir.\nBu parçada bahsedilen hususu arastiran Kur’an İlmi aşağıdakilerden hangisidir?",
+      "stem": "“Alt istüne gelmiş bir şehre uğrayan kimseyi (görmedin mi)? O ‘Allah, burayı ölümünden sonra nasıl diriltecek (acaba)?’ demişti. Bunun üzerine, Allah onu öldürüp ylizyil 6li bıraktı, sonra diriltti ve ona sordu: ‘Ne kadar (61) kaldin?’ O, ‘Bir gün veya bir günden daha az kaldim.' diye cevap verdi,./’{Bakara, 2:259) ayetinde şehre uğrayan kişinin ismi açıkça söylenmemis, yerine zamir kullanılmıştır.\nBu parçada bahsedilen hususu araştıran Kur’an âlimi aşağıdakilerden hangisidir?",
       "options": {
         "A": "Mübhematü'l-Kur'an",
         "B": "Nasih ve mensuh",
@@ -1783,14 +1786,14 @@
       "id": "tf-112",
       "number": 112,
       "topic": "Kur'an İlimleri · Garibü'l-Kur'an",
-      "year": "2020 DHBT-2 Ö. L",
-      "stem": "isans: Kur’an-ı Kerim’de yabancı dil ve lehçelere ait kelimelerinin bulunmasının temel sebebi aşağıdakilerden hangisidir?",
+      "year": "2020 DHBT-2 Lisans",
+      "stem": "Kur’an-ı Kerim’de yabancı dil ve lehçelere ait kelimelerinin bulunmasının temel sebebi aşağıdakilerden hangisidir?",
       "options": {
         "A": "Müslümanların farklı dilleri araştırmaya sevk edilmesi",
         "B": "Farklı milletlerin ilgisinin Kur’an’a çekilmesi",
         "C": "Kur’an’ın evrensel olduğunun gösterilmesi",
         "D": "Kur’an’ın ifade gücünün arttırılmak istenmesi",
-        "E": "Kültürel etkileşimlerle yabancı kelimelerin Arapça ’ya girmesi"
+        "E": "Kültürel etkileşimlerle yabancı kelimelerin Arapçaya girmesi"
       },
       "correct": "E",
       "analysis": "ÜSLUBU’L-KUR’AN: Üslûbü’l-Kur’ân’la kastedilen de gerek kelimelerin seçimi gerekse cümle yapısında Kur’an’ın kendine özgü anlatım tarzıdır MÜNASEBATÜ'L-KUR'AN: Âyetler ve sûreler arasındaki anlam ilişkisi ve bunu inceleyen bilim dalı. GARİBÜ’L-KURAN: Az kullanılması, başka dilden gelen(ebben) kelimelerin açıklanması. MÜTEŞABİHÜ’L-KURAN: Birden fazla mana taşıyan ayetlerin yorumlanması. AKSAMÜ’L-KUR’AN: Kur’ân-ı Kerîm’deki yeminler ve bu yeminlerden bahseden ilim. VÜCUH VE NEZAİR: Kur’an’da bir kelimenin farklı yerlerde kazandığı değişik mânaları mükerrerleriyle birlikte inceleyen bilim dalı İCAZÜ’L-KUR’AN: “Kur’an’ın, sahip bulunduğu edebî üstünlük ve muhteva zenginliği sebebiyle benzerinin meydana getirilememesi özelliği”"
@@ -1816,7 +1819,7 @@
       "number": 114,
       "topic": "Kur'an İlimleri · Garibü'l-Kur'an",
       "year": "2018 DHBT-2 O.Ö",
-      "stem": "İmam Şafii ve Taberi gibi bazı alimler, “Anlayasınız diye biz onu, Arapça bir Kur’an olarak indirdik.” (Yusuf, 12:2) ayetini delil getirerek Kur’an’da Arapça dışında bir kelime olmadığını ileri sürmüşlerdir. Buna karşılık bazı alimler ise diller arası etkileşimin doğal olduğunu kabul ederek Arapça ‘ya diğer dillerden bazı kelimelerin geçtiğini, bu türden kelimelerin Kur’an’da yer aldığını ve bunun da Kur’an’ın Arapça olması gerçeğini değiştirmeyeceğini ifade etmişlerdir.\nBu parçada bahsedilen hususu inceleyen Kur’ân ilmi aşağıdakilerden hangisidir?",
+      "stem": "İmam Şafii ve Taberi gibi bazı alimler, “Anlayasınız diye biz onu, Arapça bir Kur’an olarak indirdik.” (Yusuf, 12:2) ayetini delil getirerek Kur’an’da Arapça dışında bir kelime olmadığını ileri sürmüşlerdir. Buna karşılık bazı alimler ise diller arası etkileşimin doğal olduğunu kabul ederek Arapçaya diğer dillerden bazı kelimelerin geçtiğini, bu türden kelimelerin Kur’an’da yer aldığını ve bunun da Kur’an’ın Arapça olması gerçeğini değiştirmeyeceğini ifade etmişlerdir.\nBu parçada bahsedilen hususu inceleyen Kur’ân ilmi aşağıdakilerden hangisidir?",
       "options": {
         "A": "Vücuh ve nezair",
         "B": "Garibü’l-Kur’an",
@@ -1835,7 +1838,7 @@
       "stem": "Farklı dillerden bazı kelimelerin Kuran'da yer aldığını belirten bir araştırmacı, Nuh suresinde ilah adı olarak geçen Vedd ile Süva tabirlerinin Hint menşeli olduğu iddiasında bulunmaktadır. Ona göre bu tabirler Sanskritçede \"bilge, hikmet\" manasına gelen \"veda\" ile \"yüce, güçlü\" anlamındaki \"siva\" kelimelerinden türemiştir. Bu kanaatin aksine sözü edilen ilahların Nuh Peygamber'in kavminin taptığı putların adları olduğu şeklindeki değerlendirmeler daha ağır basmaktadır.\nBu parçada bahsedilen durumu inceleyen Kur'an ilmi aşağıdakilerden hangisidir?",
       "options": {
         "A": "Vücuh ve nezair",
-        "B": "İcazül'l-Kur'an",
+        "B": "İ'cazü'l-Kur'an",
         "C": "Nasih ve mensuh",
         "D": "Müşkilü'l-Kur'an",
         "E": "Garibü'l-Kur'an"
@@ -1880,7 +1883,7 @@
       "number": 118,
       "topic": "Kur'an İlimleri · Vücuh ve Nezair",
       "year": "2020 KPSS-DKAB",
-      "stem": "Kur'an-ı Kerim'de bulunan bazı kelimeler birden çok anlama sahiptir. Öyle ki bir kelimenin bir ayetteki manasıyla aynı kelimenin diğer ayetlerde geçen manası farklı olabilmektedir. Bu durum tefsir ilminde \"vücuh\" kavramıyla ifade edilir. Örneğin bazı müfessirlere göre hüda kelimesi türevleri ile birikte on yedi farklı anlamda kullanılmıştır. Beyan, iman, delil ve peygamber bu anlamlardan bazılarıdır. Aşağıdakilerden hangisi bu parçada bahsedilen kelimelerden biri değildir?",
+      "stem": "Kur'an-ı Kerim'de bulunan bazı kelimeler birden çok anlama sahiptir. Öyle ki bir kelimenin bir ayetteki manasıyla aynı kelimenin diğer ayetlerde geçen manası farklı olabilmektedir. Bu durum tefsir ilminde \"vücuh\" kavramıyla ifade edilir. Örneğin bazı müfessirlere göre hüda kelimesi türevleri ile birlikte on yedi farklı anlamda kullanılmıştır. Beyan, iman, delil ve peygamber bu anlamlardan bazılarıdır. Aşağıdakilerden hangisi bu parçada bahsedilen kelimelerden biri değildir?",
       "options": {
         "A": "Islah",
         "B": "Zulüm",
@@ -2008,7 +2011,7 @@
       "number": 126,
       "topic": "Kur'an İlimleri · Vücuh ve Nezair",
       "year": "2023 MBSTS",
-      "stem": "Her dilde oldugu gibi Arapca’da da es sesli ve es anlamli kelimeler vardir. Dilin bu 6zelligi Kur'an’a da yansİlmistir. Oregin “af kelimesi bagislama, harcamada orta yolu tutma ve ihsanda bulunma gibi farkli manalara GeimeltedioFunedente bu tir kelimelerin gectigi ayetl dogru anlasilabilmesi için hangi anlamda kullanildiçinin bilinmesi gerekir.\nBu parçada bahsedilen husus aşağıdaki ilim dallanndan hangisiyle iliskilidir?",
+      "stem": "Her dilde olduğu gibi Arapça’da da es sesli ve es anlamlı kelimeler vardır. Dilin bu özelliği Kur'an’a da yansımıştır. Oregin “af kelimesi bağışlama, harcamada orta yolu tutma ve ihsanda bulunma gibi farklı manalara gelmektedir. Bu nedenle bu tir kelimelerin geçtiği ayeti doğru anlasilabilmesi için hangi anlamda kullanildiçinin bilinmesi gerekir.\nBu parçada bahsedilen husus aşağıdaki ilim dallanndan hangisiyle ilişkilidir?",
       "options": {
         "A": "Münasebatü'l-Kur'an",
         "B": "Vücuhü'l-Kur'an",
@@ -2024,7 +2027,7 @@
       "number": 127,
       "topic": "Kur'an İlimleri · Vücuh ve Nezair",
       "year": "2023 KPSS İHL",
-      "stem": "— -2023KPSSIHE Kur'an-1 Kerim'de cesitli anlamlarda kullanilan kelimeler bulunmaktadir. “...O halde, kim tagutu tanimayip Allah'a inanirsa kopmak bilmeyen sapasaglam bir kulpa yapismistir...” (Bakara, 2:256); “Andolsun biz, her timmete ‘Allah’a kulluk edin, taguttan kaginin.’ diye peygamber génderdik...” (Nahl. 16:36) gibi farkli ayetlerde gegen tagut keliniesi bu duruma 6rmek verilebilir. S6z Konusu kelime; miifessirlerce gectidi ayetlerde “seytan’, “nefis”, “put” gibi gesitli sekillerde aciklanmistir.\nBu parçada bahsedilen hususu inceleyen Kur’an İlmi aşağıdakilerden hangisidir?",
+      "stem": "— -2023KPSSIHE Kur'an-ı Kerim'de çeşitli anlamlarda kullanılan kelimeler bulunmaktadır. “...O halde, kim tagutu tanimayip Allah'a inanirsa kopmak bilmeyen sapasaglam bir kulpa yapismistir...” (Bakara, 2:256); “Andolsun biz, her timmete ‘Allah’a kulluk edin, taguttan kaginin.’ diye peygamber gönderdik...” (Nahl. 16:36) gibi farklı ayetlerde gegen tagut kelimesi bu duruma 6rmek verilebilir. Söz Konusu kelime; müfessirlerce geçtiği ayetlerde “şeytan’, “nefis”, “put” gibi çeşitli şekillerde açıklanmıştır.\nBu parçada bahsedilen hususu inceleyen Kur’an âlimi aşağıdakilerden hangisidir?",
       "options": {
         "A": "Mübhematü'l-Kur'an",
         "B": "Mücmel ve mübeyyen",
@@ -2104,11 +2107,11 @@
       "number": 132,
       "topic": "Kur'an İlimleri · Aksamü'l-Kur'an",
       "year": "2023 KPSS DKAB",
-      "stem": "e “O, gékten bir su indirmistir de vadiler kendi miktarlarinca sel olmustur. Sel de yiize cikan bir k6pik yiiklenip gétirmiistiir. Bir ziynet veya meta aramak için ateste Uizerine (kériikleyip) yaktiklar geylerden (madenlerden) de bunun gibi bir k6piik (posa) hasil olur. iste Allah, hak ile batil béyle carpistirir. Ama képiik atilir gider. Insanlara fayda verecek olan seye gelince iste bu, yeryiiziinde kalir...” (Rad, 13:17) e “Giines’e ve onun aydinliçina andolsun, onu izlediçinde Ay’a andolsun, onu ortaya cikardiçinda giindiize andolsun, onu biiriidiigiinde geceye andolsun, gége ve onu bina edene andolsun, yere ve onu yayip déseyene andolsun.” (Sems, 91:1-6)\nVerilen ayetleri dogru anlamak isteyen bir kisinin miracaat etmesi gereken Kur’an ilimleri asaGidakilerin hangisinde sirasiyla verİlmistir?",
+      "stem": "“O, gökten bir su indirmistir de vadiler kendi miktarlarinca sel olmuştur. Sel de yüze çıkan bir köpik yüklenip götirmüstür. Bir ziynet veya meta aramak için ateste Uizerine (körükleyip) yaktiklar geylerden (madenlerden) de bunun gibi bir köpük (posa) hasil olur. işte Allah, hak ile batıl böyle carpistirir. Ama köpük atilir gider. İnsanlara fayda verecek olan şeye gelince işte bu, yeryüzünde kalır...” (Red, 13:17)\n• “Güneş’\n• ve onun aydinliğine andolsun, onu izlediçinde Ay’a andolsun, onu ortaya cikardiçinda gündüze andolsun, onu bürüdüğünde geceye andolsun, göge ve onu bina adana andolsun, yere ve onu yayip döseyene andolsun.” (Şems, 91:1-6)\nVerilen ayetleri doğru anlamak isteyen bir kişinin müracaat etmesi gereken Kur’an ilimleri aşağıdakilerin hangisinde sırasıyla verilmiştir?",
       "options": {
         "A": "Aksamü'l-Kur'an — Vücuh ve nezair",
         "B": "İ'cazü'l-Kur'an - Nasih ve mensuh",
-        "C": "Emsalü'l-Kur'an —- Aksamü'l-Kur'an",
+        "C": "Emsalü'l-Kur'an – Aksamü'l-Kur'an",
         "D": "İ'cazü'l-Kur'an - Vücuh ve nezair",
         "E": "Emsalü'l-Kur'an - İ'cazü'l-Kur'an"
       },
@@ -2167,8 +2170,8 @@
       "id": "tf-136",
       "number": 136,
       "topic": "Kur'an İlimleri · Huruf-ı Mukattaa",
-      "year": "2020 DHBT-2 Ö. L",
-      "stem": "isans: Nasıl ki bir vadiye veya bir tarlaya sulama esnasında nehrin suyunun tamamı verilmeyip azar azar verilirse Allah katındaki ilim denizinden de Allah'ın elçilerine gereği kadar verilmiştir. Bu sebeple melekler, peygamberler ve âlimlerin de bilmediği birtakım sırlar vardır. Hiç kimse kendisine verilenden başkasını öğrenmeye güç yetiremez. Zira akıl tam ve mükemmel değildir. Göz güneş ışığına tahammül edemediği gibi akıl da sırlara tahammül edemez. Bu ifadelerle Fahreddin Razi'nin aşağıdaki hususların hangisinden bahsettiği söylenebilir?",
+      "year": "2020 DHBT-2 Lisans",
+      "stem": "Nasıl ki bir vadiye veya bir tarlaya sulama esnasında nehrin suyunun tamamı verilmeyip azar azar verilirse Allah katındaki ilim denizinden de Allah'ın elçilerine gereği kadar verilmiştir. Bu sebeple melekler, peygamberler ve âlimlerin de bilmediği birtakım sırlar vardır. Hiç kimse kendisine verilenden başkasını öğrenmeye güç yetiremez. Zira akıl tam ve mükemmel değildir. Göz güneş ışığına tahammül edemediği gibi akıl da sırlara tahammül edemez. Bu ifadelerle Fahreddin Razi'nin aşağıdaki hususların hangisinden bahsettiği söylenebilir?",
       "options": {
         "A": "Mübhematü'l-Kur'an",
         "B": "Garibü'l-Kur'an",
@@ -2184,7 +2187,7 @@
       "number": 137,
       "topic": "Kur'an İlimleri · Huruf-ı Mukattaa",
       "year": "2024 MBSTS",
-      "stem": "Hz. Ebu Bekir “Her kitabin bir sirrt vardir. Allah’in Kur’an'daki sirn da sure badiatihda yer alan harflerdir.” sdéziiyle aşağıdakilerin hangisini kastetmistir?",
+      "stem": "Hz. Ebu Bekir “Her kitabın bir sirrt vardır. Allah’in Kur’an'daki sirn da süre başlarında yer alan harflerdir.” sdözüyle aşağıdakilerin hangisini kastetmistir?",
       "options": {
         "A": "Kameri harfleri",
         "B": "Heca harflerini",
@@ -2218,7 +2221,7 @@
       "year": "2022 DHBT 2 Ö.L",
       "stem": "Kur'an-ı Kerim; belagat ve fesahatin en büyük timsali olan, hiç kimse tarafından taklit edilemeyen vahiy mahsulü bir kitaptır. Onun benzersizliği sadece dil ve üslubunda değil; kevnî ilimlerdeki yeri, gaybî haberleri, hiçbir yaratılmışın ona benzer bir eser meydana getiremeyişi gibi özelliklerinde de aranmalıdır. Kur'an'ın bu yönü aşağıdakilerden hangisiyle ilişkilidir?",
       "options": {
-        "A": "I'cazü'l-Kur'an",
+        "A": "İ'cazü'l-Kur'an",
         "B": "Mübhematü'l-Kur'an",
         "C": "Emsalü'l-Kur'an",
         "D": "Aksamü'l-Kur'an",
@@ -2237,8 +2240,8 @@
         "A": "Nasih ve mensuh",
         "B": "Vücuh ve nezair",
         "C": "İ'cazu'l-Kur'an",
-        "D": "Müteşabihü'l-Ku'ran",
-        "E": "Mubhematü'l-Kur'an"
+        "D": "Müteşabihü'l-Kur'an",
+        "E": "Mübhematü'l-Kur'an"
       },
       "correct": "C",
       "analysis": ""
@@ -2248,7 +2251,7 @@
       "number": 141,
       "topic": "Kur'an İlimleri · İcazü'l-Kur'an",
       "year": "2019 KPSS-DKAB",
-      "stem": "Müşrikler Kur'an-ı Kerim'in Allah kelamı olduğunu inkâr ediyor; onu Hz. Muhammed'e birilerinin yazdırdığını, onun bir şiir olduğunu söylüyorlardı. Allah da onları bu iddialarını ispatlamaya çağırıp\"...Eğer doğru söyleyenler iseniz, haydi Allah'tan başka gücünüzün yettiklerini de (yardıma) çağırıp, siz de onun gibi on sure getirin.\"(Hud, 11:13), ve eğer kulumuza (Muhammed'e) indirdiğimiz (Kur'an) hakkında şüphede iseniz, haydi onun benzeri bir sure getirin...\" (Bakara, 2:23) teklifinde bulunmuştu.\nBu parçada anlatılan husus aşağıdaki kavramlardan hangisiyle ifade edilir?",
+      "stem": "Müşrikler Kur'an-ı Kerim'in Allah kelamı olduğunu inkâr ediyor; onu Hz. Muhammed'\n• birilerinin yazdırdığını, onun bir şiir olduğunu söylüyorlardı. Allah da onları bu iddialarını ispatlamaya çağırıp\"...Eğer doğru söyleyenler iseniz, haydi Allah'tan başka gücünüzün yettiklerini de (yardıma) çağırıp, siz de onun gibi on sure getirin.\"(Hud, 11:13), ve eğer kulumuza (Muhammed'e) indirdiğimiz (Kur'an) hakkında şüphede iseniz, haydi onun benzeri bir sure getirin...\" (Bakara, 2:23) teklifinde bulunmuştu.\nBu parçada anlatılan husus aşağıdaki kavramlardan hangisiyle ifade edilir?",
       "options": {
         "A": "Tebliğ",
         "B": "Tebyin",
@@ -2264,12 +2267,12 @@
       "number": 142,
       "topic": "Kur'an İlimleri · İcazü'l-Kur'an",
       "year": "2018 MBSTS",
-      "stem": "Kur'an-ı Kerim'de, Hz. Muhammed'e gelen vahyin bir beşer ürünü olduğunu ileri sürenlere yönelik oldukça sert cevaplar yer almıştır. Bu kimseler, Kur'an ayetlerinin benzerini getirmeye davet edilmişler, ancak bundan aciz kalacakları ifade edilerek eleştirilmişlerdir. \"Yoksa onu (Kur'an'ı) uydurdu mu diyorlar? De ki:\nEğer doğru söyleyenler iseniz, haydi Allah'tan başka gücünüzün yettiklerini de yardıma çağırıp, siz de onun gibi uydurma on sure getirin.\" (Hud, 11:13) mealindeki ayet bunun en dikkat çeken örneklerindendir. Bu ve benzeri ayetlere yansıyan meydan okuma, tefsirciler tarafından Kur'an'ın i'cazının en önemli delillerinden sayılmıştır.\nBu durum, tefsir ilminde aşağıdakilerden hangisiyle ifade edilmiştir?",
+      "stem": "Kur'an-ı Kerim'de, Hz. Muhammed'\n• gelen vahyin bir beşer ürünü olduğunu ileri sürenlere yönelik oldukça sert cevaplar yer almıştır. Bu kimseler, Kur'an ayetlerinin benzerini getirmeye davet edilmişler, ancak bundan aciz kalacakları ifade edilerek eleştirilmişlerdir. \"Yoksa onu (Kur'an'ı) uydurdu mu diyorlar? De ki:\nEğer doğru söyleyenler iseniz, haydi Allah'tan başka gücünüzün yettiklerini de yardıma çağırıp, siz de onun gibi uydurma on sure getirin.\" (Hud, 11:13) mealindeki ayet bunun en dikkat çeken örneklerindendir. Bu ve benzeri ayetlere yansıyan meydan okuma, tefsirciler tarafından Kur'an'ın i'cazının en önemli delillerinden sayılmıştır.\nBu durum, tefsir ilminde aşağıdakilerden hangisiyle ifade edilmiştir?",
       "options": {
         "A": "Tehaddi",
         "B": "Vücuh",
         "C": "Tevkif",
-        "D": "Itkan",
+        "D": "İtkan",
         "E": "Mecaz"
       },
       "correct": "A",
@@ -2296,7 +2299,7 @@
       "number": 144,
       "topic": "Kur'an İlimleri · İcazü'l-Kur'an",
       "year": "2023 KPSS İHL",
-      "stem": "Tefsir dersinde Kur’an ilimleri konusunu isleyecek olan 6gretmen, dersin basinda tahtaya su ayetleri yazar: e “De ki: Andolsun, insanlar ve cinler bu Kur'an’in bir benzerini getirmek izere toplansalar ve birbirlerine de destek olsalar yine onun benzerini getiremezier.” (isra, 17:88) e “Eger kulumuza ipreds sen indirdigİlmiz (Kur’an) hakkinda ede iseniz haydi onun benzeri bir sure getirin ve eger dogru séyleyenler iseniz Allah’tan baska sahitlerinizi gagirin (ve bunu ispat edin).” (Bakara, 2:23) Buna g6re 6gretmenin aşağıdaki Kur’an ilimlerinin hangisinden bahsetmesi beklenir?",
+      "stem": "Tefsir dersinde Kur’an ilimleri konusunu işleyecek olan öğretmen, dersin başında tahtaya su ayetleri yazar:\n• “De ki: Andolsun, insanlar ve cinler bu Kur'an’in bir benzerini getirmek üzere toplansalar ve birbirlerine de destek olsalar yine onun benzerini getiremezier.” (isra, 17:88)\n• “Eğer kulumuza (Muhammed'e) indirdiğimiz (Kur’an) hakkında şüphede iseniz haydi onun benzeri bir süre gelirin ve eğer doğru söyleyenler iseniz Allah’tan başka sahitlerinizi gagirin (ve bunu ispat edin).” (Bakara, 2:23) Buna göre öğretmenin aşağıdaki Kur’an ilimlerinin hangisinden bahsetmesi beklenir?",
       "options": {
         "A": "Nasih ve mensuh",
         "B": "İ'cazü'l-Kur'an",
@@ -2328,7 +2331,7 @@
       "number": 146,
       "topic": "Kur'an İlimleri · Müşkilü'l-Kur'an",
       "year": "2019 KPSS DKAB",
-      "stem": "Kur'an-ı Kerim'de insanın topraktan, balçıktan, cıvık çamurdan, kupkuru balçıktan yaratıldığı şeklinde birbirinden farklı ifadeler yer almaktadır. Bu ayetlere bakıldığında insanın hangi maddeden yaratıldığı konusunda ilk bakışta bir tezat varmış gibi gözükmektedir. Ancak konu ile doğrudan ve dolaylı olarak ilgili ayetlere geniş bir perspektiften bakıldığında bunun bir tezat olmadığı, bilakis söz konusu ayetlerin insanın yaratılışının çeşitliaşamalarına işaretettiği görülmektedir. Bu tür anlatımlar aşağıdaki Kur'an ilimlerinden hangisi kapsamında incelenmektedir?",
+      "stem": "Kur'an-ı Kerim'de insanın topraktan, balçıktan, cıvık çamurdan, kupkuru balçıktan yaratıldığı şeklinde birbirinden farklı ifadeler yer almaktadır. Bu ayetlere bakıldığında insanın hangi maddeden yaratıldığı konusunda ilk bakışta bir tezat varmış gibi gözükmektedir. Ancak konu ile doğrudan ve dolaylı olarak ilgili ayetlere geniş bir perspektiften bakıldığında bunun bir tezat olmadığı, bilakis söz konusu ayetlerin insanın yaratılışının çeşitli aşamalarına işaret ettiği görülmektedir. Bu tür anlatımlar aşağıdaki Kur'an ilimlerinden hangisi kapsamında incelenmektedir?",
       "options": {
         "A": "Mübhematü'l-Kur'an",
         "B": "Müşkilü'l-Kur'an",
@@ -2392,12 +2395,12 @@
       "number": 150,
       "topic": "Kur'an İlimleri · Müşkilü'l-Kur'an",
       "year": "2023 KPSS DKAB",
-      "stem": "—— 2023KPSSIHE Cesitli sebeplerden dolay Kur'an ayetleri arasinda ihtilaf ve celiski gibi görünen hususlar bulunmaktadir. Bu konu Kur'an ilimlerinden miskilii'l-Kur'an kapsaminda ele alinmakta ve ihtilaf olarak oaiiee durumun nedenlerine y6nelik cesitli gerekcele i suruilmektedir.\nAsagidakilerden hangisi bu gerekcelerden biri degildir?",
+      "stem": "Çeşitli sebeplerden dolay Kur'an ayetleri arasında ihtilaf ve çelişki gibi görünen hususlar bulunmaktadır. Bu konu Kur'an ilimlerinden miskilü'l-Kur'an kapsamında ele alinmakta ve ihtilaf olarak görünen durumun nedenlerine yönelik çeşitli gerekçeler ileri sürülmektedir.\nAşağıdakilerden hangisi bu gerekçelerden biri değildir?",
       "options": {
-        "A": "Tekit edatlarinin birbirinin yerine kullanilmasi",
-        "B": "Miasterek lafizlarin kullanilmasi",
-        "C": "Bir olugumun farkli agamalarinin bulunmasi",
-        "D": "Kiraat farkliliklari",
+        "A": "Tekit edatlarinin birbirinin yerine kullanılması",
+        "B": "Müşterek lafizlarin kullanılması",
+        "C": "Bir olugumun farklı agamalarinin bulunması",
+        "D": "Kıraat farklılıkları",
         "E": "Hakiki veya mecazi mana ihtimali"
       },
       "correct": "A",
@@ -2426,7 +2429,7 @@
       "year": "2018 MBSTS",
       "stem": "Her ayetini kendinden önceki ve sonraki ayetlerle mana yönünden bir bağlantısı söz konusudur. Bu durum, ayetlerin doğru anlaşılması ve yorumlanması bakımından da önem arz etmektedir. Örneğin, “Onların içinde bir de ümmiler var ki, kitabı bilmezler. Bütün bildikleri kulaktan dolma şeylerdir…” (Bakara, 2:78) ayetinde geçen “ümmiler” kelimesinin ne anlama geldiği konusunda ihtilaf yaşanmıştır. Bazı müfessirler, ilgili ayeti, önceki ve sonraki ayetlerle birlikte değerlendirmişler ve bu kelimeyle Yahudilerin kastedildiği sonucuna ulaşmışlardır. Bu husus, tefsir ilminde aşağıdaki kavramlardan hangisiyle ifade edilir?",
       "options": {
-        "A": "Makadıs",
+        "A": "Makasıd",
         "B": "Siyak ve sibak",
         "C": "Vücuh ve nezair",
         "D": "Tevil",
@@ -2540,7 +2543,7 @@
       "options": {
         "A": "Yalnız I",
         "B": "Yalnız II",
-        "C": "I ve Il",
+        "C": "I ve II",
         "D": "I ve III",
         "E": "II ve III"
       },
@@ -2551,8 +2554,8 @@
       "id": "tf-160",
       "number": 160,
       "topic": "Kur'an İlimleri · Nasih ve Mensuh",
-      "year": "2020 DHBT-2 Ö. L",
-      "stem": "isans: Naslarda neshin olabileceğini kabul eden âlimler, bunun için bazı şartlar ileri sürmüştür. Aşağıdakilerden hangisi bu şartlar arasında yer almaz?",
+      "year": "2020 DHBT-2 Lisans",
+      "stem": "Naslarda neshin olabileceğini kabul eden âlimler, bunun için bazı şartlar ileri sürmüştür. Aşağıdakilerden hangisi bu şartlar arasında yer almaz?",
       "options": {
         "A": "Neshe konu olan nassın şer'i bir hüküm taşıması",
         "B": "Nasih hükmündeki ayetin mensuhtan sonra indiğinin kesin olarak bilinmesi",
@@ -2603,7 +2606,7 @@
       "stem": "Bir ayetin nerede, ne zaman, hangi olay veya kimler hakkında indirildiğini bilmek; ayetin ilahi maksada uygun şekilde yorumlanabilmesi, fıkhi hükümlerin çıkarılabilmesi, ayet ve sureler arasındaki uyumun tespit edilebilmesi bakımından önemlidir.\nBu parçada aşağıdakilerden hangisine dikkat çekilmiştir?",
       "options": {
         "A": "Emsalü'l-Kur'an",
-        "B": "Esbabü'nnüzul",
+        "B": "Esbabü'n-nüzul",
         "C": "Muhkem- Müteşabih",
         "D": "Mübhematü'l-Kur'an",
         "E": "Nasih- Mensuh"
@@ -2653,7 +2656,7 @@
         "A": "Taif dönüşünde kendisini koruyan ve Bedir de öldürülen Mutim b. Adiy",
         "B": "Oğlu samimi bir Müslüman olan Hazrecli Abdullah b. Übey",
         "C": "Tüm ısrarlara rağmen Müslüman olmadan ölen Ebu Talib",
-        "D": "Hz. Muhammed'e kendisine gelenin Cebrail olduğunu bildiren Varaka b. Nevfel",
+        "D": "Hz. Muhammed'\n• kendisine gelenin Cebrail olduğunu bildiren Varaka b. Nevfel",
         "E": "Elçiye iyi davranmasına rağmen İslam'ı kabul etmeyen Bizans kralı Herakleios"
       },
       "correct": "B",
@@ -2680,7 +2683,7 @@
       "number": 168,
       "topic": "Kur'an İlimleri · Esbab-ı Nüzul",
       "year": "2019 MBSTS",
-      "stem": "\"Tek olarak yaratıp, kendisine geniş servet ve gözü önünde duran oğullar verdiğim, kendisi için (nimetleri önüne) serdikçe serdiğim o kimseyi bana bırak!... Zira o, düşündü, ölçtü biçti. Canı çıkasıca, ne biçim ölçtü biçti!... Sonra baktı. Sonra kaşlarını çattı, suratını astı. En sonunda kibrini yenemeyip sırt çevirdi de 'Bu (Kur'an) olsa olsa nakledilen bir sihirdir. Bu, insan sözünden başka bir şey değildir.' dedi.\" (Müddessir, 74:11-25) Bu ayetlerde kınanan ve peygamberliğin kendi hakkı olduğunu iddia ederek Hz. Muhammed'e karşı çıkan müşrik aşağıdakilerden hangisidir?",
+      "stem": "\"Tek olarak yaratıp, kendisine geniş servet ve gözü önünde duran oğullar verdiğim, kendisi için (nimetleri önüne) serdikçe serdiğim o kimseyi bana bırak!... Zira o, düşündü, ölçtü biçti. Canı çıkasıca, ne biçim ölçtü biçti!... Sonra baktı. Sonra kaşlarını çattı, suratını astı. En sonunda kibrini yenemeyip sırt çevirdi de 'Bu (Kur'an) olsa olsa nakledilen bir sihirdir. Bu, insan sözünden başka bir şey değildir.' dedi.\" (Müddessir, 74:11-25) Bu ayetlerde kınanan ve peygamberliğin kendi hakkı olduğunu iddia ederek Hz. Muhammed'\n• karşı çıkan müşrik aşağıdakilerden hangisidir?",
       "options": {
         "A": "Ebu Leheb",
         "B": "Ebu Süfyan",
@@ -2750,7 +2753,7 @@
         "B": "Hz. Aişe'ye zina iftirası atılması",
         "C": "Münafıkların, Müslümanlar arasında nifak oluşturmak üzere mescid yaptırmaları",
         "D": "Müslümanların, müşriklerin baskılarından kurtulmak için Habeşistan'a hicret etmeleri",
-        "E": "Temimoğullarından bir grubun, Hz. Muhammed'e karşı seslerini yükseltmeleri"
+        "E": "Temimoğullarından bir grubun, Hz. Muhammed'\n• karşı seslerini yükseltmeleri"
       },
       "correct": "D",
       "analysis": ""
@@ -2781,7 +2784,7 @@
         "A": "Fezailü'l-Kur'an",
         "B": "Vücuh ve nezair",
         "C": "Emsalü'l-Kur'an",
-        "D": "Esbabı nüzul",
+        "D": "Esbab-ı nüzul",
         "E": "İcazü'l-Kur'an"
       },
       "correct": "D",
@@ -2792,7 +2795,7 @@
       "number": 175,
       "topic": "Kur'an İlimleri · Esbab-ı Nüzul",
       "year": "2024 MBSTS",
-      "stem": "Fazlurrahman ¢agdas problemlere Kur'an-1 Kerim araciligiyla ¢6ziim iretilebilecegini savunmus bunun için bir tefsir yontemi Snermistir. Bu yöntem birbirini takip eden iki asamadan ibarettir. lIk asama, ayetleri kendi sosyokiiltiirel baglami içinde anlayip degerlendirmek, her ayetin asil gayesinin ne oldugunu kavramaktir. Dolayisiyla Kur'an'in bir biitiin olarak ne demek istediçini anlamak, hem de 6zel durumlara cevap teskil eden belli ilkelerini kav wei yönteminin ilk merhalesini olusturur. ikinci agama, i¢timai ve tarihi ge¢misi içinde incelenen belli ayetleri ve bu ayetlerde zikredilen hikiimlerin nedenlerini arastirarak Kuran'in biitiinligii içinde genel ilkeler gikarmaktir. Buna gore Fazlurrahman’in yönteminin ilk agamasinda aşağıdaki Kur’an ilimlerinden hangisine daha cok ihtiyag duyulur?",
+      "stem": "Fazlurrahman çağdaş problemlere Kur'an-ı Kerim aracılığıyla çözüm iretilebileceğini savunmuş bunun için bir tefsir yöntemi Snermistir. Bu yöntem birbirini takip eden iki aşamadan ibarettir. lIk aşama, ayetleri kendi sosyokültürel baglami içinde anlayıp değerlendirmek, her ayetin asil gayesinin ne olduğunu kavramaktir. Dolayısıyla Kur'an'in bir bütün olarak ne demek istediğini anlamak, hem de özel durumlara cevap teşkil eden belli ilkelerini kavramak bu yönteminin ilk merhalesini oluşturur. ikinci agama, içtimai ve tarihi geçmişi içinde incelenen belli ayetleri ve bu ayetlerde zikredilen hikümlerin nedenlerini araştırarak Kuran'in bütünlüğü içinde genel ilkeler gikarmaktir. Buna göre Fazlurrahman’in yönteminin ilk agamasinda aşağıdaki Kur’an ilimlerinden hangisine daha çok ihtiyag duyulur?",
       "options": {
         "A": "Sebebi nüzul",
         "B": "Mücmel ve mübeyyen",
@@ -2810,11 +2813,11 @@
       "year": "2022 DHBT",
       "stem": "Kur'an ilimlerine dair ilk kapsamlı eseri yazan kişi ve eseri aşağıdakilerden hangisidir?",
       "options": {
-        "A": "Suyutielitkan fi-Ulumi'l-Kur'an",
-        "B": "Kafiyeciet-Teysir fi Kavaidi İlmi't-Tefsir fi Ulumi'l-Kur'an",
-        "C": "Zerkeşiel-Burhan",
-        "D": "Zürkani-Menahilü'l-İrfan",
-        "E": "Haris el-Muhasibi- Fehmü'l-Kur'an"
+        "A": "Süyuti – el-İtkan fi Ulumi'l-Kur'an",
+        "B": "Kafiyeci – et-Teysir fi Kavaidi İlmi't-Tefsir",
+        "C": "Zerkeşi – el-Burhan fi Ulumi'l-Kur'an",
+        "D": "Zürkani – Menahilü'l-İrfan",
+        "E": "Haris el-Muhasibi – Fehmü'l-Kur'an"
       },
       "correct": "C",
       "analysis": "Suyuti-el-itkan fi-Ulumi'l-Kur'an: Süyûtî’nin (ö. 911/1505) Kur’an ilimlerine dair eseri. Kafiyeci-et-Teysir fi Kavaidi İlmi't-Tefsir fi Ulumi'l-Kur'an:\nTefsir usulüne dair bir mukaddime ile iki bölüm ve bir hâtimeden oluşan ve çok sayıda yazma nüshası bulunan eser Zerkeşi-el-Burhan: Zerkeşî’nin (ö. 794/1392) Kur’an ilimlerine dair eseri. Alanda ilk kapsamlı eser Zürkani-Menahilü'l-İrfan: Kur’an ilimleri alanında modern dönemde yazılmış en meşhur eserlerden biridir Haris el-Muhasibi- Fehmü'l-Kur'an: Kur’an’ın anlaşılması, üstünlükleri, Allah’ın sıfatları, isimleri, ilâhî irade, nesih, Kur’an’ın mahlûk olup olmadığı, değişik fırkaların görüşleri ve bunların yanlışlıkları gibi konular üzerinde durulmuştur\n• İsminde ULÛMÜ’l-Kur’ân terkibi geçmediği halde Kur’an ilimlerine dair bazı konuları içeren ilk eseri Hâris el-Muhâsibî’nin (ö. 243/857) el-ʿAḳl ve fehmü’l-Ḳurʾân’ının teşkil ettiği söylenebilir"
@@ -2824,7 +2827,7 @@
       "number": 177,
       "topic": "Kur'an İlimleri · Ulumü'l-Kur'an",
       "year": "2018 DHBT-Ö. L",
-      "stem": "İmam Hatip lisesi öğrencisi Merve, öğretmenin tavsiyesiyle Kur’an-ı Kerim’in metnini ve mealini karşılaştırmalı olarak okumaktadır. Bu sırada kafasına takılan hususları araştırmak üzere not almaktadır. Notlardan bazıları şunlardır:\n• Kimi ayetlerde şefaatin sadece Allah’a ait olduğu, kimi ayetlerde ise başka varlıklara da şefaat hakkı verileceği ifade ediliyor. Zahiren görünen bu çelişkinin sebebi ne olabilir?\n• Kimi ayetlerde bahsedilen olaylarda isimleri zikredilmeyen kişiler kimlerdir?\n• Kur’an’da yer alan kelimelerin bazı kelimelerin Arapça olup olmadığını nereden öğrenebilirim?\n• Bazı ayetlerde farklı anlamlarda kullanılan kelimelerle ilgili hangi kaynaktan bilgi edinebilirim?\nBu sorulara cevap ararken Merve’nin aşağıdaki Kur’an ilimlerinden Hangisine müracaat etmesi gerekmez?",
+      "stem": "İmam Hatip lisesi öğrencisi Merve, öğretmenin tavsiyesiyle Kur’an-ı Kerim’in metnini ve mealini karşılaştırmalı olarak okumaktadır. Bu sırada kafasına takılan hususları araştırmak üzere not almaktadır. Notlardan bazıları şunlardır:\n• Kimi ayetlerde şefaatin sadece Allah’a ait olduğu, kimi ayetlerde ise başka varlıklara da şefaat hakkı verileceği ifade ediliyor. Zahiren görünen bu çelişkinin sebebi ne olabilir?\n• Kimi ayetlerde bahsedilen olaylarda isimleri zikredilmeyen kişiler kimlerdir?\n• Kur’an’da yer alan bazı kelimelerin Arapça olup olmadığını nereden öğrenebilirim?\n• Bazı ayetlerde farklı anlamlarda kullanılan kelimelerle ilgili hangi kaynaktan bilgi edinebilirim?\nBu sorulara cevap ararken Merve’nin aşağıdaki Kur’an ilimlerinden Hangisine müracaat etmesi gerekmez?",
       "options": {
         "A": "Müşkilü’l-Kur’an",
         "B": "Aksamü’l-Kur’an",
@@ -2872,10 +2875,10 @@
       "number": 180,
       "topic": "Kur'an İlimleri · Ulumü'l-Kur'an",
       "year": "2023 MBSTS",
-      "stem": "3. Hz. Aise'nin sdyle dedigi rivayet edİlmistir: “Allah Resulii bir rahatsizlik duydugu zaman kendi izerine muawizat surelerini okur, iiflerdi. Hastalig: siddetlendigi zaman ise ona ben okur ve onun se earretn’ Umit ederek kendi eliyle onu mesh im.” Bu rivayet aşağıdaki Kur’an ilimlerinden hangisiyle ilgilidir?",
+      "stem": "Hz. Aişe'nin sdyle dediği rivayet edilmiştir: “Allah Resulü bir rahatsızlık duyduğu zaman kendi üzerine muavvizat sürelerini okur, üflerdi. Hastalig: siddetlendiği zaman ise ona ben okur ve onun bereketini Ümit ederek kendi eliyle onu meshederdim.” Bu rivayet aşağıdaki Kur’an ilimlerinden hangisiyle ilgilidir?",
       "options": {
         "A": "Fezailü'l-Kur'an",
-        "B": "Esbabü'nnüzul",
+        "B": "Esbabü'n-nüzul",
         "C": "İ'cazü'l-Kur'an",
         "D": "Üslubü'l-Kur'an",
         "E": "Kasasü'l-Kur'an"
@@ -2922,7 +2925,7 @@
       "year": "2020 MBSTS",
       "stem": "Bir kimsenin Kur'an-ı Kerim'i anlayıp tefsir edebilmesi için öncelikle Arapçaya vâkıf olması gerekir. Bunun yanında Kur'an'ın açık ve net bir şekilde anlaşılmasına yardımcı olan Kur'an ilimlerinde de yeterli birikime sahip olması beklenir. Örneğin bir müfessirin ayetlerin inmesine sebep olan olaylara, Kur'an'da geçen bazı kelimelerin farklı yerlerde farklı anlamlara gelebildiğine, Kur'an lafzının okunuşuna dair hususlara, önceki kavimlere ait bilgilere, bir hükmün başka bir hükümle değiştirilmesi gibi konulara hâkim olması gerekir.\nBu parçada aşağıdaki ilim dallarından hangisine değinilmemiştir?",
       "options": {
-        "A": "Esbabı nüzul",
+        "A": "Esbab-ı nüzul",
         "B": "Nasih ve mensuh",
         "C": "Vücuh ve nezair",
         "D": "Kıraat",
@@ -2938,11 +2941,11 @@
       "year": "2022 KPSS DİKAB",
       "stem": "Kur'an ilimleri Kur'an'ın anlaşılmasına katkı sağlamaktadır. Bu kapsamda Kur'an'da bulunan yabancı dillerden geçmiş kelimeler, farklı ve birden çok anlama gelmesi muhtemel kelimeler, sure başlarında yer alan heca harfleri ve ilk bakışta birbiriyle çelişiyormuş gibi görünen ayetler ayrı ayrı başlıklar hâlinde incelenmektedir.\nBu parçada aşağıdaki Kur'an ilimlerinden hangisine değinilmemiştir?",
       "options": {
-        "A": "Vucuh ve nezair",
+        "A": "Vücuh ve nezair",
         "B": "Garibü'l-Kur'an",
-        "C": "Hurufmukattaa",
-        "D": "Muşkilul-Kur'an",
-        "E": "Esbabı nüzul"
+        "C": "Huruf-ı mukattaa",
+        "D": "Müşkilü'l-Kur'an",
+        "E": "Esbab-ı nüzul"
       },
       "correct": "E",
       "analysis": "Kur'an ilimleri Kur'an'ın anlaşılmasına katkı sağlamaktadır. Bu kapsamda Kur'an'da bulunan yabancı dillerden geçmiş kelimeler,• Garibü'l- Kur'an Farklı ve birden çok anlama gelmesi muhtemel kelimeler, • Vucuh ve nezair Sure başlarında yer alan heca harfleri • Huruf- mukattaa İlk bakışta birbiriyle çelişiyormuş gibi görünen ayetler ayrı ayrı başlıklar hâlinde incelenmektedir. • Muşkilul-Kur'an"
@@ -2956,7 +2959,7 @@
       "options": {
         "A": "Mübhematü'l Kur'an",
         "B": "Aksamü'l-Kur'an",
-        "C": "Esbabı nüzul",
+        "C": "Esbab-ı nüzul",
         "D": "Münasebatü'l-Kur'an",
         "E": "Müşkilü'l-Kur'an"
       },
@@ -2968,12 +2971,12 @@
       "number": 186,
       "topic": "Kur'an İlimleri · Ulumü'l-Kur'an",
       "year": "2023 KPSS DKAB",
-      "stem": "Bir Alim tefsirinde; ayetlerdeki ciimlelerin grameri hakkinda aciklama yapmis, ayetlerin yorumunda dilsel tahlillere basvurmus ve kevni ayetleri bilimsel geligmeler isiçinda yorumlamistir. Diger firkalara karg1 Ehlisiinnet diisiincesini sayunmus, ayetlerden hareketle insanlar ziht ve takvaya yOneltmek için ahlaki degerlendirmelerde bulunmustur. Bu pargaya gore miifessirin aşağıdaki yontemlerden hangisini kullandig! s6ylenemez?",
+      "stem": "Bir Alim tefsirinde; ayetlerdeki cümlelerin grameri hakkında açıklama yapmış, ayetlerin yorumunda dilsel tahlillere basvurmus ve kevni ayetleri bilimsel geligmeler ışığında yorumlamıştır. Diğer firkalara kargı Ehlisiinnet düşüncesini savunmuş, ayetlerden hareketle insanlar ziht ve takvaya yOneltmek için ahlaki değerlendirmelerde bulunmuştur. Bu parçaya göre müfessirin aşağıdaki yöntemlerden hangisini kullandığı söylenemez?",
       "options": {
         "A": "İlmi",
         "B": "Kelami",
         "C": "Dilbilimsel",
-        "D": "Tasavvufi",
+        "D": "Tasavvufî",
         "E": "Felsefi"
       },
       "correct": "E",
@@ -2984,13 +2987,13 @@
       "number": 187,
       "topic": "Kur'an İlimleri · Ulumü'l-Kur'an",
       "year": "2024 MBSTS",
-      "stem": "ilahiyat fakiiltesi 6grencisi Hacer, tefsir dersinde anlamakta zorluk gektigi ayetler hakkinda su notlari almistir: e Kissalarda zamir ve ismi mevsul gibi ifadelerle deginilen kisi ve yerlerin isimleri nedir? ¢ Allah'in meleklerle birlikte saf saf gelmesi nasil anlasilmalidir? er e Birden cok anlama gelen ve farkli baglamlarda kullanilan kelimelerin hangi anlami tercih edilmelidir?\nHacer’in bu sorulara cevap bulabilmesi için miracaat etmesi gereken ilimler aşağıdakilerin hangisinde dogru siralanmistir?",
+      "stem": "ilahiyat fakültesi öğrencisi Hacer, tefsir dersinde anlamakta zorluk çektiği ayetler hakkında su notları almıştır:\n• Kissalarda zamir ve ismi mevsul gibi ifadelerle değinilen kişi ve yerlerin isimleri nedir?\n• Allah'in meleklerle birlikte saf saf gelmesi nasıl anlasilmalidir?\n• Birden çok anlama gelen ve farklı bağlamlarda kullanılan kelimelerin hangi anlamı tercih edilmelidir?\nHacer’in bu sorulara cevap bulabilmesi için müracaat etmesi gereken ilimler aşağıdakilerin hangisinde doğru sıralanmıştır?",
       "options": {
-        "A": "Mübhematü'l-Kur'an — mücmel ve mübeyyen — miskild'l-Kur'an",
+        "A": "Mübhematü'l-Kur'an — mücmel ve mübeyyen — müşkilü'l-Kur'an",
         "B": "Garibü'l-Kur'an — müşkilü'l-Kur'an — vücuh ve nezair",
         "C": "Garibü'l-Kur'an — mücmel ve mübeyyen — hakikat ve mecaz",
         "D": "Mücmel ve mübeyyen — müteşabihü'l-Kur'an — hakikat ve mecaz",
-        "E": "Mübhematü'l-Kur'an — müteşabihü'l-Kur'an — vdcuh ve nezair"
+        "E": "Mübhematü'l-Kur'an — müteşabihü'l-Kur'an — vücuh ve nezair"
       },
       "correct": "E",
       "analysis": "MÜBHEMÂTÜ’l-KUR’ÂN: Kur’ân-ı Kerîm’de mahiyeti ve muhtevası kapalı olan lafızların açıklanmasını amaçlayan telif türü. Buna göre Kur’an’da kendi ismiyle veya ne olduğunu ortaya koyan bir kelimeyle belirtilmeyip bunların yerine insan, melek, cin, hayvan, ağaç, yıldız ve şehir için kullanılan zamir, işaret isimleri, zaman ve mekân isimleri, künye, lakap ve vasıf gibi kapalı kelime ve ifadelerle zikredilen hususlara “mübhemâtü’l-Kur’ân” denilmiştir MÜTEŞÂBİHÜ’l-KUR’ÂN: Mâna yönünden birden fazla ihtimal taşıdığı için anlaşılmasında güçlük bulunan lafız veya ifade. Kādî Abdülcebbâr'ın (ö. 415/1025) müteşâbih kabul ettiği bazı Kur'an âyetlerini inceleyip yorumladığı eseri. Kur'an hakkında nazım ve anlam yönünden ileri sürülebilecek itirazlara cevap verdiği eseri VÜCUH; değişik manalarda kullanılan tek kelimeye verilen addır. Ümmet kelimesi buna misaldir. NEZAİR; Birbirine benzeyen kelimeler demektir. Nezâirin kelimelerde, vücuhun, mânada kullanıldığı söylenir. Bu görüş zayıf kabul edilmiştir. Şayet bu tarif kabul edilseydi aynı mânadaki kelimeler, tek kelime kabul edilmiş olurdu. Halbuki bu görüşte olanlar kitaplarında ayrı bir nevi olarak değerlendirmişlerdir."
@@ -3000,13 +3003,13 @@
       "number": 188,
       "topic": "Tefsir Karma · Diğer Sorular",
       "year": "2019 KPSS-DKAB",
-      "stem": "Vahyin iniş sürecinde ayetlerle ilgili anlaşılmayan kimi hususlar, sahabe tarafından Hz. Muhammed'e sorulmak suretiyle açıklığa kavuşturulmuştur. Onun vefatı sonrasında önce Kur'an'a ve Sünnet'e müracaat edilmiş, bu ikisinden hareketle cevaplanamayan hususlar bağlamında ise zaman zaman rey ve içtihada başvurulmuştur. Bu durum, ayetlerin nasıl anlaşılacağı ve yorumlanacağı noktasında görüş ayrılıklarının ortaya çıkmasına zemin hazırlamıştır. Aşağıdakilerden hangisi bu görüş ayrılıklarının sebeplerinden biri değildir?",
+      "stem": "Vahyin iniş sürecinde ayetlerle ilgili anlaşılmayan kimi hususlar, sahabe tarafından Hz. Muhammed'\n• sorulmak suretiyle açıklığa kavuşturulmuştur. Onun vefatı sonrasında önce Kur'an'a ve Sünnet'\n• müracaat edilmiş, bu ikisinden hareketle cevaplanamayan hususlar bağlamında ise zaman zaman rey ve içtihada başvurulmuştur. Bu durum, ayetlerin nasıl anlaşılacağı ve yorumlanacağı noktasında görüş ayrılıklarının ortaya çıkmasına zemin hazırlamıştır. Aşağıdakilerden hangisi bu görüş ayrılıklarının sebeplerinden biri değildir?",
       "options": {
-        "A": "Itlaktakyid farklılığı",
-        "B": "Tedvintasnif ayrımı",
-        "C": "Umumhusus ihtilafi",
-        "D": "Mensuhmuhkem ihtimali",
-        "E": "Vücuhnezair olgusu"
+        "A": "Itlak – takyid farklılığı",
+        "B": "Tedvin – tasnif ayrımı",
+        "C": "Umum – husus ihtilafi",
+        "D": "Mensuh – muhkem ihtimali",
+        "E": "Vücuh – nezair olgusu"
       },
       "correct": "B",
       "analysis": "ITLAK-TAKYİD FARKLILIĞI: Mutlak bir lafzın vasıf, şart, zaman ve mekân gibi kayıtlarla sınırlandırılması UMUM-HUSUS İHTİLAFİ: Bir kullanımda sözlük anlamına uygun olarak bütün fertleri istisnasız bir şekilde kapsayan lafız, Tek bir vaz ile bir tek mânayı ifade etmek üzere konulmuş lafız MENSUH-MUHKEM İHTİMALİ: Şer ‘î bir hükmün daha sonra gelen şer ‘î bir delille kaldırılması, Başka bir ihtimal taşımayan açık mânalı âyetleri açıklık bakımından en üst düzeydeki lafız türü VÜCUH-NEZAİR OLGUSU: Kur’an’da bir kelimenin farklı yerlerde kazandığı değişik mânaları mükerrerleriyle birlikte inceleyen bilim dalı"
@@ -3099,7 +3102,7 @@
       "stem": "Endülüs, İslam medeniyetinin dikkat çekici coğrafyalarından biridir. Kültürel ve bilimsel gelişmelerin yoğunlaştığı bu bölgede İslami ilimler büyük bir ilerleme kaydetmiş ve tefsir sahasında önemli eserler kaleme alan birçok müfessir yetişmiştir. Aşağıdakilerden hangisi bu parçada bahsedilen müfessirlerden biridir?",
       "options": {
         "A": "Fahreddin er-Razi",
-        "B": "Ebü’l-Bere kat en-Nesefî",
+        "B": "Ebü'l-Berekât en-Nesefî",
         "C": "İbn Cüzey el-Gırnati",
         "D": "Beyzavi",
         "E": "İbn Kesir"
@@ -3115,10 +3118,10 @@
       "stem": "Kur'an-ı Kerim, ilahi kaynaklı bir kitap olarak temelde dinî ve ahlaki mesajlar veren bir dil örgüsüne sahiptir. O, nüzul öncesinde belirli bir dilsel anlam ifade eden kelimeleri ve kavramları, kendi muhtevası içerisinde yeniden yoğurmuş, onlara dinî ve ahlaki bir içerik kazandırarak anlamlarını zenginleştirip genişletmiştir.\nBuna göre \"hasene\" ve \"seyyie\" kelimeleri Kur'anî muhtevada aşağıdaki ikililerden hangisiyle ilişkilendirilemez?",
       "options": {
         "A": "İman– küfür",
-        "B": "Tevhidşirk",
+        "B": "Tevhid – şirk",
         "C": "Sevap – günah",
         "D": "Mükâfat – azap",
-        "E": "Tağutbelam"
+        "E": "Tağut – belam"
       },
       "correct": "E",
       "analysis": "• Hasene kelimesine yakın anlamlı olarak kullanılan kelimeler şunlardır; hayır, birr, cemal, tayyib, salih amel, ihsan, maruf, sevab, itkan ve sıdk. Hasene kelimesinin zıt anlamlısı olarak kullanılan kavramlar ise şunlardır; seyyie, kubh, hubs, fahşa, rics, ricz, şer, necaset, münker, sefahet ve fesad.\nTağut: Hak yoldan saptıran, bazılarınca yaratılmışlık üstü konumunda tutulan varlık anlamında bir Kur’an terimi\nBelam: Allah'ın lânet etmediğine lânet edemeyeceğini, rabbin beddua etmediğine bedduada bulunamayacağını"
@@ -3130,7 +3133,7 @@
       "year": "2022 KPSS İHL",
       "stem": "Tefsirin önemli ilkelerinden biri kelimelere, doğru mana verebilmektir. Bunun için Kur'an'daki bir kelimenin anlamını öncelikle etimolojik açıdan tespit etmek, diğer kelimelerle ilişkisini ele almak ve tarihî süreç içinde kazandığı anlamları araştırmak gerekir.\nBu parçada bahsedilen husus aşağıdaki kavramlardan hangisiyle ifade edilir?",
       "options": {
-        "A": "Siyaksibak",
+        "A": "Siyak – sibak",
         "B": "Hermenötik",
         "C": "Semantik",
         "D": "Tarihselcilik",
