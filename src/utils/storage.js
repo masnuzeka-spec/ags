@@ -1,6 +1,18 @@
 const STORAGE_KEY = 'ags_hazirlik_state_v1'
 
-const DEFAULT_STATE = {
+export const CATEGORY_GROUPS = [
+  { key: 'ags-genel', label: 'AGS Genel & Eğitim', shortLabel: 'AGS Genel' },
+  { key: 'temel-islam', label: 'Temel İslam Bilimleri', shortLabel: 'Temel İslam' },
+  { key: 'tarih-kultur', label: 'Tarih, Mezhepler & Kültür', shortLabel: 'Tarih & Kültür' },
+  { key: 'din-felsefe', label: 'Din Bilimleri & Felsefe', shortLabel: 'Din & Felsefe' },
+]
+
+export function resolveGroupKey(course) {
+  if (course.group) return course.group
+  return course.category === 'genel' ? 'ags-genel' : 'temel-islam'
+}
+
+export const DEFAULT_STATE = {
   sessions: {},      // { [testKey]: { answers: { [qId]: 'A' }, currentIndex: 0, mode: 'study', completed: false, updatedAt } }
   wrongPool: {},     // { [qId]: { courseId, courseTitle, question, wrongCount, lastWrongAt } }
   favorites: {},     // { [qId]: { courseId, courseTitle, question, savedAt } }
@@ -80,15 +92,81 @@ export function computeCourseProgress(courseId, totalQuestions, sessions, perTes
   const testCount = Math.ceil(totalQuestions / perTest)
   let answered = 0
   let completedTests = 0
+  let lastUpdatedAt = 0
   for (let i = 0; i < testCount; i++) {
     const sess = sessions[getTestKey(courseId, i)]
     if (sess) {
       answered += Object.keys(sess.answers || {}).length
       if (sess.completed) completedTests++
+      if ((sess.updatedAt || 0) > lastUpdatedAt) {
+        lastUpdatedAt = sess.updatedAt || 0
+      }
     }
   }
   const percent = totalQuestions > 0 ? Math.min(100, Math.round((answered / totalQuestions) * 100)) : 0
-  return { testCount, answered, completedTests, percent }
+  return { testCount, answered, completedTests, percent, lastUpdatedAt }
+}
+
+export function computeOverallProgress(courses = [], sessions = {}, perTest = 20) {
+  let totalQuestions = 0
+  let totalAnswered = 0
+  let totalTests = 0
+  let completedTests = 0
+  let startedCourses = 0
+
+  for (const c of courses) {
+    totalQuestions += c.questionCount || 0
+    const prog = computeCourseProgress(c.id, c.questionCount || 0, sessions, perTest)
+    totalAnswered += prog.answered
+    totalTests += prog.testCount
+    completedTests += prog.completedTests
+    if (prog.answered > 0) startedCourses++
+  }
+
+  const percent =
+    totalQuestions > 0 ? Math.min(100, Math.round((totalAnswered / totalQuestions) * 100)) : 0
+
+  return {
+    totalQuestions,
+    totalAnswered,
+    totalTests,
+    completedTests,
+    startedCourses,
+    percent,
+  }
+}
+
+export function resetCourseInState(prevState, courseId) {
+  const prefix = `${courseId}::`
+  const nextSessions = {}
+  for (const [k, v] of Object.entries(prevState.sessions || {})) {
+    if (!k.startsWith(prefix)) {
+      nextSessions[k] = v
+    }
+  }
+  const nextWrongPool = {}
+  for (const [qId, item] of Object.entries(prevState.wrongPool || {})) {
+    if (item.courseId !== courseId) {
+      nextWrongPool[qId] = item
+    }
+  }
+  const clearLast = prevState.lastActive?.courseId === courseId
+  return {
+    ...prevState,
+    sessions: nextSessions,
+    wrongPool: nextWrongPool,
+    lastActive: clearLast ? null : prevState.lastActive,
+  }
+}
+
+export function resetAllInState(prevState, { keepFavorites = false } = {}) {
+  return {
+    ...prevState,
+    sessions: {},
+    wrongPool: {},
+    favorites: keepFavorites ? prevState.favorites : {},
+    lastActive: null,
+  }
 }
 
 export function exportStateAsJson(state) {
